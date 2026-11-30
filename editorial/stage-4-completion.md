@@ -50,6 +50,11 @@ November 27 closed with 51 newly audited films, nine below the daily target. Thi
 
 The full repository checklist passes for ten titles and includes later-stage fields. Stage 4 progress above counts audited proposals, independently of that checklist.
 
+
+## November 30 recovery checkpoint
+
+All 59 original queue IDs now have saved first-review proposals. Batches 32–34 cover the 14 previously stale/missing ledger rows: 2 previously saved and 12 newly saved. The 315-row ledger now records 315 review records, zero missing first drafts, and 315 draft-validation passes (301 previously recorded; 14 revalidated with the repository validator). The repository generator was executed for the 14 changed rows in an isolated in-memory environment; the remaining 301 existing rows were preserved. A full Node.js generator run and application build remain outstanding. Stage 4 audit coverage remains 176 proposals, 139 still awaiting audit; unresolved film-wide screening, theological evidence and human acceptance are not complete. No publication or Studio saves verified. The newer drafts intentionally leave Stage 5-specific Scripture and patristic fields pending.
+
 ## Release decision
 
 Before requesting Stage 4 acceptance, account for every original queue ID and audit the whole catalog for a sourced spiritual verdict, rationale, justified 0–5 theme scores and separate evidence-based age guidance. List insufficient evidence by film and field with the reason and next action. Show complete, explicitly pending and missing totals. Record human acceptance separately. Stages 5–9 have their own milestones.
