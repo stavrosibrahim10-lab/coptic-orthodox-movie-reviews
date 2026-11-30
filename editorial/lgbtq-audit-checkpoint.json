@@ -14144,6 +14144,582 @@
           "studio_status": "repository_proposal_only_private_studio_unverified"
         }
       ]
+    },
+    {
+      "number": 32,
+      "date": "2026-11-30",
+      "review_completion_branch": "editorial/stage-4-completion",
+      "review_completion_ledger": "editorial/review-completion.tsv",
+      "films": [
+        {
+          "movie_id": "v8-2021-the-mitchells-vs--the-machines",
+          "title": "The Mitchells vs. the Machines",
+          "year": 2021,
+          "version": "2021 released The Mitchells vs. the Machines feature, as covered by the linked review; exact runtime/cut and full film not independently screened.",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/mitchells-vs-the-machines-2021/"
+          ],
+          "on_screen": "Rick saves Katie when she falls from a tower; they learn to value their relationship.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/mitchells-vs-the-machines-2021/",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Family reconciliation and personal responsibility are central; robot battles and crude comedy warrant guidance.",
+            "age": "10+",
+            "age_rationale": "Threatening robot attacks, a fall from a height and brief crude humor.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/mitchells-vs-the-machines-2021/",
+            "theme_ratings": [
+              {
+                "name": "Family and responsibility",
+                "score": 5,
+                "evidence": "The family works together to stop the machines.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: The family works together to stop the machines.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/mitchells-vs-the-machines-2021/"
+                ]
+              },
+              {
+                "name": "Forgiveness and reconciliation",
+                "score": 4,
+                "evidence": "Rick and Katie overcome mutual misunderstanding.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Rick and Katie overcome mutual misunderstanding.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/mitchells-vs-the-machines-2021/"
+                ]
+              },
+              {
+                "name": "Courage and hope",
+                "score": 4,
+                "evidence": "Rick rescues Katie during a dangerous confrontation.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Rick rescues Katie during a dangerous confrontation.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/mitchells-vs-the-machines-2021/"
+                ]
+              },
+              {
+                "name": "Violence and cruelty",
+                "score": 2,
+                "evidence": "Robots attack people and Katie is dropped from a tower.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Robots attack people and Katie is dropped from a tower.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/mitchells-vs-the-machines-2021/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "The credits scene identifies Katie's girlfriend. No additional identity is inferred; prior recorded score is retained, not newly certified.",
+            "next_step": "Check the exact released cut, captions and relevant scenes; preserve prior verified records and leave any unsupported prominence or absence claim open.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/mitchells-vs-the-machines-2021/"
+            ]
+          },
+          "other_open_fields": [
+            "Independent full-cut screening and confirmation of version/runtime; verify existing category claims against other sources where needed."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "v8-2023-elemental",
+          "title": "Elemental",
+          "year": 2023,
+          "version": "2023 released Elemental feature, as covered by the linked review; exact runtime/cut and full film not independently screened.",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/elemental-2023/"
+          ],
+          "on_screen": "Wade helps Ember keep the family shop open after citing building violations.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/elemental-2023/",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The film values family sacrifices and overcoming prejudice. Discuss its invented flame ritual, anger and romantic choices.",
+            "age": "10+",
+            "age_rationale": "Flood peril, temporary apparent death, romance and fantasy religious practices.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/elemental-2023/",
+            "theme_ratings": [
+              {
+                "name": "Family and responsibility",
+                "score": 4,
+                "evidence": "Ember works to preserve the business her parents built.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Ember works to preserve the business her parents built.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/elemental-2023/"
+                ]
+              },
+              {
+                "name": "Compassion and service",
+                "score": 4,
+                "evidence": "Wade assists Ember despite his official duties and their differences.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Wade assists Ember despite his official duties and their differences.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/elemental-2023/"
+                ]
+              },
+              {
+                "name": "Anger and self-control",
+                "score": 3,
+                "evidence": "Ember's explosive temper damages property.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Ember's explosive temper damages property.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/elemental-2023/"
+                ]
+              },
+              {
+                "name": "Fictional spirituality",
+                "score": 3,
+                "evidence": "The family prays to an ancestral blue flame; Cinder reads smoke to assess romance.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: The family prays to an ancestral blue flame; Cinder reads smoke to assess romance.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/elemental-2023/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "A female character attends dinner with her girlfriend. Other background couples are uncertain; retain prior recorded score without treating representation as harm.",
+            "next_step": "Check the exact released cut, captions and relevant scenes; preserve prior verified records and leave any unsupported prominence or absence claim open.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/elemental-2023/"
+            ]
+          },
+          "other_open_fields": [
+            "Independent full-cut screening and confirmation of version/runtime; verify existing category claims against other sources where needed."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "v8-2023-spider-man--across-the-spider-verse",
+          "title": "Spider-Man: Across the Spider-Verse",
+          "year": 2023,
+          "version": "2023 released Spider-Man: Across the Spider-Verse feature, as covered by the linked review; exact runtime/cut and full film not independently screened.",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/spider-man-across-the-spider-verse-2023/"
+          ],
+          "on_screen": "Miles and fellow heroes rescue civilians amid destructive multiverse events.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/spider-man-across-the-spider-verse-2023/",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Family care, moral agency and rescue are constructive, while intense action, secrecy and unresolved ethical dilemmas merit discussion.",
+            "age": "10+",
+            "age_rationale": "Frequent frenetic action, threatening deaths and a father confronting his daughter with a weapon.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/spider-man-across-the-spider-verse-2023/",
+            "theme_ratings": [
+              {
+                "name": "Love and self-sacrifice",
+                "score": 4,
+                "evidence": "Heroes rescue bystanders during catastrophic events.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Heroes rescue bystanders during catastrophic events.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/spider-man-across-the-spider-verse-2023/"
+                ]
+              },
+              {
+                "name": "Family and responsibility",
+                "score": 4,
+                "evidence": "Gwen's revelation to her father creates a conflict between duty and family.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Gwen's revelation to her father creates a conflict between duty and family.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/spider-man-across-the-spider-verse-2023/"
+                ]
+              },
+              {
+                "name": "Courage and hope",
+                "score": 4,
+                "evidence": "Miles challenges a seemingly unavoidable outcome.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Miles challenges a seemingly unavoidable outcome.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/spider-man-across-the-spider-verse-2023/"
+                ]
+              },
+              {
+                "name": "Violence and cruelty",
+                "score": 3,
+                "evidence": "Worlds collapse and characters face deadly threats.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Worlds collapse and characters face deadly threats.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/spider-man-across-the-spider-verse-2023/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "A sign supporting transgender children is visible in Gwen's bedroom; no identity can be inferred from the sign. Prior recorded score retained without fresh certification.",
+            "next_step": "Check the exact released cut, captions and relevant scenes; preserve prior verified records and leave any unsupported prominence or absence claim open.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/spider-man-across-the-spider-verse-2023/"
+            ]
+          },
+          "other_open_fields": [
+            "Independent full-cut screening and confirmation of version/runtime; verify existing category claims against other sources where needed."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "v8-2024-the-garfield-movie",
+          "title": "The Garfield Movie",
+          "year": 2024,
+          "version": "2024 released The Garfield Movie feature, as covered by the linked review; exact runtime/cut and full film not independently screened.",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/garfield-movie-2024/"
+          ],
+          "on_screen": "Vic apologizes for earlier choices and Garfield forgives him after learning why Vic left.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/garfield-movie-2024/",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The father-son reconciliation and accountability provide a clear constructive theme; discuss the heist, greed and slapstick danger.",
+            "age": "7+",
+            "age_rationale": "Repeated comic peril, rude jokes, a mild profanity and the initial separation of a kitten from his father.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/garfield-movie-2024/",
+            "theme_ratings": [
+              {
+                "name": "Forgiveness and reconciliation",
+                "score": 5,
+                "evidence": "Garfield and Vic repair their relationship after an apology.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Garfield and Vic repair their relationship after an apology.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/garfield-movie-2024/"
+                ]
+              },
+              {
+                "name": "Family and responsibility",
+                "score": 4,
+                "evidence": "Vic lets Jon care for Garfield when he realizes the kitten will be safer.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Vic lets Jon care for Garfield when he realizes the kitten will be safer.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/garfield-movie-2024/"
+                ]
+              },
+              {
+                "name": "Compassion and service",
+                "score": 3,
+                "evidence": "Garfield assists in freeing a mistreated cow.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Garfield assists in freeing a mistreated cow.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/garfield-movie-2024/"
+                ]
+              },
+              {
+                "name": "Violence and cruelty",
+                "score": 2,
+                "evidence": "Jinx threatens the group and the heist leads to repeated peril.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Jinx threatens the group and the heist leads to repeated peril.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/garfield-movie-2024/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "A guide notes two fleeting ambiguous interactions; no relationship or identity inferred. Examine the scenes directly before scoring.",
+            "next_step": "Check the exact released cut, captions and relevant scenes; preserve prior verified records and leave any unsupported prominence or absence claim open.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/garfield-movie-2024/"
+            ]
+          },
+          "other_open_fields": [
+            "Independent full-cut screening and confirmation of version/runtime; verify existing category claims against other sources where needed."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "v8-2023-the-magician-s-elephant",
+          "title": "The Magician's Elephant",
+          "year": 2023,
+          "version": "2023 released The Magician's Elephant feature, as covered by the linked review; exact runtime/cut and full film not independently screened.",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/magicians-elephant-2023/"
+          ],
+          "on_screen": "Peter seeks his sister but also makes sacrifices to help the elephant return to its family.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/magicians-elephant-2023/",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Hope, care and family reunion are central; the story's genuine spellcasting and fortune-telling within its fantasy setting need distinction from Christian hope.",
+            "age": "10+",
+            "age_rationale": "A child faces sword attacks, war flashbacks, an injury and a plot centered on fortune-telling and spells.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/magicians-elephant-2023/",
+            "theme_ratings": [
+              {
+                "name": "Courage and hope",
+                "score": 4,
+                "evidence": "Peter pursues his missing sister despite dangerous tasks.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Peter pursues his missing sister despite dangerous tasks.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/magicians-elephant-2023/"
+                ]
+              },
+              {
+                "name": "Compassion and service",
+                "score": 4,
+                "evidence": "Peter places the elephant's welfare alongside his own wish.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Peter places the elephant's welfare alongside his own wish.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/magicians-elephant-2023/"
+                ]
+              },
+              {
+                "name": "Family and responsibility",
+                "score": 4,
+                "evidence": "Neighbors feed and support the orphaned boy.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Neighbors feed and support the orphaned boy.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/magicians-elephant-2023/"
+                ]
+              },
+              {
+                "name": "Occult or misleading spirituality",
+                "score": 4,
+                "evidence": "A fortune teller initiates the quest and spells resolve key events.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: A fortune teller initiates the quest and spells resolve key events.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/magicians-elephant-2023/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "Guide reports no sexual or romantic content; this is scoped source absence, not a full-film identity or messaging screen.",
+            "next_step": "Check the exact released cut, captions and relevant scenes; preserve prior verified records and leave any unsupported prominence or absence claim open.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/magicians-elephant-2023/"
+            ]
+          },
+          "other_open_fields": [
+            "Independent full-cut screening and confirmation of version/runtime; verify existing category claims against other sources where needed."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "film-sing-2-2021",
+          "title": "Sing 2",
+          "year": 2021,
+          "version": "2021 released Sing 2 feature, as covered by the linked review; exact runtime/cut and full film not independently screened.",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/sing-2-2021/"
+          ],
+          "on_screen": "Clay returns to performing after years of grief; Rosita's husband supports her participation and cares for their children.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/sing-2-2021/",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Support, perseverance and processing grief are worthwhile; discuss ambition, manipulative management and pressure to accept unwanted intimacy.",
+            "age": "7+",
+            "age_rationale": "Threats, attempts to throw Buster from heights, insults and suggestive song or performance material.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/sing-2-2021/",
+            "theme_ratings": [
+              {
+                "name": "Courage and hope",
+                "score": 4,
+                "evidence": "Clay emerges from isolation after bereavement.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Clay emerges from isolation after bereavement.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/sing-2-2021/"
+                ]
+              },
+              {
+                "name": "Family and responsibility",
+                "score": 4,
+                "evidence": "Rosita's husband supports her and helps with childcare.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Rosita's husband supports her and helps with childcare.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/sing-2-2021/"
+                ]
+              },
+              {
+                "name": "Compassion and service",
+                "score": 3,
+                "evidence": "An assistant helps Buster after Crystal confines him.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: An assistant helps Buster after Crystal confines him.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/sing-2-2021/"
+                ]
+              },
+              {
+                "name": "Violence and cruelty",
+                "score": 3,
+                "evidence": "Crystal repeatedly threatens Buster and twice places him in grave danger.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Crystal repeatedly threatens Buster and twice places him in grave danger.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/sing-2-2021/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "Crystal's assistant expresses affection; the source explicitly says romantic meaning is ambiguous. No identity or relationship inferred.",
+            "next_step": "Check the exact released cut, captions and relevant scenes; preserve prior verified records and leave any unsupported prominence or absence claim open.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/sing-2-2021/"
+            ]
+          },
+          "other_open_fields": [
+            "Independent full-cut screening and confirmation of version/runtime; verify existing category claims against other sources where needed."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "bbfc-2023-the-little-mermaid",
+          "title": "The Little Mermaid",
+          "year": 2023,
+          "version": "2023 released The Little Mermaid feature, as covered by the linked review; exact runtime/cut and full film not independently screened.",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/little-mermaid-2023/"
+          ],
+          "on_screen": "Ariel rescues Eric from drowning; both societies begin to reconsider prejudice.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/little-mermaid-2023/",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Mercy and reconciliation offer constructive lessons, but risky bargains, disobedience and the sea witch's spells require discussion.",
+            "age": "10+",
+            "age_rationale": "A shipwreck, shark attack and frightening final conflict, plus romance and magical bargaining.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/little-mermaid-2023/",
+            "theme_ratings": [
+              {
+                "name": "Compassion and service",
+                "score": 4,
+                "evidence": "Ariel rescues a stranger from a storm.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Ariel rescues a stranger from a storm.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/little-mermaid-2023/"
+                ]
+              },
+              {
+                "name": "Love and self-sacrifice",
+                "score": 4,
+                "evidence": "Triton is willing to sacrifice himself for his daughter.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Triton is willing to sacrifice himself for his daughter.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/little-mermaid-2023/"
+                ]
+              },
+              {
+                "name": "Family and responsibility",
+                "score": 3,
+                "evidence": "Both parents reconsider their assumptions about the other society.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Both parents reconsider their assumptions about the other society.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/little-mermaid-2023/"
+                ]
+              },
+              {
+                "name": "Occult or misleading spirituality",
+                "score": 4,
+                "evidence": "Ursula's spell exchanges Ariel's voice for legs and drives the conflict.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Ursula's spell exchanges Ariel's voice for legs and drives the conflict.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/little-mermaid-2023/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "Reviewer explicitly noticed no LGBTQ content. This is one reviewer's observation, not independent full-cut absence verification.",
+            "next_step": "Check the exact released cut, captions and relevant scenes; preserve prior verified records and leave any unsupported prominence or absence claim open.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/little-mermaid-2023/"
+            ]
+          },
+          "other_open_fields": [
+            "Independent full-cut screening and confirmation of version/runtime; verify existing category claims against other sources where needed."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "review-kpopdemonhunters-2025",
+          "title": "KPop Demon Hunters",
+          "year": 2025,
+          "version": "2025 released KPop Demon Hunters feature, as covered by the linked review; exact runtime/cut and full film not independently screened.",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/kpop-demon-hunters-2025/"
+          ],
+          "on_screen": "Rumi eventually reveals her hidden markings and receives support from her companions.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/kpop-demon-hunters-2025/",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Honesty about shame and friendship are constructive; the fantasy spirit mythology and use of music as a supernatural defense must not be confused with Christian teaching.",
+            "age": "10+",
+            "age_rationale": "Frightening spirits, repeated fantasy combat, soul loss and suggestive jokes.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/kpop-demon-hunters-2025/",
+            "theme_ratings": [
+              {
+                "name": "Truthfulness and integrity",
+                "score": 4,
+                "evidence": "Rumi learns that concealment of her markings does not resolve her struggle.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Rumi learns that concealment of her markings does not resolve her struggle.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/kpop-demon-hunters-2025/"
+                ]
+              },
+              {
+                "name": "Compassion and service",
+                "score": 4,
+                "evidence": "Her companions support her after the disclosure.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: Her companions support her after the disclosure.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/kpop-demon-hunters-2025/"
+                ]
+              },
+              {
+                "name": "Love and self-sacrifice",
+                "score": 4,
+                "evidence": "A character gives up his life to protect others.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: A character gives up his life to protect others.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/kpop-demon-hunters-2025/"
+                ]
+              },
+              {
+                "name": "Occult or misleading spirituality",
+                "score": 5,
+                "evidence": "A supernatural musical barrier and fictional soul-taking spirits structure the narrative.",
+                "rating_rationale": "Provisional prominence judgment from the described narrative role: A supernatural musical barrier and fictional soul-taking spirits structure the narrative.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/kpop-demon-hunters-2025/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "The guide describes a male co-host compliment and two men embracing while cheering; context does not establish a romantic relationship. No identity inferred.",
+            "next_step": "Check the exact released cut, captions and relevant scenes; preserve prior verified records and leave any unsupported prominence or absence claim open.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/kpop-demon-hunters-2025/"
+            ]
+          },
+          "other_open_fields": [
+            "Independent full-cut screening and confirmation of version/runtime; verify existing category claims against other sources where needed."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        }
+      ]
     }
   ]
 }
