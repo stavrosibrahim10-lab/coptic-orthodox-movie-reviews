@@ -13860,6 +13860,290 @@
           "studio_status": "repository_draft_validated_no_authenticated_studio_save"
         }
       ]
+    },
+    {
+      "number": 31,
+      "date": "2026-11-30",
+      "review_completion_branch": "editorial/stage-4-completion",
+      "review_completion_ledger": "editorial/review-completion.tsv",
+      "films": [
+        {
+          "movie_id": "marvel-2016-deadpool",
+          "title": "Deadpool",
+          "year": 2016,
+          "version": "2016 R-rated theatrical feature, 108 minutes.",
+          "status": "proposal_saved",
+          "review_baseline": "editorial/review-drafts-marvel-batch-33.json",
+          "review_baseline_blob": "e6801ee31a88d699f68868f9123f3f5a57a5cbce",
+          "sources": [
+            "https://www.bbfc.co.uk/release/deadpool-q29sbgvjdglvbjpwwc00mzaynjm",
+            "https://www.pluggedin.com/movie-reviews/deadpool-2016/"
+          ],
+          "on_screen": "Colossus repeatedly urges Wade to show restraint; Wade continues his pursuit of Ajax.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/deadpool-2016/",
+          "draft_proposal": {
+            "verdict": "destructive",
+            "verdict_rationale": "The contrast between Colossus's restraint and Wade's revenge is explicit, but repeated violent retaliation, graphic sexual material and crude jokes dominate the presentation.",
+            "age": "18+",
+            "age_rationale": "The theatrical classification and content guide document bloody violence, pervasive strong language and graphic nudity.",
+            "age_source": "https://www.bbfc.co.uk/release/deadpool-q29sbgvjdglvbjpwwc00mzaynjm",
+            "theme_ratings": [
+              {
+                "name": "Loyalty",
+                "score": 3,
+                "evidence": "Wade's relationship with Vanessa motivates his choices, including his proposal.",
+                "rating_rationale": "Prominence based on the documented narrative role and recurrence: Wade's relationship with Vanessa motivates his choices, including his proposal.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/deadpool-2016/"
+                ]
+              },
+              {
+                "name": "Vengeance",
+                "score": 5,
+                "evidence": "The hunt for Ajax drives the plot despite repeated appeals to restraint.",
+                "rating_rationale": "Prominence based on the documented narrative role and recurrence: The hunt for Ajax drives the plot despite repeated appeals to restraint.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/deadpool-2016/"
+                ]
+              },
+              {
+                "name": "Graphic violence",
+                "score": 5,
+                "evidence": "Bloody attacks and abuse at the clinic recur throughout the action.",
+                "rating_rationale": "Prominence based on the documented narrative role and recurrence: Bloody attacks and abuse at the clinic recur throughout the action.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/deadpool-2016/"
+                ]
+              },
+              {
+                "name": "Sexual content",
+                "score": 4,
+                "evidence": "The courtship montage and strip-club sequences contain repeated sexual material.",
+                "rating_rationale": "Prominence based on the documented narrative role and recurrence: The courtship montage and strip-club sequences contain repeated sexual material.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/deadpool-2016/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "The reviewed source documents sexual joking and conduct; exact dialogue and context for references to sexual orientation still need checking.",
+            "next_step": "Check released theatrical captions and relevant scenes before assessing prominence.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/deadpool-2016/"
+            ]
+          },
+          "content_categories": {
+            "spiritual_material": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "A holiday montage contrasts Lent with other holidays, and the opening credits contain an irreverent religious reference."
+              ],
+              "evidence": [
+                {
+                  "provider": "Plugged In",
+                  "url": "https://www.pluggedin.com/movie-reviews/deadpool-2016/",
+                  "scope": "external_guide",
+                  "checked_at": "2026-11-30"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "other_open_fields": [],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "marvel-2021-eternals",
+          "title": "Eternals",
+          "year": 2021,
+          "version": "2021 original theatrical feature, English.",
+          "status": "proposal_saved",
+          "review_baseline": "editorial/review-drafts-marvel-batch-33.json",
+          "review_baseline_blob": "e6801ee31a88d699f68868f9123f3f5a57a5cbce",
+          "sources": [
+            "https://www.bbfc.co.uk/release/eternals-q29sbgvjdglvbjpwwc01mzeyoti",
+            "https://www.pluggedin.com/movie-reviews/eternals-2021/"
+          ],
+          "on_screen": "Sersi saves a child during an earthquake at a museum; the group later faces a choice about protecting Earth.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/eternals-2021/",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Protection of vulnerable people and resistance to destructive orders provide constructive moral themes. Mature intimacy, violent deaths and invented cosmic mythology warrant guided discussion.",
+            "age": "16+",
+            "age_rationale": "Classification and detailed guides document fantasy violence, frightening scenes and sexual material.",
+            "age_source": "https://www.bbfc.co.uk/release/eternals-q29sbgvjdglvbjpwwc01mzeyoti",
+            "theme_ratings": [
+              {
+                "name": "Protection of life",
+                "score": 4,
+                "evidence": "Sersi protects a child, and saving Earth becomes the team's principal objective.",
+                "rating_rationale": "Prominence based on the documented narrative role and recurrence: Sersi protects a child, and saving Earth becomes the team's principal objective.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/eternals-2021/"
+                ]
+              },
+              {
+                "name": "Moral discernment",
+                "score": 4,
+                "evidence": "The group questions the creators' demands when human survival is threatened.",
+                "rating_rationale": "Prominence based on the documented narrative role and recurrence: The group questions the creators' demands when human survival is threatened.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/eternals-2021/"
+                ]
+              },
+              {
+                "name": "Blind obedience",
+                "score": 4,
+                "evidence": "The conflict between orders and human welfare drives the central dilemma.",
+                "rating_rationale": "Prominence based on the documented narrative role and recurrence: The conflict between orders and human welfare drives the central dilemma.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/eternals-2021/"
+                ]
+              },
+              {
+                "name": "Fantasy cosmology",
+                "score": 4,
+                "evidence": "Celestials and their creations supply the film's fictional account of cosmic history.",
+                "rating_rationale": "Prominence based on the documented narrative role and recurrence: Celestials and their creations supply the film's fictional account of cosmic history.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/eternals-2021/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "Phastos and Ben are shown raising their son and share a farewell kiss. Their relationship is a documented supporting storyline; this is a description of representation, not a claim of harm.",
+            "next_step": "Check the precise theatrical cut and recurrence across the film before a film-wide prominence assessment.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/eternals-2021/"
+            ]
+          },
+          "content_categories": {
+            "language": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "The content guide reports strong profanity and religious exclamations."
+              ],
+              "evidence": [
+                {
+                  "provider": "Plugged In",
+                  "url": "https://www.pluggedin.com/movie-reviews/eternals-2021/",
+                  "scope": "external_guide",
+                  "checked_at": "2026-11-30"
+                }
+              ],
+              "absence_verified": false
+            },
+            "substance_use": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Adults drink in a nightclub; Gilgamesh also serves a fermented drink."
+              ],
+              "evidence": [
+                {
+                  "provider": "Plugged In",
+                  "url": "https://www.pluggedin.com/movie-reviews/eternals-2021/",
+                  "scope": "external_guide",
+                  "checked_at": "2026-11-30"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "other_open_fields": [],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "marvel-2022-thor-love-and-thunder",
+          "title": "Thor: Love and Thunder",
+          "year": 2022,
+          "version": "2022 English theatrical feature, 119 minutes.",
+          "status": "proposal_saved",
+          "review_baseline": "editorial/review-drafts-marvel-batch-33.json",
+          "review_baseline_blob": "e6801ee31a88d699f68868f9123f3f5a57a5cbce",
+          "sources": [
+            "https://www.bbfc.co.uk/release/thor-love-and-thunder-q29sbgvjdglvbjpwwc0xmda0mty4",
+            "https://www.pluggedin.com/movie-reviews/thor-love-and-thunder/"
+          ],
+          "on_screen": "Gorr abducts Asgardian children; Thor recruits allies to rescue them, while Jane continues to help despite her illness.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/thor-love-and-thunder/",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Rescuing children and caring for an ill loved one are positive commitments. Revenge, frightening fantasy combat, sexual humor and the invented pantheon complicate family viewing.",
+            "age": "16+",
+            "age_rationale": "Child abduction and threatening horror, combat, terminal illness and sexual references support older-teen guidance.",
+            "age_source": "https://www.bbfc.co.uk/release/thor-love-and-thunder-q29sbgvjdglvbjpwwc0xmda0mty4",
+            "theme_ratings": [
+              {
+                "name": "Protection of children",
+                "score": 4,
+                "evidence": "The abducted children drive the rescue mission.",
+                "rating_rationale": "Prominence based on the documented narrative role and recurrence: The abducted children drive the rescue mission.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/thor-love-and-thunder/"
+                ]
+              },
+              {
+                "name": "Courage amid illness",
+                "score": 4,
+                "evidence": "Jane helps Thor despite the risk posed by her cancer.",
+                "rating_rationale": "Prominence based on the documented narrative role and recurrence: Jane helps Thor despite the risk posed by her cancer.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/thor-love-and-thunder/"
+                ]
+              },
+              {
+                "name": "Vengeance",
+                "score": 4,
+                "evidence": "Gorr's grief motivates his campaign against the fictional gods.",
+                "rating_rationale": "Prominence based on the documented narrative role and recurrence: Gorr's grief motivates his campaign against the fictional gods.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/thor-love-and-thunder/"
+                ]
+              },
+              {
+                "name": "Mythological religion",
+                "score": 4,
+                "evidence": "The heroes visit the realm of Zeus as part of the quest.",
+                "rating_rationale": "Prominence based on the documented narrative role and recurrence: The heroes visit the realm of Zeus as part of the quest.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/thor-love-and-thunder/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "Valkyrie mentions earlier relationships with women, while Korg describes his two fathers and later a male partner. These are documented references, not claims of harm.",
+            "next_step": "Verify the full theatrical release and duration of each reference before a film-wide prominence assessment.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/thor-love-and-thunder/"
+            ]
+          },
+          "content_categories": {
+            "substance_use": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Valkyrie and Korg have drinks in a bar; Zeus also encourages drinking."
+              ],
+              "evidence": [
+                {
+                  "provider": "Plugged In",
+                  "url": "https://www.pluggedin.com/movie-reviews/thor-love-and-thunder/",
+                  "scope": "external_guide",
+                  "checked_at": "2026-11-30"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "other_open_fields": [],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        }
+      ]
     }
   ]
 }
