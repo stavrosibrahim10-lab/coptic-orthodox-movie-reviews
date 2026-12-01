@@ -4,7 +4,7 @@ Status: in progress. The opening catalog has 315 films, including 59 without a f
 
 ## Current Stage 4 audit
 
-The catalog contains 315 distinct IDs. All 59 original queue titles now have first drafts, and all 315 catalog titles have review records with ledger-recorded validation passes. The rolling checkpoint contains Stage 4 proposals for 203 films, leaving 112 existing records awaiting this audit. All original queue IDs occur exactly once in the catalog. Full screening and editorial approval remain outstanding.
+The catalog contains 315 distinct IDs. All 59 original queue titles now have first drafts, and all 315 catalog titles have review records with ledger-recorded validation passes. The rolling checkpoint contains Stage 4 proposals for 207 films, leaving 108 existing records awaiting this audit. All original queue IDs occur exactly once in the catalog. Full screening and editorial approval remain outstanding.
 
 Batch 11 independently checked the seven new queue drafts. Their saved draft files contain the proposed assessments. The checkpoint records scene evidence, the reason for each theme score, age guidance and outstanding screening fields. Six film-wide LGBTQ prominence scores remain open in this batch. The New Mutants carries a documented proposal of 4. Private Studio saves are unverified. Human acceptance is pending.
 
@@ -68,6 +68,8 @@ Batch 34 (December 1): Wicked; Raya and the Last Dragon; Orion and the Dark; Spi
 Batch 35 (December 1): Wallace & Gromit: Vengeance Most Fowl; Mufasa: The Lion King; Harry Potter and the Chamber of Secrets; Interstellar. 4 new provisional source-linked proposals, 199/315 proposal coverage, 290 screening scores still open. Incremental ledger update only; full generator, integration tests, full-cut screening and Studio verification not executed.
 
 Batch 36 (December 1): David; In Your Dreams; Superman; The Fantastic Four: First Steps. 4 new provisional source-linked proposals, 203/315 proposal coverage, 290 screening scores still open. Incremental ledger update only; full generator, integration tests, full-cut screening and Studio verification not executed.
+
+Batch 37 (December 1): IF; The Journey to Bethlehem; Jesus Revolution; Matilda the Musical. 4 provisional source-linked proposals, 207/315 proposal coverage, 290 screening scores still open. Incremental ledger update only; full generator, integration tests, full-cut screening and Studio verification not executed.
 
 ## Recovery schedule
 
