@@ -11,7 +11,7 @@ const escapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;'
 const h=escapeHtml;
 const years=new Date().getFullYear();
 const verdictLabels={edifying:'Edifying',neutral:'Neutral',destructive:'Destructive to Spiritual Wellness'};
-const tabs=[['overview','◫','Overview'],['queue','☷','Approval queue'],['library','▦','Movie library'],['suggestions','✉','Reader suggestions'],['sources','♧','Research & sources'],['analytics','▥','Analytics'],['assistant','✦','AI assistant'],['team','♙','Settings & team']];
+const tabs=[['overview','◫','Overview'],['queue','☷','Approval queue'],['library','▦','Movie library'],['suggestions','✉','Reader suggestions'],['sources','♧','Research & sources'],['analytics','▥','Analytics'],['newsletter','✉','Newsletter'],['assistant','✦','AI assistant'],['team','♙','Settings & team']];
 let S={connected:false,demo:false,token:sessionStorage.getItem('tol_access')||'',refresh:sessionStorage.getItem('tol_refresh')||'',role:'',email:'',member:null,tab:'overview',data:{reviews:[],issues:[],members:[],activity:[]},selected:null,metric:null,metricDays:30,filter:'',status:'all',issueFilter:'open',suggestions:[],suggestionError:'',notice:null,proposal:null,aiEvidence:'',lastSaved:''};
 function note(text,kind='info'){S.notice={text,kind};const old=document.querySelector('#banner');if(old)old.outerHTML=noticeHtml();}
 function noticeHtml(){return S.notice?`<div id="banner" class="alert ${h(S.notice.kind)}">${h(S.notice.text)}</div>`:'<div id="banner"></div>'}
@@ -47,7 +47,7 @@ async function loadSuggestions(){
  render();
 }
 function setSession(x){S.token=x.access_token||'';S.refresh=x.refresh_token||'';sessionStorage.setItem('tol_access',S.token);sessionStorage.setItem('tol_refresh',S.refresh);S.role=x.member?.role||S.role;S.email=x.email||S.email;}
-function clearSession(){S.token='';S.refresh='';S.role='';S.demo=false;S.selected=null;sessionStorage.removeItem('tol_access');sessionStorage.removeItem('tol_refresh');}
+function clearSession(){S.newsletter=null;S.newsletterError='';S.tab='overview';S.token='';S.refresh='';S.role='';S.demo=false;S.selected=null;sessionStorage.removeItem('tol_access');sessionStorage.removeItem('tol_refresh');}
 function demoBootstrap(){const source=studioSeedReviews;return {user:{email:'Preview Mode',role:'owner',display_name:'Editor preview'},members:[],activity:[],reviews:source.map(r=>({movie_id:r.id,title:r.title,release_year:r.year,workflow:'draft',verdict:r.verdict,suggested_age:r.age,revision:1,has_live_version:false,facts_by:null,age_by:null,spiritual_by:null,updated_at:null})),issues:typeof demoIssues!=='undefined'?demoIssues:[]};}
 async function bootstrap(){
   if(S.demo){S.data=demoBootstrap();S.role='owner';S.email='Preview mode';render();return;}
@@ -260,7 +260,7 @@ async function openFilm(id){
 }
 function render(){
   let content;
-  switch(S.tab){case 'overview':content=overview();break;case 'queue':content=library(true);break;case 'library':content=library(false);break;case 'suggestions':content=readerSuggestions();break;case 'sources':content=sources();break;case 'analytics':content=analytics();break;case 'team':content=team();break;case 'assistant':content=assistant();break;case 'review':content=reviewEditor();break;default:content=overview();}
+  switch(S.tab){case 'overview':content=overview();break;case 'queue':content=library(true);break;case 'library':content=library(false);break;case 'suggestions':content=readerSuggestions();break;case 'sources':content=sources();break;case 'analytics':content=analytics();break;case 'newsletter':content=newsletterView();break;case 'team':content=team();break;case 'assistant':content=assistant();break;case 'review':content=reviewEditor();break;default:content=overview();}
   shell(content);
 }
 function loginPage(message=''){
@@ -294,10 +294,12 @@ async function handle(action,node){
   }
   if(action==='demo'){S.demo=true;S.tab='overview';S.metric=null;S.notice=null;await bootstrap();return}
   if(action==='logout'){if(!S.demo&&S.token)await post('logout',{}).catch(()=>{});clearSession();S.demo=false;loginPage();return}
+  if(action==='newsletter-refresh'){await loadNewsletter();return;}
+  if(action==='newsletter-csv'){exportNewsletter();return;}
   if(action==='nav'){
     if(S.tab==='review'&&S.selected&&!S.demo){try{if(JSON.stringify(collectDraft())!==JSON.stringify(withLgbtqTheme(S.selected.row.draft))&&!confirm('You have unsaved edits. Leave this review?'))return}catch{}}
     S.tab=node.dataset.tab;S.notice=null;
-    if(S.tab==='analytics'&&!S.demo)S.metric=await api('metrics',{days:S.metricDays});if(S.tab==='suggestions'){await loadSuggestions();return;}render();return;
+    if(S.tab==='analytics'&&!S.demo)S.metric=await api('metrics',{days:S.metricDays});if(S.tab==='newsletter'){await loadNewsletter();return;}if(S.tab==='suggestions'){await loadSuggestions();return;}render();return;
   }
   if(action==='lgbtq-init'){
     if(S.role!=='owner'||S.demo)throw Error('Sign in as the owner to initialize ratings');
@@ -436,3 +438,32 @@ document.addEventListener('change',async e=>{
     loginPage();
   }catch{setupPage()}
 })();
+
+
+async function loadNewsletter(){
+ S.newsletter=null;S.newsletterError='';render();
+ if(S.demo||S.role!=='owner')return;
+ try{const data=await api('newsletter');if(S.token&&S.role==='owner'&&S.tab==='newsletter')S.newsletter=data;}
+ catch{if(S.token&&S.tab==='newsletter')S.newsletterError='Newsletter data could not be loaded. Try refreshing.';}
+ if(S.token&&S.tab==='newsletter')render();
+}
+function exportNewsletter(){
+ if(S.demo||S.role!=='owner'||!S.newsletter)return;
+ const cell=v=>{let s=String(v??'');if(/^[=+@\-\t\r\n]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';};
+ const csv=[['Email','Status','Interest registered','Brevo contact created'],...S.newsletter.records.map(x=>[x.email,x.status,x.registered_at,x.subscriber_created_at])].map(row=>row.map(cell).join(',')).join('\r\n');
+ const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='tol-newsletter.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+function newsletterView(){
+ const head=header('Newsletter','Interest registrations, mailing list membership and campaign performance.',smallBtn('Refresh','newsletter-refresh'));
+ if(S.demo||S.role!=='owner')return head+'<div class="box">Sign in as the owner to view private subscriber information.</div>';
+ const d=S.newsletter;if(!d)return head+'<div class="box">'+h(S.newsletterError||'Loading newsletter data…')+'</div>';
+ const num=v=>v==null?'—':Number(v).toLocaleString();
+ const date=v=>v?h(new Date(v).toLocaleDateString()):'—';
+ const rate=(n,t)=>n!=null&&t>0?(100*n/t).toFixed(1)+'%':'—';
+ const months={};for(const x of d.records){if(x.registered_at){const m=x.registered_at.slice(0,7);months[m]=(months[m]||0)+1;}}
+ return head+`<div class="stats-grid">${stat('Interest registrations',num(d.total_registrations),'Supabase · unique email addresses')}${stat('Confirmed subscribers',num(d.confirmed),'Brevo list membership')}${stat('Awaiting confirmation','—','Not tracked by interest form')}${stat('Opted out / blocked',num(d.unsubscribed),'Visible Brevo list contacts only')}</div>
+ <p class="note">Interest registration is not newsletter confirmation. Historical opt-outs removed from the list are not counted. ${h(d.providerError||'')}</p>
+ <section class="box sectiongap"><h2>Monthly interest growth</h2>${Object.entries(months).sort().map(([m,n])=>`<div class="metric-line"><span>${h(m)}</span><strong>${num(n)}</strong></div>`).join('')||'<p>No dated registrations.</p>'}</section>
+ <section class="box sectiongap"><div class="title-row"><h2>Subscriber directory</h2>${smallBtn('Export CSV','newsletter-csv')}</div><div class="table-scroll"><table class="data-table"><thead><tr><th>Email</th><th>Status</th><th>Interest registered</th><th>Brevo contact created</th></tr></thead><tbody>${d.records.map(x=>`<tr><td>${h(x.email)}</td><td>${h(x.status)}</td><td>${date(x.registered_at)}</td><td>${date(x.subscriber_created_at)}</td></tr>`).join('')||'<tr><td colspan="4">No registrations found.</td></tr>'}</tbody></table></div></section>
+ <section class="box sectiongap"><h2>Recent campaign history</h2><p class="note">Up to 50 recent sent campaigns checked for this list. Open rates are estimates affected by email privacy features. ${h(d.campaignError||'')}</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Campaign</th><th>Sent</th><th>Delivered</th><th>Open rate</th><th>Click rate</th></tr></thead><tbody>${(d.campaigns||[]).map(x=>`<tr><td>${h(x.name)}</td><td>${date(x.sent_at)}</td><td>${num(x.delivered)}</td><td>${rate(x.opens,x.delivered)}</td><td>${rate(x.clicks,x.delivered)}</td></tr>`).join('')||'<tr><td colspan="5">No campaign statistics available.</td></tr>'}</tbody></table></div></section><p class="note">Updated ${h(d.as_of)} · Read-only dashboard. No emails are sent here.</p>`;
+}
