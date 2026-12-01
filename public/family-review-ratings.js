@@ -286,3 +286,71 @@ export const supplementalContentEvidenceById = {
     }
   }
 };
+
+
+const cat2003BBFC = source('BBFC', 'https://www.bbfc.co.uk/release/the-cat-in-the-hat-q29sbgvjdglvbjpwwc0znje4ody');
+const cat2003CSM = source('Common Sense Media', 'https://www.commonsensemedia.org/movie-reviews/dr-seuss-the-cat-in-the-hat');
+const cat2003PI = source('Plugged In', 'https://www.pluggedin.com/movie-reviews/drseussthecatinthehat/');
+const cat2003Studio = source('Universal Pictures', 'https://www.universalpicturesathome.com/movies/dr-seuss-the-cat-in-the-hat');
+const cat2003Review = {
+  id: 'film-the-cat-in-the-hat-2003',
+  title: 'The Cat in the Hat',
+  year: 2003,
+  genre: 'Live action · Family · Fantasy comedy',
+  runtime: '82 min',
+  officialRating: 'PG',
+  synopsis: 'On a rainy afternoon, siblings Conrad and Sally receive an unexpected visitor while their mother is at work. The Cat and his two helpers turn their house upside down, leaving the children to face the consequences before their mother returns.',
+  verdict: 'destructive',
+  verdictRationale: 'The children eventually accept responsibility together, and their mother shows genuine care. Yet the film repeatedly invites laughter at sexually suggestive jokes, crude speech and reckless behavior. Its strongest entertainment device is the Cat’s disregard for limits. Although the ending restores order and acknowledges mistakes, the repeated use of degrading humor in a film marketed to families outweighs those constructive moments in this provisional Orthodox assessment.',
+  age: 'Not Recommended',
+  ageRationale: 'Not recommended for ordinary family movie nights, despite its PG classification. For parents assessing content maturity separately, older children or teens may better recognize the double meanings, but the sexual jokes, partial comic nudity, implied profanity and physical gags still call for discretion.',
+  themes: [
+    theme('Accountability and sibling solidarity', 'positive', 3, 'affirmed', 'Near the end the siblings offer to share responsibility for the damage rather than blaming each other.', cat2003PI),
+    theme('Parental love and trust', 'positive', 3, 'affirmed', 'Joan cares about her children and expresses renewed confidence in Conrad.', cat2003CSM, cat2003PI),
+    theme('Obedience and self-control', 'context', 4, 'mixed', 'Conrad disobeys and later recognizes his behavior as a problem; the Cat’s disregard for limits nevertheless drives much of the comedy.', cat2003PI, cat2003CSM),
+    theme('Sexual innuendo and immodest humor', 'harmful', 4, 'descriptive', 'The Cat makes several suggestive jokes, reacts lustfully to a photograph, and appears in a comic scene with partial rear nudity.', cat2003BBFC, cat2003PI, cat2003CSM),
+    theme('Crude speech and bathroom humor', 'harmful', 4, 'descriptive', 'Interrupted swearing, a vulgar vehicle acronym and bodily-function jokes recur.', cat2003PI, cat2003CSM),
+    theme('Violence and cruelty', 'harmful', 3, 'descriptive', 'Slapstick includes rough treatment of the babysitter and the Cat being hit with bats; the film uses physical harm for comedy.', cat2003PI, cat2003CSM),
+    theme('Fantasy and spiritual references', 'context', 1, 'descriptive', 'A brief comic pose includes an Om chant; the magical Cat and his helpers belong to the fantasy premise rather than religious instruction.', cat2003PI),
+    theme('Alcohol and tobacco references', 'context', 1, 'descriptive', 'There is a beer reference and brief jokes about drinking and smoking.', cat2003PI, cat2003CSM),
+    {name:'LGBTQ Themes & Messaging',type:'context',score:null,portrayal:'unverified',evidence:'Common Sense Media describes a drag costume gag. This alone does not establish a character’s orientation, gender identity, relationship or advocacy; the reviewed guides do not establish an explicit finding and a comprehensive scene audit is still pending.',references:[cat2003CSM]}
+  ],
+  warnings: [
+    {name:'Sexual innuendo and partial nudity', severity:'Moderate', details:'Repeated double meanings, a suggestive reaction to a photograph and brief comic exposure of part of the buttocks.'},
+    {name:'Crude language and bathroom humor', severity:'Recurring', details:'Implied or interrupted profanity and repeated bodily-function jokes.'},
+    {name:'Slapstick violence and peril', severity:'Moderate', details:'Characters are struck or roughly handled; frightening moments may unsettle young viewers.'},
+    {name:'Disobedience and dishonesty', severity:'Recurring', details:'Rules are broken and a child lies before later acknowledging fault.'},
+    {name:'Spiritual reference', severity:'Brief', details:'A comic yoga-like pose includes an Om chant.'},
+    {name:'Alcohol and tobacco references', severity:'Brief', details:'Beer and jokes about smoking or drinking.'}
+  ],
+  reflection: 'Christian joy does not require a humorless home. It does require that freedom and play respect other people, our responsibilities and the dignity of our bodies. The siblings’ willingness to share responsibility gives a useful opening for discussing repentance. The film also invites parents to ask whether laughter is forming habits of kindness and self-control or making disrespect and vulgarity seem harmless.',
+  scripture: ['Ephesians 5:4','Ephesians 6:1–3','Galatians 5:22–23'],
+  themeScripture: {reference:'Ephesians 5:4',url:'https://www.biblegateway.com/passage/?search=Ephesians%205%3A4&version=NKJV',connection:'Paul contrasts degrading speech and foolish joking with thanksgiving. This provides a Christian standard for judging humor, without rejecting wholesome laughter.'},
+  patristic: {author:'St. John Chrysostom',work:'Homily 17 on Ephesians',section:'On Ephesians 5:4',url:'https://www.newadvent.org/fathers/230117.htm',text:'In his commentary on Ephesians 5:4, Chrysostom warns against cultivating a habit of inappropriate joking and empty speech. His teaching invites Christians to examine what their words encourage in themselves and their neighbors.'},
+  questions: [
+    'How does Conrad change when he chooses to admit his mistakes?',
+    'What does the goldfish understand about responsibility that the Cat ignores?',
+    'How can Sally enjoy play without needing to control every situation?',
+    'Can a joke be funny yet still be inappropriate? How can we tell?',
+    'What would repentance and restoring trust look like if we damaged something at home?'
+  ],
+  sources:[cat2003Studio,cat2003BBFC,cat2003CSM,cat2003PI],
+  sourceLinks:[cat2003Studio,cat2003BBFC,cat2003CSM,cat2003PI],
+  isSeed:true,isDemo:false,status:'provisional',featured:false,
+  posterClass:'p2',
+  contentVerification:'partial_external_guidance',
+  theologicalApproval:'pending',
+  checkedAt:'2026-11-30',
+  editorNote:'Film-specific parental guidance reviewed; direct scene-by-scene screening and independent theological approval remain pending. No absence certification.',
+  scoringNote:'Theme scores are provisional judgments of prominence, not official classifications. Unverified categories are not scored zero.'
+};
+supplementalReviews.push(cat2003Review);
+const cat2003Findings = (findings, ...guides) => findingsCheckedOn(findings, '2026-11-30', ...guides);
+supplementalContentEvidenceById[cat2003Review.id] = {content_categories:{
+  sexual_content:cat2003Findings(['Suggestive wordplay, an objectifying photo gag and brief comic rear nudity.'],cat2003BBFC,cat2003CSM,cat2003PI),
+  language:cat2003Findings(['Interrupted profanity, vulgar wordplay and bodily-function humor.'],cat2003CSM,cat2003PI),
+  violence:cat2003Findings(['Slapstick blows, rough handling of a babysitter and comic peril.'],cat2003CSM,cat2003PI),
+  spiritual_material:cat2003Findings(['A brief Om chant accompanies a comic meditation pose.'],cat2003PI),
+  substance_use:cat2003Findings(['Beer and joking references to drinking and smoking.'],cat2003CSM,cat2003PI),
+  moral_themes:cat2003Findings(['The children break rules, then share responsibility; their mother expresses trust in Conrad.'],cat2003PI,cat2003CSM)
+}};
