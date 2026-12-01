@@ -4,9 +4,9 @@ A Netlify-ready independent Christian film-review site informed by the historic 
 
 See [V12_RELEASE_NOTES.md](V12_RELEASE_NOTES.md) for audited counts and important publication limitations.
 
-- **200** nonduplicate movie entries with authentic poster lookup via TMDB
-- **105** provisional, source-linked review pages with Scripture, ratings, age suggestions, warnings, and five discussion questions
-- **95** film research pages without an assigned spiritual verdict or age rating; no unverified absence claims
+- Movie catalog entries with authentic poster lookup via TMDB
+- Provisional, source-linked review pages with Scripture, ratings, age suggestions, warnings, and five discussion questions
+- Film research pages without an assigned spiritual verdict or age rating; no unverified absence claims
 - St. Basil patristic paraphrase with source for selected films
 - About page, Philippians 4:8, pastoral direction, and preservation of existing visual design
 
