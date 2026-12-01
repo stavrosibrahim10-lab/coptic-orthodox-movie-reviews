@@ -21,3 +21,6 @@ All verdicts remain preliminary. IMDb, Common Sense Media, and Dove are useful s
 
 ## Scripture and patristic editorial standard
 All current and future Scripture references must use NKJV and link to Catena. Do not reproduce full copyrighted verse text without permission; link to the passage instead. Church Fathers quotations must be checked against the exact Catena commentary, with author and work recorded. Use a verified original work only where Catena lacks the passage, and clearly label paraphrases. Never label merely related commentary as the source of a quotation. Applies to Editorial Studio, review drafts, Stage 5 and newsletters.
+
+### Inline NKJV text
+The shared `public/nkjv-licensed-quotes.js` inventory renders exact quotations directly on the homepage, About page, movie reviews, biblical parallels and the newsletter, with Catena reference links. It initially contains two limited quotations. Before expanding this inventory, confirm that the publisher's quotation policy covers the intended website use or obtain written permission and supply verified text. See https://www.harpercollinschristian.com/sales-and-rights/permissions/. Missing passages remain links, never substituted KJV or generated wording. Patristic quotations continue using the existing renderer and verified source citations.
