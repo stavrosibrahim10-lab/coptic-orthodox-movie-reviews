@@ -130,9 +130,8 @@
     ],
     "themeScripture": {
       "reference": "Romans 12:21",
-      "translation": "KJV",
-      "text": "Be not overcome of evil, but overcome evil with good.",
-      "url": "https://www.biblegateway.com/passage/?search=Romans%2012%3A21&version=KJV",
+      "translation": "NKJV",
+      "url": "https://catenabible.com/bible/nkjv/rom/12/21/patristics",
       "connection": "Paul’s words give a family a way to judge Shuri’s response. Riri’s machine may be dangerous, yet its maker is still a neighbor to whom Shuri can do good."
     },
     "patristic": {
@@ -140,7 +139,8 @@
       "work": "Homily 22 on Romans",
       "section": "On Romans 12:20–21",
       "text": "For I even insist upon your doing kindness.",
-      "url": "https://www.newadvent.org/fathers/210222.htm"
+      "url": "https://catenabible.com/commentary/d4aaa597d26ee08c4d89cd3cffff8295afde91138ed1a86c6b8cea94d67dce95/25?p=292dbfb852602045bbf2e8d667e875a908b56249cc84c95e8f11036a1a0eaa91",
+      "type": "verified_quote"
     },
     "biblicalParallels": [
       {
@@ -386,9 +386,8 @@
     ],
     "themeScripture": {
       "reference": "Galatians 6:2",
-      "translation": "KJV",
-      "text": "Bear ye one another's burdens, and so fulfil the law of Christ.",
-      "url": "https://www.biblegateway.com/passage/?search=Galatians%206%3A2&version=KJV",
+      "translation": "NKJV",
+      "url": "https://catenabible.com/bible/nkjv/gal/6/2/patristics",
       "connection": "Paul asks Christians to carry one another’s burdens. For the children, rescue leaves a practical question about where they will live and who will look after them. Drax and Nebula answer by staying."
     },
     "patristic": {
@@ -396,7 +395,8 @@
       "work": "Homily 11 on Ephesians",
       "section": "On Ephesians 4:12",
       "text": "Each one edifies, each one perfects, each one ministers.",
-      "url": "https://www.newadvent.org/fathers/230111.htm"
+      "url": "https://catenabible.com/commentary/53c39f5abac5c52c79e0b07084c67fa50ed85be13c3814970449ee0f609da59a/455?p=57558dcd3c6effa740dddab3",
+      "type": "verified_quote"
     },
     "biblicalParallels": [
       {
