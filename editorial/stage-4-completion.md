@@ -4,7 +4,7 @@ Status: in progress. The opening catalog has 315 films, including 59 without a f
 
 ## Current Stage 4 audit
 
-The catalog contains 315 distinct IDs. All 59 original queue titles now have first drafts, and all 315 catalog titles have review records with ledger-recorded validation passes. The rolling checkpoint contains Stage 4 proposals for 195 films, leaving 120 existing records awaiting this audit. All original queue IDs occur exactly once in the catalog. Full screening and editorial approval remain outstanding.
+The catalog contains 315 distinct IDs. All 59 original queue titles now have first drafts, and all 315 catalog titles have review records with ledger-recorded validation passes. The rolling checkpoint contains Stage 4 proposals for 199 films, leaving 116 existing records awaiting this audit. All original queue IDs occur exactly once in the catalog. Full screening and editorial approval remain outstanding.
 
 Batch 11 independently checked the seven new queue drafts. Their saved draft files contain the proposed assessments. The checkpoint records scene evidence, the reason for each theme score, age guidance and outstanding screening fields. Six film-wide LGBTQ prominence scores remain open in this batch. The New Mutants carries a documented proposal of 4. Private Studio saves are unverified. Human acceptance is pending.
 
@@ -64,6 +64,8 @@ Batch 32 (November 30): independently examined eight released family films using
 Batch 33 adds 4 source-linked provisional proposals: Akeelah and the Bee; Hidden Figures; The Best Christmas Pageant Ever; How to Train Your Dragon. 191 of 315 have recorded audit proposals; 124 await proposals. 290 screening scores remain unresolved. The audit flags were projected incrementally from the checkpoint; full Node generation and integration tests were not run. No full-cut screening or Studio save was verified.
 
 Batch 34 (December 1): Wicked; Raya and the Last Dragon; Orion and the Dark; Spider-Man: Into the Spider-Verse. 4 new source-linked provisional assessments, 195/315 proposal coverage, 290 screening scores still open. Incremental ledger update only; no full Node generation or integration test executed. No full-cut or Studio verification.
+
+Batch 35 (December 1): Wallace & Gromit: Vengeance Most Fowl; Mufasa: The Lion King; Harry Potter and the Chamber of Secrets; Interstellar. 4 new provisional source-linked proposals, 199/315 proposal coverage, 290 screening scores still open. Incremental ledger update only; full generator, integration tests, full-cut screening and Studio verification not executed.
 
 ## Recovery schedule
 
