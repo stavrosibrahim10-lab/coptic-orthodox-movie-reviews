@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "v8-2023-elemental",
+  "title": "Elemental",
+  "year": 2023,
+  "observation": "At a family dinner, Lake is shown with a girlfriend. The film-specific parental guide identifies the relationship.",
+  "parental_content_note": "Brief same-sex relationship reference during a family dinner.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/elemental-2023/"
+  ],
+  "checked_at": "2026-11-30",
+  "version": "2023 feature as described by cited reviews; exact cut not independently screened",
+  "source_scope": "published film-specific reviews; not full-film playback",
+  "prior_ledger_score": 1,
+  "proposed_score": null,
+  "status": "documented_reference_pending_canonical_review",
+  "next_step": "Recheck full release and prior assessment; include factual note in ordinary parental content information, using consistent standards for romantic relationships. No verdict change or inference of harm from identity.",
+  "full_film_screened": false
+}
