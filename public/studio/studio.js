@@ -1,3 +1,5 @@
+import {movieOpportunities,audienceSignals} from './overview-insights.js';
+let overviewSequence=0;
 import {marvelCatalog} from '../marvel-catalog.js';
 // The Orthodox Lens Editorial Studio. Admin mutations always go through protected Netlify API.
 import {applyFamilyReviewRecommendation, supplementalReviews, supplementalContentEvidenceById} from '../family-review-ratings.js';
@@ -47,13 +49,13 @@ async function loadSuggestions(){
  render();
 }
 function setSession(x){S.token=x.access_token||'';S.refresh=x.refresh_token||'';sessionStorage.setItem('tol_access',S.token);sessionStorage.setItem('tol_refresh',S.refresh);S.role=x.member?.role||S.role;S.email=x.email||S.email;}
-function clearSession(){S.newsletter=null;S.newsletterError='';S.tab='overview';S.token='';S.refresh='';S.role='';S.demo=false;S.selected=null;sessionStorage.removeItem('tol_access');sessionStorage.removeItem('tol_refresh');}
+function clearSession(){overviewSequence++;S.overviewMetrics=null;S.overviewSuggestions=null;S.overviewUpdated=null;S.overviewLoading=false;S.newsletter=null;S.newsletterError='';S.tab='overview';S.token='';S.refresh='';S.role='';S.demo=false;S.selected=null;sessionStorage.removeItem('tol_access');sessionStorage.removeItem('tol_refresh');}
 function demoBootstrap(){const source=studioSeedReviews;return {user:{email:'Preview Mode',role:'owner',display_name:'Editor preview'},members:[],activity:[],reviews:source.map(r=>({movie_id:r.id,title:r.title,release_year:r.year,workflow:'draft',verdict:r.verdict,suggested_age:r.age,revision:1,has_live_version:false,facts_by:null,age_by:null,spiritual_by:null,updated_at:null})),issues:typeof demoIssues!=='undefined'?demoIssues:[]};}
 async function bootstrap(){
   if(S.demo){S.data=demoBootstrap();S.role='owner';S.email='Preview mode';render();return;}
   const data=await post('bootstrap',{});S.data=data;S.role=data.user.role;S.email=data.user.email;S.member=data.user;
   if(data.releaseDraftsPending)S.notice={text:'New release drafts could not be imported. Refresh Studio to retry.',kind:'bad'};
-  render();
+  render();if(S.tab==='overview')void refreshOverview();
 }
 const review=(id)=>S.data.reviews.find(r=>r.movie_id===id);
 const issues=(id)=>S.data.issues.filter(i=>i.movie_id===id);
@@ -107,8 +109,8 @@ function readerSuggestions(){
 function overview(){
   const total=S.data.reviews.length;const done=countBy('published');const needs=S.data.reviews.filter(r=>r.workflow!=='published'&&outstanding(r.movie_id).length).sort((a,b)=>outstanding(b.movie_id).length-outstanding(a.movie_id).length).slice(0,7);
   const verdicts=S.data.reviews.reduce((acc,r)=>{if(r.verdict)acc[r.verdict]=(acc[r.verdict]||0)+1;return acc},{edifying:0,neutral:0,destructive:0});
-  return header('Editorial overview','One workspace for reviews, approval decisions, research and publication.',`<a class="btn secondary" href="/" target="_blank">View public site ↗</a>`)+
-  `<div class="stats-grid">${stat('Movie records',total,'Current Studio library')}${stat('Published',done,`${pct(done,total)}% editorial approvals complete`)}${stat('Open source claims',countOpen('source'),'Verify exact content and interpretation')}${stat('Age guidance flags',countOpen('age'),'Prioritize sensitive recommendations')}</div>
+  return header('Command Center','Your publication at a glance — audience activity, editorial priorities and growth.',`<a class="btn secondary" href="/" target="_blank">View public site ↗</a>`)+
+  commandCenter()+`<div class="stats-grid sectiongap">${stat('Movie records',total,'Current Studio library')}${stat('Published',done,`${pct(done,total)}% editorial approvals complete`)}${stat('Open source claims',countOpen('source'),'Verify exact content and interpretation')}${stat('Age guidance flags',countOpen('age'),'Prioritize sensitive recommendations')}</div>
   <div class="box sectiongap"><div class="title-row"><h2>LGBTQ Themes &amp; Messaging — catalog scoring</h2><span class="chip">${total} Studio movie records</span></div><p class="note">The 0–5 score tracks prominence. 0 = N/A after screening, 1 = Neutral, 2–5 = Destructive under this site's editorial policy. Unchecked titles show Not Verified. Review each title’s current verification status and supporting sources. Existing edits and published versions are preserved.</p><p class="note">Initialize missing rating fields in drafts without overwriting saved ratings. Affected drafts return to review and lose previous sign-offs; existing flags are not silently closed.</p><div class="actions">${S.role==='owner'&&!S.demo?smallBtn('Add 0–5 category to all Studio drafts','lgbtq-init'):''}${smallBtn('Browse film drafts','nav','data-tab="library"')}</div></div>
   <div class="two-col sectiongap"><section class="box"><div class="title-row"><h2>Stage 4 approval progress</h2><span class="chip">${done} / ${total}</span></div><div class="bar-bg"><div class="bar-fg" style="width:${pct(done,total)}%"></div></div><div class="progress-steps"><span class="done">✓ ${total} movie records</span><span>Review claims</span><span>Approve decisions</span><span>Publish</span></div><p class="note" style="margin-top:17px">Movie records may be research-only, provisional, or published. Research and editorial sign-off must be completed before publication. A review is not marked approved just because an external guide has been linked.</p><div class="actions">${smallBtn('Open approval queue','nav','data-tab="queue"')}${smallBtn('View source flags','nav','data-tab="sources"')}</div></section><section class="box"><div class="title-row"><h2>Provisional verdict mix</h2><span class="muted tiny">Imported reviews</span></div>${Object.entries(verdicts).map(([type,n])=>`<div class="metric-line"><span>${h(verdictLabels[type])}</span><div class="actions"><div class="pill-bar"><span style="width:${pct(n,total)}%"></span></div><strong>${n}</strong></div></div>`).join('')}<div class="callout" style="margin-top:15px">Verdicts are independent Christian editorial assessments, not official Church teaching.</div></section></div>
   <div class="two-col sectiongap"><section class="box"><div class="title-row"><h2>Priority approval queue</h2>${smallBtn('All movies','nav','data-tab="queue"')}</div>${needs.length?movieTable(needs):'<p class="note">No open issues in this workspace.</p>'}</section><section class="box"><div class="title-row"><h2>Recent team activity</h2></div>${S.data.activity.length?S.data.activity.slice(0,9).map(a=>`<div class="metric-line"><span><strong>${h(a.action)}</strong><br><span class="muted tiny">${h(a.movie_id||a.detail)}</span></span><span class="muted tiny">${new Date(a.created_at).toLocaleDateString()}</span></div>`).join(''):'<div class="empty"><strong>No recorded actions yet</strong>Actions will appear after the database is connected.</div>'}</section></div>`;
@@ -296,9 +298,10 @@ async function handle(action,node){
   if(action==='logout'){if(!S.demo&&S.token)await post('logout',{}).catch(()=>{});clearSession();S.demo=false;loginPage();return}
   if(action==='newsletter-refresh'){await loadNewsletter();return;}
   if(action==='newsletter-csv'){exportNewsletter();return;}
+  if(action==='overview-refresh'){await bootstrap();return;}
   if(action==='nav'){
     if(S.tab==='review'&&S.selected&&!S.demo){try{if(JSON.stringify(collectDraft())!==JSON.stringify(withLgbtqTheme(S.selected.row.draft))&&!confirm('You have unsaved edits. Leave this review?'))return}catch{}}
-    S.tab=node.dataset.tab;S.notice=null;
+    S.tab=node.dataset.tab;S.notice=null;overviewSequence++;if(S.tab==='overview'){await bootstrap();return;}
     if(S.tab==='analytics'&&!S.demo)S.metric=await api('metrics',{days:S.metricDays});if(S.tab==='newsletter'){await loadNewsletter();return;}if(S.tab==='suggestions'){await loadSuggestions();return;}render();return;
   }
   if(action==='lgbtq-init'){
@@ -467,3 +470,35 @@ function newsletterView(){
  <section class="box sectiongap"><div class="title-row"><h2>Subscriber directory</h2>${smallBtn('Export CSV','newsletter-csv')}</div><div class="table-scroll"><table class="data-table"><thead><tr><th>Email</th><th>Status</th><th>Interest registered</th><th>Brevo contact created</th></tr></thead><tbody>${d.records.map(x=>`<tr><td>${h(x.email)}</td><td>${h(x.status)}</td><td>${date(x.registered_at)}</td><td>${date(x.subscriber_created_at)}</td></tr>`).join('')||'<tr><td colspan="4">No registrations found.</td></tr>'}</tbody></table></div></section>
  <section class="box sectiongap"><h2>Recent campaign history</h2><p class="note">Up to 50 recent sent campaigns checked for this list. Open rates are estimates affected by email privacy features. ${h(d.campaignError||'')}</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Campaign</th><th>Sent</th><th>Delivered</th><th>Open rate</th><th>Click rate</th></tr></thead><tbody>${(d.campaigns||[]).map(x=>`<tr><td>${h(x.name)}</td><td>${date(x.sent_at)}</td><td>${num(x.delivered)}</td><td>${rate(x.opens,x.delivered)}</td><td>${rate(x.clicks,x.delivered)}</td></tr>`).join('')||'<tr><td colspan="5">No campaign statistics available.</td></tr>'}</tbody></table></div></section><p class="note">Updated ${h(d.as_of)} · Read-only dashboard. No emails are sent here.</p>`;
 }
+
+
+async function refreshOverview(){
+ if(S.demo||!S.token||S.tab!=='overview')return;
+ const seq=++overviewSequence;
+ S.overviewLoading=true;render();
+ const [metrics,suggestions]=await Promise.allSettled([api('metrics',{days:7}),suggestionApi('queue')]);
+ if(seq!==overviewSequence||!S.token||S.tab!=='overview')return;
+ S.overviewLoading=false;
+ S.overviewMetrics=metrics.status==='fulfilled'?metrics.value:null;
+ S.overviewSuggestions=suggestions.status==='fulfilled'?suggestions.value.suggestions||[]:null;
+ S.overviewUpdated=new Date().toISOString();render();
+}
+function commandCenter(){
+ const a=S.overviewMetrics,t=a?.totals||{},interest=a?.interest||{},suggestions=S.overviewSuggestions;
+ const ready=S.data.reviews.filter(r=>r.workflow==='ready'&&!outstanding(r.movie_id).length);
+ const signals=audienceSignals(a);
+ if(ready.length)signals.push({kind:'queue',title:ready.length+' reviews ready for publication review',detail:'Check final approvals before publishing.',weight:90});
+ const pending=(suggestions||[]).filter(x=>x.state==='pending');
+ if(pending.length)signals.push({kind:'suggestions',title:pending.length+' pending suggestions in recent queue',detail:'Latest submissions in the moderation queue.',weight:85});
+ signals.sort((x,y)=>y.weight-x.weight);
+ const opportunities=movieOpportunities(a,suggestions,S.data.reviews);
+ const val=x=>x==null?'—':Number(x).toLocaleString();
+ const target=k=>k==='newsletter'?'newsletter':k;
+ const status=S.demo?'Preview mode: live audience data unavailable.':S.overviewLoading?'Refreshing live insights…':S.overviewUpdated?'Updated '+new Date(S.overviewUpdated).toLocaleTimeString():'Live insights not loaded.';
+ return `<section class="command-center"><div class="command-heading"><div><span class="eyebrow">Live workspace · last 7 UTC days</span><h2>What's happening</h2><p class="note">${h(status)} ${!S.demo&&!S.overviewLoading&&S.overviewUpdated&&(!a||suggestions===null)?'Some sources are unavailable; missing data is not zero.':''}</p></div>${smallBtn('↻ Refresh','overview-refresh',S.demo?'disabled':'')}</div>
+ <div class="command-signals">${signals.map(x=>`<div class="command-signal"><div><strong>${h(x.title)}</strong><p>${h(x.detail)}</p></div>${smallBtn('Open','nav',`data-tab="${target(x.kind)}"`)}</div>`).join('')||'<p class="note">No priority signals available yet.</p>'}</div>
+ <div class="stats-grid sectiongap">${stat('Newsletter interest',a?.analytics_version===2?val(interest.total):'—','All-time registrations · not subscribers')}${stat('New this week',a?.analytics_version===2?val(interest.added):'—','Interest registrations')}${stat('Movie views',val(t.views),'Last 7 UTC days')}${stat('Ready for review',ready.length,'No open flags in loaded records')}</div>
+ <div class="two-col sectiongap"><section class="box"><div class="title-row"><h2>What should we add next?</h2>${smallBtn('Reader suggestions','nav','data-tab="suggestions"')}</div><p class="note">Ranked by repeated no-result searches and pending film requests. Check title, year and existing aliases before adding.</p>${opportunities.map(x=>`<div class="metric-line"><span><strong>${h(x.title)}</strong><br><span class="muted tiny">${x.searches} unsuccessful searches · ${x.requests} reader requests</span></span><span class="chip">Research</span></div>`).join('')||'<p class="note">No qualifying opportunities recorded in available data.</p>'}</section><section class="box"><div class="title-row"><h2>Audience favorites</h2>${smallBtn('Analytics','nav','data-tab="analytics"')}</div>${(a?.top_movies||[]).slice(0,5).map(x=>`<div class="metric-line"><span>${h(x.title||x.movie_id)}</span><strong>${val(x.views)} views</strong></div>`).join('')||'<p class="note">No movie view data available.</p>'}</section></div></section>`;
+}
+
+setInterval(()=>{if(!document.hidden&&S.tab==='overview'&&S.token&&!S.demo&&!S.overviewLoading)void refreshOverview();},60000);
