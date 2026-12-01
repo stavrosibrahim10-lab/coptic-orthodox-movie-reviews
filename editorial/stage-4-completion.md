@@ -4,7 +4,7 @@ Status: in progress. The opening catalog has 315 films, including 59 without a f
 
 ## Current Stage 4 audit
 
-The catalog contains 315 distinct IDs. All 59 original queue titles now have first drafts, and all 315 catalog titles have review records with ledger-recorded validation passes. The rolling checkpoint contains Stage 4 proposals for 187 films, leaving 128 existing records awaiting this audit. All original queue IDs occur exactly once in the catalog. Full screening and editorial approval remain outstanding.
+The catalog contains 315 distinct IDs. All 59 original queue titles now have first drafts, and all 315 catalog titles have review records with ledger-recorded validation passes. The rolling checkpoint contains Stage 4 proposals for 191 films, leaving 124 existing records awaiting this audit. All original queue IDs occur exactly once in the catalog. Full screening and editorial approval remain outstanding.
 
 Batch 11 independently checked the seven new queue drafts. Their saved draft files contain the proposed assessments. The checkpoint records scene evidence, the reason for each theme score, age guidance and outstanding screening fields. Six film-wide LGBTQ prominence scores remain open in this batch. The New Mutants carries a documented proposal of 4. Private Studio saves are unverified. Human acceptance is pending.
 
@@ -58,6 +58,10 @@ All 59 original queue IDs now have saved first-review proposals. Batches 32–34
 Batch 31 (November 30) independently reviewed the theatrical releases of Deadpool (2016), Eternals (2021) and Thor: Love and Thunder (2022). Twelve scene-supported theme proposals and separate age guidance are saved in the checkpoint. Four previously open category fields have source-linked findings. Film-wide LGBTQ prominence remains open for all three; the Eternals and Thor records describe documented representation without inferring harm. No private Studio save or full-cut screening was verified. The ledger was reconciled incrementally against the generator's documented projection; the full Node audit and build were not executed in this run. The former daily deadlines were missed; 136 audit proposals remain and 290 screening scores are unresolved.
 
 Batch 32 (November 30): independently examined eight released family films using film-specific content guides: The Mitchells vs. the Machines, Elemental, Spider-Man: Across the Spider-Verse, The Garfield Movie, The Magician’s Elephant, Sing 2, The Little Mermaid (2023), and KPop Demon Hunters. The checkpoint records 32 provisional theme rationales, proposed verdicts and age guidance. Exact runtime/cut and full-film screening were not independently verified; no new numeric screening score was asserted. The eight proposal IDs were reconciled in the ledger using the generator’s audit projection. All 315 first-review records are present; 187 have recorded audit proposals and 128 await audit. 290 screening scores remain open. Full Node regeneration/build, Studio verification and editorial approval remain outstanding.
+
+## December 1 incremental audit
+
+Batch 33 adds 4 source-linked provisional proposals: Akeelah and the Bee; Hidden Figures; The Best Christmas Pageant Ever; How to Train Your Dragon. 191 of 315 have recorded audit proposals; 124 await proposals. 290 screening scores remain unresolved. The audit flags were projected incrementally from the checkpoint; full Node generation and integration tests were not run. No full-cut screening or Studio save was verified.
 
 ## Recovery schedule
 
