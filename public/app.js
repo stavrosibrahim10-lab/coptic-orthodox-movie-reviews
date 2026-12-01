@@ -294,11 +294,16 @@ function pendingDetail(r){
   </div>`;
 }
 
+const verifiedCatenaSources = {
+  "www.newadvent.org/fathers/200179.htm": "https://catenabible.com/commentary/53c39f5abac5c52c79e0b07084c67fa50ed85be13c3814970449ee0f609da59a/310?p=82a0a7cc099f5522128d04685a1d5b6a2715ea01f88093d0fd1c1ab45eeb646d",
+  "www.newadvent.org/fathers/230121.htm": "https://catenabible.com/com/57558dcd3c6effa740dddae6",
+  "www.newadvent.org/fathers/200149.htm": "https://catenabible.com/com/585b63219ac03ecd4b8e6f93"
+};
 const patristicQuotes = {
   "www.tertullian.org/fathers/basil_litterature01.htm": "So we, if wise, shall take from heathen books whatever befits us and is allied to the truth, and shall pass over the rest.",
   "www.newadvent.org/fathers/200179.htm": "For the covering of a roof, for a garment, for bread, for cold water, for visiting, for going into the prison.",
   "www.newadvent.org/fathers/230121.htm": "as many do by disinheriting them, and disowning them, and treating them overbearingly, not as free, but as slaves.",
-  "www.newadvent.org/fathers/200149.htm": "He was teaching them humility, and temperance, and charity, and to be of like mind one towards another, and to account all things common.",
+  "www.newadvent.org/fathers/200149.htm": "In this miracle Jesus was teaching them humility, temperance, charity, to be of like mind toward one another and to share all things in common.",
   "www.newadvent.org/fathers/230111.htm": "Each one edifies, each one perfects, each one ministers.",
   "ccel.org/ccel/athanasius/incarnation/incarnation.iv.html": "His bodily acts still declare Him to be not man only, but the Power and Word of God."
 };
@@ -313,8 +318,8 @@ function faithReferences(r){
   const fathers=r.patristic;
   const patristicKey=fathers?.url?.replace(/^https:\/\//i,'');
   const patristicQuote=isCatenaUrl(fathers?.url) && fathers?.type==='verified_quote' ? fathers.text : patristicQuotes[patristicKey];
-  const patristicUrl=patristicKey==='ccel.org/ccel/athanasius/incarnation/incarnation.iv.html'
-    ?'https://ccel.org/ccel/athanasius/incarnation/formats/On_the_Incarnation.pdf':fathers?.url;
+  const patristicUrl=verifiedCatenaSources[patristicKey] || (patristicKey==='ccel.org/ccel/athanasius/incarnation/incarnation.iv.html'
+    ?'https://ccel.org/ccel/athanasius/incarnation/formats/On_the_Incarnation.pdf':fathers?.url);
   return `${verse?`<div class="faith-panel"><div class="eyebrow">Guiding Scripture</div><h3><a href="${esc(scriptureUrl(verse.reference))}" target="_blank" rel="noopener noreferrer">${esc(verse.reference)}</a></h3>${scriptureQuotation(verse.reference)}<p>${esc(verse.connection||'Read this passage in context and consider how it relates to the film.')}</p></div>`:''}
   ${fathers && (patristicQuote||fathers.text)?`<div class="faith-panel patristic"><div class="eyebrow">Wisdom from the Church Fathers</div><h3>${esc(fathers.author)}</h3>${patristicQuote?`<blockquote><p>${esc(patristicQuote)}</p></blockquote>`:`<p>${esc(fathers.text)} <small>(Editorial paraphrase)</small></p>`}<cite><a href="${esc(patristicUrl)}" rel="noopener noreferrer" target="_blank">${esc(fathers.work)}${fathers.section?' ('+esc(fathers.section)+')':''}</a></cite>${verse?.reference?`<p><a class="text-link" href="${esc(scriptureUrl(verse.reference,true))}" target="_blank" rel="noopener noreferrer">Explore related Church Fathers commentary on Catena</a></p>`:''}</div>`:''}`;
 }
