@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2022-strangeworld",
+  "title": "Strange World",
+  "year": 2022,
+  "version": "Original release as described by published coverage; exact cut not independently played",
+  "checked_at": "2026-12-01",
+  "observation": "Ethan expresses a crush on Diazo; his grandfather discusses that crush with him, and references recur.",
+  "classification": "documented_relationship_reference",
+  "parental_content_note": "Ethan expresses a crush on Diazo; his grandfather discusses that crush with him, and references recur.",
+  "sources": [
+    "https://theweek.com/culture/1014325/lightyear-disney-lgbtq-representation"
+  ],
+  "source_scope": "Published film coverage; no full-film playback",
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Independently verify exact release and full-film coverage; apply the same descriptive standards to all relationships."
+}
