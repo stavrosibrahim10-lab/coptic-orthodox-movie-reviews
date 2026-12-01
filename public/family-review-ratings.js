@@ -125,14 +125,14 @@ const emojiMovieReview = {
   scripture: ['Genesis 1:27', 'Ephesians 4:15–16', 'Romans 12:2'],
   themeScripture: {
     reference: 'Ephesians 4:15–16',
-    url: 'https://www.biblegateway.com/passage/?search=Ephesians%204%3A15-16&version=NKJV',
+    url: 'https://catenabible.com/bible/nkjv/eph/4/15/patristics',
     connection: 'Paul links maturity to speaking truth in love and growing together into Christ.'
   },
   patristic: {
     author: 'St. John Chrysostom',
     work: 'Homily 11 on Ephesians',
     section: 'On Ephesians 4:15–16',
-    url: 'https://www.newadvent.org/fathers/230111.htm',
+    url: 'https://catenabible.com/commentary/53c39f5abac5c52c79e0b07084c67fa50ed85be13c3814970449ee0f609da59a/455?p=57558dcd3c6effa740dddab3',
     text: 'Chrysostom explains that Christ nourishes each member according to its capacity so the whole body grows together in love. A person’s gifts find their purpose in serving and building up others.'
   },
   questions: [
@@ -192,7 +192,7 @@ const hamiltonReview = {
   scripture: ['Mark 8:36', 'Ephesians 4:31–32'],
   themeScripture: {
     reference: 'Ephesians 4:31–32',
-    url: 'https://www.biblegateway.com/passage/?search=Ephesians%204%3A31-32&version=NKJV',
+    url: 'https://catenabible.com/bible/nkjv/eph/4/31/patristics',
     connection: 'Paul calls Christians to put away bitterness and forgive one another. Eliza’s response opens a conversation about what forgiveness can ask of us after a real injury.'
   },
   questions: [
@@ -325,8 +325,8 @@ const cat2003Review = {
   ],
   reflection: 'Christian joy does not require a humorless home. It does require that freedom and play respect other people, our responsibilities and the dignity of our bodies. The siblings’ willingness to share responsibility gives a useful opening for discussing repentance. The film also invites parents to ask whether laughter is forming habits of kindness and self-control or making disrespect and vulgarity seem harmless.',
   scripture: ['Ephesians 5:4','Ephesians 6:1–3','Galatians 5:22–23'],
-  themeScripture: {reference:'Ephesians 5:4',url:'https://www.biblegateway.com/passage/?search=Ephesians%205%3A4&version=NKJV',connection:'Paul contrasts degrading speech and foolish joking with thanksgiving. This provides a Christian standard for judging humor, without rejecting wholesome laughter.'},
-  patristic: {author:'St. John Chrysostom',work:'Homily 17 on Ephesians',section:'On Ephesians 5:4',url:'https://www.newadvent.org/fathers/230117.htm',text:'In his commentary on Ephesians 5:4, Chrysostom warns against cultivating a habit of inappropriate joking and empty speech. His teaching invites Christians to examine what their words encourage in themselves and their neighbors.'},
+  themeScripture: {reference:'Ephesians 5:4',url:'https://catenabible.com/bible/nkjv/eph/5/4/patristics',connection:'Paul contrasts degrading speech and foolish joking with thanksgiving. This provides a Christian standard for judging humor, without rejecting wholesome laughter.'},
+  patristic: {author:'St. John Chrysostom',work:'Homily 17 on Ephesians',section:'On Ephesians 5:4',url:'https://catenabible.com/com/5843434325973d7a18c669d4',text:'In his commentary on Ephesians 5:4, Chrysostom warns against cultivating a habit of inappropriate joking and empty speech. His teaching invites Christians to examine what their words encourage in themselves and their neighbors.'},
   questions: [
     'How does Conrad change when he chooses to admit his mistakes?',
     'What does the goldfish understand about responsibility that the Cat ignores?',

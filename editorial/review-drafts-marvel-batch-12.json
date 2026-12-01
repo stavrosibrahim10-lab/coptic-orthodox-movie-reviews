@@ -125,9 +125,8 @@
     ],
     "themeScripture": {
       "reference": "Matthew 5:9",
-      "translation": "KJV",
-      "text": "Blessed are the peacemakers: for they shall be called the children of God.",
-      "url": "https://www.biblegateway.com/passage/?search=Matthew%205%3A9&version=KJV",
+      "translation": "NKJV",
+      "url": "https://catenabible.com/bible/nkjv/mt/5/9/patristics",
       "connection": "Christ’s blessing on peacemakers invites a question about Betty’s visit. What can she offer her father while leaving him responsible for repairing the harm he did?"
     },
     "patristic": {
@@ -135,7 +134,8 @@
       "work": "Homily 15 on Matthew",
       "section": "Section 7, on Matthew 5:9",
       "text": "Yea, for this became the work of the Only Begotten, to unite the divided, and to reconcile the alienated.",
-      "url": "https://www.newadvent.org/fathers/200115.htm"
+      "url": "https://catenabible.com/commentary/53c39f5abac5c52c79e0b07084c67fa50ed85be13c3814970449ee0f609da59a/290?p=dd6f81523fd4bd95e8bb59fcaaaa1910bdf92510e172deccce72a14c4122cd16",
+      "type": "verified_quote"
     },
     "biblicalParallels": [
       {
@@ -370,9 +370,8 @@
     ],
     "themeScripture": {
       "reference": "Galatians 6:2",
-      "translation": "KJV",
-      "text": "Bear ye one another's burdens, and so fulfil the law of Christ.",
-      "url": "https://www.biblegateway.com/passage/?search=Galatians%206%3A2&version=KJV",
+      "translation": "NKJV",
+      "url": "https://catenabible.com/bible/nkjv/gal/6/2/patristics",
       "connection": "Paul’s command to carry each other’s burdens describes something the team can actually do. Yelena cannot promise Bob that he will never hurt again. She can promise him company."
     },
     "patristic": {
@@ -380,7 +379,8 @@
       "work": "Homily 11 on Ephesians",
       "section": "On Ephesians 4:12",
       "text": "Each one edifies, each one perfects, each one ministers.",
-      "url": "https://www.newadvent.org/fathers/230111.htm"
+      "url": "https://catenabible.com/commentary/53c39f5abac5c52c79e0b07084c67fa50ed85be13c3814970449ee0f609da59a/455?p=57558dcd3c6effa740dddab3",
+      "type": "verified_quote"
     },
     "biblicalParallels": [
       {
