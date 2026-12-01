@@ -162,7 +162,7 @@ test('all library entries have one source-backed or pending rating; starter scre
    const themes=review.themes.filter(t=>t.name===LGBTQ_THEME_NAME);
    assert.equal(themes.length,1);
    const t=themes[0];
-   if(t.score===null){pending++;assert.equal(t.references.length,0)}
+   if(t.score===null){pending++;assert.equal(t.portrayal,'unverified');assert.ok(t.references.every(ref=>ref.url.startsWith('https://')));assert.throws(()=>requireLgbtqVerification(review),/Complete the film-specific LGBTQ/)}
    else {verified++;assert.ok(t.references.length>=1);assert.ok(t.references.every(ref=>ref.url.startsWith('https://')))}
    validateReview(review);
  }
