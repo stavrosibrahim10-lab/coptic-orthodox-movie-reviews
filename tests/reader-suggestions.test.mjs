@@ -108,7 +108,7 @@ test('homepage onboarding, review connection editor and navigation routes exist'
  assert.ok(app.includes('hash===\'suggest\'?suggestionPage()'));
  assert.ok(studio.includes("['suggestions','✉','Reader suggestions']"));
  assert.ok(studio.includes('biblicalParallels'));
- assert.match(html,/href="#suggest"/);
+ assert.match(html,/href="\/#suggest"/);
 });
 process.on('exit',()=>{globalThis.fetch=originalFetch;for(const [k,v] of Object.entries(saved)){if(v===undefined)delete process.env[k];else process.env[k]=v}});
 
