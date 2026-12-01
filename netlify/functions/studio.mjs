@@ -1,3 +1,4 @@
+import {newsletterSnapshot} from './_shared/newsletter-dashboard.mjs';
 import {catalogFilmKey, marvelCatalog} from '../../public/marvel-catalog.js';
 import {environment,ApiError,reply,safeError,originAllowed,jsonBody,supabase,rows,patch,insert,authenticate,validateReview,str,sourceUrl,canEdit,canPublish,canSpiritual,requireLgbtqVerification} from './_shared/core.mjs';
 import {applyFamilyReviewRecommendation,supplementalReviews} from '../../public/family-review-ratings.js';
@@ -223,6 +224,10 @@ export default async function handler(req){
       return reply({user:{id:actor,email:user.email,role,display_name:member.display_name},reviews:list.map(rowSummary),issues,members,activity,releaseDraftsPending});
     }
     if(method==='GET'&&action==='item')return reply(await getItem(normalizeId(query.get('id'))));
+    if(method==='GET'&&action==='newsletter'){
+      if(role!=='owner')throw new ApiError('Only the owner may view newsletter contacts',403);
+      return reply(await newsletterSnapshot());
+    }
     if(method==='GET'&&action==='metrics'){
       const days=Math.min(365,Math.max(1,Number(query.get('days'))||30));
       const r=await supabase('/rest/v1/rpc/studio_analytics_snapshot',{method:'POST',body:{p_days:Math.floor(days)}});
