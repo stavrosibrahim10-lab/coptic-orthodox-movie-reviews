@@ -15268,6 +15268,262 @@
           "studio_status": "repository_proposal_only_private_studio_unverified"
         }
       ]
+    },
+    {
+      "number": 35,
+      "date": "2026-12-01",
+      "review_completion_branch": "editorial/stage-4-completion",
+      "review_completion_ledger": "editorial/review-completion.tsv",
+      "films": [
+        {
+          "movie_id": "catalog-2024-wallaceandgromitvengeancemostfowl",
+          "title": "Wallace & Gromit: Vengeance Most Fowl",
+          "year": 2024,
+          "version": "2024 released feature covered by linked guide; exact cut not independently played",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/wallace-and-gromit-vengeance-most-fowl-2024/"
+          ],
+          "on_screen": "Gromit investigates the inventions being manipulated by Feathers McGraw and helps Wallace recognize their danger.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/wallace-and-gromit-vengeance-most-fowl-2024/",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Loyal friendship and responsible use of technology support constructive discussion.",
+            "age": "7+",
+            "age_rationale": "Comic danger, criminal scheming and chase sequences.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/wallace-and-gromit-vengeance-most-fowl-2024/",
+            "theme_ratings": [
+              {
+                "name": "Family and responsibility",
+                "score": 4,
+                "evidence": "Wallace must learn to take responsibility for his inventions.",
+                "rating_rationale": "Provisional prominence based on narrative role: Wallace must learn to take responsibility for his inventions.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/wallace-and-gromit-vengeance-most-fowl-2024/"
+                ]
+              },
+              {
+                "name": "Courage and hope",
+                "score": 4,
+                "evidence": "Gromit confronts the danger despite being doubted.",
+                "rating_rationale": "Provisional prominence based on narrative role: Gromit confronts the danger despite being doubted.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/wallace-and-gromit-vengeance-most-fowl-2024/"
+                ]
+              },
+              {
+                "name": "Truthfulness and integrity",
+                "score": 3,
+                "evidence": "The criminal scheme depends on deception, which the protagonists expose.",
+                "rating_rationale": "Provisional prominence based on narrative role: The criminal scheme depends on deception, which the protagonists expose.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/wallace-and-gromit-vengeance-most-fowl-2024/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "Guide is not independently verified full-cut coverage; no absence or identity inference.",
+            "next_step": "Verify exact release and relationship depictions consistently across all relationships.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/wallace-and-gromit-vengeance-most-fowl-2024/"
+            ]
+          },
+          "other_open_fields": [
+            "Full-cut screening and remaining theme ratings require independent verification."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "catalog-2024-mufasathelionking",
+          "title": "Mufasa: The Lion King",
+          "year": 2024,
+          "version": "2024 released feature covered by linked guide; exact cut not independently played",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/mufasa-the-lion-king-2024/"
+          ],
+          "on_screen": "Mufasa and Taka form a bond that is tested by rivalry and betrayal.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/mufasa-the-lion-king-2024/",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Loyalty and courage offer constructive lessons, while revenge and spiritual imagery merit discussion.",
+            "age": "9+",
+            "age_rationale": "Predator attacks, deaths, threats and peril.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/mufasa-the-lion-king-2024/",
+            "theme_ratings": [
+              {
+                "name": "Courage and hope",
+                "score": 4,
+                "evidence": "Mufasa perseveres through displacement and danger.",
+                "rating_rationale": "Provisional prominence based on narrative role: Mufasa perseveres through displacement and danger.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/mufasa-the-lion-king-2024/"
+                ]
+              },
+              {
+                "name": "Love and self-sacrifice",
+                "score": 4,
+                "evidence": "Characters risk themselves to protect companions.",
+                "rating_rationale": "Provisional prominence based on narrative role: Characters risk themselves to protect companions.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/mufasa-the-lion-king-2024/"
+                ]
+              },
+              {
+                "name": "Violence and cruelty",
+                "score": 3,
+                "evidence": "Predator confrontations and deaths recur through the narrative.",
+                "rating_rationale": "Provisional prominence based on narrative role: Predator confrontations and deaths recur through the narrative.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/mufasa-the-lion-king-2024/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "Guide is not independently verified full-cut coverage; no absence or identity inference.",
+            "next_step": "Verify exact release and relationship depictions consistently across all relationships.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/mufasa-the-lion-king-2024/"
+            ]
+          },
+          "other_open_fields": [
+            "Full-cut screening and remaining theme ratings require independent verification."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "catalog-2002-harrypotterandthechamberofsecrets",
+          "title": "Harry Potter and the Chamber of Secrets",
+          "year": 2002,
+          "version": "2002 released feature covered by linked guide; exact cut not independently played",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/harrypotterandthechamberofsecrets/"
+          ],
+          "on_screen": "Harry investigates the attacks on students and confronts the creature in the chamber.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/harrypotterandthechamberofsecrets/",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Courage and opposition to prejudice are constructive, but fictional spellcasting and magical artifacts are central and warrant explicit discernment.",
+            "age": "12+",
+            "age_rationale": "Threatening creatures, attacks, frightening imagery and sustained magical practices.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/harrypotterandthechamberofsecrets/",
+            "theme_ratings": [
+              {
+                "name": "Courage and hope",
+                "score": 4,
+                "evidence": "Harry confronts the threat to other students.",
+                "rating_rationale": "Provisional prominence based on narrative role: Harry confronts the threat to other students.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/harrypotterandthechamberofsecrets/"
+                ]
+              },
+              {
+                "name": "Compassion and service",
+                "score": 4,
+                "evidence": "The protagonists oppose persecution of students of nonmagical parentage.",
+                "rating_rationale": "Provisional prominence based on narrative role: The protagonists oppose persecution of students of nonmagical parentage.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/harrypotterandthechamberofsecrets/"
+                ]
+              },
+              {
+                "name": "Occult or misleading spirituality",
+                "score": 5,
+                "evidence": "Spells, magical objects and a school of witchcraft structure the narrative.",
+                "rating_rationale": "Provisional prominence based on narrative role: Spells, magical objects and a school of witchcraft structure the narrative.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/harrypotterandthechamberofsecrets/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "Guide is not independently verified full-cut coverage; no absence or identity inference.",
+            "next_step": "Verify exact release and relationship depictions consistently across all relationships.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/harrypotterandthechamberofsecrets/"
+            ]
+          },
+          "other_open_fields": [
+            "Full-cut screening and remaining theme ratings require independent verification."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "catalog-2014-interstellar",
+          "title": "Interstellar",
+          "year": 2014,
+          "version": "2014 released feature covered by linked guide; exact cut not independently played",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/interstellar/"
+          ],
+          "on_screen": "Cooper leaves his children on a mission to find a habitable world and struggles with the cost of that separation.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/interstellar/",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Sacrifice, responsibility and parental love invite reflection, alongside speculative philosophical claims that should not be confused with doctrine.",
+            "age": "13+",
+            "age_rationale": "Intense peril, deaths, family distress and strong language.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/interstellar/",
+            "theme_ratings": [
+              {
+                "name": "Family and responsibility",
+                "score": 5,
+                "evidence": "Cooper's relationship with his children is a central narrative conflict.",
+                "rating_rationale": "Provisional prominence based on narrative role: Cooper's relationship with his children is a central narrative conflict.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/interstellar/"
+                ]
+              },
+              {
+                "name": "Love and self-sacrifice",
+                "score": 4,
+                "evidence": "The mission requires participants to accept serious personal risk for others.",
+                "rating_rationale": "Provisional prominence based on narrative role: The mission requires participants to accept serious personal risk for others.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/interstellar/"
+                ]
+              },
+              {
+                "name": "Courage and hope",
+                "score": 4,
+                "evidence": "The crew persists amid threats to human survival.",
+                "rating_rationale": "Provisional prominence based on narrative role: The crew persists amid threats to human survival.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/interstellar/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "Guide is not independently verified full-cut coverage; no absence or identity inference.",
+            "next_step": "Verify exact release and relationship depictions consistently across all relationships.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/interstellar/"
+            ]
+          },
+          "other_open_fields": [
+            "Full-cut screening and remaining theme ratings require independent verification."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        }
+      ]
     }
   ]
 }
