@@ -443,7 +443,6 @@ document.addEventListener('change',async e=>{
 async function loadNewsletter(){
  S.newsletter=null;S.newsletterError='';render();
  if(S.demo||S.role!=='owner')return;
- const token=S.token;
  try{const data=await api('newsletter');if(S.token&&S.role==='owner'&&S.tab==='newsletter')S.newsletter=data;}
  catch{if(S.token&&S.tab==='newsletter')S.newsletterError='Newsletter data could not be loaded. Try refreshing.';}
  if(S.token&&S.tab==='newsletter')render();
@@ -462,7 +461,7 @@ function newsletterView(){
  const date=v=>v?h(new Date(v).toLocaleDateString()):'—';
  const rate=(n,t)=>n!=null&&t>0?(100*n/t).toFixed(1)+'%':'—';
  const months={};for(const x of d.records){if(x.registered_at){const m=x.registered_at.slice(0,7);months[m]=(months[m]||0)+1;}}
- return head+`<div class="stats-grid">${kpi('Interest registrations',num(d.total_registrations),'Supabase · unique email addresses')}${kpi('Confirmed subscribers',num(d.confirmed),'Brevo list membership')}${kpi('Awaiting confirmation','—','Not tracked by interest form')}${kpi('Opted out / blocked',num(d.unsubscribed),'Visible Brevo list contacts only')}</div>
+ return head+`<div class="stats-grid">${stat('Interest registrations',num(d.total_registrations),'Supabase · unique email addresses')}${stat('Confirmed subscribers',num(d.confirmed),'Brevo list membership')}${stat('Awaiting confirmation','—','Not tracked by interest form')}${stat('Opted out / blocked',num(d.unsubscribed),'Visible Brevo list contacts only')}</div>
  <p class="note">Interest registration is not newsletter confirmation. Historical opt-outs removed from the list are not counted. ${h(d.providerError||'')}</p>
  <section class="box sectiongap"><h2>Monthly interest growth</h2>${Object.entries(months).sort().map(([m,n])=>`<div class="metric-line"><span>${h(m)}</span><strong>${num(n)}</strong></div>`).join('')||'<p>No dated registrations.</p>'}</section>
  <section class="box sectiongap"><div class="title-row"><h2>Subscriber directory</h2>${smallBtn('Export CSV','newsletter-csv')}</div><div class="table-scroll"><table class="data-table"><thead><tr><th>Email</th><th>Status</th><th>Interest registered</th><th>Brevo contact created</th></tr></thead><tbody>${d.records.map(x=>`<tr><td>${h(x.email)}</td><td>${h(x.status)}</td><td>${date(x.registered_at)}</td><td>${date(x.subscriber_created_at)}</td></tr>`).join('')||'<tr><td colspan="4">No registrations found.</td></tr>'}</tbody></table></div></section>
