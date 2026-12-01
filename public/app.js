@@ -295,6 +295,8 @@ function pendingDetail(r){
 }
 
 const verifiedCatenaSources = {
+  "www.tertullian.org/fathers/basil_litterature01.htm": "https://catenabible.com/commentary/66c318e032c4b479af91c4c38cafe360019edf2700c293d1c6453cea7db99a46/4",
+  "ccel.org/ccel/athanasius/incarnation/incarnation.iv.html": "https://catenabible.com/commentary/f5adf3bae2e389d608ac097936aef1a7888b22d88ea6f8812a93f2e142c0817a/19",
   "www.newadvent.org/fathers/230111.htm": "https://catenabible.com/commentary/53c39f5abac5c52c79e0b07084c67fa50ed85be13c3814970449ee0f609da59a/455?p=57558dcd3c6effa740dddab3",
   "www.newadvent.org/fathers/230117.htm": "https://catenabible.com/com/5843434325973d7a18c669d4",
   "www.newadvent.org/fathers/200179.htm": "https://catenabible.com/commentary/53c39f5abac5c52c79e0b07084c67fa50ed85be13c3814970449ee0f609da59a/310?p=82a0a7cc099f5522128d04685a1d5b6a2715ea01f88093d0fd1c1ab45eeb646d",
@@ -305,9 +307,9 @@ const patristicQuotes = {
   "www.tertullian.org/fathers/basil_litterature01.htm": "So we, if wise, shall take from heathen books whatever befits us and is allied to the truth, and shall pass over the rest.",
   "www.newadvent.org/fathers/200179.htm": "For the covering of a roof, for a garment, for bread, for cold water, for visiting, for going into the prison.",
   "www.newadvent.org/fathers/230121.htm": "as many do by disinheriting them, and disowning them, and treating them overbearingly, not as free, but as slaves.",
-  "www.newadvent.org/fathers/200149.htm": "In this miracle Jesus was teaching them humility, temperance, charity, to be of like mind toward one another and to share all things in common.",
+  "www.newadvent.org/fathers/200149.htm": "He was teaching them humility, and temperance, and charity, and to be of like mind one towards another, and to account all things common.",
   "www.newadvent.org/fathers/230111.htm": "Each one edifies, each one perfects, each one ministers.",
-  "ccel.org/ccel/athanasius/incarnation/incarnation.iv.html": "His bodily acts still declare Him to be not man only, but the Power and Word of God."
+  "ccel.org/ccel/athanasius/incarnation/incarnation.iv.html": "from the works He did in the body He made Himself known to be Son of God."
 };
 
 function scriptureQuotation(reference){
@@ -318,7 +320,8 @@ function scriptureQuotation(reference){
 function faithReferences(r){
   const verse=r.themeScripture;
   const fathers=r.patristic;
-  const patristicKey=fathers?.url?.replace(/^https:\/\//i,'');
+  const rawPatristicKey=fathers?.url?.replace(/^https:\/\//i,'');
+  const patristicKey=Object.keys(verifiedCatenaSources).find(key=>verifiedCatenaSources[key]===fathers?.url)||rawPatristicKey;
   const patristicQuote=isCatenaUrl(fathers?.url) && fathers?.type==='verified_quote' ? fathers.text : patristicQuotes[patristicKey];
   const patristicUrl=verifiedCatenaSources[patristicKey] || (patristicKey==='ccel.org/ccel/athanasius/incarnation/incarnation.iv.html'
     ?'https://ccel.org/ccel/athanasius/incarnation/formats/On_the_Incarnation.pdf':fathers?.url);
