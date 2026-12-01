@@ -1,4 +1,5 @@
 import {movieOpportunities,audienceSignals} from './overview-insights.js';
+let overviewSequence=0;
 import {marvelCatalog} from '../marvel-catalog.js';
 // The Orthodox Lens Editorial Studio. Admin mutations always go through protected Netlify API.
 import {applyFamilyReviewRecommendation, supplementalReviews, supplementalContentEvidenceById} from '../family-review-ratings.js';
@@ -471,7 +472,6 @@ function newsletterView(){
 }
 
 
-let overviewSequence=0;
 async function refreshOverview(){
  if(S.demo||!S.token||S.tab!=='overview')return;
  const seq=++overviewSequence;
@@ -489,7 +489,7 @@ function commandCenter(){
  const signals=audienceSignals(a);
  if(ready.length)signals.push({kind:'queue',title:ready.length+' reviews ready for publication review',detail:'Check final approvals before publishing.',weight:90});
  const pending=(suggestions||[]).filter(x=>x.state==='pending');
- if(pending.length)signals.push({kind:'suggestions',title:pending.length+' reader suggestions awaiting review',detail:'Latest submissions in the moderation queue.',weight:85});
+ if(pending.length)signals.push({kind:'suggestions',title:pending.length+' pending suggestions in recent queue',detail:'Latest submissions in the moderation queue.',weight:85});
  signals.sort((x,y)=>y.weight-x.weight);
  const opportunities=movieOpportunities(a,suggestions,S.data.reviews);
  const val=x=>x==null?'—':Number(x).toLocaleString();
