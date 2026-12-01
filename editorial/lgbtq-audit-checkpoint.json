@@ -15012,6 +15012,262 @@
           "studio_status": "repository_proposal_only_private_studio_unverified"
         }
       ]
+    },
+    {
+      "number": 34,
+      "date": "2026-12-01",
+      "review_completion_branch": "editorial/stage-4-completion",
+      "review_completion_ledger": "editorial/review-completion.tsv",
+      "films": [
+        {
+          "movie_id": "review-wicked-2024",
+          "title": "Wicked",
+          "year": 2024,
+          "version": "2024 released feature covered by guide; exact cut not independently played",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/wicked-2024/"
+          ],
+          "on_screen": "Elphaba challenges the persecution of talking animals and refuses to cooperate with the Wizard.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/wicked-2024/",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Resisting injustice and friendship provide discussion material; magical practices are central to the fantasy.",
+            "age": "10+",
+            "age_rationale": "Threats, discrimination, frightening fantasy and magic.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/wicked-2024/",
+            "theme_ratings": [
+              {
+                "name": "Courage and hope",
+                "score": 4,
+                "evidence": "Elphaba opposes the Wizard despite the personal cost.",
+                "rating_rationale": "Provisional prominence based on narrative role: Elphaba opposes the Wizard despite the personal cost.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/wicked-2024/"
+                ]
+              },
+              {
+                "name": "Compassion and service",
+                "score": 4,
+                "evidence": "Elphaba defends the animals.",
+                "rating_rationale": "Provisional prominence based on narrative role: Elphaba defends the animals.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/wicked-2024/"
+                ]
+              },
+              {
+                "name": "Occult or misleading spirituality",
+                "score": 4,
+                "evidence": "Spellcasting and magical instruction are central plot elements.",
+                "rating_rationale": "Provisional prominence based on narrative role: Spellcasting and magical instruction are central plot elements.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/wicked-2024/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "No independent full-cut coverage established; no absence or identity inference.",
+            "next_step": "Verify released cut and relationship depictions consistently across all relationships.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/wicked-2024/"
+            ]
+          },
+          "other_open_fields": [
+            "Full-cut screening and remaining theme ratings require independent verification."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "review-rayaandthelastdragon-2021",
+          "title": "Raya and the Last Dragon",
+          "year": 2021,
+          "version": "2021 released feature covered by guide; exact cut not independently played",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/raya-and-the-last-dragon-2021/"
+          ],
+          "on_screen": "Raya seeks Sisu and learns to trust others in order to restore her fractured homeland.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/raya-and-the-last-dragon-2021/",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Reconciliation and trust are constructive; distinguish the fantasy mythology from Christian teaching.",
+            "age": "8+",
+            "age_rationale": "Fantasy combat, petrification and peril.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/raya-and-the-last-dragon-2021/",
+            "theme_ratings": [
+              {
+                "name": "Forgiveness and reconciliation",
+                "score": 5,
+                "evidence": "Restoring unity across rival lands drives the plot.",
+                "rating_rationale": "Provisional prominence based on narrative role: Restoring unity across rival lands drives the plot.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/raya-and-the-last-dragon-2021/"
+                ]
+              },
+              {
+                "name": "Courage and hope",
+                "score": 4,
+                "evidence": "Raya undertakes a dangerous search for Sisu.",
+                "rating_rationale": "Provisional prominence based on narrative role: Raya undertakes a dangerous search for Sisu.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/raya-and-the-last-dragon-2021/"
+                ]
+              },
+              {
+                "name": "Occult or misleading spirituality",
+                "score": 3,
+                "evidence": "Magical dragons and supernatural forces are foundational to the fictional world.",
+                "rating_rationale": "Provisional prominence based on narrative role: Magical dragons and supernatural forces are foundational to the fictional world.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/raya-and-the-last-dragon-2021/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "No independent full-cut coverage established; no absence or identity inference.",
+            "next_step": "Verify released cut and relationship depictions consistently across all relationships.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/raya-and-the-last-dragon-2021/"
+            ]
+          },
+          "other_open_fields": [
+            "Full-cut screening and remaining theme ratings require independent verification."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "review-orionandthedark-2024",
+          "title": "Orion and the Dark",
+          "year": 2024,
+          "version": "2024 released feature covered by guide; exact cut not independently played",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/orion-and-the-dark-2024/"
+          ],
+          "on_screen": "Orion's parents encourage him to act despite fear; as an adult he helps his daughter with similar fears.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/orion-and-the-dark-2024/",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Constructive family guidance and courage coexist with explicit atheistic ideas and supernatural personifications.",
+            "age": "8+",
+            "age_rationale": "Anxiety, frightening imagery, peril and misuse of God's name.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/orion-and-the-dark-2024/",
+            "theme_ratings": [
+              {
+                "name": "Courage and hope",
+                "score": 5,
+                "evidence": "Overcoming fear is the central arc.",
+                "rating_rationale": "Provisional prominence based on narrative role: Overcoming fear is the central arc.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/orion-and-the-dark-2024/"
+                ]
+              },
+              {
+                "name": "Family and responsibility",
+                "score": 4,
+                "evidence": "Orion passes his parents' encouragement on to his daughter.",
+                "rating_rationale": "Provisional prominence based on narrative role: Orion passes his parents' encouragement on to his daughter.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/orion-and-the-dark-2024/"
+                ]
+              },
+              {
+                "name": "Occult or misleading spirituality",
+                "score": 3,
+                "evidence": "The story personifies night phenomena and includes explicit atheistic ideas.",
+                "rating_rationale": "Provisional prominence based on narrative role: The story personifies night phenomena and includes explicit atheistic ideas.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/orion-and-the-dark-2024/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "No independent full-cut coverage established; no absence or identity inference.",
+            "next_step": "Verify released cut and relationship depictions consistently across all relationships.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/orion-and-the-dark-2024/"
+            ]
+          },
+          "other_open_fields": [
+            "Full-cut screening and remaining theme ratings require independent verification."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "review-spidermanintothespiderverse-2018",
+          "title": "Spider-Man: Into the Spider-Verse",
+          "year": 2018,
+          "version": "2018 released feature covered by guide; exact cut not independently played",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/spider-man-into-the-spider-verse-2018/"
+          ],
+          "on_screen": "Miles learns to accept responsibility as a hero, supported by his family and other Spider-people.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/spider-man-into-the-spider-verse-2018/",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Sacrificial heroism and family bonds are constructive; action violence requires guidance.",
+            "age": "10+",
+            "age_rationale": "Superhero fights, death and sustained peril.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/spider-man-into-the-spider-verse-2018/",
+            "theme_ratings": [
+              {
+                "name": "Family and responsibility",
+                "score": 4,
+                "evidence": "Miles's relationship with his family shapes his decisions.",
+                "rating_rationale": "Provisional prominence based on narrative role: Miles's relationship with his family shapes his decisions.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/spider-man-into-the-spider-verse-2018/"
+                ]
+              },
+              {
+                "name": "Love and self-sacrifice",
+                "score": 4,
+                "evidence": "Heroes risk themselves to protect others.",
+                "rating_rationale": "Provisional prominence based on narrative role: Heroes risk themselves to protect others.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/spider-man-into-the-spider-verse-2018/"
+                ]
+              },
+              {
+                "name": "Courage and hope",
+                "score": 4,
+                "evidence": "Miles grows into his responsibilities despite self-doubt.",
+                "rating_rationale": "Provisional prominence based on narrative role: Miles grows into his responsibilities despite self-doubt.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/spider-man-into-the-spider-verse-2018/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "No independent full-cut coverage established; no absence or identity inference.",
+            "next_step": "Verify released cut and relationship depictions consistently across all relationships.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/spider-man-into-the-spider-verse-2018/"
+            ]
+          },
+          "other_open_fields": [
+            "Full-cut screening and remaining theme ratings require independent verification."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        }
+      ]
     }
   ]
 }
