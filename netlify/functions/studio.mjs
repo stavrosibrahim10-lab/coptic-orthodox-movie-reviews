@@ -12,8 +12,16 @@ async function issuesFor(id){return rows('studio_issues',{where:{movie_id:'eq.'+
 async function record(actor,action,movie_id,detail=''){await insert('studio_activity',{actor_id:actor,action,movie_id,detail:str(detail,700)});}
 async function snapshot(row,actor,action){await insert('studio_revisions',{movie_id:row.movie_id,revision:row.revision,action,snapshot:row.draft,actor_id:actor});}
 function rowSummary(r){return {...r,has_live_version:!!r.published,published:undefined}}
-function dashboardReviews(){
-  return rows('studio_reviews',{select:recentCols,order:'updated_at.desc',limit:1000});
+async function dashboardReviews(){
+  const list=[];
+  for(let offset=0;;offset+=500){
+    const q=new URLSearchParams({select:recentCols,order:'movie_id.asc',limit:'500',offset:String(offset)});
+    const page=await supabase('/rest/v1/studio_reviews',{query:'?'+q});
+    if(!Array.isArray(page))throw new ApiError('Movie records unavailable',502);
+    list.push(...page);
+    if(page.length<500)break;
+  }
+  return list.sort((a,b)=>String(b.updated_at||'').localeCompare(String(a.updated_at||'')));
 }
 async function registerReleaseDrafts(list){
   const existingIds=new Set(list.map(row=>row.movie_id));
