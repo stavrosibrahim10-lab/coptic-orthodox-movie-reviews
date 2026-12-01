@@ -2,6 +2,7 @@ import {trackAudience} from "./audience.js";
 import {movieSlug,moviePath,publicSynopsis,reviewStatus,warningCategories,warningFinding,inCollection,guidanceKey,faithPrompts,newsletter,shareLinks} from './discovery.js';
 import {catalogFilmKey, marvelCatalog} from './marvel-catalog.js';
 import {scriptureUrl,isCatenaUrl} from './scripture-quotes.js';
+import {nkjvQuote,NKJV_COPYRIGHT} from './nkjv-licensed-quotes.js';
 import {applyFamilyReviewRecommendation, supplementalReviews, supplementalContentEvidenceById} from './family-review-ratings.js';
 import {LGBTQ_THEME_NAME,withLgbtqTheme,lgbtqImpact,starterLgbtqTheme,getLgbtqTheme,isLgbtqRelatedAdvisory} from './lgbtq-audit.js';
 
@@ -128,7 +129,7 @@ function howToUse(){
 function home(){
   const recent=featuredRecent();
   const reviewed=reviewedHighlights();
-  return `<section class="hero"><div class="hero-inner"><div class="eyebrow">✣ &nbsp; Faithful discernment for the whole family</div><h1>Stories shape us.<br><em>Choose them wisely.</em></h1><p class="hero-lede">The Orthodox Lens is an independent movie review site for families, written from a Coptic Orthodox Christian perspective. Each review helps parents explore a film’s content, reflect on Scripture, and start a conversation after watching.</p><div class="theme-verse"><span class="theme-verse-ref">PHILIPPIANS 4:8</span><span>Reflect on what is true, honorable, pure and worthy of praise.</span><small><a href="${esc(scriptureUrl("Philippians 4:8"))}" target="_blank" rel="noopener noreferrer">Read Philippians 4:8 · NKJV on Catena</a></small></div><form class="hero-search" id="heroSearch"><span class="search-ico">⌕</span><input id="heroInput" placeholder="Search movies, genres, and themes..." aria-label="Search movies" autocomplete="off"><button class="btn gold" type="submit">Explore movies →</button></form><div class="hero-note"><span class="dot"></span> Independent guidance for Christian families</div></div></section>
+  return `<section class="hero"><div class="hero-inner"><div class="eyebrow">✣ &nbsp; Faithful discernment for the whole family</div><h1>Stories shape us.<br><em>Choose them wisely.</em></h1><p class="hero-lede">The Orthodox Lens is an independent movie review site for families, written from a Coptic Orthodox Christian perspective. Each review helps parents explore a film’s content, reflect on Scripture, and start a conversation after watching.</p><div class="theme-verse"><span class="theme-verse-ref">PHILIPPIANS 4:8</span>${scriptureQuotation("Philippians 4:8")}</div><form class="hero-search" id="heroSearch"><span class="search-ico">⌕</span><input id="heroInput" placeholder="Search movies, genres, and themes..." aria-label="Search movies" autocomplete="off"><button class="btn gold" type="submit">Explore movies →</button></form><div class="hero-note"><span class="dot"></span> Independent guidance for Christian families</div></div></section>
   <section class="section featured-discovery"><div class="container"><div class="section-header"><div><div class="eyebrow">Start exploring</div><h2>Featured family reviews</h2><p>See suggested ages and editorial verdicts before choosing a film.</p></div><a href="/#browse" class="text-link">View all →</a></div><div class="movie-grid">${reviewedItems().filter(r=>r.verdict==='edifying').slice(0,4).map(card).join('')}</div></div></section>
   ${howToUse()}
   ${summaryStrip()}
@@ -314,7 +315,11 @@ const patristicQuotes = {
 
 function scriptureQuotation(reference){
   if(!reference)return '';
-  return `<p><a class="text-link" href="${esc(scriptureUrl(reference))}" target="_blank" rel="noopener noreferrer">Read ${esc(reference)} (NKJV) on Catena</a></p>`;
+  const text=nkjvQuote(reference);
+  const link=`<a class="text-link" href="${esc(scriptureUrl(reference))}" target="_blank" rel="noopener noreferrer">Read ${esc(reference)} (NKJV) on Catena</a>`;
+  if(!text)return `<p>${link}</p>`;
+  const quote=`<blockquote><p>${esc(text)}</p><cite>New King James Version (NKJV) · ${link}</cite><small>${esc(NKJV_COPYRIGHT)}</small></blockquote>`;
+  return text.length>700?`<details><summary>Read ${esc(reference)} (NKJV)</summary>${quote}</details>`:quote;
 }
 
 function faithReferences(r){
