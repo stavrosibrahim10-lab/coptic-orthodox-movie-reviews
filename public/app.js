@@ -295,6 +295,8 @@ function pendingDetail(r){
 }
 
 const verifiedCatenaSources = {
+  "www.newadvent.org/fathers/230111.htm": "https://catenabible.com/commentary/53c39f5abac5c52c79e0b07084c67fa50ed85be13c3814970449ee0f609da59a/455?p=57558dcd3c6effa740dddab3",
+  "www.newadvent.org/fathers/230117.htm": "https://catenabible.com/com/5843434325973d7a18c669d4",
   "www.newadvent.org/fathers/200179.htm": "https://catenabible.com/commentary/53c39f5abac5c52c79e0b07084c67fa50ed85be13c3814970449ee0f609da59a/310?p=82a0a7cc099f5522128d04685a1d5b6a2715ea01f88093d0fd1c1ab45eeb646d",
   "www.newadvent.org/fathers/230121.htm": "https://catenabible.com/com/57558dcd3c6effa740dddae6",
   "www.newadvent.org/fathers/200149.htm": "https://catenabible.com/com/585b63219ac03ecd4b8e6f93"
