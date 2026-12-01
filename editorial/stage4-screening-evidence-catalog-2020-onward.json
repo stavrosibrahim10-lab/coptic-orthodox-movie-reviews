@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2020-onward",
+  "title": "Onward",
+  "year": 2020,
+  "version": "Original release as described by published coverage; exact cut not independently played",
+  "checked_at": "2026-12-01",
+  "observation": "Officer Spector mentions her girlfriend during a traffic stop; the cited accounts do not depict the girlfriend appearing.",
+  "classification": "documented_relationship_reference",
+  "parental_content_note": "Officer Spector mentions her girlfriend during a traffic stop; the cited accounts do not depict the girlfriend appearing.",
+  "sources": [
+    "https://www.washingtonpost.com/comics/2022/06/17/lightyear-same-sex-couple-kiss/",
+    "https://theweek.com/culture/1014325/lightyear-disney-lgbtq-representation"
+  ],
+  "source_scope": "Published film coverage; no full-film playback",
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Independently verify exact release and full-film coverage; apply the same descriptive standards to all relationships."
+}
