@@ -15524,6 +15524,262 @@
           "studio_status": "repository_proposal_only_private_studio_unverified"
         }
       ]
+    },
+    {
+      "number": 36,
+      "date": "2026-12-01",
+      "review_completion_branch": "editorial/stage-4-completion",
+      "review_completion_ledger": "editorial/review-completion.tsv",
+      "films": [
+        {
+          "movie_id": "film-david-2025",
+          "title": "David",
+          "year": 2025,
+          "version": "2025 released feature covered by published guide; exact cut not independently played",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/david-2025/"
+          ],
+          "on_screen": "David spares Saul despite having an opportunity to kill him.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/david-2025/",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Faith, mercy and courage are central; compare dramatized events with 1 Samuel.",
+            "age": "7+",
+            "age_rationale": "Battle deaths and threatened execution.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/david-2025/",
+            "theme_ratings": [
+              {
+                "name": "Courage and hope",
+                "score": 5,
+                "evidence": "David faces Goliath in faith.",
+                "rating_rationale": "Provisional prominence based on narrative role: David faces Goliath in faith.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/david-2025/"
+                ]
+              },
+              {
+                "name": "Forgiveness and reconciliation",
+                "score": 4,
+                "evidence": "David spares Saul.",
+                "rating_rationale": "Provisional prominence based on narrative role: David spares Saul.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/david-2025/"
+                ]
+              },
+              {
+                "name": "Violence and cruelty",
+                "score": 3,
+                "evidence": "Battle deaths and threats are depicted.",
+                "rating_rationale": "Provisional prominence based on narrative role: Battle deaths and threats are depicted.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/david-2025/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "No independent full-cut coverage established; no absence or identity inference.",
+            "next_step": "Verify exact release and relationship depictions consistently across all relationships.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/david-2025/"
+            ]
+          },
+          "other_open_fields": [
+            "Full-cut screening and remaining theme ratings require independent verification."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "film-in-your-dreams-2025",
+          "title": "In Your Dreams",
+          "year": 2025,
+          "version": "2025 released feature covered by published guide; exact cut not independently played",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/in-your-dreams-2025/"
+          ],
+          "on_screen": "The siblings must choose between idealized dream parents and their real family.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/in-your-dreams-2025/",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Accepting family imperfections is constructive; the supernatural folklore warrants discussion.",
+            "age": "9+",
+            "age_rationale": "Nightmare imagery and supernatural peril.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/in-your-dreams-2025/",
+            "theme_ratings": [
+              {
+                "name": "Family and responsibility",
+                "score": 5,
+                "evidence": "The choice between real and imagined parents drives the story.",
+                "rating_rationale": "Provisional prominence based on narrative role: The choice between real and imagined parents drives the story.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/in-your-dreams-2025/"
+                ]
+              },
+              {
+                "name": "Courage and hope",
+                "score": 4,
+                "evidence": "The siblings face difficult realities.",
+                "rating_rationale": "Provisional prominence based on narrative role: The siblings face difficult realities.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/in-your-dreams-2025/"
+                ]
+              },
+              {
+                "name": "Occult or misleading spirituality",
+                "score": 4,
+                "evidence": "The supernatural Sandman drives the dream-world narrative.",
+                "rating_rationale": "Provisional prominence based on narrative role: The supernatural Sandman drives the dream-world narrative.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/in-your-dreams-2025/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "No independent full-cut coverage established; no absence or identity inference.",
+            "next_step": "Verify exact release and relationship depictions consistently across all relationships.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/in-your-dreams-2025/"
+            ]
+          },
+          "other_open_fields": [
+            "Full-cut screening and remaining theme ratings require independent verification."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "catalog-2025-superman",
+          "title": "Superman",
+          "year": 2025,
+          "version": "2025 released feature covered by published guide; exact cut not independently played",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/superman-2025/"
+          ],
+          "on_screen": "Superman risks his safety to protect others.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/superman-2025/",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Heroic service is constructive, but action and mature humor require discretion.",
+            "age": "13+",
+            "age_rationale": "Superhero violence and mature dialogue.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/superman-2025/",
+            "theme_ratings": [
+              {
+                "name": "Compassion and service",
+                "score": 5,
+                "evidence": "Superman prioritizes protecting others.",
+                "rating_rationale": "Provisional prominence based on narrative role: Superman prioritizes protecting others.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/superman-2025/"
+                ]
+              },
+              {
+                "name": "Love and self-sacrifice",
+                "score": 4,
+                "evidence": "He accepts personal risk for others.",
+                "rating_rationale": "Provisional prominence based on narrative role: He accepts personal risk for others.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/superman-2025/"
+                ]
+              },
+              {
+                "name": "Violence and cruelty",
+                "score": 3,
+                "evidence": "Superhero combat is recurrent.",
+                "rating_rationale": "Provisional prominence based on narrative role: Superhero combat is recurrent.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/superman-2025/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "No independent full-cut coverage established; no absence or identity inference.",
+            "next_step": "Verify exact release and relationship depictions consistently across all relationships.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/superman-2025/"
+            ]
+          },
+          "other_open_fields": [
+            "Full-cut screening and remaining theme ratings require independent verification."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "catalog-2025-thefantasticfourfirststeps",
+          "title": "The Fantastic Four: First Steps",
+          "year": 2025,
+          "version": "2025 released feature covered by published guide; exact cut not independently played",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/fantastic-four-first-steps-2025/"
+          ],
+          "on_screen": "Reed and Sue face the responsibilities of parenthood amid a threat to Earth.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/fantastic-four-first-steps-2025/",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Family commitment and heroic service are constructive; discuss speculative spirituality and language.",
+            "age": "13+",
+            "age_rationale": "Superhero violence, language and suggestive costume imagery.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/fantastic-four-first-steps-2025/",
+            "theme_ratings": [
+              {
+                "name": "Family and responsibility",
+                "score": 5,
+                "evidence": "Parenthood is central to Reed and Sue's story.",
+                "rating_rationale": "Provisional prominence based on narrative role: Parenthood is central to Reed and Sue's story.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/fantastic-four-first-steps-2025/"
+                ]
+              },
+              {
+                "name": "Courage and hope",
+                "score": 4,
+                "evidence": "The family confronts a planetary threat.",
+                "rating_rationale": "Provisional prominence based on narrative role: The family confronts a planetary threat.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/fantastic-four-first-steps-2025/"
+                ]
+              },
+              {
+                "name": "Violence and cruelty",
+                "score": 3,
+                "evidence": "Superhero confrontations create repeated peril.",
+                "rating_rationale": "Provisional prominence based on narrative role: Superhero confrontations create repeated peril.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/fantastic-four-first-steps-2025/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "No independent full-cut coverage established; no absence or identity inference.",
+            "next_step": "Verify exact release and relationship depictions consistently across all relationships.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/fantastic-four-first-steps-2025/"
+            ]
+          },
+          "other_open_fields": [
+            "Full-cut screening and remaining theme ratings require independent verification."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        }
+      ]
     }
   ]
 }
