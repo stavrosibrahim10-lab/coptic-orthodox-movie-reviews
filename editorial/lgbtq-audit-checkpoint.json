@@ -15780,6 +15780,262 @@
           "studio_status": "repository_proposal_only_private_studio_unverified"
         }
       ]
+    },
+    {
+      "number": 37,
+      "date": "2026-12-01",
+      "review_completion_branch": "editorial/stage-4-completion",
+      "review_completion_ledger": "editorial/review-completion.tsv",
+      "films": [
+        {
+          "movie_id": "catalog-2024-if",
+          "title": "IF",
+          "year": 2024,
+          "version": "2024 feature as described by published guide; exact cut not independently played",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/if-2024/"
+          ],
+          "on_screen": "Bea helps forgotten imaginary friends and reconnects with her father after surgery.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/if-2024/",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Family affection, gratitude and service are central; discuss the fantasy imagery and repeated irreverent language.",
+            "age": "8+",
+            "age_rationale": "Parental illness, grief, mild frightening imagery and repeated misuse of God's name.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/if-2024/",
+            "theme_ratings": [
+              {
+                "name": "Family and responsibility",
+                "score": 5,
+                "evidence": "Bea's bond with her father frames the story.",
+                "rating_rationale": "Provisional prominence based on documented narrative role: Bea's bond with her father frames the story.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/if-2024/"
+                ]
+              },
+              {
+                "name": "Compassion and service",
+                "score": 4,
+                "evidence": "Bea helps lonely imaginary friends reconnect with people.",
+                "rating_rationale": "Provisional prominence based on documented narrative role: Bea helps lonely imaginary friends reconnect with people.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/if-2024/"
+                ]
+              },
+              {
+                "name": "Profanity and blasphemy",
+                "score": 3,
+                "evidence": "The guide reports repeated misuse of God's name.",
+                "rating_rationale": "Provisional prominence based on documented narrative role: The guide reports repeated misuse of God's name.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/if-2024/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "No independent full-cut coverage established; no absence or identity inference.",
+            "next_step": "Check exact release and relationship depictions using consistent standards.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/if-2024/"
+            ]
+          },
+          "other_open_fields": [
+            "Full-cut screening and remaining theme ratings require independent verification."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "catalog-2023-thejourneytobethlehem",
+          "title": "The Journey to Bethlehem",
+          "year": 2023,
+          "version": "2023 feature as described by published guide; exact cut not independently played",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/journey-to-bethlehem-2023/"
+          ],
+          "on_screen": "Mary and Joseph respond to the unexpected pregnancy and danger from Herod.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/journey-to-bethlehem-2023/",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "The Incarnation and trust in God are central, but invented courtship scenes and characterization of Mary and Joseph require comparison with Scripture and Orthodox tradition.",
+            "age": "10+",
+            "age_rationale": "Threats, accusations concerning pregnancy and invented romantic scenes.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/journey-to-bethlehem-2023/",
+            "theme_ratings": [
+              {
+                "name": "Courage and hope",
+                "score": 4,
+                "evidence": "Mary faces uncertainty and danger.",
+                "rating_rationale": "Provisional prominence based on documented narrative role: Mary faces uncertainty and danger.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/journey-to-bethlehem-2023/"
+                ]
+              },
+              {
+                "name": "Family and responsibility",
+                "score": 4,
+                "evidence": "Joseph undertakes to protect Mary.",
+                "rating_rationale": "Provisional prominence based on documented narrative role: Joseph undertakes to protect Mary.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/journey-to-bethlehem-2023/"
+                ]
+              },
+              {
+                "name": "Truthfulness and integrity",
+                "score": 3,
+                "evidence": "Joseph must decide whether to trust Mary's account.",
+                "rating_rationale": "Provisional prominence based on documented narrative role: Joseph must decide whether to trust Mary's account.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/journey-to-bethlehem-2023/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "No independent full-cut coverage established; no absence or identity inference.",
+            "next_step": "Check exact release and relationship depictions using consistent standards.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/journey-to-bethlehem-2023/"
+            ]
+          },
+          "other_open_fields": [
+            "Full-cut screening and remaining theme ratings require independent verification."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "catalog-2023-jesusrevolution",
+          "title": "Jesus Revolution",
+          "year": 2023,
+          "version": "2023 feature as described by published guide; exact cut not independently played",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/jesus-revolution-2023/"
+          ],
+          "on_screen": "Greg and Cathe turn toward Christian faith amid the counterculture movement.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/jesus-revolution-2023/",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Conversion and welcoming outsiders invite reflection; distinguish the Protestant movement's practices from Orthodox sacramental theology.",
+            "age": "13+",
+            "age_rationale": "Drug use in a cautionary context and family distress.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/jesus-revolution-2023/",
+            "theme_ratings": [
+              {
+                "name": "Courage and hope",
+                "score": 4,
+                "evidence": "Greg and Cathe seek a new direction in life.",
+                "rating_rationale": "Provisional prominence based on documented narrative role: Greg and Cathe seek a new direction in life.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/jesus-revolution-2023/"
+                ]
+              },
+              {
+                "name": "Compassion and service",
+                "score": 4,
+                "evidence": "The church welcomes people from the counterculture.",
+                "rating_rationale": "Provisional prominence based on documented narrative role: The church welcomes people from the counterculture.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/jesus-revolution-2023/"
+                ]
+              },
+              {
+                "name": "Substance use",
+                "score": 3,
+                "evidence": "Drug experiences and their consequences are recurring context.",
+                "rating_rationale": "Provisional prominence based on documented narrative role: Drug experiences and their consequences are recurring context.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/jesus-revolution-2023/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "No independent full-cut coverage established; no absence or identity inference.",
+            "next_step": "Check exact release and relationship depictions using consistent standards.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/jesus-revolution-2023/"
+            ]
+          },
+          "other_open_fields": [
+            "Full-cut screening and remaining theme ratings require independent verification."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "catalog-2022-matildathemusical",
+          "title": "Matilda the Musical",
+          "year": 2022,
+          "version": "2022 feature as described by published guide; exact cut not independently played",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/roald-dahls-matilda-the-musical-2022/"
+          ],
+          "on_screen": "Matilda stands up to the cruel headmistress while Miss Honey provides a nurturing example.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/roald-dahls-matilda-the-musical-2022/",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Protection of children and opposition to abuse are constructive; distinguish justice from revenge and fantasy powers from spiritual reality.",
+            "age": "9+",
+            "age_rationale": "Child mistreatment, frightening punishment, revenge and telekinesis.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/roald-dahls-matilda-the-musical-2022/",
+            "theme_ratings": [
+              {
+                "name": "Courage and hope",
+                "score": 4,
+                "evidence": "Matilda challenges abusive authority.",
+                "rating_rationale": "Provisional prominence based on documented narrative role: Matilda challenges abusive authority.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/roald-dahls-matilda-the-musical-2022/"
+                ]
+              },
+              {
+                "name": "Compassion and service",
+                "score": 4,
+                "evidence": "Miss Honey cares for her students.",
+                "rating_rationale": "Provisional prominence based on documented narrative role: Miss Honey cares for her students.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/roald-dahls-matilda-the-musical-2022/"
+                ]
+              },
+              {
+                "name": "Violence and cruelty",
+                "score": 4,
+                "evidence": "The headmistress repeatedly intimidates and mistreats children.",
+                "rating_rationale": "Provisional prominence based on documented narrative role: The headmistress repeatedly intimidates and mistreats children.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/roald-dahls-matilda-the-musical-2022/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "No independent full-cut coverage established; no absence or identity inference.",
+            "next_step": "Check exact release and relationship depictions using consistent standards.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/roald-dahls-matilda-the-musical-2022/"
+            ]
+          },
+          "other_open_fields": [
+            "Full-cut screening and remaining theme ratings require independent verification."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        }
+      ]
     }
   ]
 }
