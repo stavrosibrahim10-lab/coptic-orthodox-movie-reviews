@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2022-lightyear",
+  "title": "Lightyear",
+  "year": 2022,
+  "version": "Original release as described by published coverage; exact cut not independently played",
+  "checked_at": "2026-12-01",
+  "observation": "Alisha Hawthorne and Kiko are depicted as partners raising a family; an anniversary sequence includes a kiss.",
+  "classification": "documented_relationship_reference",
+  "parental_content_note": "Alisha Hawthorne and Kiko are depicted as partners raising a family; an anniversary sequence includes a kiss.",
+  "sources": [
+    "https://www.dexerto.com/tv-movies/is-there-a-gay-kiss-in-lightyear-same-sex-kiss-scene-explained-1847320/",
+    "https://www.washingtonpost.com/comics/2022/06/17/lightyear-same-sex-couple-kiss/"
+  ],
+  "source_scope": "Published film coverage; no full-film playback",
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Independently verify exact release and full-film coverage; apply the same descriptive standards to all relationships."
+}
