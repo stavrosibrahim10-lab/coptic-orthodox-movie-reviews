@@ -80,7 +80,7 @@ git push
 
 If you do not have a local Git checkout, use GitHub Desktop to clone and push your existing repository rather than creating a second Netlify site. Your existing Netlify GitHub integration should deploy the update after the push; check the Netlify deploy log for errors.
 
-Open **https://YOUR_EXISTING_NETLIFY_DOMAIN/studio/**. Sign in with your Supabase user email and password. The Studio should show 200 films. The public site remains at `/` and the original `/api/poster` TMDB function is preserved. Do not change the current domain just to add the Studio.
+Open **https://YOUR_EXISTING_NETLIFY_DOMAIN/studio/**. Sign in with your Supabase user email and password. The Studio should show the current imported movie records; verify the count against the import and any subsequent additions. The public site remains at `/` and the original `/api/poster` TMDB function is preserved. Do not change the current domain just to add the Studio.
 
 **Security before launch:** test with two browsers/accounts that an anonymous visitor cannot read `/api/studio?action=bootstrap`, that non-owners cannot publish, and that your Netlify Function logs never print credentials. Consider enabling Supabase MFA and adding an MFA-enrollment flow before broader team use; this release implements secure password authentication and roles, **not in-app MFA enrollment**.
 
@@ -94,7 +94,7 @@ Open **https://YOUR_EXISTING_NETLIFY_DOMAIN/studio/**. Sign in with your Supabas
 6. The owner clicks **Publish approved version** only when all three are signed, every flagged check is resolved/justifiably waived, and required source-backed fields pass validation. This adds a published record to the database; the public `/api/reviews` endpoint overlays that approved version over the existing provisional site review, usually within the 60-second cache window.
 7. Use **Revision history → Restore draft** if necessary. Restoring creates a new unapproved draft and **does not immediately change the live published review**. The previous live version stays in place until a revised draft is reapproved and republished.
 
-**Important:** all 200 imported reviews retain the label *provisional* until they pass the review process. The Studio is a management tool, not a substitute for personally viewing the correct film cut where necessary and confirming that the spiritual judgment is sound. It does not convey Church/Synod approval.
+**Important:** original imported reviews retain the label *provisional* until they pass the review process. The Studio is a management tool, not a substitute for personally viewing the correct film cut where necessary and confirming that the spiritual judgment is sound. It does not convey Church/Synod approval.
 
 ## 6. Dashboard, analytics, team and AI drafting
 
@@ -118,7 +118,7 @@ Open **https://YOUR_EXISTING_NETLIFY_DOMAIN/studio/**. Sign in with your Supabas
 - [ ] A signed-off test review publishes and appears on its public movie page.
 - [ ] Analytics show test movie views and search events (no unique visitor claim).
 - [ ] One saved draft restored from revision history without silently replacing its published version.
-- [ ] All 200 editorial approvals completed before declaring Stage 4 **publication-approved**.
+- [ ] All applicable editorial approvals completed before declaring Stage 4 **publication-approved**.
 
 ## Known boundaries
 
