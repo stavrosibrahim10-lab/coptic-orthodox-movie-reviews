@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2022-dcleagueofsuperpets",
+  "title": "DC League of Super-Pets",
+  "year": 2022,
+  "observation": "A dog describes its owner's recent engagement; the film cuts to two women. Multiple reviews corroborate the brief engagement reference. Other reported interactions are ambiguous.",
+  "parental_content_note": "Brief scene featuring two women identified as an engaged couple.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/dc-league-of-super-pets",
+    "https://thecollision.org/dc-league-of-super-pets-christian-movie-review/",
+    "https://www.movieguide.org/reviews/dc-league-of-super-pets.html"
+  ],
+  "checked_at": "2026-11-30",
+  "version": "2022 feature as described by cited reviews; exact cut not independently screened",
+  "source_scope": "published film-specific reviews; not full-film playback",
+  "prior_ledger_score": 1,
+  "proposed_score": null,
+  "status": "documented_reference_pending_canonical_review",
+  "next_step": "Recheck full release and prior assessment; include factual note in ordinary parental content information, using consistent standards for romantic relationships. No verdict change or inference of harm from identity.",
+  "full_film_screened": false
+}
