@@ -14720,6 +14720,298 @@
           "studio_status": "repository_proposal_only_private_studio_unverified"
         }
       ]
+    },
+    {
+      "number": 33,
+      "date": "2026-12-01",
+      "review_completion_branch": "editorial/stage-4-completion",
+      "review_completion_ledger": "editorial/review-completion.tsv",
+      "films": [
+        {
+          "movie_id": "catalog-2006-akeelah-and-the-bee",
+          "title": "Akeelah and the Bee",
+          "year": 2006,
+          "version": "2006 released feature covered by linked guide; exact cut not independently played",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/akeelahandthebee/"
+          ],
+          "on_screen": "Akeelah accepts coaching and community support, and shows compassion to a rival.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/akeelahandthebee/",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Diligence, mentorship and compassion outweigh the interpersonal conflict.",
+            "age": "8+",
+            "age_rationale": "Bullying, grief, family conflict and brief romantic gestures.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/akeelahandthebee/",
+            "theme_ratings": [
+              {
+                "name": "Courage and hope",
+                "score": 4,
+                "evidence": "Akeelah works through fear of ridicule and pursues the spelling competition.",
+                "rating_rationale": "Provisional narrative prominence based on the cited scene: Akeelah works through fear of ridicule and pursues the spelling competition.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/akeelahandthebee/"
+                ]
+              },
+              {
+                "name": "Compassion and service",
+                "score": 4,
+                "evidence": "She responds compassionately to a rival under severe parental pressure.",
+                "rating_rationale": "Provisional narrative prominence based on the cited scene: She responds compassionately to a rival under severe parental pressure.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/akeelahandthebee/"
+                ]
+              },
+              {
+                "name": "Family and responsibility",
+                "score": 4,
+                "evidence": "Her mother and siblings support her development.",
+                "rating_rationale": "Provisional narrative prominence based on the cited scene: Her mother and siblings support her development.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/akeelahandthebee/"
+                ]
+              },
+              {
+                "name": "Love and self-sacrifice",
+                "score": 4,
+                "evidence": "Her compassion for a competitor leads her to risk her own success.",
+                "rating_rationale": "Provisional narrative prominence based on the cited scene: Her compassion for a competitor leads her to risk her own success.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/akeelahandthebee/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "Guide reviewed; no independent full-cut coverage established. No absence or identity inference.",
+            "next_step": "Verify exact release and full-film relationship content using the same standards for all relationships.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/akeelahandthebee/"
+            ]
+          },
+          "other_open_fields": [
+            "Full-cut verification and remaining theme/category checks; draft proposal is not editorial acceptance."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "catalog-2016-hiddenfigures",
+          "title": "Hidden Figures",
+          "year": 2016,
+          "version": "2016 released feature covered by linked guide; exact cut not independently played",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/hidden-figures/"
+          ],
+          "on_screen": "John Glenn requests that Katherine personally verify the launch calculations; her colleagues gradually recognize her abilities.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/hidden-figures/",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Perseverance, fairness and mutual respect are constructive; discuss historical discrimination.",
+            "age": "10+",
+            "age_rationale": "Racial discrimination, period prejudice, some language and romantic kissing.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/hidden-figures/",
+            "theme_ratings": [
+              {
+                "name": "Courage and hope",
+                "score": 5,
+                "evidence": "The three mathematicians persist despite institutional barriers.",
+                "rating_rationale": "Provisional narrative prominence based on the cited scene: The three mathematicians persist despite institutional barriers.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/hidden-figures/"
+                ]
+              },
+              {
+                "name": "Truthfulness and integrity",
+                "score": 4,
+                "evidence": "Katherine's accurate calculations earn Glenn's trust.",
+                "rating_rationale": "Provisional narrative prominence based on the cited scene: Katherine's accurate calculations earn Glenn's trust.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/hidden-figures/"
+                ]
+              },
+              {
+                "name": "Compassion and service",
+                "score": 3,
+                "evidence": "Colleagues help remove barriers to participation.",
+                "rating_rationale": "Provisional narrative prominence based on the cited scene: Colleagues help remove barriers to participation.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/hidden-figures/"
+                ]
+              },
+              {
+                "name": "Family and responsibility",
+                "score": 3,
+                "evidence": "Katherine and Dorothy care for their children while working.",
+                "rating_rationale": "Provisional narrative prominence based on the cited scene: Katherine and Dorothy care for their children while working.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/hidden-figures/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "Guide reviewed; no independent full-cut coverage established. No absence or identity inference.",
+            "next_step": "Verify exact release and full-film relationship content using the same standards for all relationships.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/hidden-figures/"
+            ]
+          },
+          "other_open_fields": [
+            "Full-cut verification and remaining theme/category checks; draft proposal is not editorial acceptance."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "review-thebestchristmaspageantever-2024",
+          "title": "The Best Christmas Pageant Ever",
+          "year": 2024,
+          "version": "2024 released feature covered by linked guide; exact cut not independently played",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/best-christmas-pageant-ever-2024/"
+          ],
+          "on_screen": "Grace refuses to exclude the Herdman children from the Nativity pageant despite pressure from the community.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/best-christmas-pageant-ever-2024/",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Mercy, humility and the meaning of Christ's Nativity are central; misconduct is depicted in a corrective context.",
+            "age": "7+",
+            "age_rationale": "Bullying, minor physical aggression, references to smoking and misuse of God's name.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/best-christmas-pageant-ever-2024/",
+            "theme_ratings": [
+              {
+                "name": "Compassion and service",
+                "score": 5,
+                "evidence": "Grace welcomes the children whom others want excluded.",
+                "rating_rationale": "Provisional narrative prominence based on the cited scene: Grace welcomes the children whom others want excluded.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/best-christmas-pageant-ever-2024/"
+                ]
+              },
+              {
+                "name": "Courage and hope",
+                "score": 4,
+                "evidence": "Grace withstands community pressure to remove the children.",
+                "rating_rationale": "Provisional narrative prominence based on the cited scene: Grace withstands community pressure to remove the children.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/best-christmas-pageant-ever-2024/"
+                ]
+              },
+              {
+                "name": "Love and self-sacrifice",
+                "score": 4,
+                "evidence": "Beth defends her mother despite personal risk.",
+                "rating_rationale": "Provisional narrative prominence based on the cited scene: Beth defends her mother despite personal risk.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/best-christmas-pageant-ever-2024/"
+                ]
+              },
+              {
+                "name": "Violence and cruelty",
+                "score": 2,
+                "evidence": "The siblings intimidate other children and engage in minor aggression.",
+                "rating_rationale": "Provisional narrative prominence based on the cited scene: The siblings intimidate other children and engage in minor aggression.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/best-christmas-pageant-ever-2024/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "Guide reviewed; no independent full-cut coverage established. No absence or identity inference.",
+            "next_step": "Verify exact release and full-film relationship content using the same standards for all relationships.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/best-christmas-pageant-ever-2024/"
+            ]
+          },
+          "other_open_fields": [
+            "Full-cut verification and remaining theme/category checks; draft proposal is not editorial acceptance."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        },
+        {
+          "movie_id": "review-howtotrainyourdragon-2010",
+          "title": "How to Train Your Dragon",
+          "year": 2010,
+          "version": "2010 released feature covered by linked guide; exact cut not independently played",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/howtotrainyourdragon/"
+          ],
+          "on_screen": "Hiccup befriends Toothless; a confrontation with a giant dragon forces the village to reconsider its hostility.",
+          "on_screen_source": "https://www.pluggedin.com/movie-reviews/howtotrainyourdragon/",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Compassion and reconciliation are central; discuss secrecy and disobedience rather than treating them as virtues.",
+            "age": "8+",
+            "age_rationale": "Intense fantasy combat, frightening dragons, injury and mild language.",
+            "age_source": "https://www.pluggedin.com/movie-reviews/howtotrainyourdragon/",
+            "theme_ratings": [
+              {
+                "name": "Compassion and service",
+                "score": 5,
+                "evidence": "Hiccup chooses friendship with a dragon rather than hostility.",
+                "rating_rationale": "Provisional narrative prominence based on the cited scene: Hiccup chooses friendship with a dragon rather than hostility.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/howtotrainyourdragon/"
+                ]
+              },
+              {
+                "name": "Family and responsibility",
+                "score": 4,
+                "evidence": "The father-son conflict drives the story toward reconciliation.",
+                "rating_rationale": "Provisional narrative prominence based on the cited scene: The father-son conflict drives the story toward reconciliation.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/howtotrainyourdragon/"
+                ]
+              },
+              {
+                "name": "Truthfulness and integrity",
+                "score": 2,
+                "evidence": "Hiccup's secrecy is a recurring conflict and he recognizes his mistake.",
+                "rating_rationale": "Provisional narrative prominence based on the cited scene: Hiccup's secrecy is a recurring conflict and he recognizes his mistake.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/howtotrainyourdragon/"
+                ]
+              },
+              {
+                "name": "Violence and cruelty",
+                "score": 3,
+                "evidence": "The climactic dragon battle involves fire and serious peril.",
+                "rating_rationale": "Provisional narrative prominence based on the cited scene: The climactic dragon battle involves fire and serious peril.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/howtotrainyourdragon/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "Guide reviewed; no independent full-cut coverage established. No absence or identity inference.",
+            "next_step": "Verify exact release and full-film relationship content using the same standards for all relationships.",
+            "sources": [
+              "https://www.pluggedin.com/movie-reviews/howtotrainyourdragon/"
+            ]
+          },
+          "other_open_fields": [
+            "Full-cut verification and remaining theme/category checks; draft proposal is not editorial acceptance."
+          ],
+          "studio_status": "repository_proposal_only_private_studio_unverified"
+        }
+      ]
     }
   ]
 }
