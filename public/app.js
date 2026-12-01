@@ -1,7 +1,7 @@
 import {trackAudience} from "./audience.js";
 import {movieSlug,moviePath,publicSynopsis,reviewStatus,warningCategories,warningFinding,inCollection,guidanceKey,faithPrompts,newsletter,shareLinks} from './discovery.js';
 import {catalogFilmKey, marvelCatalog} from './marvel-catalog.js';
-import {scriptureQuotes} from './scripture-quotes.js';
+import {scriptureUrl,isCatenaUrl} from './scripture-quotes.js';
 import {applyFamilyReviewRecommendation, supplementalReviews, supplementalContentEvidenceById} from './family-review-ratings.js';
 import {LGBTQ_THEME_NAME,withLgbtqTheme,lgbtqImpact,starterLgbtqTheme,getLgbtqTheme,isLgbtqRelatedAdvisory} from './lgbtq-audit.js';
 
@@ -128,7 +128,7 @@ function howToUse(){
 function home(){
   const recent=featuredRecent();
   const reviewed=reviewedHighlights();
-  return `<section class="hero"><div class="hero-inner"><div class="eyebrow">✣ &nbsp; Faithful discernment for the whole family</div><h1>Stories shape us.<br><em>Choose them wisely.</em></h1><p class="hero-lede">The Orthodox Lens is an independent movie review site for families, written from a Coptic Orthodox Christian perspective. Each review helps parents explore a film’s content, reflect on Scripture, and start a conversation after watching.</p><div class="theme-verse"><span class="theme-verse-ref">PHILIPPIANS 4:8</span><span>${esc(scriptureQuotes["Philippians 4:8"])}</span><small>King James Version (KJV)</small></div><form class="hero-search" id="heroSearch"><span class="search-ico">⌕</span><input id="heroInput" placeholder="Search movies, genres, and themes..." aria-label="Search movies" autocomplete="off"><button class="btn gold" type="submit">Explore movies →</button></form><div class="hero-note"><span class="dot"></span> Independent guidance for Christian families</div></div></section>
+  return `<section class="hero"><div class="hero-inner"><div class="eyebrow">✣ &nbsp; Faithful discernment for the whole family</div><h1>Stories shape us.<br><em>Choose them wisely.</em></h1><p class="hero-lede">The Orthodox Lens is an independent movie review site for families, written from a Coptic Orthodox Christian perspective. Each review helps parents explore a film’s content, reflect on Scripture, and start a conversation after watching.</p><div class="theme-verse"><span class="theme-verse-ref">PHILIPPIANS 4:8</span><span>Reflect on what is true, honorable, pure and worthy of praise.</span><small><a href="${esc(scriptureUrl("Philippians 4:8"))}" target="_blank" rel="noopener noreferrer">Read Philippians 4:8 · NKJV on Catena</a></small></div><form class="hero-search" id="heroSearch"><span class="search-ico">⌕</span><input id="heroInput" placeholder="Search movies, genres, and themes..." aria-label="Search movies" autocomplete="off"><button class="btn gold" type="submit">Explore movies →</button></form><div class="hero-note"><span class="dot"></span> Independent guidance for Christian families</div></div></section>
   <section class="section featured-discovery"><div class="container"><div class="section-header"><div><div class="eyebrow">Start exploring</div><h2>Featured family reviews</h2><p>See suggested ages and editorial verdicts before choosing a film.</p></div><a href="/#browse" class="text-link">View all →</a></div><div class="movie-grid">${reviewedItems().filter(r=>r.verdict==='edifying').slice(0,4).map(card).join('')}</div></div></section>
   ${howToUse()}
   ${summaryStrip()}
@@ -303,26 +303,20 @@ const patristicQuotes = {
   "ccel.org/ccel/athanasius/incarnation/incarnation.iv.html": "His bodily acts still declare Him to be not man only, but the Power and Word of God."
 };
 
-function scriptureUrl(reference){
-  return 'https://www.biblegateway.com/passage/?search='+encodeURIComponent(reference)+'&version=KJV';
-}
-
 function scriptureQuotation(reference){
-  const text=scriptureQuotes[reference?.replaceAll('–','-')];
-  if(!text)return '';
-  const quote=`<blockquote><p>${esc(text)}</p><cite>King James Version (KJV)</cite></blockquote>`;
-  return text.length>700?`<details><summary>Read ${esc(reference)}</summary>${quote}</details>`:quote;
+  if(!reference)return '';
+  return `<p><a class="text-link" href="${esc(scriptureUrl(reference))}" target="_blank" rel="noopener noreferrer">Read ${esc(reference)} (NKJV) on Catena</a></p>`;
 }
 
 function faithReferences(r){
   const verse=r.themeScripture;
   const fathers=r.patristic;
   const patristicKey=fathers?.url?.replace(/^https:\/\//i,'');
-  const patristicQuote=patristicQuotes[patristicKey];
+  const patristicQuote=isCatenaUrl(fathers?.url) && fathers?.type==='verified_quote' ? fathers.text : patristicQuotes[patristicKey];
   const patristicUrl=patristicKey==='ccel.org/ccel/athanasius/incarnation/incarnation.iv.html'
     ?'https://ccel.org/ccel/athanasius/incarnation/formats/On_the_Incarnation.pdf':fathers?.url;
   return `${verse?`<div class="faith-panel"><div class="eyebrow">Guiding Scripture</div><h3><a href="${esc(scriptureUrl(verse.reference))}" target="_blank" rel="noopener noreferrer">${esc(verse.reference)}</a></h3>${scriptureQuotation(verse.reference)}<p>${esc(verse.connection||'Read this passage in context and consider how it relates to the film.')}</p></div>`:''}
-  ${patristicQuote?`<div class="faith-panel patristic"><div class="eyebrow">Wisdom from the Church Fathers</div><h3>${esc(fathers.author)}</h3><blockquote><p>${esc(patristicQuote)}</p><cite><a href="${esc(patristicUrl)}" rel="noopener noreferrer" target="_blank">${esc(fathers.work)}${fathers.section?' ('+esc(fathers.section)+')':''}</a></cite></blockquote></div>`:''}`;
+  ${fathers && (patristicQuote||fathers.text)?`<div class="faith-panel patristic"><div class="eyebrow">Wisdom from the Church Fathers</div><h3>${esc(fathers.author)}</h3>${patristicQuote?`<blockquote><p>${esc(patristicQuote)}</p></blockquote>`:`<p>${esc(fathers.text)} <small>(Editorial paraphrase)</small></p>`}<cite><a href="${esc(patristicUrl)}" rel="noopener noreferrer" target="_blank">${esc(fathers.work)}${fathers.section?' ('+esc(fathers.section)+')':''}</a></cite>${verse?.reference?`<p><a class="text-link" href="${esc(scriptureUrl(verse.reference,true))}" target="_blank" rel="noopener noreferrer">Explore related Church Fathers commentary on Catena</a></p>`:''}</div>`:''}`;
 }
 
 function renderContentEvidence(r){
@@ -546,7 +540,7 @@ function about(){
     <article class="method-card"><div class="eyebrow">Our foundations</div><h2>Faithful, not official.</h2><p>Our perspective is informed by Scripture and the historic Orthodox Christian tradition, including teachings of the Church Fathers where relevant. We welcome Christians from different traditions.</p><p><strong>We are not an official publication or representative of any Orthodox Church, bishop, synod, or religious institution.</strong> Our evaluations are independent editorial opinions.</p></article>
     <article class="method-card"><div class="eyebrow">For families</div><h2>Discuss, don't merely rate.</h2><p>Neutral movies in particular can open meaningful conversations about truthfulness, humility, courage, relationships, and the difference between portraying wrongdoing and endorsing it.</p><p>Our post-viewing questions are intended to support parents and children in thoughtful conversation, not to replace a family's judgment.</p></article>
     <article class="method-card"><div class="eyebrow">A pastoral reminder</div><h2>Spiritual guidance belongs in relationship.</h2><p>Reviews and age recommendations on this website are suggestions, not spiritual direction. For personal discernment, families should seek the guidance of their father of confession or parish priest.</p><p>AI assists research and drafting, while final approval requires human verification of film facts, citations, and the theological interpretation.</p></article>
-  </div><div class="paper-panel" style="margin-top:24px"><div class="eyebrow">Our guiding Scripture</div><h2>Philippians 4:8</h2>${scriptureQuotation("Philippians 4:8")}</div><div class="paper-panel" style="margin-top:24px"><div class="eyebrow">Artwork and sources</div><h2>Original movie posters</h2><p>Movie-cover images are loaded from TMDB when a film can be reliably matched. This product uses the TMDB API but is not endorsed or certified by TMDB. <a class="text-link" href="https://www.themoviedb.org/" target="_blank" rel="noopener noreferrer">The Movie Database (TMDB)</a>.</p><p>Film-content references and our spiritual interpretations are separate. Content warnings must be verified with film-specific sources; Scripture and Church-Father citations are never presented as official Church judgments.</p><p class="muted">Scripture and Church Fathers quotations are sourced. Check each movie page for the editorial status of its spiritual assessment.</p></div></div></section>${reviewApproach()}`;
+  </div><div class="paper-panel" style="margin-top:24px"><div class="eyebrow">Our guiding Scripture</div><h2>Philippians 4:8</h2>${scriptureQuotation("Philippians 4:8")}</div><div class="paper-panel" style="margin-top:24px"><div class="eyebrow">Artwork and sources</div><h2>Original movie posters</h2><p>Movie-cover images are loaded from TMDB when a film can be reliably matched. This product uses the TMDB API but is not endorsed or certified by TMDB. <a class="text-link" href="https://www.themoviedb.org/" target="_blank" rel="noopener noreferrer">The Movie Database (TMDB)</a>.</p><p>Film-content references and our spiritual interpretations are separate. Content warnings must be verified with film-specific sources; Scripture and Church-Father citations are never presented as official Church judgments.</p><p class="muted">Scripture references use the New King James Version (NKJV) on Catena. Church Fathers commentary is sourced from Catena when verified, or from the cited original work. Check each movie page for the editorial status of its spiritual assessment.</p></div></div></section>${reviewApproach()}`;
 }
 
 function reviewApproach(){
