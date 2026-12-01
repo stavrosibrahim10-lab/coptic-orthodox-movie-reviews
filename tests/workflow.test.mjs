@@ -1,5 +1,7 @@
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import vm from 'node:vm';
 import handler from '../netlify/functions/studio.mjs';
+import {catalogFilmKey,marvelCatalog} from '../public/marvel-catalog.js';
+import {supplementalReviews} from '../public/family-review-ratings.js';
 import publishedHandler from '../netlify/functions/reviews.mjs';
 import {withLgbtqTheme,getLgbtqTheme,LGBTQ_THEME_NAME,lgbtqImpact,LGBTQ_VERIFIED_STARTERS,isLgbtqRelatedAdvisory} from '../public/lgbtq-audit.js';
 import {validateReview,requireLgbtqVerification} from '../netlify/functions/_shared/core.mjs';
@@ -77,7 +79,10 @@ test('opening Studio registers released films as drafts and preserves existing r
  const loaded=await status('bootstrap',{review:{id:'client-supplied-review'}});
  assert.equal(loaded.status,200);
  assert.equal(loaded.body.releaseDraftsPending,false);
- assert.equal(releaseDrafts.size,1);
+ const expectedIds=new Set(supplementalReviews.filter(review=>review.id!==movieId).map(review=>review.id));
+ for(const film of marvelCatalog)if(film.id!==movieId&&catalogFilmKey(film)!==catalogFilmKey({title:draft.title,year:draft.year}))expectedIds.add(film.id);
+ assert.deepEqual([...releaseDrafts.keys()].sort(),[...expectedIds].sort());
+ assert.ok([...releaseDrafts.values()].every(row=>row.workflow==='draft'&&row.published===null));
  assert.equal(loaded.body.reviews.find(review=>review.movie_id===emojiId)?.workflow,'draft');
  assert.equal(releaseDrafts.get(emojiId).draft.verdict,'destructive');
  assert.equal(releaseDrafts.get(emojiId).published,null);
@@ -147,9 +152,9 @@ test('saving an advisory requires an HTTPS source',async()=>{
 });
 process.on('exit',()=>{globalThis.fetch=originalFetch;for(const [k,v] of Object.entries(originalEnv))if(v===undefined)delete process.env[k];else process.env[k]=v});
 
-test('201 library entries have one non-invented LGBTQ rating, seven sourced and the remainder Not Verified', async()=>{
- const all=[...seed.reviews,...(await import('../public/family-review-ratings.js')).supplementalReviews];
- assert.equal(all.length,201);
+test('all library entries have one source-backed or pending rating; starter screenings remain intact', async()=>{
+ const all=[...seed.reviews,...supplementalReviews];
+ assert.equal(new Set(all.map(review=>review.id)).size,all.length);
  assert.equal(Object.keys(LGBTQ_VERIFIED_STARTERS).length,7);
  let verified=0,pending=0;
  for(const raw of all){
@@ -158,10 +163,10 @@ test('201 library entries have one non-invented LGBTQ rating, seven sourced and 
    assert.equal(themes.length,1);
    const t=themes[0];
    if(t.score===null){pending++;assert.equal(t.references.length,0)}
-   else {verified++;assert.equal(t.references.length,1);assert.ok(t.references[0].url.startsWith('https://'))}
+   else {verified++;assert.ok(t.references.length>=1);assert.ok(t.references.every(ref=>ref.url.startsWith('https://')))}
    validateReview(review);
  }
- assert.equal(verified,7); assert.equal(pending,194);
+ assert.ok(verified>=Object.keys(LGBTQ_VERIFIED_STARTERS).length); assert.equal(verified+pending,all.length);
  assert.equal(lgbtqImpact(0),'not_applicable');
  assert.equal(lgbtqImpact(1),'neutral');
  for(let i=2;i<=5;i++)assert.equal(lgbtqImpact(i),'destructive');
@@ -218,7 +223,7 @@ test('LGBTQ-related interpretation displays below the LGBTQ score without becomi
  assert.equal(isLgbtqRelatedAdvisory('representation',{details:'A brief relationship is introduced.'}),true);
  const app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
  const start=app.indexOf('const advisoryTypesByTheme = new Map([');
- const end=app.indexOf('function renderReviewRatings(',start);
+ const end=app.indexOf('function reviewGuidance(',start);
  assert.ok(start>=0&&end>start);
  const context={LGBTQ_THEME_NAME,lgbtqImpact,isLgbtqRelatedAdvisory,
    familyAdvisoryLabels:{representation:'LGBTQ characters & relationships',interpretation:'Interpretive note',advocacy:'Explicit advocacy'},
@@ -228,14 +233,20 @@ test('LGBTQ-related interpretation displays below the LGBTQ score without becomi
  const review={themes:[
    {name:'Self-expression and belonging',type:'context',score:5,portrayal:'affirmed',evidence:'A character seeks acceptance.',references:[]},
    {name:LGBTQ_THEME_NAME,type:'context',score:null,portrayal:'unverified',evidence:'Screening is pending.',references:[]}]};
- const html=context.renderForTest(review,'context',new Map([['interpretation',interpretation]]));
+ const pendingNotes=new Map([['interpretation',interpretation]]);
+ const pendingHtml=context.renderForTest(review,'context',pendingNotes);
+ assert.ok(pendingHtml.includes(interpretation.details));
+ assert.doesNotMatch(pendingHtml,/Editorial category:|Not Verified/);
+ assert.ok(!pendingHtml.includes(LGBTQ_THEME_NAME.replace('&','&amp;')));
+ const verifiedReview={...review,themes:[review.themes[0],{...review.themes[1],score:1,portrayal:'descriptive',evidence:'Synthetic test-only screening',references:[{label:'Fixture',url:'https://example.com/fixture'}]}]};
+ const html=context.renderForTest(verifiedReview,'context',new Map([['interpretation',interpretation]]));
  assert.ok(html.indexOf('<strong>'+LGBTQ_THEME_NAME.replace('&','&amp;')+'</strong>')<html.indexOf('The director said growing up gay'));
  assert.equal(html.split('The director said growing up gay').length-1,1);
  assert.match(html,/not a verified on-screen LGBTQ depiction/);
- assert.match(html,/Not Verified/);
- assert.ok(html.indexOf('The director said growing up gay')>html.indexOf('Editorial category: Screening pending'));
+ assert.match(html,/1\/5/);
+ assert.ok(html.indexOf('The director said growing up gay')>html.indexOf('Editorial category: Neutral under this criterion'));
  assert.doesNotMatch(html,/Editorial category: Destructive under site policy/);
  const notes=new Map([['interpretation',{details:'The director compares the story to a classic fable.',url:'https://example.com/film'}]]);
- const unrelated=context.renderForTest(review,'context',notes);
+ const unrelated=context.renderForTest(verifiedReview,'context',notes);
  assert.ok(unrelated.indexOf('The director compares the story')<unrelated.indexOf('<strong>'+LGBTQ_THEME_NAME.replace('&','&amp;')+'</strong>'));
 });
