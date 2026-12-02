@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-2010-toy-story-3",
+  "title": "Toy Story 3",
+  "year": 2010,
+  "version": "2010 English-language feature, Toy Story 3; original release targeted, no independently played copy",
+  "checked_at": "2026-12-02",
+  "observation": "Ken and Barbie meet at Sunnyside and compliment each other’s clothes. Other toys tease Ken about his accessories.",
+  "source_scope": "The meeting and teasing are attested separately. In an interview, the director explains the running joke in terms of Ken’s status as a toy marketed to girls. Clothing jokes are distinct from any on-screen statement of orientation.",
+  "sources": [
+    "https://assets.scriptslug.com/live/pdf/scripts/toy-story-3-2010.pdf?v=1729115051#page=36",
+    "https://www.imdb.com/title/tt0435761/characters/nm0000474",
+    "https://freshairarchive.org/segments/people-behind-pixars-toy-story-3"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Review the wardrobe montage, disguise and closing letter in the 2010 feature to inventory the jokes and their speakers."
+}
