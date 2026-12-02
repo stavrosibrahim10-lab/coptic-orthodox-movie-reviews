@@ -2,6 +2,16 @@
 
 Status: in progress. The opening catalog has 315 films, including 59 without a first review and 100 with a Stage 4 audit proposal. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 2, batch 46
+
+Seven existing proposals gained source-linked Stage 4 audits: Despicable Me 4, Harold and the Purple Crayon, Wish, Teenage Mutant Ninja Turtles: Mutant Mayhem, Leo, Peter Pan & Wendy, and Minions (2015). The checkpoint records the specific release and scene, proposed spiritual verdict, three supported theme scores per film, and age guidance. The Despicable Me 4 age note identifies the crying baby reaching for his father during the kidnapping. The Leo audit ties its listening score to Summer’s conversation and the subsequent pupil visits. No authenticated Studio save or full-film playback was verified.
+
+All ten new note revisions in 065e5de were independently checked within their stated scope and linked in the ledger. In The Hidden World the film-specific GLAAD report treats Gobber’s remark as ambiguous. In Far From Home the report explicitly addresses two casting claims. Neither finding settles all content in the release. Direct IMDb page access for Shaun the Sheep Movie, Ferdinand and Thor: The Dark World returned “not accessible via this tool”; indexed passages supplied narrower scene evidence. The Ferdinand excerpts may share one transcription. Each note retains its own next action. Current coverage is 112 linked notes, 203 films without a linked note, 290 without a numerical assessment, and 315 independent screenings still open. No score or screening clearance was added.
+
+Stage 4 now has 274/315 audited proposals, including 67 new audits on December 2. Completing the remaining 41 by the end of December 3 Eastern requires about 1.4 audits per hour. Screening would require over ten independent clearances per hour and remains the release bottleneck. The previously documented automatic verdict behavior remains an open workflow issue.
+
+The generator reproduced the prior ledger and the new ledger regenerated identically twice. All 315 distinct catalog IDs passed repository draft validation. Each of the original 59 queue IDs occurs once. The available tests passed 27/30: Studio registration returned 119 instead of 1, the library count returned 202 instead of 201, and the interpretation-display test failed its start/end position assertion. Other outstanding checks are 27 incomplete source-category sets, 214 biblical parallels and 214 patristic verifications.
+
 ## December 2, batch 45
 
 Six new audits bring Stage 4 proposal coverage to 267/315, with 48 remaining. The films are Pangolin: Kulu’s Journey (2025), Kung Fu Panda 4 (2024), Trolls Band Together (2023), DC League of Super-Pets (2022), The LEGO Movie 2: The Second Part (2019) and Shaun the Sheep Movie (2015). The checkpoint links the baseline review and sources to each proposed verdict, supported theme score and separate age recommendation. For Kulu, the BBFC identifies the English Netflix 2D version at 89m 55s. It lists upsetting scenes and language but does not establish their frequency. Those numerical estimates remain open. Private Studio saves and full-feature playback are unverified.

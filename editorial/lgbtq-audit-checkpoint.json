@@ -19462,6 +19462,420 @@
           "studio_status": "repository_proposal_only"
         }
       ]
+    },
+    {
+      "number": 46,
+      "date": "2026-12-02",
+      "review_completion_branch": "editorial/stage-4-completion",
+      "review_completion_ledger": "editorial/review-completion.tsv",
+      "films": [
+        {
+          "movie_id": "catalog-2024-despicableme4",
+          "title": "Despicable Me 4",
+          "year": 2024,
+          "version": "2024 animated feature, fourth Despicable Me film",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://childrenandmedia.org.au/movie-reviews/movies/despicable-me-4",
+            "https://ew.com/how-to-watch-despicable-me-movies-in-order-8671504"
+          ],
+          "on_screen": "Poppy recognizes Gru and threatens to expose him unless he helps with a school mascot heist. Later, Maxime takes Gru Junior, who reaches back toward his father.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Gru’s pursuit of his son shows protective love. The same adventure invites laughter at a theft obtained through blackmail, making its moral example mixed.",
+            "age": "7+",
+            "age_rationale": "A child distressed by separation may find the crying infant and failed reach more intense than the cartoon fights.",
+            "theme_ratings": [
+              {
+                "name": "Family loyalty",
+                "score": 3,
+                "type": "positive",
+                "rating_rationale": "Gru risks his safety to reach his kidnapped child.",
+                "sources": [
+                  "https://childrenandmedia.org.au/movie-reviews/movies/despicable-me-4",
+                  "https://ew.com/how-to-watch-despicable-me-movies-in-order-8671504"
+                ]
+              },
+              {
+                "name": "Blackmail and theft",
+                "score": 3,
+                "type": "harmful",
+                "rating_rationale": "The blackmail drives a substantial heist subplot and draws Gru back into wrongdoing.",
+                "sources": [
+                  "https://childrenandmedia.org.au/movie-reviews/movies/despicable-me-4",
+                  "https://ew.com/how-to-watch-despicable-me-movies-in-order-8671504"
+                ]
+              },
+              {
+                "name": "Revenge",
+                "score": 3,
+                "type": "harmful",
+                "rating_rationale": "Maxime’s effort to settle his grievance extends to harming a child.",
+                "sources": [
+                  "https://childrenandmedia.org.au/movie-reviews/movies/despicable-me-4",
+                  "https://ew.com/how-to-watch-despicable-me-movies-in-order-8671504"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Feature identified through published accounts. Direct playback, other baseline scores and full-release coverage remain unverified.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Consult the independent screening note where available. Release review remains open."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2024-haroldandthepurplecrayon",
+          "title": "Harold and the Purple Crayon",
+          "year": 2024,
+          "version": "2024 Carlos Saldanha live-action/animated feature",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/harold-and-the-purple-crayon/",
+            "https://www.pluggedin.com/movie-reviews/harold-and-the-purple-crayon-2024/"
+          ],
+          "on_screen": "When Harold learns his creator has died, Mel compares it with losing his father. The crayon later becomes a means of imposing its user’s will.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Mel offers companionship from his own experience of grief. The magical contest over the crayon gives families a less clear model for resolving conflict.",
+            "age": "7+",
+            "age_rationale": "Bereavement is discussed directly. The fantasy confrontation adds threats for children sensitive to weapons or bullying.",
+            "theme_ratings": [
+              {
+                "name": "Creativity to help",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "Harold argues for using his drawing power to help when the crayon is misused.",
+                "sources": [
+                  "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/harold-and-the-purple-crayon/",
+                  "https://www.pluggedin.com/movie-reviews/harold-and-the-purple-crayon-2024/"
+                ]
+              },
+              {
+                "name": "Sharing grief",
+                "score": 3,
+                "type": "positive",
+                "rating_rationale": "Mel’s response gives the two losses a concrete point of connection.",
+                "sources": [
+                  "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/harold-and-the-purple-crayon/",
+                  "https://www.pluggedin.com/movie-reviews/harold-and-the-purple-crayon-2024/"
+                ]
+              },
+              {
+                "name": "Desire for control",
+                "score": 3,
+                "type": "harmful",
+                "rating_rationale": "The opponent uses the same creative power to impose his wishes.",
+                "sources": [
+                  "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/harold-and-the-purple-crayon/",
+                  "https://www.pluggedin.com/movie-reviews/harold-and-the-purple-crayon-2024/"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Feature identified through published accounts. Direct playback, other baseline scores and full-release coverage remain unverified.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Consult the independent screening note where available. Release review remains open."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2023-wish",
+          "title": "Wish",
+          "year": 2023,
+          "version": "Disney 2023 theatrical feature, US listing 95 minutes",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://movies.disney.com/wish",
+            "https://www.familymoviedb.com/movies/wish-2023"
+          ],
+          "on_screen": "Asha learns that Magnifico keeps the people’s wishes. She appeals to the stars, and he turns to forbidden magic to preserve his power.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Asha accepts a risk on behalf of neighbors whose hopes the king controls. The story invites discussion of stewardship and the temptation to decide for others.",
+            "age": "7+",
+            "age_rationale": "The king’s escalation from apparently benevolent ruler to magical threat can be unsettling for younger children.",
+            "theme_ratings": [
+              {
+                "name": "Courage for the community",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "Asha’s wish for her community sets her against the king.",
+                "sources": [
+                  "https://movies.disney.com/wish",
+                  "https://www.familymoviedb.com/movies/wish-2023"
+                ]
+              },
+              {
+                "name": "Control over others",
+                "score": 5,
+                "type": "harmful",
+                "rating_rationale": "The king’s custody of other people’s wishes is the organizing conflict.",
+                "sources": [
+                  "https://movies.disney.com/wish",
+                  "https://www.familymoviedb.com/movies/wish-2023"
+                ]
+              },
+              {
+                "name": "Sorcery and magical threat",
+                "score": 4,
+                "type": "harmful",
+                "rating_rationale": "Both the star’s intervention and the king’s darker magic shape major turning points.",
+                "sources": [
+                  "https://movies.disney.com/wish",
+                  "https://www.familymoviedb.com/movies/wish-2023"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Feature identified through published accounts. Direct playback, other baseline scores and full-release coverage remain unverified.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Consult the independent screening note where available. Release review remains open."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2023-teenagemutantninjaturtlesmutantmayhem",
+          "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+          "year": 2023,
+          "version": "2023 animated theatrical feature; theatrical conform screenplay",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/teenage-mutant-ninja-turtles-mutant-mayhem",
+            "https://assets.scriptslug.com/live/pdf/scripts/teenage-mutant-ninja-turtles-mutant-mayhem-2023.pdf?v=1729115004#page=105"
+          ],
+          "on_screen": "The brothers oppose Superfly’s plan for domination. In the final battle April broadcasts their efforts and a human offers help as the giant mutant bears down on them.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "The brothers have reason to fear humans yet decide to protect them. The rescue gives a counterexample to retaliation amid sustained combat.",
+            "age": "10+",
+            "age_rationale": "Fast weapon fights and the sight of the brothers being crushed in the giant-mutant fight can overwhelm children sensitive to peril.",
+            "theme_ratings": [
+              {
+                "name": "Belonging and loyalty",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "The brothers stand together when acceptance by humans remains uncertain.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/teenage-mutant-ninja-turtles-mutant-mayhem",
+                  "https://assets.scriptslug.com/live/pdf/scripts/teenage-mutant-ninja-turtles-mutant-mayhem-2023.pdf?v=1729115004#page=105"
+                ]
+              },
+              {
+                "name": "Refusal to retaliate against a group",
+                "score": 3,
+                "type": "positive",
+                "rating_rationale": "Superfly’s cause offers a specific opportunity for retaliation that they reject.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/teenage-mutant-ninja-turtles-mutant-mayhem",
+                  "https://assets.scriptslug.com/live/pdf/scripts/teenage-mutant-ninja-turtles-mutant-mayhem-2023.pdf?v=1729115004#page=105"
+                ]
+              },
+              {
+                "name": "Cartoon combat",
+                "score": 4,
+                "type": "harmful",
+                "rating_rationale": "The giant-mutant fight follows earlier armed confrontations and occupies the climax.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/teenage-mutant-ninja-turtles-mutant-mayhem",
+                  "https://assets.scriptslug.com/live/pdf/scripts/teenage-mutant-ninja-turtles-mutant-mayhem-2023.pdf?v=1729115004#page=105"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Feature identified through published accounts. Direct playback, other baseline scores and full-release coverage remain unverified.",
+          "lgbtq_screening": {
+            "recorded_score": 1,
+            "scope": "Consult the independent screening note where available. Release review remains open."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2023-leo",
+          "title": "Leo",
+          "year": 2023,
+          "version": "2023 Netflix animated classroom musical with Adam Sandler",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.bbfc.co.uk/release/leo-q29sbgvjdglvbjpwwc0xmde1otu3",
+            "https://www.pluggedin.com/movie-reviews/leo-2023/"
+          ],
+          "on_screen": "On a home visit Leo advises Summer to ask questions and listen to the answers. Other pupils subsequently confide their own worries to him.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The film makes listening into a skill a child can practice. Leo discovers a purpose through repeated, individual acts of care.",
+            "age": "10+",
+            "age_rationale": "School anxieties can feel personal; the classification also documents repeated bodily-function jokes and comic confusion about reproduction.",
+            "theme_ratings": [
+              {
+                "name": "Listening and empathy",
+                "score": 5,
+                "type": "positive",
+                "rating_rationale": "Listening is practiced in the Summer exchange and repeated across the pupil visits.",
+                "sources": [
+                  "https://www.bbfc.co.uk/release/leo-q29sbgvjdglvbjpwwc0xmde1otu3",
+                  "https://www.pluggedin.com/movie-reviews/leo-2023/"
+                ]
+              },
+              {
+                "name": "Self-giving and mentorship",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "The visits redirect Leo’s plans toward helping individual children.",
+                "sources": [
+                  "https://www.bbfc.co.uk/release/leo-q29sbgvjdglvbjpwwc0xmde1otu3",
+                  "https://www.pluggedin.com/movie-reviews/leo-2023/"
+                ]
+              },
+              {
+                "name": "Coarse humor",
+                "score": 3,
+                "type": "harmful",
+                "rating_rationale": "The BBFC describes frequent mild rude humor, including an extended misunderstanding about babies.",
+                "sources": [
+                  "https://www.bbfc.co.uk/release/leo-q29sbgvjdglvbjpwwc0xmde1otu3",
+                  "https://www.pluggedin.com/movie-reviews/leo-2023/"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Feature identified through published accounts. Direct playback, other baseline scores and full-release coverage remain unverified.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Consult the independent screening note where available. Release review remains open."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2023-peterpanandwendy",
+          "title": "Peter Pan & Wendy",
+          "year": 2023,
+          "version": "2023 Disney+ live-action feature with Jude Law",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/peter-pan-wendy",
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=peter-pan-wendy"
+          ],
+          "on_screen": "Hook tells Wendy that Peter banished him after he left Neverland. Hook orders children killed and sends Wendy to the plank. Peter later apologizes to his old friend.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Peter acknowledges the hurt he caused. Hook’s grievance helps explain the feud while his threats against children show the damage revenge can do.",
+            "age": "10+",
+            "age_rationale": "Threats to execute captive children and Wendy’s walk onto the plank are stronger concerns than the fantasy setting alone suggests.",
+            "theme_ratings": [
+              {
+                "name": "Reconciliation",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "An apology to the former friend gives reconciliation weight even without guaranteeing repair.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/peter-pan-wendy",
+                  "https://www.springfieldspringfield.co.uk/movie_script.php?movie=peter-pan-wendy"
+                ]
+              },
+              {
+                "name": "Bitterness and rivalry",
+                "score": 4,
+                "type": "harmful",
+                "rating_rationale": "The old banishment continues to motivate present-day hostility.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/peter-pan-wendy",
+                  "https://www.springfieldspringfield.co.uk/movie_script.php?movie=peter-pan-wendy"
+                ]
+              },
+              {
+                "name": "Pirate threat and Neverland magic",
+                "score": 4,
+                "type": "harmful",
+                "rating_rationale": "The execution order and plank scene put children directly in danger.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/peter-pan-wendy",
+                  "https://www.springfieldspringfield.co.uk/movie_script.php?movie=peter-pan-wendy"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Feature identified through published accounts. Direct playback, other baseline scores and full-release coverage remain unverified.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Consult the independent screening note where available. Release review remains open."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2015-minions",
+          "title": "Minions",
+          "year": 2015,
+          "version": "2015 animated feature about Scarlet Overkill",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/minions",
+            "https://www.familymoviedb.com/movies/minions-2015"
+          ],
+          "on_screen": "Scarlet recruits Kevin, Stuart and Bob. The crown passes to Bob, and Kevin offers it to Scarlet. Kevin also risks himself to rescue his companions.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Kevin’s loyalty is worth discussing, especially when it costs him something. The characters’ sustained enthusiasm for working for a villain complicates that example.",
+            "age": "7+",
+            "age_rationale": "The dungeon, threats and explosive confrontation can frighten younger children despite the slapstick presentation.",
+            "theme_ratings": [
+              {
+                "name": "Friendship and loyalty",
+                "score": 3,
+                "type": "positive",
+                "rating_rationale": "Kevin takes personal risks for friends once their mission puts them in danger.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/minions",
+                  "https://www.familymoviedb.com/movies/minions-2015"
+                ]
+              },
+              {
+                "name": "Admiration of villainy",
+                "score": 4,
+                "type": "harmful",
+                "rating_rationale": "The search for an impressive villain gives the mission its purpose and much of its humor.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/minions",
+                  "https://www.familymoviedb.com/movies/minions-2015"
+                ]
+              },
+              {
+                "name": "Cartoon cruelty and peril",
+                "score": 3,
+                "type": "harmful",
+                "rating_rationale": "Captivity and explosive danger recur, generally played as physical comedy.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/minions",
+                  "https://www.familymoviedb.com/movies/minions-2015"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Feature identified through published accounts. Direct playback, other baseline scores and full-release coverage remain unverified.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Consult the independent screening note where available. Release review remains open."
+          },
+          "studio_status": "repository_proposal_only"
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
@@ -21061,6 +21475,182 @@
       "proposed_prominence": null,
       "review_status": "source_checked_limited_scope",
       "next_action": "Compare the Japanese audio and authorized English subtitles or dub for expressions of affection, with a visual check of the performances."
+    },
+    {
+      "movie_id": "catalog-1996-thehunchbackofnotredame",
+      "path": "editorial/stage4-screening-evidence-catalog-1996-thehunchbackofnotredame.json",
+      "blob": "78521b69165560dcc2508f1918ffa511eedd9cad",
+      "edition": "Disney’s 1996 animated feature; stage adaptation and other film versions excluded.",
+      "worker_observation": "Esmeralda hugs Quasimodo. He places her hand in Phoebus’s, and Esmeralda and Phoebus kiss.",
+      "source_scope": "A scene transcript and film retrospective agree on the sequence. The staging distinguishes gratitude and friendship from the couple’s kiss without treating the gestures as interchangeable.",
+      "sources": [
+        "https://taweb.aichi-u.ac.jp/satsukam/satoshi_tsukamoto_at_aichi_university/Transcripts_files/HunchbackNotre.pdf#page=74",
+        "https://thedisneypurist.com/2024/01/05/34-the-hunchback-of-notre-dame-1996/",
+        "https://d23.com/a-to-z/hunchback-of-notre-dame-the-film/"
+      ],
+      "checked_url": "https://taweb.aichi-u.ac.jp/satsukam/satoshi_tsukamoto_at_aichi_university/Transcripts_files/HunchbackNotre.pdf#page=74",
+      "independent_source_check": "Transcript p. 74 distinguishes the hugs after Quasimodo is pulled to safety from the subsequent kiss between Phoebus and Esmeralda.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check Frollo’s demands on Esmeralda and earlier consensual interactions separately from this ending in the 1996 film."
+    },
+    {
+      "movie_id": "catalog-2003-thelordoftheringsthereturnoftheking",
+      "path": "editorial/stage4-screening-evidence-catalog-2003-thelordoftheringsthereturnoftheking.json",
+      "blob": "b88cb8928adc69283f950f80a34980dd48c2ff61",
+      "edition": "Peter Jackson’s 2003 feature; release-period observations and October 2003 final-revision screenplay.",
+      "worker_observation": "At the Grey Havens, Frodo kisses Sam’s forehead before departing. The closing homecoming shows Rosie greeting Sam and their family together.",
+      "source_scope": "A December 2003 account identifies the farewell gesture. The screenplay describes the homecoming. A farewell kiss is an observable action; it does not by itself identify a romantic relationship.",
+      "sources": [
+        "https://www.theonering.net/torwp/2003/12/29/25004-the-torn-rotk-geeky-observation-list-2/",
+        "https://assets.scriptslug.com/live/pdf/scripts/the-lord-of-the-rings-the-3-return-of-the-king-2003.pdf#page=151"
+      ],
+      "checked_url": "https://www.theonering.net/torwp/2003/12/29/25004-the-torn-rotk-geeky-observation-list-2/",
+      "independent_source_check": "A contemporary theatrical observation identifies the forehead kiss at the harbor farewell; it does not establish a romantic relationship.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Verify the harbor farewell, wedding and homecoming against the theatrical cut. Record any extended-edition material separately."
+    },
+    {
+      "movie_id": "catalog-2015-shaunthesheepmovie",
+      "path": "editorial/stage4-screening-evidence-catalog-2015-shaunthesheepmovie.json",
+      "blob": "fab684f6b3853f27b909c38e4de6285d0bde4007",
+      "edition": "2015 Aardman feature; city disguise sequence.",
+      "worker_observation": "Two sheep share a disguise that makes them look like a woman. Trumper flirts with the figure while the flock is trying to pass as human and avoid capture.",
+      "source_scope": "A detailed scene synopsis describes the flirtation. The licensed clip listing confirms the escape disguise. The joke depends on what Trumper thinks he sees.",
+      "sources": [
+        "https://www.imdb.com/title/tt2872750/plotsummary/",
+        "https://www.youtube.com/watch?v=ToYnzCPHN8o"
+      ],
+      "checked_url": "https://www.imdb.com/title/tt2872750/plotsummary/",
+      "independent_source_check": "The indexed plot account describes two sheep creating one human disguise and Trumper flirting with the apparent passerby. Direct IMDb access failed.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "View the clothing-store exit and subsequent Trumper scenes; visual playback is needed for this largely wordless film."
+    },
+    {
+      "movie_id": "catalog-2017-ferdinand",
+      "path": "editorial/stage4-screening-evidence-catalog-2017-ferdinand.json",
+      "blob": "f6a0927e3aa8c643a7f338bb15f9ebeedd0811ca",
+      "edition": "2017 Blue Sky animated feature, English dialogue.",
+      "worker_observation": "Nina hugs Lupe, and the goat asks if the feeling is love. The family guide describes Nina as the child who helps raise Ferdinand.",
+      "source_scope": "The quote listing and excerpt describe the same embrace; they may share a transcription. The guide independently identifies the child and animal-care context.",
+      "sources": [
+        "https://www.imdb.com/title/tt3411444/characters/nm0571952",
+        "https://clip.cafe/ferdinand-2017/is-love/",
+        "https://kids-in-mind.com/f/ferdinand.htm"
+      ],
+      "checked_url": "https://www.imdb.com/title/tt3411444/characters/nm0571952",
+      "independent_source_check": "The indexed line is spoken by a goat responding to a child’s embrace. The clip description may share the same transcription; independent corroboration remains limited.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the reunion visually and review the other animals’ dialogue in the 2017 cut before estimating any relationship theme."
+    },
+    {
+      "movie_id": "catalog-2019-howtotrainyourdragonthehiddenworld",
+      "path": "editorial/stage4-screening-evidence-catalog-2019-howtotrainyourdragonthehiddenworld.json",
+      "blob": "4cc67e5e26adb37565ba97fa92a30bb3c9993268",
+      "edition": "2019 US theatrical feature, compared with Dean DeBlois’s December 2018 final screenplay.",
+      "worker_observation": "After Snotlout confronts Eret, Gobber pats Eret and jokes about their physiques. At Hiccup and Astrid’s wedding the screenplay describes Gobber’s bouquet-hand flying into Eret’s hands.",
+      "source_scope": "GLAAD identifies the spoken joke as ambiguous in this installment and explains why earlier press about Gobber did not determine its coding. The screenplay supplies the pat and wedding staging; final visual timing remains unchecked.",
+      "sources": [
+        "https://media.glaad.org/wp-content/uploads/2020/07/10053020/GLAAD-2020-Studio-Responsibility-Index-231.pdf#page=35",
+        "https://assets.scriptslug.com/live/pdf/scripts/how-to-train-your-dragon-the-hidden-world-2019.pdf?v=1729114927#page=50",
+        "https://assets.scriptslug.com/live/pdf/scripts/how-to-train-your-dragon-the-hidden-world-2019.pdf?v=1729114927#page=102"
+      ],
+      "checked_url": "https://media.glaad.org/wp-content/uploads/2020/07/10053020/GLAAD-2020-Studio-Responsibility-Index-231.pdf#page=35",
+      "independent_source_check": "GLAAD reports the physique joke under its 2019 theatrical methodology. It treats the statement as ambiguous; the earlier installment’s press is separate.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Verify the wedding staging against the 2019 release. Keep creator comments about the 2014 sequel separate."
+    },
+    {
+      "movie_id": "marvel-2013-thor-the-dark-world",
+      "path": "editorial/stage4-screening-evidence-marvel-2013-thor-the-dark-world.json",
+      "blob": "e04b098cfc295dd8cfb212c0bfd12ee7789f9df7",
+      "edition": "2013 theatrical feature; home-video alternate performance excluded.",
+      "worker_observation": "Loki uses an illusion to give Thor Sif’s appearance and teases his brother about it. Loki also appears as Captain America.",
+      "source_scope": "The quoted scene documents the Sif joke. Release reporting identifies Chris Evans in the theatrical cameo; a later bonus feature shows Hiddleston performing the imitation. These are magical disguises.",
+      "sources": [
+        "https://www.imdb.com/title/tt1981115/quotes/",
+        "https://www.darkhorizons.com/actors-talk-thor-cameo-scarlet-witch/",
+        "https://comicbook.com/comicbook/news/loki-as-captain-america-in-thor-the-dark-world-bonus-features/"
+      ],
+      "checked_url": "https://www.imdb.com/title/tt1981115/quotes/",
+      "independent_source_check": "The indexed quote identifies Thor’s Sif disguise; theatrical reporting corroborates the Captain America transformation and distinguishes bonus footage.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Confirm the theatrical sequence visually and screen other dialogue separately; do not count the alternate performance twice."
+    },
+    {
+      "movie_id": "marvel-2017-guardians-of-the-galaxy-vol-2",
+      "path": "editorial/stage4-screening-evidence-marvel-2017-guardians-of-the-galaxy-vol-2.json",
+      "blob": "013611d083b4341af374427d5e71a03589b4f414",
+      "edition": "2017 Marvel feature, English-language scene and screenplay.",
+      "worker_observation": "Mantis touches Peter Quill and says he feels romantic love, indicating Gamora. Drax reacts to the disclosure.",
+      "source_scope": "The screenplay explicitly identifies whom Mantis means. The scene excerpt corroborates Quill’s dialogue. The finding concerns Quill’s feelings and does not establish Gamora’s response elsewhere.",
+      "sources": [
+        "https://assets.scriptslug.com/live/pdf/scripts/guardians-of-the-galaxy-vol-2-2017.pdf#page=42",
+        "https://clip.cafe/guardians-of-the-galaxy-vol-2-2017/i-told-something-didnt-feel-right/",
+        "https://www.youtube.com/watch?v=IyuMD1TIviI"
+      ],
+      "checked_url": "https://assets.scriptslug.com/live/pdf/scripts/guardians-of-the-galaxy-vol-2-2017.pdf#page=42",
+      "independent_source_check": "Script pp. 40–41 explicitly identifies Mantis pointing to Gamora when she describes Quill’s feelings. The exchange alone does not establish reciprocity.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the later Quill–Gamora exchanges and distinguish comments about attraction from established relationships."
+    },
+    {
+      "movie_id": "marvel-2019-spider-man-far-from-home",
+      "path": "editorial/stage4-screening-evidence-marvel-2019-spider-man-far-from-home.json",
+      "blob": "43f7bb18932db0ec583cde0ed4b2a351039f4387",
+      "edition": "2019 US theatrical feature covered by the 2020 Studio Responsibility Index.",
+      "worker_observation": "Zach is one of Peter’s schoolmates on the European trip. GLAAD examined this release and found no indication in the film that Zach or the featured extra played by Tyler Luke Cunningham is transgender.",
+      "source_scope": "An explicit, film-specific finding about two roles. The casting account establishes who played a student. Neither the performers’ identities nor the index’s tally resolves every line, relationship or visual in the feature.",
+      "sources": [
+        "https://media.glaad.org/wp-content/uploads/2020/07/10053020/GLAAD-2020-Studio-Responsibility-Index-231.pdf#page=25",
+        "https://abcnews.com/culture/story/spider-man-home-casts-trans-actors-marvel-blockbuster/?id=60443657"
+      ],
+      "checked_url": "https://media.glaad.org/wp-content/uploads/2020/07/10053020/GLAAD-2020-Studio-Responsibility-Index-231.pdf#page=25",
+      "independent_source_check": "GLAAD’s film-specific entry explicitly excludes two roles from its count because their characters’ identities were unestablished on screen. Its finding is limited to those roles.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review classroom and trip scenes for other explicit verbal or visual references in the original theatrical edition; separate the later extended release."
+    },
+    {
+      "movie_id": "marvel-2021-spider-man-no-way-home",
+      "path": "editorial/stage4-screening-evidence-marvel-2021-spider-man-no-way-home.json",
+      "blob": "0f6011aba6ea6efc5fbb076e62e1dc14051a8381",
+      "edition": "2021 original theatrical feature; revised final-cut script and release-period reporting.",
+      "worker_observation": "One Peter tells his two counterparts he loves them. The three later embrace before separating. In a separate joke, Flash promotes a book about what he calls his friendship with Peter.",
+      "source_scope": "Garfield’s account and release reporting place the declaration among the three Spider-Men. The script identifies Flash’s book pitch as a friendship claim. These two scenes do not establish a romance.",
+      "sources": [
+        "https://comicbook.com/movies/news/spider-man-no-way-home-andrew-garfield-improvised-line-love-you-guys-brothers/",
+        "https://www.thinkmovies.it/wp-content/uploads/2022/01/Spider-Man-No-Way-Home-Read-The-Screenplay.pdf#page=28"
+      ],
+      "checked_url": "https://comicbook.com/movies/news/spider-man-no-way-home-andrew-garfield-improvised-line-love-you-guys-brothers/",
+      "independent_source_check": "Release reporting places the expression of love among the three alternate Peters. The actor’s description of improvising the line is production context.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the original 2021 version, including Peter and MJ’s farewell. Inventory additions to the later extended cut separately."
+    },
+    {
+      "movie_id": "researched-moana-2",
+      "path": "editorial/stage4-screening-evidence-researched-moana-2.json",
+      "blob": "9581a6b7bb1adea957f7cd3334b51d592ab3bfe6",
+      "edition": "2024 Disney animated theatrical sequel; English-language screenplay and production accounts.",
+      "worker_observation": "Moni draws himself and Maui together. The filmmakers describe his excitement at meeting the hero he admires.",
+      "source_scope": "The screenplay describes the drawing; Disney’s production notes and D23 explain the fan context. An interpretation of the artwork alone cannot establish a romantic relationship.",
+      "sources": [
+        "https://www.thinkmovies.it/wp-content/uploads/2024/12/moana-2-read-the-screenplay.pdf#page=46",
+        "https://lumiere-a.akamaihd.net/v1/documents/moana_2_production_notes_final_11-18-24_c0d3a1c0.pdf#page=13",
+        "https://d23.com/behind-the-animation-of-moana-2-characters-challenges-and-creativity/"
+      ],
+      "checked_url": "https://www.thinkmovies.it/wp-content/uploads/2024/12/moana-2-read-the-screenplay.pdf#page=46",
+      "independent_source_check": "Script p. 46 describes a drawing of Moni and Maui fighting Kakamora together. Moni identifies the picture as fan fiction.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the drawings, first meeting and later interactions in the released feature against the screenplay."
     }
   ]
 }
