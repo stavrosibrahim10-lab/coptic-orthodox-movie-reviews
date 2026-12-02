@@ -16887,6 +16887,491 @@
           "studio_status": "repository_proposal_only"
         }
       ]
+    },
+    {
+      "number": 41,
+      "date": "2026-12-02",
+      "review_completion_branch": "editorial/stage-4-completion",
+      "review_completion_ledger": "editorial/review-completion.tsv",
+      "films": [
+        {
+          "movie_id": "catalog-1965-thesoundofmusic",
+          "title": "The Sound of Music",
+          "year": 1965,
+          "version": "1965 The Sound of Music, original feature release; published accounts, no independent playback",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/sound-of-music-1965/",
+            "https://catalog.afi.com/Film/22305-the-soundofmusic"
+          ],
+          "on_screen": "Maria teaches the children songs; their father joins them. When pressured to serve the German navy, he leaves with his family, who hide from armed pursuers.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The captain’s renewed tenderness toward his children gives weight to the later decision to lead them away from safety and privilege rather than serve the regime.",
+            "age": "7+",
+            "age_rationale": "Explain the political threat before the family hides. An armed confrontation can be frightening after the lighter musical scenes.",
+            "theme_ratings": [
+              {
+                "name": "Family care and reconciliation",
+                "score": 5,
+                "rating_rationale": "Singing together draws the estranged father back into family life.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/sound-of-music-1965/",
+                  "https://catalog.afi.com/Film/22305-the-soundofmusic"
+                ]
+              },
+              {
+                "name": "Conscience under pressure",
+                "score": 4,
+                "rating_rationale": "The refusal of military service puts the household’s future at stake.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/sound-of-music-1965/",
+                  "https://catalog.afi.com/Film/22305-the-soundofmusic"
+                ]
+              },
+              {
+                "name": "Intimidation and persecution",
+                "score": 4,
+                "rating_rationale": "Official pressure grows from demands for compliance to a pursuit of the family.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/sound-of-music-1965/",
+                  "https://catalog.afi.com/Film/22305-the-soundofmusic"
+                ]
+              },
+              {
+                "name": "Brief armed threat",
+                "score": 2,
+                "rating_rationale": "The weapon in the hiding sequence makes a short encounter unusually tense.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/sound-of-music-1965/",
+                  "https://catalog.afi.com/Film/22305-the-soundofmusic"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "No film-wide conclusion established by the cited scene accounts."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-1996-thehunchbackofnotredame",
+          "title": "The Hunchback of Notre Dame",
+          "year": 1996,
+          "version": "1996 The Hunchback of Notre Dame, original feature release; published accounts, no independent playback",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/hunchbackofnotredame/",
+            "https://en.wikipedia.org/wiki/The_Hunchback_of_Notre_Dame_%281996_film%29"
+          ],
+          "on_screen": "At the festival the crowd binds and humiliates Quasimodo. Esmeralda intervenes while Frollo permits the abuse. Frollo later threatens Esmeralda with death.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Esmeralda risks safety to interrupt a spectacle others enjoy. The film also shows how Frollo invokes authority to excuse his own cruelty.",
+            "age": "13+",
+            "age_rationale": "Public degradation, persecution and coercive desire may be especially troubling in an animated film.",
+            "theme_ratings": [
+              {
+                "name": "Mercy and defense of outsiders",
+                "score": 5,
+                "rating_rationale": "Esmeralda publicly defends a man the crowd treats as entertainment.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/hunchbackofnotredame/",
+                  "https://en.wikipedia.org/wiki/The_Hunchback_of_Notre_Dame_%281996_film%29"
+                ]
+              },
+              {
+                "name": "Cruelty and abuse of authority",
+                "score": 5,
+                "rating_rationale": "Frollo permits public abuse and later uses official power to pursue Esmeralda.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/hunchbackofnotredame/",
+                  "https://en.wikipedia.org/wiki/The_Hunchback_of_Notre_Dame_%281996_film%29"
+                ]
+              },
+              {
+                "name": "Coercive desire and intense imagery",
+                "score": 4,
+                "rating_rationale": "Frollo’s threat turns his desire into an ultimatum with deadly stakes.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/hunchbackofnotredame/",
+                  "https://en.wikipedia.org/wiki/The_Hunchback_of_Notre_Dame_%281996_film%29"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "No film-wide conclusion established by the cited scene accounts."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "review-theboyandtheheron-2023",
+          "title": "The Boy and the Heron",
+          "year": 2023,
+          "version": "2023 The Boy and the Heron, original feature release; published accounts, no independent playback",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/boy-and-the-heron-2023/",
+            "https://en.wikipedia.org/wiki/The_Boy_and_the_Heron"
+          ],
+          "on_screen": "After his mother dies in a fire, Mahito deliberately injures his head. In the tower world he searches for Natsuko and turns down the role his granduncle offers him.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Mahito’s decision to return to people who need him offers a compelling response to grief. His journey through a world linking the living and dead leaves families substantial spiritual questions to discuss.",
+            "age": "13+",
+            "age_rationale": "The wartime fire, deliberate injury and unsettling imagery may distress younger viewers or children facing a recent loss.",
+            "theme_ratings": [
+              {
+                "name": "Family and responsibility",
+                "score": 3,
+                "rating_rationale": "Mahito continues looking for Natsuko despite having a route home.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/boy-and-the-heron-2023/",
+                  "https://en.wikipedia.org/wiki/The_Boy_and_the_Heron"
+                ]
+              },
+              {
+                "name": "Grief and resilience",
+                "score": 3,
+                "rating_rationale": "Loss motivates the journey, and the decision to return shows movement toward life with his family.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/boy-and-the-heron-2023/",
+                  "https://en.wikipedia.org/wiki/The_Boy_and_the_Heron"
+                ]
+              },
+              {
+                "name": "Surreal supernatural imagery",
+                "score": 3,
+                "rating_rationale": "The tower and the blocks that sustain its world shape both the final choice and its danger.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/boy-and-the-heron-2023/",
+                  "https://en.wikipedia.org/wiki/The_Boy_and_the_Heron"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "No film-wide conclusion established by the cited scene accounts."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2022-guillermodeltorospinocchio",
+          "title": "Guillermo del Toro’s Pinocchio",
+          "year": 2022,
+          "version": "2022 Guillermo del Toro’s Pinocchio, original feature release; published accounts, no independent playback",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/guillermo-del-toros-pinocchio-2022/",
+            "https://www.looper.com/1133636/the-ending-of-guillermo-del-toros-pinocchio-explained/"
+          ],
+          "on_screen": "At a military camp boys take part in war games. Later Pinocchio breaks the hourglass to return to Geppetto while his father is drowning, accepting mortality.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Geppetto’s rescue turns love into a choice with a lasting cost. The camp offers a contrasting example of adults demanding obedience from children.",
+            "age": "13+",
+            "age_rationale": "Wartime coercion and repeated deaths may be difficult even for children familiar with other Pinocchio films.",
+            "theme_ratings": [
+              {
+                "name": "Self-giving love",
+                "score": 5,
+                "rating_rationale": "Breaking the hourglass risks his own life to give his father another chance.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/guillermo-del-toros-pinocchio-2022/",
+                  "https://www.looper.com/1133636/the-ending-of-guillermo-del-toros-pinocchio-explained/"
+                ]
+              },
+              {
+                "name": "Coercion and war",
+                "score": 4,
+                "rating_rationale": "The camp trains children to fight and directs their obedience toward war.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/guillermo-del-toros-pinocchio-2022/",
+                  "https://www.looper.com/1133636/the-ending-of-guillermo-del-toros-pinocchio-explained/"
+                ]
+              },
+              {
+                "name": "Fantasy death and afterlife",
+                "score": 4,
+                "rating_rationale": "Repeated visits to Death and the hourglass rule are central to how the rescue works.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/guillermo-del-toros-pinocchio-2022/",
+                  "https://www.looper.com/1133636/the-ending-of-guillermo-del-toros-pinocchio-explained/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "No film-wide conclusion established by the cited scene accounts."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2008-thechroniclesofnarniaprincecaspian",
+          "title": "The Chronicles of Narnia: Prince Caspian",
+          "year": 2008,
+          "version": "2008 The Chronicles of Narnia: Prince Caspian, original feature release; published accounts, no independent playback",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/chroniclesofnarniaprincecaspian/",
+            "https://www.narniaweb.com/features/Prince-Caspian-Movie-Script.pdf#page=45"
+          ],
+          "on_screen": "Peter’s night assault on the castle ends in retreat and losses. After the duel Peter hands Miraz’s sword to Caspian; Caspian declines to kill his uncle.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The cost of Peter’s certainty and Caspian’s refusal of vengeance let families compare two uses of princely authority.",
+            "age": "10+",
+            "age_rationale": "A failed attack leaves allies behind, and the duel includes sword wounds and an attempted attack from behind.",
+            "theme_ratings": [
+              {
+                "name": "Pride and grasping for control",
+                "score": 4,
+                "rating_rationale": "Peter’s insistence on the attack has consequences for soldiers who trusted him.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/chroniclesofnarniaprincecaspian/",
+                  "https://www.narniaweb.com/features/Prince-Caspian-Movie-Script.pdf#page=45"
+                ]
+              },
+              {
+                "name": "Violence in war",
+                "score": 4,
+                "rating_rationale": "The castle assault and duel show injury and loss across multiple sequences.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/chroniclesofnarniaprincecaspian/",
+                  "https://www.narniaweb.com/features/Prince-Caspian-Movie-Script.pdf#page=45"
+                ]
+              },
+              {
+                "name": "Faith and patient courage",
+                "score": 4,
+                "rating_rationale": "Caspian’s restraint at the point of victory gives a concrete example of refusing revenge.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/chroniclesofnarniaprincecaspian/",
+                  "https://www.narniaweb.com/features/Prince-Caspian-Movie-Script.pdf#page=45"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "No film-wide conclusion established by the cited scene accounts."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2010-thechroniclesofnarniathevoyageofthedawntreader",
+          "title": "The Chronicles of Narnia: The Voyage of the Dawn Treader",
+          "year": 2010,
+          "version": "2010 The Chronicles of Narnia: The Voyage of the Dawn Treader, original feature release; published accounts, no independent playback",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/chroniclesofnarniathevoyageofthedawntreader/",
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=chronicles-of-narnia-the-voyage-of-the-dawn-treader-the"
+          ],
+          "on_screen": "Eustace takes treasure and becomes a dragon. He later aids his shipmates, and Aslan restores his human form. The Dawn Treader encounters a sea serpent.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Eustace begins by asking what he can take. Using his strength for the crew and accepting help make his change visible.",
+            "age": "10+",
+            "age_rationale": "Transformation can frighten children, and the serpent threatens the group in a sustained fantasy battle.",
+            "theme_ratings": [
+              {
+                "name": "Humility and change",
+                "score": 5,
+                "rating_rationale": "Eustace grows from hoarding treasure into someone willing to use his strength for others.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/chroniclesofnarniathevoyageofthedawntreader/",
+                  "https://www.springfieldspringfield.co.uk/movie_script.php?movie=chronicles-of-narnia-the-voyage-of-the-dawn-treader-the"
+                ]
+              },
+              {
+                "name": "Envy and greed",
+                "score": 4,
+                "rating_rationale": "The treasure episode links taking for oneself to an unwelcome transformation.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/chroniclesofnarniathevoyageofthedawntreader/",
+                  "https://www.springfieldspringfield.co.uk/movie_script.php?movie=chronicles-of-narnia-the-voyage-of-the-dawn-treader-the"
+                ]
+              },
+              {
+                "name": "Fantasy combat and supernatural peril",
+                "score": 3,
+                "rating_rationale": "The sea serpent and the loss of human form create distinct threats.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/chroniclesofnarniathevoyageofthedawntreader/",
+                  "https://www.springfieldspringfield.co.uk/movie_script.php?movie=chronicles-of-narnia-the-voyage-of-the-dawn-treader-the"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "No film-wide conclusion established by the cited scene accounts."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2002-thelordoftheringsthetwotowers",
+          "title": "The Lord of the Rings: The Two Towers",
+          "year": 2002,
+          "version": "2002 The Lord of the Rings: The Two Towers, original feature release; published accounts, no independent playback (theatrical target; extended-only scenes excluded)",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/lord-of-the-rings-the-two-towers-2002/",
+            "https://f004.backblazeb2.com/file/screenplays/posts/the-two-towers-2002/scripts/The%20Two%20Towers%20-%20Screenplay.pdf#page=153"
+          ],
+          "on_screen": "Frodo intervenes when Gollum is found at the forbidden pool and faces death. At Helm’s Deep, defenders endure an assault that breaches the wall.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Frodo protects someone whose trustworthiness he doubts. The choice poses a harder question about mercy than helping a dependable friend.",
+            "age": "13+",
+            "age_rationale": "Night siege scenes involve massed attackers, weapons and explosives. Children sensitive to entrapment may find the breach particularly intense.",
+            "theme_ratings": [
+              {
+                "name": "Mercy amid mistrust",
+                "score": 4,
+                "rating_rationale": "Frodo intervenes when the rangers could readily kill Gollum.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/lord-of-the-rings-the-two-towers-2002/",
+                  "https://f004.backblazeb2.com/file/screenplays/posts/the-two-towers-2002/scripts/The%20Two%20Towers%20-%20Screenplay.pdf#page=153"
+                ]
+              },
+              {
+                "name": "Siege warfare and fantasy horror",
+                "score": 5,
+                "rating_rationale": "The sustained attack and breach dominate the climax and threaten people sheltering behind the wall.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/lord-of-the-rings-the-two-towers-2002/",
+                  "https://f004.backblazeb2.com/file/screenplays/posts/the-two-towers-2002/scripts/The%20Two%20Towers%20-%20Screenplay.pdf#page=153"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "No film-wide conclusion established by the cited scene accounts."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2003-thelordoftheringsthereturnoftheking",
+          "title": "The Lord of the Rings: The Return of the King",
+          "year": 2003,
+          "version": "2003 The Lord of the Rings: The Return of the King, original feature release; published accounts, no independent playback (theatrical target; extended-only scenes excluded)",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/lord-of-the-rings-the-return-of-the-king-2003/",
+            "https://www.scripts.com/script-pdf-body.php?id=1199#page=114"
+          ],
+          "on_screen": "Sam carries an exhausted Frodo up Mount Doom. At the brink, Frodo claims the Ring for himself; Gollum wrests it away and falls with it.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Sam remains faithful when he can no longer persuade or protect Frodo by words. The final struggle shows why determination alone has not freed either bearer from possession.",
+            "age": "13+",
+            "age_rationale": "The climb involves physical collapse, and the struggle at the brink includes a bitten finger and a fatal fall.",
+            "theme_ratings": [
+              {
+                "name": "Faithful friendship",
+                "score": 5,
+                "rating_rationale": "Sam turns loyalty into the literal work of carrying his friend.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/lord-of-the-rings-the-return-of-the-king-2003/",
+                  "https://www.scripts.com/script-pdf-body.php?id=1199#page=114"
+                ]
+              },
+              {
+                "name": "Obsession and despair",
+                "score": 5,
+                "rating_rationale": "Frodo cannot surrender the Ring, and Gollum fights for it even at the brink.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/lord-of-the-rings-the-return-of-the-king-2003/",
+                  "https://www.scripts.com/script-pdf-body.php?id=1199#page=114"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "No film-wide conclusion established by the cited scene accounts."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2021-ronsgonewrong",
+          "title": "Ron’s Gone Wrong",
+          "year": 2021,
+          "version": "2021 Ron’s Gone Wrong, original feature release; published accounts, no independent playback",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/rons-gone-wrong/",
+            "https://en.wikipedia.org/wiki/Ron%27s_Gone_Wrong"
+          ],
+          "on_screen": "Barney goes into the woods with Ron and needs help when his asthma worsens. Savannah becomes the subject of a humiliating viral video.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The rescue shows the difference between being available to a friend and being visible online. Savannah’s humiliation makes the cost of an audience concrete.",
+            "age": "10+",
+            "age_rationale": "Public ridicule and breathing distress can be unsettling, especially for a child who has experienced either.",
+            "theme_ratings": [
+              {
+                "name": "Friendship and loyalty",
+                "score": 5,
+                "rating_rationale": "Ron’s concern for Barney’s safety becomes more important than staying hidden.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/rons-gone-wrong/",
+                  "https://en.wikipedia.org/wiki/Ron%27s_Gone_Wrong"
+                ]
+              },
+              {
+                "name": "Bullying and public humiliation",
+                "score": 4,
+                "rating_rationale": "Savannah loses control of an embarrassing image once other people circulate it.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/rons-gone-wrong/",
+                  "https://en.wikipedia.org/wiki/Ron%27s_Gone_Wrong"
+                ]
+              },
+              {
+                "name": "Dependence on technology",
+                "score": 4,
+                "rating_rationale": "The social network turns one humiliating incident into public entertainment.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/rons-gone-wrong/",
+                  "https://en.wikipedia.org/wiki/Ron%27s_Gone_Wrong"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "No film-wide conclusion established by the cited scene accounts."
+          },
+          "studio_status": "repository_proposal_only"
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
@@ -17652,6 +18137,181 @@
       "proposed_prominence": 1,
       "review_status": "source_checked_limited_scope",
       "next_action": "Correct the wording after independent visual read-back of the bedroom shot; keep character identity unspecified."
+    },
+    {
+      "movie_id": "batch1-2003-finding-nemo",
+      "path": "editorial/stage4-screening-evidence-batch1-2003-finding-nemo.json",
+      "blob": "87043dc5197ca1dbd8f4875df9b9a12bb6b712fa",
+      "edition": "2003 Finding Nemo English-language feature; original feature release targeted, playback edition unverified",
+      "worker_observation": "Coral and Marlin discuss their eggs and what to name the offspring. Marlin later searches for Nemo with Dory.",
+      "source_scope": "Pixar identifies Coral as Nemo’s mother, and Disney describes Dory helping Marlin. This establishes the opening family situation and the search partnership.",
+      "sources": [
+        "https://movies.disney.com/finding-nemo",
+        "https://www.pixar.com/finding-nemo",
+        "https://assets.scriptslug.com/live/pdf/scripts/finding-nemo-2003.pdf#page=4"
+      ],
+      "checked_url": "https://www.pixar.com/finding-nemo",
+      "independent_source_check": "Pixar identifies Coral as Marlin’s partner and Nemo’s mother.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Screen the reef and aquarium sequences visually and check the feature dialogue. Exclude Finding Dory and its separately reported scenes."
+    },
+    {
+      "movie_id": "batch1-2019-frozen-ii",
+      "path": "editorial/stage4-screening-evidence-batch1-2019-frozen-ii.json",
+      "blob": "f68fa52e7620027e31fda5410ede4fa2d0672829",
+      "edition": "2019 Frozen II English-language feature; original feature release targeted, playback edition unverified",
+      "worker_observation": "Honeymaren and Elsa discuss the fifth spirit by the campfire. Honeymaren later tells Elsa she belongs in the forest.",
+      "source_scope": "Scholarly readings discuss audience interpretation separately from these words. The passages document a conversation and invitation, without an explicit romantic declaration.",
+      "sources": [
+        "https://doi.org/10.1080%2F09540253.2021.2023112",
+        "https://scholarsbank.uoregon.edu//bitstreams/27fdde35-3440-47e6-ba0e-a4900b571e8e/download#page=81",
+        "https://ninercommons.charlotte.edu/nanna/record/1472/files/Farris_uncc_0694N_12343.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=57"
+      ],
+      "checked_url": "https://scholarsbank.uoregon.edu//bitstreams/27fdde35-3440-47e6-ba0e-a4900b571e8e/download#page=81",
+      "independent_source_check": "Alternate university source supports Honeymaren discussing the scarf and fifth spirit. The DOI lookup returned “not accessible via this tool.” No romantic declaration established.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the campfire and closing forest scenes in the English 2019 cut, and record explicit dialogue separately from visual interpretation."
+    },
+    {
+      "movie_id": "batch1-2022-turning-red",
+      "path": "editorial/stage4-screening-evidence-batch1-2022-turning-red.json",
+      "blob": "a81db7425fd2124b775abedda12e168cafc62543",
+      "edition": "2022 Turning Red English-language feature; Disney+ release targeted, playback edition unverified",
+      "worker_observation": "At a party Priya dances with another girl while friends cheer. A Pixar cinematographer described the moment as representation in a comment made outside the film.",
+      "source_scope": "One described visual interaction in the Disney+ feature. The dance is documented; the creator comment is separate from spoken character identification.",
+      "sources": [
+        "https://www.thepinknews.com/2022/03/21/turning-red-priya-queer-lgbt/?a=nc",
+        "https://www.brianareviews.com/2022/07/turning-red-review-18.html"
+      ],
+      "checked_url": "https://www.thepinknews.com/2022/03/21/turning-red-priya-queer-lgbt/?a=nc",
+      "independent_source_check": "The party dance and friends’ response appear in the account. The cinematographer’s comment is production context.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the party sequence, reaction shots and any later appearances before estimating film-wide prominence."
+    },
+    {
+      "movie_id": "catalog-2018-ralphbreakstheinternet",
+      "path": "editorial/stage4-screening-evidence-catalog-2018-ralphbreakstheinternet.json",
+      "blob": "a49303b3bf53edc7b637bd4fed0c7f42ae788dff",
+      "edition": "2018 Ralph Breaks the Internet English-language feature; original feature release targeted, playback edition unverified",
+      "worker_observation": "The princesses organize a rescue for Ralph. Published descriptions identify the frog that kisses him awake as Prince Naveen.",
+      "source_scope": "A brief fairy-tale awakening gag in the climax. Dialogue establishes the rescue; the identification of the frog comes from secondary scene accounts.",
+      "sources": [
+        "https://clip.cafe/ralph-breaks-the-internet-2018/look-up-there/",
+        "https://www.moviequotesandmore.com/ralph-breaks-the-internet-wreck-it-ralph-2-best-quotes/",
+        "https://movies.fandom.com/wiki/Ralph_Breaks_the_Internet/Trivia"
+      ],
+      "checked_url": "https://www.moviequotesandmore.com/ralph-breaks-the-internet-wreck-it-ralph-2-best-quotes/",
+      "independent_source_check": "The secondary scene account identifies Naveen kissing Ralph awake. The exact visual identification still merits a cut check.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the climactic shot, including the frog’s identification and gesture, against the released feature."
+    },
+    {
+      "movie_id": "catalog-2019-thelegomovie2thesecondpart",
+      "path": "editorial/stage4-screening-evidence-catalog-2019-thelegomovie2thesecondpart.json",
+      "blob": "f3b6e85d188fc9770675a0f8bed38b992fd499f2",
+      "edition": "2019 The LEGO Movie 2: The Second Part English-language feature; original feature release targeted, playback edition unverified",
+      "worker_observation": "Queen Watevra seeks marriage with Batman as a means of uniting their worlds. Emmet and Rex intervene in the wedding plot.",
+      "source_scope": "The proposed union is central to the conflict. The queen changes physical form; that fantasy ability alone supplies no evidence of a gender identity.",
+      "sources": [
+        "https://comicbook.com/dc/news/why-batman-gets-married-in-the-lego-movie-2/",
+        "https://www.visualhollywood.com/the-lego-movie-2-the-second-part-2019-production-notes"
+      ],
+      "checked_url": "https://comicbook.com/dc/news/why-batman-gets-married-in-the-lego-movie-2/",
+      "independent_source_check": "The queen’s planned union with Batman is explicit in the feature account. Shapeshifting alone provides no identity evidence.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the courtship song and wedding dialogue and visuals in the 2019 feature before assigning prominence under the screening rubric."
+    },
+    {
+      "movie_id": "catalog-2020-wolfwalkers",
+      "path": "editorial/stage4-screening-evidence-catalog-2020-wolfwalkers.json",
+      "blob": "4b523ce6cc874b4e18a13174d596fbd4261ce09a",
+      "edition": "2020 Wolfwalkers English-language feature; original feature release targeted, playback edition unverified",
+      "worker_observation": "Robyn befriends Mebh in the forest. Mebh seeks her mother; Robyn’s father tries to keep his daughter safe.",
+      "source_scope": "The girls’ bond motivates the story. Festival reporting discusses a friendship or first-crush dynamic while describing an earlier draft with a different Robyn. That account cannot establish a declaration in the completed film.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/wolfwalkers-2020/",
+        "https://sbiff.org/wolfwalkers/"
+      ],
+      "checked_url": "https://www.pluggedin.com/movie-reviews/wolfwalkers-2020/",
+      "independent_source_check": "The guide documents the parent-child bonds and the girls’ friendship. Earlier draft commentary cannot establish released-film romance.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the forest meeting and family reunion in the released feature for words and gestures that distinguish friendship, kinship and stated romance."
+    },
+    {
+      "movie_id": "catalog-2023-trollsbandtogether",
+      "path": "editorial/stage4-screening-evidence-catalog-2023-trollsbandtogether.json",
+      "blob": "88ee7db29bdedc065fa7ae2b5d95f0f430f35c5b",
+      "edition": "2023 Trolls Band Together English-language feature; original feature release targeted, playback edition unverified",
+      "worker_observation": "Bridget and King Gristle celebrate their marriage. When restrained, Bridget makes a honeymoon double entendre. Poppy and Branch are a couple; Floyd is Branch’s brother.",
+      "source_scope": "The guide documents a verbal gag; the distributor identifies the romantic and sibling relationships. These passages do not establish additional relationships.",
+      "sources": [
+        "https://childrenandmedia.org.au/movie-reviews/movies/trolls-band-together",
+        "https://www.dreamworks.com/movies/trolls-band-together"
+      ],
+      "checked_url": "https://childrenandmedia.org.au/movie-reviews/movies/trolls-band-together",
+      "independent_source_check": "Children and Media Australia describes the newlyweds being restrained and the honeymoon joke.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the wedding guests, performance sequences and credited ending for other visual or spoken references."
+    },
+    {
+      "movie_id": "film-minecraft-movie",
+      "path": "editorial/stage4-screening-evidence-film-minecraft-movie.json",
+      "blob": "343c1721e85fc036f043fc64ffb24fdcc736ef4c",
+      "edition": "2025 A Minecraft Movie English-language feature; original feature release targeted, playback edition unverified",
+      "worker_observation": "Marlene dates the villager after her divorce. In the mid-credits office scene she and the villager profess affection in front of her former husband.",
+      "source_scope": "A recurring comic subplot, including a credits scene. Neither source documents every exchange involving the ex-husband.",
+      "sources": [
+        "https://www.gamesradar.com/entertainment/adventure-movies/a-minecraft-movie-ending-explained-recap-jack-black-steve-malgosha-piglins-overworld/",
+        "https://people.com/a-minecraft-movie-jennifer-coolidge-behind-the-scenes-video-exclusive-11733326"
+      ],
+      "checked_url": "https://www.gamesradar.com/entertainment/adventure-movies/a-minecraft-movie-ending-explained-recap-jack-black-steve-malgosha-piglins-overworld/",
+      "independent_source_check": "The guide traces Marlene and the villager through their date and the credits encounter.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the complete office exchange and other credits footage in the theatrical master before coding any additional attraction."
+    },
+    {
+      "movie_id": "marvel-2018-venom",
+      "path": "editorial/stage4-screening-evidence-marvel-2018-venom.json",
+      "blob": "2bc9f4de631377726ddefc1d467fbdebb36590a4",
+      "edition": "2018 Venom English-language feature; original feature release targeted, playback edition unverified",
+      "worker_observation": "Anne, bonded with the symbiote, kisses Eddie during his rescue and the symbiote returns to him. When Eddie later asks Anne about the kiss she credits his symbiote companion with the idea.",
+      "source_scope": "One rescue and a later verbal callback. The transfer, Anne’s participation and the callback are distinct; the sequence does not settle any character’s orientation.",
+      "sources": [
+        "https://www.imdb.com/title/tt1270797/parentalguide/",
+        "https://www.youtube.com/watch?v=os07Kkrz2hQ",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=37717"
+      ],
+      "checked_url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=37717",
+      "independent_source_check": "A transcript attributes the kiss idea to Eddie’s companion. The dialogue and the host transfer have distinct evidentiary scope.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the rescue image and the later conversation against the released 2018 feature; keep the sequels separate."
+    },
+    {
+      "movie_id": "marvel-2019-men-in-black-international",
+      "path": "editorial/stage4-screening-evidence-marvel-2019-men-in-black-international.json",
+      "blob": "e31bf8386c761f1416301bcb9282818d18c988dd",
+      "edition": "2019 Men in Black: International English-language feature; original feature release targeted, playback edition unverified",
+      "worker_observation": "At the wreckage of the alien pawns’ home, the survivor corrects a reference to him as “it.” Later he pledges service to Agent M. Agent H’s former girlfriend Riza appears in the arms-dealer sequence.",
+      "source_scope": "The pronoun correction concerns how the survivor is addressed; his pledge is service to a queen. The Riza subplot explicitly identifies a former romantic relationship.",
+      "sources": [
+        "https://www.subtitlecat.com/subs/907/Men%20in%20Black_%20International.en.closedcaptions.html",
+        "https://www.pluggedin.com/movie-reviews/men-in-black-international-2019/",
+        "https://en.wikipedia.org/wiki/Men_in_Black%3A_International"
+      ],
+      "checked_url": "https://www.subtitlecat.com/subs/907/Men%20in%20Black_%20International.en.closedcaptions.html",
+      "independent_source_check": "Posted captions contain the alien’s correction from “it” to “he.” This identifies his preferred form of address in this scene.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the club, island encounter and pawn dialogue in the theatrical cut; confirm whether there are additional references outside these sequences."
     }
   ]
 }
