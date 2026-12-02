@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2017-thor-ragnarok",
+  "title": "Thor: Ragnarok",
+  "year": 2017,
+  "version": "2017 theatrical feature, excluding deleted material",
+  "checked_at": "2026-12-01",
+  "observation": "In a battle flashback another woman warrior falls in front of Valkyrie. The performer described a separate shot of a woman leaving a bedroom as removed.",
+  "classification": "scene_and_production_context",
+  "parental_content_note": "In a battle flashback another woman warrior falls in front of Valkyrie. The performer described a separate shot of a woman leaving a bedroom as removed.",
+  "sources": [
+    "https://www.attitude.co.uk/culture/film-tv/thor-ragnarok-scene-confirming-valkyries-sexuality-was-cut-from-film-294220/",
+    "https://www.metroweekly.com/2017/11/marvels-thor-ragnarok-edited-characters-sexuality/"
+  ],
+  "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
+  "context": "The flashback depicts loss. A performer’s interpretation of the bond and an omitted shot do not establish how the released scene identifies it.",
+  "proposed_score": null,
+  "score_status": "undetermined",
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check the flashback and surrounding dialogue in the theatrical cut for explicit relationship identification."
+}
