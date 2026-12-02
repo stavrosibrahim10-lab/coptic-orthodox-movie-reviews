@@ -16286,6 +16286,296 @@
           "studio_status": "repository_draft_validated_no_authenticated_studio_save"
         }
       ]
+    },
+    {
+      "number": 39,
+      "date": "2026-12-02",
+      "review_completion_branch": "editorial/stage-4-completion",
+      "review_completion_ledger": "editorial/review-completion.tsv",
+      "films": [
+        {
+          "movie_id": "catalog-2022-theseabeast",
+          "title": "The Sea Beast",
+          "year": 2022,
+          "version": "2022 Netflix animated feature",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/sea-beast-2022/",
+            "https://en.wikipedia.org/wiki/The_Sea_Beast_%282022_film%29"
+          ],
+          "on_screen": "Maisie befriends Red. Jacob reconsiders the hunters’ account of the beasts, and Maisie publicly challenges the justification for killing them.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Maisie risks the esteem of people she loves to correct a story that has justified killing. Jacob’s willingness to listen gives the change a cost for an adult as well as a child.",
+            "age": "10+",
+            "age_rationale": "Long hunts put a child and large wounded animals in danger; time to discuss why trusted adults believe the official story helps.",
+            "theme_ratings": [
+              {
+                "name": "Truth-seeking courage",
+                "score": 5,
+                "rating_rationale": "Questioning the Crown’s account drives Maisie’s break with the hunters and her public challenge.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/sea-beast-2022/",
+                  "https://en.wikipedia.org/wiki/The_Sea_Beast_%282022_film%29"
+                ]
+              },
+              {
+                "name": "Violence against animals",
+                "score": 4,
+                "rating_rationale": "The crew hunts for trophies; the repeated pursuit of Red puts the effects of that trade on screen.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/sea-beast-2022/",
+                  "https://en.wikipedia.org/wiki/The_Sea_Beast_%282022_film%29"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "See linked screening note. Published scene descriptions only; full-cut screening unverified."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2019-toystory4",
+          "title": "Toy Story 4",
+          "year": 2019,
+          "version": "2019 Pixar theatrical feature",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/toy-story-4-2019/",
+            "https://en.wikipedia.org/wiki/Toy_Story_4",
+            "https://themoviespoiler.com/movies/toy-story-4/"
+          ],
+          "on_screen": "Gabby wants Woody’s functioning voice box. Woody eventually gives it up, and Gabby turns toward a frightened child lost at the carnival.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Gabby first tries to get what she wants by controlling others. The later gift and her decision to comfort a stranger give children two concrete choices to compare.",
+            "age": "7+",
+            "age_rationale": "The ventriloquist dolls pursue the toys; separation and the prospect of losing part of one’s body can frighten young viewers.",
+            "theme_ratings": [
+              {
+                "name": "Generosity and change",
+                "score": 4,
+                "rating_rationale": "Woody’s gift changes what Gabby can do; she then gives her attention to the lost child.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/toy-story-4-2019/",
+                  "https://en.wikipedia.org/wiki/Toy_Story_4",
+                  "https://themoviespoiler.com/movies/toy-story-4/"
+                ]
+              },
+              {
+                "name": "Pressure and manipulation",
+                "score": 3,
+                "rating_rationale": "The antique-shop pursuit turns Gabby’s desire for a voice into a threat, but coercion gives way to consent.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/toy-story-4-2019/",
+                  "https://en.wikipedia.org/wiki/Toy_Story_4",
+                  "https://themoviespoiler.com/movies/toy-story-4/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "See linked screening note. Published scene descriptions only; full-cut screening unverified."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2020-onward",
+          "title": "Onward",
+          "year": 2020,
+          "version": "2020 Pixar animated theatrical feature",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/onward-2020/",
+            "https://themoviespoiler.com/movies/onward/"
+          ],
+          "on_screen": "Barley tells Ian he was afraid to say goodbye to their dying father. Ian later fights the dragon while Barley spends the last moments of the spell with their father.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Ian gives up the meeting he has wanted throughout the journey so his brother can say goodbye. Gratitude changes what he understands a good brother to do.",
+            "age": "10+",
+            "age_rationale": "An incomplete magical return, a dying parent recalled in dialogue and a dragon fight make the resolution emotionally demanding.",
+            "theme_ratings": [
+              {
+                "name": "Brotherly loyalty and care",
+                "score": 5,
+                "rating_rationale": "Ian’s climactic choice costs him the reunion for which he undertook the quest.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/onward-2020/",
+                  "https://themoviespoiler.com/movies/onward/"
+                ]
+              },
+              {
+                "name": "Fantasy return of the dead",
+                "score": 5,
+                "rating_rationale": "The timed visitation spell sets the brothers’ goal and determines the farewell. It is a fantasy premise, distinct from Christian teaching about resurrection.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/onward-2020/",
+                  "https://themoviespoiler.com/movies/onward/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": 1,
+            "scope": "See linked screening note. Published scene descriptions only; full-cut screening unverified."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2023-nimona",
+          "title": "Nimona",
+          "year": 2023,
+          "version": "2023 Netflix animated feature",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/nimona-2023/",
+            "https://ccstartup.com/blog/2023/07/01/how-does-nimonas-movie-differ-from-the-comic/",
+            "https://ew.com/movies/nimona-kiss-ballister-ambrosius-riz-ahmed-eugene-lee-yang/"
+          ],
+          "on_screen": "A sabotaged sword kills the queen. Ballister is blamed. Later he puts aside his weapon and intervenes when Nimona is in danger of taking her own life.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "The shift from suspicion to apology and protection offers a concrete example of mercy. Violent retaliation also supplies much of the entertainment, complicating the invitation to imitate the heroes.",
+            "age": "13+",
+            "age_rationale": "The self-harm crisis and sustained rejection warrant more preparation than ordinary fantasy fighting.",
+            "theme_ratings": [
+              {
+                "name": "Mercy toward the excluded",
+                "score": 5,
+                "rating_rationale": "Ballister’s intervention reverses his earlier suspicion and changes the outcome of the central crisis.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/nimona-2023/",
+                  "https://ccstartup.com/blog/2023/07/01/how-does-nimonas-movie-differ-from-the-comic/",
+                  "https://ew.com/movies/nimona-kiss-ballister-ambrosius-riz-ahmed-eugene-lee-yang/"
+                ]
+              },
+              {
+                "name": "Suicide-related distress",
+                "score": 3,
+                "rating_rationale": "One concentrated, life-threatening crisis has substantial emotional weight despite occupying only part of the story.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/nimona-2023/",
+                  "https://ccstartup.com/blog/2023/07/01/how-does-nimonas-movie-differ-from-the-comic/",
+                  "https://ew.com/movies/nimona-kiss-ballister-ambrosius-riz-ahmed-eugene-lee-yang/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": 4,
+            "scope": "See linked screening note. Published scene descriptions only; full-cut screening unverified."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2022-lightyear",
+          "title": "Lightyear",
+          "year": 2022,
+          "version": "2022 Pixar animated theatrical feature",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/lightyear-2022/",
+            "https://time.com/6187254/lightyear-review/",
+            "https://cinvibe.com/toy-story/films/lightyear/",
+            "https://www.pixar.com/lightyear"
+          ],
+          "on_screen": "Buzz’s test flights cost years for the people who remain behind. He refuses a chance to undo the past when that would erase the lives his friends have built.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Buzz learns that making amends includes respecting what others have made of their lives. His fixation on correcting his mistake repeatedly distances him from people he hopes to help.",
+            "age": "7+",
+            "age_rationale": "Fast robot pursuits and weapons fire are coupled with a friend aging across a series of short scenes.",
+            "theme_ratings": [
+              {
+                "name": "Humility after mistakes",
+                "score": 4,
+                "rating_rationale": "Buzz’s refusal to undo the colony’s history changes how he responds to his defining failure.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/lightyear-2022/",
+                  "https://time.com/6187254/lightyear-review/",
+                  "https://cinvibe.com/toy-story/films/lightyear/",
+                  "https://www.pixar.com/lightyear"
+                ]
+              },
+              {
+                "name": "Loss and longing for the past",
+                "score": 3,
+                "rating_rationale": "Elapsed years and losses accumulate during repeated flights and make the offer to reset time tempting.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/lightyear-2022/",
+                  "https://time.com/6187254/lightyear-review/",
+                  "https://cinvibe.com/toy-story/films/lightyear/",
+                  "https://www.pixar.com/lightyear"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": 2,
+            "scope": "See linked screening note. Published scene descriptions only; full-cut screening unverified."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2022-strangeworld",
+          "title": "Strange World",
+          "year": 2022,
+          "version": "2022 Disney animated theatrical feature",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.mdpi.com/2076-0787/14/4/76",
+            "https://www.pluggedin.com/movie-reviews/strange-world-2022/"
+          ],
+          "on_screen": "Ethan and Searcher discover that their community lives on a giant organism. Pando, their energy crop, is harming its heart; they try to persuade the expedition to change course.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Searcher takes his son’s observations seriously when his livelihood is at stake. Their change of course gives stewardship a concrete cost.",
+            "age": "7+",
+            "age_rationale": "The family travels among attacking organisms and confronts the possible death of the creature supporting their home.",
+            "theme_ratings": [
+              {
+                "name": "Responsibility for a shared home",
+                "score": 4,
+                "rating_rationale": "The discovery about Pando forces the expedition to choose between continued dependence on the crop and protecting the host.",
+                "sources": [
+                  "https://www.mdpi.com/2076-0787/14/4/76",
+                  "https://www.pluggedin.com/movie-reviews/strange-world-2022/"
+                ]
+              },
+              {
+                "name": "Parental pressure",
+                "score": 4,
+                "rating_rationale": "Searcher expects Ethan to share his agricultural calling, echoing the expectation that Searcher himself faced; the expedition challenges both assumptions.",
+                "sources": [
+                  "https://www.mdpi.com/2076-0787/14/4/76",
+                  "https://www.pluggedin.com/movie-reviews/strange-world-2022/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": 3,
+            "scope": "See linked screening note. Published scene descriptions only; full-cut screening unverified."
+          },
+          "studio_status": "repository_proposal_only"
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
@@ -16558,6 +16848,158 @@
       "proposed_prominence": null,
       "review_status": "note_received_scope_review_pending",
       "next_action": "Verify exact release and context. Do not infer identity, romance or film-wide absence from the limited source."
+    },
+    {
+      "movie_id": "catalog-1998-mulan",
+      "path": "editorial/stage4-screening-evidence-catalog-1998-mulan.json",
+      "blob": "4e2ce33bc75a0f1f58e2468e54de0e6395612d46",
+      "edition": "1998 Disney animated theatrical feature",
+      "observation": "Mulan takes her father’s place in the army and serves alongside Shang under a male disguise.",
+      "source_scope": "The military disguise is explicit. Reading attraction or gender identity into the disguise is interpretation.",
+      "sources": [
+        "https://intersections.anu.edu.au/issue2/Mulanreview.html",
+        "https://www.rogerebert.com/reviews/mulan-1998"
+      ],
+      "proposed_prominence": null,
+      "review_status": "scene_context_corroborated_film_wide_score_pending",
+      "next_action": "Check the training and homecoming sequences in the animated release for explicit dialogue before proposing a score."
+    },
+    {
+      "movie_id": "catalog-2023-nimona",
+      "path": "editorial/stage4-screening-evidence-catalog-2023-nimona.json",
+      "blob": "5776dc92964086c40c6cd8ffd2eb97dc7a14f862",
+      "edition": "2023 Netflix animated feature",
+      "observation": "Ballister and Ambrosius begin the film as partners and kiss at the end after events have tested their trust.",
+      "source_scope": "The two main characters’ established bond shapes choices throughout the plot. The directors describe this dramatic function in their interview.",
+      "sources": [
+        "https://ew.com/movies/nimona-kiss-ballister-ambrosius-riz-ahmed-eugene-lee-yang/",
+        "https://www.pluggedin.com/movie-reviews/nimona-2023/"
+      ],
+      "proposed_prominence": 4,
+      "review_status": "scene_and_proposed_prominence_corroborated_owner_review_pending",
+      "next_action": "Independently check the opening, conflict and reunion against the film before reconciling the existing 4."
+    },
+    {
+      "movie_id": "marvel-2003-x2",
+      "path": "editorial/stage4-screening-evidence-marvel-2003-x2.json",
+      "blob": "88ddbef4997f705e480c25630e816fdbafb8d097",
+      "edition": "2003 X2 theatrical feature",
+      "observation": "Bobby tells his family he is a mutant. His mother asks whether he has tried changing that.",
+      "source_scope": "The conversation explicitly concerns mutation. The screenwriter separately discusses the analogy to coming out.",
+      "sources": [
+        "https://www.academia.edu/6524513/X_Men_Films_as_Allegorical_Camp_and_Reparative_Reading",
+        "https://filmfreakcentral.net/2005/02/the-heros-ambassador-ffc-interviews-dan-harris/"
+      ],
+      "proposed_prominence": null,
+      "review_status": "scene_context_corroborated_film_wide_score_pending",
+      "next_action": "Check the released dialogue and other scenes for literal relationship references independently of the analogy."
+    },
+    {
+      "movie_id": "marvel-2018-black-panther",
+      "path": "editorial/stage4-screening-evidence-marvel-2018-black-panther.json",
+      "blob": "859c71639ba10b07fd637ef8eb7a30b06edbf327",
+      "edition": "2018 theatrical feature; early preview material excluded",
+      "observation": "A description of Okoye and Ayo exchanging a look while moving in formation derives from preview footage. Reporting describes the flirtatious exchange as absent from the theatrical release.",
+      "source_scope": "Production evidence only for the reported exchange. It cannot establish a relationship on screen or a film-wide absence.",
+      "sources": [
+        "https://www.yahoo.com/entertainment/black-panther-actor-says-her-232603574.html",
+        "https://www.metroweekly.com/2018/02/black-panther-screenwriter-discusses-rumored-lesbian-scene/"
+      ],
+      "proposed_prominence": null,
+      "review_status": "preview_context_only_released_scene_unverified",
+      "next_action": "Compare the released Dora Milaje sequence with the preview account. Check other scenes independently of the later sequel."
+    },
+    {
+      "movie_id": "marvel-2019-avengers-endgame",
+      "path": "editorial/stage4-screening-evidence-marvel-2019-avengers-endgame.json",
+      "blob": "dc307f0b6791c388757a2820989d9e93ad80dc07",
+      "edition": "2019 original theatrical feature",
+      "observation": "At Steve Rogers’s grief group a man describes a date with another man. Both cried as they spoke about their losses.",
+      "source_scope": "The date is reported in one conversation about grief. The other man is described in dialogue.",
+      "sources": [
+        "https://comicbook.com/marvel/news/avengers-endgame-joe-russo-cameo/",
+        "https://www.imdb.com/title/tt4154796/characters/nm0751648/"
+      ],
+      "proposed_prominence": 1,
+      "review_status": "scene_and_proposed_prominence_corroborated_owner_review_pending",
+      "next_action": "Compare the support-group scene against the original release and confirm the scope of the existing 1."
+    },
+    {
+      "movie_id": "marvel-2019-captain-marvel",
+      "path": "editorial/stage4-screening-evidence-marvel-2019-captain-marvel.json",
+      "blob": "df9fac63bfc3098edf3599bf67176ed0dedba64d",
+      "edition": "2019 theatrical feature",
+      "observation": "At the Rambeau home, Monica helps Carol piece together her past through family memories. Maria and Carol have a shared history as pilots.",
+      "source_scope": "The actor describes the friendship during production. Recollection and family closeness alone do not establish a romantic partnership.",
+      "sources": [
+        "https://www.motionpictures.org/page/258/?a=init&c=index&commentid=content_21-53777-1&iframe=1&m=comment",
+        "https://editorial.rottentomatoes.com/article/captain-marvel-set-visit-interview-lashana-lynch/"
+      ],
+      "proposed_prominence": null,
+      "review_status": "scene_context_corroborated_film_wide_score_pending",
+      "next_action": "Review the reunion and subsequent dialogue in the released film for explicit relationship language."
+    },
+    {
+      "movie_id": "marvel-2022-black-panther-wakanda-forever",
+      "path": "editorial/stage4-screening-evidence-marvel-2022-black-panther-wakanda-forever.json",
+      "blob": "213bf20c6c2e14d6f82b7e34b9349063f519583b",
+      "edition": "2022 theatrical version retaining the Ayo/Aneka exchange; Kuwait theatrical edit excluded",
+      "observation": "Aneka kisses Ayo’s forehead and Ayo addresses her affectionately as her love.",
+      "source_scope": "A seconds-long intimate exchange directly documented for the uncut release. Vanity Fair confirms the Kuwait release removed it.",
+      "sources": [
+        "https://www.vanityfair.com/hollywood/2022/11/black-panther-kuwait-lgbtq-cut",
+        "https://emanuellevy.com/review/black-panther-wakanda-forever-brief-gay-scene-cut-for-kuwait-release/"
+      ],
+      "proposed_prominence": 1,
+      "review_status": "scene_and_proposed_prominence_corroborated_owner_review_pending",
+      "next_action": "Match the catalog viewing territory to this cut before reconciling the existing 1."
+    },
+    {
+      "movie_id": "marvel-2022-doctor-strange-in-the-multiverse-of-madness",
+      "path": "editorial/stage4-screening-evidence-marvel-2022-doctor-strange-in-the-multiverse-of-madness.json",
+      "blob": "3d7569433685286e9a18abea1610a73dfdf53977",
+      "edition": "2022 US theatrical feature",
+      "observation": "A memory display shows America as a child with her two mothers. Her jacket also bears rainbow imagery.",
+      "source_scope": "The family memory is a discrete scene. The recurring costume detail has a different duration and does not establish additional relationship scenes.",
+      "sources": [
+        "https://ew.com/movies/doctor-strange-in-the-multiverse-of-madness-xochitl-gomez-america-chavez/",
+        "https://www.scripts.com/script-pdf-body.php?id=27333#page=27"
+      ],
+      "proposed_prominence": null,
+      "review_status": "scene_context_corroborated_film_wide_score_pending",
+      "next_action": "Check the memory and jacket appearances separately before adjudicating the existing 1."
+    },
+    {
+      "movie_id": "marvel-2023-the-marvels",
+      "path": "editorial/stage4-screening-evidence-marvel-2023-the-marvels.json",
+      "blob": "4f228747966e259bef4ff5e6ad8f214db98e7ea5",
+      "edition": "2023 theatrical feature",
+      "observation": "Valkyrie comes to help relocate Skrull refugees. She and Carol share a kiss on the cheek.",
+      "source_scope": "The published guide and coverage describe the same gesture. Its romantic meaning is ambiguous. GLAAD identifies Valkyrie’s established identity from an earlier film and characterizes this appearance as brief.",
+      "sources": [
+        "https://comicbookmovie.com/captain-marvel/the-marvels/the-marvels-reportedly-cut-a-scene-confirming-carol-danvers-and-valkyrie-were-in-a-relationship-a207917",
+        "https://www.pluggedin.com/movie-reviews/marvels-2023/",
+        "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=79"
+      ],
+      "proposed_prominence": null,
+      "review_status": "scene_context_corroborated_film_wide_score_pending",
+      "next_action": "Check farewell dialogue and visual context in the theatrical release before assigning a film-wide score."
+    },
+    {
+      "movie_id": "v8-2021-the-mitchells-vs--the-machines",
+      "path": "editorial/stage4-screening-evidence-v8-2021-the-mitchells-vs--the-machines.json",
+      "blob": "34c7f6b48fd26a52f6c6fc78ec307ae8335e99f2",
+      "edition": "2021 Sony animated feature released on Netflix",
+      "observation": "On a family video call, Katie’s mother asks whether Katie and Jade are officially together and whether Jade will visit for Thanksgiving.",
+      "source_scope": "The family’s question establishes dating context near the ending. It does not itself supply Katie’s answer or an identity label.",
+      "sources": [
+        "https://f004.backblazeb2.com/file/screenplays/posts/the-mitchells-vs-the-machines-2021/scripts/The%20Mitchells%20vs.%20the%20Machines%20-%20Release.pdf#page=152",
+        "https://clip.cafe/the-mitchells-vs-the-machines-2021/thats-katie-are-eating-enough-hows-classes/",
+        "https://www.sonypicturesanimation.com/index.php/projects/films/themitchellsvsthemachines"
+      ],
+      "proposed_prominence": 1,
+      "review_status": "scene_and_proposed_prominence_corroborated_owner_review_pending",
+      "next_action": "Verify the final call and any earlier mentions or visual details in the Netflix edition before settling prominence."
     }
   ]
 }
