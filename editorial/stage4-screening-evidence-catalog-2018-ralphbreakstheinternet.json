@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2018-ralphbreakstheinternet",
+  "title": "Ralph Breaks the Internet",
+  "year": 2018,
+  "version": "2018 Ralph Breaks the Internet English-language feature; original feature release targeted, playback edition unverified",
+  "checked_at": "2026-12-02",
+  "observation": "The princesses organize a rescue for Ralph. Published descriptions identify the frog that kisses him awake as Prince Naveen.",
+  "source_scope": "A brief fairy-tale awakening gag in the climax. Dialogue establishes the rescue; the identification of the frog comes from secondary scene accounts.",
+  "sources": [
+    "https://clip.cafe/ralph-breaks-the-internet-2018/look-up-there/",
+    "https://www.moviequotesandmore.com/ralph-breaks-the-internet-wreck-it-ralph-2-best-quotes/",
+    "https://movies.fandom.com/wiki/Ralph_Breaks_the_Internet/Trivia"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the climactic shot, including the frog’s identification and gesture, against the released feature."
+}
