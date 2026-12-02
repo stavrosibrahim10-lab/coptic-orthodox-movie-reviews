@@ -2,6 +2,12 @@
 
 Status: in progress. The opening catalog has 315 films, including 59 without a first review and 100 with a Stage 4 audit proposal. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 2, batch 40
+
+Six existing reviews received source-linked audits: The Sandlot (1993), The Goonies (1985), Home Alone 2: Lost in New York (1992), Brother Bear (2003), The Peanuts Movie (2015) and The Good Dinosaur (2015). Each checkpoint entry records scene evidence, interpretation, age guidance and reasons for two existing theme scores. Remaining baseline scores were outside this pass. Audit coverage is 222/315 with 93 remaining. Across batches 38–40, 15 proposals were added December 2. The December 3 Eastern target requires about 53 audits per 24 hours from this run.
+
+The checkpoint and ledger now include 57 screening notes, up 20. Release reconciliation remains open on all 315 films: 290 have no historical numerical assessment and 25 have a number without independent release clearance. Flow and The Wild Robot require visual and contextual review before their historical zeros can be relied on. For Marvel Rising: Secret Warriors the linked scene clip was inaccessible; confirm the flashback against the released TV feature. The alternate Kick-Ass 2 quotation page supports Insect Man’s dialogue. For Spider-Man (2002), specify original or edited UK broadcast before assigning prominence. For Across the Spider-Verse the bedroom poster says “Protect Trans Kids”; it establishes the text of a prop only. The checkpoint records per-title source scope and next steps. No Studio save has been verified.
+
 ## December 2, batch 39
 
 Six new Stage 4 proposals cover The Sea Beast, Toy Story 4, Onward, Nimona, Lightyear and Strange World. The checkpoint ties each proposed verdict to choices in the released feature, gives separate age guidance, and justifies two selected theme ratings per title. Other baseline ratings were not revalidated in this batch. This brings audit proposal coverage to 216/315; 99 remain, or about 50 per day across December 2–3. The original 59 queue IDs remain present.
@@ -16,7 +22,7 @@ The ledger now tracks 27 screening notes by catalog ID and the checkpoint pins t
 
 ## Current Stage 4 audit
 
-The catalog contains 315 distinct IDs. All 59 original queue titles now have first drafts, and all 315 catalog titles have review records with ledger-recorded validation passes. The rolling checkpoint contains Stage 4 proposals for 216 films, leaving 99 existing records awaiting this audit. All original queue IDs occur exactly once in the catalog. Full screening and editorial approval remain outstanding.
+The catalog contains 315 distinct IDs. All 59 original queue titles now have first drafts, and all 315 catalog titles have review records with ledger-recorded validation passes. The rolling checkpoint contains Stage 4 proposals for 222 films, leaving 93 existing records awaiting this audit. All original queue IDs occur exactly once in the catalog. Full screening and editorial approval remain outstanding.
 
 Batch 11 independently checked the seven new queue drafts. Their saved draft files contain the proposed assessments. The checkpoint records scene evidence, the reason for each theme score, age guidance and outstanding screening fields. Six film-wide LGBTQ prominence scores remain open in this batch. The New Mutants carries a documented proposal of 4. Private Studio saves are unverified. Human acceptance is pending.
 
@@ -85,7 +91,7 @@ Batch 37 (December 1): IF; The Journey to Bethlehem; Jesus Revolution; Matilda t
 
 ## Recovery schedule
 
-The original November 30 completion deadline cannot be met without lowering evidence standards. Prioritize the remaining 99 audit proposals at a target of 60 per productive day (coverage target December 3), with independent screening in parallel. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
+The original November 30 completion deadline cannot be met without lowering evidence standards. Prioritize the remaining 93 audit proposals at a target of 60 per productive day (coverage target December 3), with independent screening in parallel. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
 
 ## Release decision
 

@@ -122,6 +122,7 @@ for (const [id, {film, review: baseline, type}] of films) {
     : sourceUrl(review?.patristic?.url) ? 'attribution_requires_exact_text_check' : 'open';
   if (Object.values(categories).includes('open')) issues.push('content_evidence_open');
   if (score === null) issues.push('on_screen_lgbtq_screening_open');
+  if (screeningNotes.get(id)?.release_reconciled !== true || score === null) issues.push('independent_screening_review_open');
   if (!hasText(review?.reflection)) issues.push('reflection_missing');
   if (!kjv) issues.push('kjv_text_missing');
   if (!review?.biblicalParallels?.length) issues.push('film_specific_biblical_parallel_missing');
@@ -145,6 +146,7 @@ const counts = {
   allSixCategoriesSourceLinked: rows.filter(row => !Object.values(row.categories).includes('open')).length,
   missingAnyContentCategory: rows.filter(row => Object.values(row.categories).includes('open')).length,
   noLgbtqScoreInAuditedFiles: rows.filter(row => row.lgbtqScore === null).length,
+  unresolvedReleaseScreenings: rows.filter(row => row.issues.includes('independent_screening_review_open')).length,
   priorRecordedStudioScores: rows.filter(row => row.screeningSource.startsWith('prior_studio_snapshot')).length,
   filmSpecificBiblicalParallelMissing: rows.filter(row => row.issues.includes('film_specific_biblical_parallel_missing')).length,
   patristicQuoteRequiresReview: rows.filter(row => row.issues.includes('patristic_quote_requires_review')).length,

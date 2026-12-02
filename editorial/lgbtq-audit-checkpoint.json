@@ -16576,6 +16576,317 @@
           "studio_status": "repository_proposal_only"
         }
       ]
+    },
+    {
+      "number": 40,
+      "date": "2026-12-02",
+      "review_completion_branch": "editorial/stage-4-completion",
+      "review_completion_ledger": "editorial/review-completion.tsv",
+      "films": [
+        {
+          "movie_id": "catalog-1993-thesandlot",
+          "title": "The Sandlot",
+          "year": 1993,
+          "version": "1993 theatrical feature; published release accounts, cut not independently played",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.rottentomatoes.com/m/sandlot",
+            "https://www.commonsensemedia.org/movie-reviews/the-sandlot",
+            "https://www.latimes.com/archives/la-xpm-1993-04-07-ca-19979-story.html",
+            "https://en.wikipedia.org/wiki/The_Sandlot"
+          ],
+          "on_screen": "Scotty joins the neighborhood ballplayers. Squints pretends to drown, then kisses the lifeguard during his rescue. The boys lose access to the pool.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "The welcome Scotty receives is worth imitating. The pool sequence makes a joke of violating the trust required for a rescue.",
+            "age": "13+",
+            "age_rationale": "Discuss consent and the difference between emergency care and affection. The boys also experiment with chewing tobacco.",
+            "theme_ratings": [
+              {
+                "name": "Friendship and belonging",
+                "score": 5,
+                "rating_rationale": "Scotty’s acceptance by the team shapes the whole summer.",
+                "sources": [
+                  "https://www.rottentomatoes.com/m/sandlot",
+                  "https://www.commonsensemedia.org/movie-reviews/the-sandlot",
+                  "https://www.latimes.com/archives/la-xpm-1993-04-07-ca-19979-story.html",
+                  "https://en.wikipedia.org/wiki/The_Sandlot"
+                ]
+              },
+              {
+                "name": "Objectification and nonconsensual kiss",
+                "score": 4,
+                "rating_rationale": "The elaborate pool setup makes the unwanted kiss its comic reward despite the expulsion.",
+                "sources": [
+                  "https://www.rottentomatoes.com/m/sandlot",
+                  "https://www.commonsensemedia.org/movie-reviews/the-sandlot",
+                  "https://www.latimes.com/archives/la-xpm-1993-04-07-ca-19979-story.html",
+                  "https://en.wikipedia.org/wiki/The_Sandlot"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Film-wide assessment pending exact-release coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-1985-thegoonies",
+          "title": "The Goonies",
+          "year": 1985,
+          "version": "1985 theatrical feature; published release accounts, cut not independently played",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/the-goonies",
+            "https://www.rottentomatoes.com/m/goonies",
+            "https://www.pluggedin.com/movie-reviews/goonies-1985/"
+          ],
+          "on_screen": "Children hunt treasure to save their homes while thieves pursue them. The Fratellis confine Sloth and mistreat him. Chunk befriends him.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Chunk extends the loyalty of his group to someone others have rejected. Threats and jokes at others’ expense complicate the adventure.",
+            "age": "13+",
+            "age_rationale": "The captivity, persistent threats to children and coarse speech warrant preparation.",
+            "theme_ratings": [
+              {
+                "name": "Loyalty and teamwork",
+                "score": 4,
+                "rating_rationale": "The hunt is a shared effort to preserve the children’s homes, and friendship draws Sloth into the group.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/the-goonies",
+                  "https://www.rottentomatoes.com/m/goonies",
+                  "https://www.pluggedin.com/movie-reviews/goonies-1985/"
+                ]
+              },
+              {
+                "name": "Violence and reckless danger",
+                "score": 4,
+                "rating_rationale": "Traps and pursuit repeatedly put children in danger, while Sloth’s confinement makes the abuse personal.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/the-goonies",
+                  "https://www.rottentomatoes.com/m/goonies",
+                  "https://www.pluggedin.com/movie-reviews/goonies-1985/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Film-wide assessment pending exact-release coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-1992-homealone2lostinnewyork",
+          "title": "Home Alone 2: Lost in New York",
+          "year": 1992,
+          "version": "1992 theatrical feature; published release accounts, cut not independently played",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/home-alone-2-lost-in-new-york",
+            "https://raisingchildren.net.au/guides/movie-reviews/home-alone-2-lost-in-new-york",
+            "https://www.pluggedin.com/movie-reviews/home-alone-2-lost-in-new-york-1992/",
+            "https://en.wikipedia.org/wiki/Home_Alone_2%3A_Lost_in_New_York"
+          ],
+          "on_screen": "Kevin befriends the woman who feeds pigeons and later gives her a turtledove. He also rigs a townhouse with traps that repeatedly injure Harry and Marv.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Kevin follows through on friendship once his own family returns. His traps, however, invite laughter at suffering well beyond stopping a robbery.",
+            "age": "10+",
+            "age_rationale": "A child alone in an unfamiliar city and dangerous imitable traps deserve discussion even when the injuries are staged for laughs.",
+            "theme_ratings": [
+              {
+                "name": "Compassion for the lonely",
+                "score": 4,
+                "rating_rationale": "Returning with a keepsake makes the woman’s friendship matter after the immediate danger passes.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/home-alone-2-lost-in-new-york",
+                  "https://raisingchildren.net.au/guides/movie-reviews/home-alone-2-lost-in-new-york",
+                  "https://www.pluggedin.com/movie-reviews/home-alone-2-lost-in-new-york-1992/",
+                  "https://en.wikipedia.org/wiki/Home_Alone_2%3A_Lost_in_New_York"
+                ]
+              },
+              {
+                "name": "Reckless retaliatory violence",
+                "score": 4,
+                "rating_rationale": "Escalating townhouse injuries are sustained comic payoffs.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/home-alone-2-lost-in-new-york",
+                  "https://raisingchildren.net.au/guides/movie-reviews/home-alone-2-lost-in-new-york",
+                  "https://www.pluggedin.com/movie-reviews/home-alone-2-lost-in-new-york-1992/",
+                  "https://en.wikipedia.org/wiki/Home_Alone_2%3A_Lost_in_New_York"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Film-wide assessment pending exact-release coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2003-brotherbear",
+          "title": "Brother Bear",
+          "year": 2003,
+          "version": "2003 theatrical feature; published release accounts, cut not independently played",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/brotherbear/",
+            "https://www.rogerebert.com/reviews/brother-bear-2003",
+            "https://www.commonsensemedia.org/movie-reviews/brother-bear",
+            "https://brotherbear.fandom.com/wiki/Kenai%27s_confession"
+          ],
+          "on_screen": "Kenai kills a bear after losing his brother. Learning that she was Koda’s mother, he tells the cub what he did.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Kenai risks losing the trust of someone he loves by taking responsibility. Families can discuss his repentance alongside the story’s imagined spiritual world.",
+            "age": "10+",
+            "age_rationale": "A brother’s death and the cub’s loss of his mother may weigh heavily on children.",
+            "theme_ratings": [
+              {
+                "name": "Repentance and restitution",
+                "score": 5,
+                "rating_rationale": "Confession costs Kenai the ease of a friendship built on withholding the truth.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/brotherbear/",
+                  "https://www.rogerebert.com/reviews/brother-bear-2003",
+                  "https://www.commonsensemedia.org/movie-reviews/brother-bear",
+                  "https://brotherbear.fandom.com/wiki/Kenai%27s_confession"
+                ]
+              },
+              {
+                "name": "Revenge and animal violence",
+                "score": 4,
+                "rating_rationale": "The retaliatory hunt leaves a cub orphaned and shapes the rest of the story.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/brotherbear/",
+                  "https://www.rogerebert.com/reviews/brother-bear-2003",
+                  "https://www.commonsensemedia.org/movie-reviews/brother-bear",
+                  "https://brotherbear.fandom.com/wiki/Kenai%27s_confession"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Film-wide assessment pending exact-release coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2015-thepeanutsmovie",
+          "title": "The Peanuts Movie",
+          "year": 2015,
+          "version": "2015 theatrical feature; published release accounts, cut not independently played",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/the-peanuts-movie-2015/",
+            "https://www.commonsensemedia.org/movie-reviews/the-peanuts-movie",
+            "https://www.familymoviedb.com/movies/the-peanuts-movie-2015",
+            "https://www.thescriptsavant.com/movies/Peanuts.pdf#page=77"
+          ],
+          "on_screen": "Charlie Brown admits publicly that a perfect test credited to him belongs to someone else. Lucy repeatedly belittles him.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "When the praise he longs for is finally his, Charlie Brown risks embarrassment to tell the truth.",
+            "age": "7+",
+            "age_rationale": "The insults and public embarrassment are recognizable school experiences that younger children may take to heart.",
+            "theme_ratings": [
+              {
+                "name": "Kindness over image",
+                "score": 4,
+                "rating_rationale": "He gives up his moment of recognition in front of his classmates.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/the-peanuts-movie-2015/",
+                  "https://www.commonsensemedia.org/movie-reviews/the-peanuts-movie",
+                  "https://www.familymoviedb.com/movies/the-peanuts-movie-2015",
+                  "https://www.thescriptsavant.com/movies/Peanuts.pdf#page=77"
+                ]
+              },
+              {
+                "name": "Teasing and exclusion",
+                "score": 2,
+                "rating_rationale": "Verbal put-downs recur and reinforce his insecurity.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/the-peanuts-movie-2015/",
+                  "https://www.commonsensemedia.org/movie-reviews/the-peanuts-movie",
+                  "https://www.familymoviedb.com/movies/the-peanuts-movie-2015",
+                  "https://www.thescriptsavant.com/movies/Peanuts.pdf#page=77"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Film-wide assessment pending exact-release coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2015-thegooddinosaur",
+          "title": "The Good Dinosaur",
+          "year": 2015,
+          "version": "2015 theatrical feature; published release accounts, cut not independently played",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/the-good-dinosaur/",
+            "https://www.commonsensemedia.org/movie-reviews/the-good-dinosaur",
+            "https://raisingchildren.net.au/guides/movie-reviews/good-dinosaur-the",
+            "https://www.pixar.com/the-good-dinosaur"
+          ],
+          "on_screen": "Arlo loses his father in a flood. Far from his family, he crosses dangerous country with Spot, a human child who helps him survive.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Arlo grows to trust the child he once feared. Depending on someone different from himself gives his courage a practical form.",
+            "age": "10+",
+            "age_rationale": "Sudden parental loss and repeated water and predator threats can be intense, particularly after bereavement.",
+            "theme_ratings": [
+              {
+                "name": "Courage while afraid",
+                "score": 5,
+                "rating_rationale": "Continuing the journey with Spot makes courage a repeated choice after his father’s death.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/the-good-dinosaur/",
+                  "https://www.commonsensemedia.org/movie-reviews/the-good-dinosaur",
+                  "https://raisingchildren.net.au/guides/movie-reviews/good-dinosaur-the",
+                  "https://www.pixar.com/the-good-dinosaur"
+                ]
+              },
+              {
+                "name": "Grief and intense peril",
+                "score": 3,
+                "rating_rationale": "The loss gives later scenes of peril an emotional weight beyond a routine chase.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/the-good-dinosaur/",
+                  "https://www.commonsensemedia.org/movie-reviews/the-good-dinosaur",
+                  "https://raisingchildren.net.au/guides/movie-reviews/good-dinosaur-the",
+                  "https://www.pixar.com/the-good-dinosaur"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Film-wide assessment pending exact-release coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
@@ -17000,6 +17311,347 @@
       "proposed_prominence": 1,
       "review_status": "scene_and_proposed_prominence_corroborated_owner_review_pending",
       "next_action": "Verify the final call and any earlier mentions or visual details in the Netflix edition before settling prominence."
+    },
+    {
+      "movie_id": "catalog-2023-teenagemutantninjaturtlesmutantmayhem",
+      "path": "editorial/stage4-screening-evidence-catalog-2023-teenagemutantninjaturtlesmutantmayhem.json",
+      "blob": "98a4f3a346f4108a233128fd897ad27715771f7b",
+      "edition": "2023 animated theatrical feature",
+      "worker_observation": "The turtles stop at a school bulletin board displaying LGBTQ history and Pride flyers and a transgender flag. In a separate scene two people share popcorn.",
+      "source_scope": "The visible school display supports the existing incidental prominence estimate. Sharing popcorn does not establish a date. The separate Splinter and Scumbug kiss has no bearing on the sign finding.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/teenage-mutant-ninja-turtles-mutant-mayhem-2023/",
+        "https://childrenandmedia.org.au/movie-reviews/movies/teenage-mutant-ninja-turtles-mutant-mayhem"
+      ],
+      "independent_source_check": "School posters and flag are documented. Sharing popcorn does not establish a relationship.",
+      "checked_url": "https://www.pluggedin.com/movie-reviews/teenage-mutant-ninja-turtles-mutant-mayhem-2023/",
+      "proposed_prominence": 1,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Confirm the bulletin board text and duration in the released visual track; captions alone may omit signs."
+    },
+    {
+      "movie_id": "film-a-bugs-life-1998",
+      "path": "editorial/stage4-screening-evidence-film-a-bugs-life-1998.json",
+      "blob": "2b16042ed205087ff0e77e260a77e972eaaa4f3a",
+      "edition": "1998 Pixar animated feature",
+      "worker_observation": "Flies at the circus mistake Francis for a female ladybug. He challenges their assumption. Slim later teases him by referring to the flies as boyfriends.",
+      "source_scope": "A spoken joke invokes boyfriends. Pixar identifies Francis as male. The taunt does not establish that he dates the flies.",
+      "sources": [
+        "https://www.pixar.com/a-bugs-life",
+        "https://www.imdb.com/title/tt0120623/quotes/"
+      ],
+      "independent_source_check": "Pixar confirms the recurring misunderstanding about Francis. Specific dialogue needs corroboration.",
+      "checked_url": "https://www.pixar.com/a-bugs-life",
+      "proposed_prominence": 1,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the two circus interactions in context and whether the boyfriend joke recurs elsewhere."
+    },
+    {
+      "movie_id": "film-elio-2025",
+      "path": "editorial/stage4-screening-evidence-film-elio-2025.json",
+      "blob": "692384d1bee085d7902f2b7cce66798492fe7150",
+      "edition": "2025 Pixar theatrical feature",
+      "worker_observation": "Elio befriends Glordon, who cooperates with his hostage plan. Reporting places bedroom images suggesting a crush on a boy in an earlier production version.",
+      "source_scope": "The release review documents a friendship. Reports of discarded imagery concern an earlier version; they neither establish a released scene nor rule out other material.",
+      "sources": [
+        "https://ew.com/disney-pixar-elio-ending-post-credits-scenes-explained-11756654",
+        "https://people.com/elio-had-queer-themes-cut-from-final-movie-disney-pixar-report-11764471"
+      ],
+      "independent_source_check": "Released friendship is documented. Production history must remain separate.",
+      "checked_url": "https://ew.com/disney-pixar-elio-ending-post-credits-scenes-explained-11756654",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the released bedroom shots, dialogue and ending; keep discarded production art outside the theatrical record."
+    },
+    {
+      "movie_id": "film-flow",
+      "path": "editorial/stage4-screening-evidence-film-flow.json",
+      "blob": "1bc9d8d4cc99d5347c9a5ac35ddff12a41274da7",
+      "edition": "2024 Latvian animated feature, Flow (Straume)",
+      "worker_observation": "The cat survives a flood alongside other animals. The feature has no spoken dialogue.",
+      "source_scope": "Common Sense explicitly rates its sex, romance and nudity category absent. The film’s lack of dialogue leaves visual evidence especially important; silence cannot validate the wider screening category.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/flow"
+      ],
+      "independent_source_check": "Lack of spoken dialogue cannot resolve visual coverage.",
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/flow",
+      "proposed_prominence": null,
+      "review_status": "historical_zero_broader_scope_unverified",
+      "next_action": "A reviewer needs the complete visual edition and a record of which nonverbal family or relationship depictions were checked before accepting the historical 0."
+    },
+    {
+      "movie_id": "film-shaun-the-sheep-beast",
+      "path": "editorial/stage4-screening-evidence-film-shaun-the-sheep-beast.json",
+      "blob": "bd89f7bd7fcc29ebcc28849f7696cfcdf58e0b59",
+      "edition": "2026 released Aardman Halloween feature reviewed by Plugged In",
+      "worker_observation": "A wedding cake is crushed; the two brides appear again in their gowns.",
+      "source_scope": "One guide explicitly describes recurrence. A second lists the wedding scene only. Their frequency supports minor recurring appearances; no dialogue or exact count was verified.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/shaun-the-sheep-the-beast-of-mossy-bottom-2026/",
+        "https://www.imdb.com/title/tt36841161/parentalguide/"
+      ],
+      "independent_source_check": "The guide describes two brides appearing in multiple scenes.",
+      "checked_url": "https://www.pluggedin.com/movie-reviews/shaun-the-sheep-the-beast-of-mossy-bottom-2026/",
+      "proposed_prominence": 2,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check every return of the brides in the catalog cut before converting recurrence into a precise count."
+    },
+    {
+      "movie_id": "film-wild-robot",
+      "path": "editorial/stage4-screening-evidence-film-wild-robot.json",
+      "blob": "cb84cc1472009fe5c7ea814708c62dd149a7b273",
+      "edition": "2024 DreamWorks animated theatrical feature",
+      "worker_observation": "Roz raises the gosling Brightbill. The parent-child bond is caregiving.",
+      "source_scope": "Plugged In explicitly records no sexual or romantic content and Raising Children Network reports no sexual references. These categories do not exhaustively cover incidental signs, family descriptions or nonromantic references.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/wild-robot-2024/",
+        "https://raisingchildren.net.au/guides/movie-reviews/wild-robot"
+      ],
+      "independent_source_check": "Guide describes parental care. Its romantic-content category does not address every possible reference.",
+      "checked_url": "https://www.pluggedin.com/movie-reviews/wild-robot-2024/",
+      "proposed_prominence": null,
+      "review_status": "historical_zero_broader_scope_unverified",
+      "next_action": "Retain the historical 0 with its limited provenance. Review the visual track and dialogue for the broader rubric before release."
+    },
+    {
+      "movie_id": "marvel-2002-spider-man",
+      "path": "editorial/stage4-screening-evidence-marvel-2002-spider-man.json",
+      "blob": "5cfef006859d1a1f5b119db0d4eaea3b86e4a8aa",
+      "edition": "2002 original theatrical feature; 2022 UK ITV2 edit separately identified",
+      "worker_observation": "Peter mocks Bonesaw’s wrestling outfit by asking if his husband gave it to him. The UK television broadcast removed the husband reference.",
+      "source_scope": "A brief taunt in the original release. Bonesaw’s actual relationships are not established by the remark.",
+      "sources": [
+        "https://www.joe.co.uk/entertainment/spiderman-homophobic-joke-331809",
+        "https://www.imdb.com/title/tt0145487/alternateversions/"
+      ],
+      "independent_source_check": "The husband joke is documented in the original and removed from a UK broadcast.",
+      "checked_url": "https://www.joe.co.uk/entertainment/spiderman-homophobic-joke-331809",
+      "proposed_prominence": 1,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Ensure the catalog refers to the original feature; keep the ITV2 edit distinct."
+    },
+    {
+      "movie_id": "marvel-2004-the-punisher",
+      "path": "editorial/stage4-screening-evidence-marvel-2004-the-punisher.json",
+      "blob": "f5b1ee9ce571b1635a35632fd7d947fad1c14219",
+      "edition": "2004 Thomas Jane theatrical feature; extended cut outside scope",
+      "worker_observation": "Quentin Glass kisses his male partner. A caller threatens him with photographs of him and his boyfriend.",
+      "source_scope": "The guide documents the kiss and the transcript verifies the threat. The relationship matters to the blackmail subplot; the wrongdoing is the coercion.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/punisher/",
+        "https://transcripts.simpleremix.com/script.php/the-punisher-2004-1O3N"
+      ],
+      "independent_source_check": "Guide describes both blackmail and a kiss. The coercion concerns the threat.",
+      "checked_url": "https://www.pluggedin.com/movie-reviews/punisher/",
+      "proposed_prominence": 2,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the kiss and blackmail call against the theatrical cut before applying to a different edition."
+    },
+    {
+      "movie_id": "marvel-2005-elektra",
+      "path": "editorial/stage4-screening-evidence-marvel-2005-elektra.json",
+      "blob": "a8ba0484770d3f1cccadeb3df0c13d6177eeb8bb",
+      "edition": "2005 US PG-13 theatrical feature; director’s cut outside this assessment",
+      "worker_observation": "Typhoid kisses Elektra on the lips. Elektra visibly weakens and ages as the kiss drains her life.",
+      "source_scope": "The contact functions as an attack. The guide’s sexual interpretation does not establish mutual attraction or a relationship.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/elektra/",
+        "https://www.bbfc.co.uk/release/elektra-q29sbgvjdglvbjpwwc00mdu0ote"
+      ],
+      "independent_source_check": "The kiss is a life-draining attack. No relationship is established.",
+      "checked_url": "https://www.pluggedin.com/movie-reviews/elektra/",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the attack and its lead-in on the theatrical cut before classifying the gesture."
+    },
+    {
+      "movie_id": "marvel-2007-fantastic-four-rise-of-the-silver-surfer",
+      "path": "editorial/stage4-screening-evidence-marvel-2007-fantastic-four-rise-of-the-silver-surfer.json",
+      "blob": "10c69783e9ff83c0600d10de7c411346906baea2",
+      "edition": "2007 theatrical sequel",
+      "worker_observation": "After Reed stands up to the general, Sue expresses attraction to Reed and Johnny briefly echoes her.",
+      "source_scope": "The scene transcript establishes the single verbal gag. The rolling proposal of 1 and the first draft’s unknown can be reconciled for that exchange. The joke establishes no relationship.",
+      "sources": [
+        "https://clip.cafe/fantastic-4-rise-of-the-silver-surfer-2007/give-what-wants-s1/",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=68446"
+      ],
+      "independent_source_check": "Clip confirms a joking response to Sue.",
+      "checked_url": "https://clip.cafe/fantastic-4-rise-of-the-silver-surfer-2007/give-what-wants-s1/",
+      "proposed_prominence": 1,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Confirm the speaker and extent of the exchange in theatrical audio before reconciling the differing draft fields."
+    },
+    {
+      "movie_id": "marvel-2008-iron-man",
+      "path": "editorial/stage4-screening-evidence-marvel-2008-iron-man.json",
+      "blob": "e04fae9e6af27a062833e3b2d1e94a777cfa6c7a",
+      "edition": "2008 theatrical Iron Man",
+      "worker_observation": "Tony teases Rhodey about a spring-break encounter and asks for a man’s name. Rhodey objects that listeners might believe him.",
+      "source_scope": "The transcript supports the joke, not the truth of Tony’s story. The draft’s asserted jet location needs visual verification and is excluded here.",
+      "sources": [
+        "https://clip.cafe/iron-man-2008/hello-sir-speaking-of-manned-or-unmanned-you-gotta-get-him-to-tell-you-about-the-time-he-guessed/",
+        "https://clip.cafe/iron-man-2008/hello-sir-speaking-of-manned-unmanned/"
+      ],
+      "independent_source_check": "Clip confirms Tony’s teasing and Rhodey’s objection.",
+      "checked_url": "https://clip.cafe/iron-man-2008/hello-sir-speaking-of-manned-or-unmanned-you-gotta-get-him-to-tell-you-about-the-time-he-guessed/",
+      "proposed_prominence": 1,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Use the release image track to verify the setting of this exchange before retaining the draft’s location."
+    },
+    {
+      "movie_id": "marvel-2010-kick-ass",
+      "path": "editorial/stage4-screening-evidence-marvel-2010-kick-ass.json",
+      "blob": "b38c276095a9ccc670cf7f82ddc8827157e53d03",
+      "edition": "2010 original theatrical feature",
+      "worker_observation": "A rumor that Dave is gay shapes Katie’s decision to befriend him. Dave lets the misunderstanding persist before telling her the truth.",
+      "source_scope": "The recurring misunderstanding affects their courtship; the rumor does not establish Dave’s orientation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kick-Ass_%28film%29",
+        "https://thescriptsavant.com/movies/Kickass.pdf#page=46",
+        "https://thescriptsavant.com/movies/Kickass.pdf#page=81"
+      ],
+      "independent_source_check": "Plot account describes a false rumor and its correction.",
+      "checked_url": "https://en.wikipedia.org/wiki/Kick-Ass_%28film%29",
+      "proposed_prominence": 2,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the initial rumor and eventual disclosure against the theatrical release, including any wording differences from the draft screenplay."
+    },
+    {
+      "movie_id": "marvel-2011-x-men-first-class",
+      "path": "editorial/stage4-screening-evidence-marvel-2011-x-men-first-class.json",
+      "blob": "676de4fb29363b5fb3d04b1d0943e56ec4506353",
+      "edition": "2011 theatrical feature",
+      "worker_observation": "Charles identifies Hank as a mutant in front of a CIA colleague. Hank explains that he had never been asked, then shows the group his feet.",
+      "source_scope": "The analyst connects Hank’s phrasing to US military policy. The disclosure in the scene concerns his mutation.",
+      "sources": [
+        "https://www.academia.edu/6524513/X_Men_Films_as_Allegorical_Camp_and_Reparative_Reading",
+        "https://www.imdb.com/title/tt1270798/characters/nm0002023/"
+      ],
+      "independent_source_check": "Allegory is interpretation. Verify the disclosure in the released cut.",
+      "checked_url": "https://www.youtube.com/watch?v=hb4lSMGhXlo",
+      "proposed_prominence": null,
+      "review_status": "scene_verification_partial",
+      "next_action": "Check the released scene and other dialogue for literal references independently of this analogy."
+    },
+    {
+      "movie_id": "marvel-2013-kick-ass-2",
+      "path": "editorial/stage4-screening-evidence-marvel-2013-kick-ass-2.json",
+      "blob": "3397a10852d9f825ad5e07a0d55471e550715e5c",
+      "edition": "2013 theatrical Kick-Ass 2",
+      "worker_observation": "Insect Man says he was bullied for being gay and explains why he protects people who cannot defend themselves. He connects wearing a mask to hiding again.",
+      "source_scope": "The spoken introduction explicitly identifies the character. Discriminatory bullying is the harm. The estimate concerns the brief explanation, not total screen time for the character.",
+      "sources": [
+        "https://www.imdb.com/title/tt1650554/characters/nm3016166/",
+        "https://www.advocate.com/politics/media/2014/07/22/glaad-issues-failing-grades-two-major-movie-studios"
+      ],
+      "independent_source_check": "Alternate quotation page supports the bullying and mask dialogue.",
+      "checked_url": "https://www.imdb.com/title/tt1650554/characters/nm0000120/",
+      "proposed_prominence": 1,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check later team scenes for additional relationship or identity references."
+    },
+    {
+      "movie_id": "marvel-2016-deadpool",
+      "path": "editorial/stage4-screening-evidence-marvel-2016-deadpool.json",
+      "blob": "b87a784d68c36e357085e3c928b3de9a15a8cce8",
+      "edition": "2016 R-rated theatrical feature",
+      "worker_observation": "Addressing the audience, Wade makes a sexual joke about what he did to get his own movie. GLAAD describes references to men across the film as throwaway jokes.",
+      "source_scope": "A scene transcript supports the individual gag; a film-specific representation study supports occasional references. The director’s comments about identity are production context.",
+      "sources": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=deadpool",
+        "https://media.glaad.org/wp-content/uploads/2018/03/20070717/2017_SRI-9f7.pdf#page=11"
+      ],
+      "independent_source_check": "Transcript supports Wade’s fourth-wall joke. Film-wide frequency remains open.",
+      "checked_url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=deadpool",
+      "proposed_prominence": 2,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Confirm the other references and their spacing in the original theatrical cut; exclude the sequels."
+    },
+    {
+      "movie_id": "marvel-2018-marvel-rising-secret-warriors",
+      "path": "editorial/stage4-screening-evidence-marvel-2018-marvel-rising-secret-warriors.json",
+      "blob": "4e307e619c1d2491f90623b9a1735b68563cfbc6",
+      "edition": "2018 animated television movie, 81-minute Disney+ listing",
+      "worker_observation": "America Chavez recalls her two mothers as heroes while describing the conflict that overtook her home.",
+      "source_scope": "Clip dialogue directly establishes the family reference. Disney+ identifies the specific television feature. This is separate from the live-action Doctor Strange flashback.",
+      "sources": [
+        "https://clip.cafe/marvel-rising-secret-warriors-2018/things-started-the-exact-same-way/",
+        "https://www.disneyplus.com/browse/entity-624b6138-8962-4bb9-a7cb-a23c55da0359"
+      ],
+      "independent_source_check": "Linked clip inaccessible. Fan account mentions both mothers. Verify released flashback and wording.",
+      "checked_url": "https://marvelrising.fandom.com/wiki/America_Chavez",
+      "proposed_prominence": 1,
+      "review_status": "scene_verification_partial",
+      "next_action": "Review the full broadcast’s flashbacks and captions for any further mentions of either mother."
+    },
+    {
+      "movie_id": "marvel-2020-the-new-mutants",
+      "path": "editorial/stage4-screening-evidence-marvel-2020-the-new-mutants.json",
+      "blob": "ccf37a519997abb0e1ab0f631c71a698887fa07f",
+      "edition": "2020 theatrical feature",
+      "worker_observation": "Dani and Rahne share a first kiss in a graveyard, talk about the experience, and kiss again later.",
+      "source_scope": "Repeated affection and the relationship between two principal characters support the existing prominence estimate. A director interview discusses its role separately from the released-scene guide.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/the-new-mutants-2020/",
+        "https://www.fandango.com/movie-news/new-mutants-director-josh-boone-explains-how-it-is-unlike-any-other-superhero-movie-754155",
+        "https://kids-in-mind.com/n/new-mutants-parents-guide-movie-review-rating.htm"
+      ],
+      "independent_source_check": "Film guide describes the graveyard kiss, dialogue and further kisses.",
+      "checked_url": "https://www.pluggedin.com/movie-reviews/the-new-mutants-2020/",
+      "proposed_prominence": 4,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Confirm the graveyard exchange and later affection in the release being cataloged."
+    },
+    {
+      "movie_id": "marvel-2023-guardians-of-the-galaxy-vol-3",
+      "path": "editorial/stage4-screening-evidence-marvel-2023-guardians-of-the-galaxy-vol-3.json",
+      "blob": "77cf04d012003ed4e7a1622f1137ad6cdf38b3b7",
+      "edition": "2023 theatrical Guardians of the Galaxy Vol. 3",
+      "worker_observation": "Mantis influences a male gatekeeper’s feelings toward Drax. The man flirts, Drax objects, and the dialogue indicates Mantis has played similar tricks before.",
+      "source_scope": "One depicted interaction and a reference to past pranks. The scene concerns manipulated feelings and supplies no independent evidence of anyone’s orientation.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/guardians-of-the-galaxy-vol-3-2023/",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=guardians-of-the-galaxy-volume-3"
+      ],
+      "independent_source_check": "Descriptions support a joke involving manipulated attraction. The guard’s identity is unknown.",
+      "checked_url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=guardians-of-the-galaxy-volume-3",
+      "proposed_prominence": 1,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the gatekeeper encounter and any later callback in the theatrical cut before treating it as the only occurrence."
+    },
+    {
+      "movie_id": "review-wicked-2024",
+      "path": "editorial/stage4-screening-evidence-review-wicked-2024.json",
+      "blob": "c6f6c26a8720ef852302df79365572c76854a099",
+      "edition": "2024 theatrical Wicked, part one; digital extras and the sequel excluded",
+      "worker_observation": "As Fiyero arrives, students of different genders look admiringly at him. The theatrical guide describes students looking at his backside.",
+      "source_scope": "The documented group reaction is brief. A bonus scene of Galinda meeting Pfannee was deleted from the theatrical feature. Clothing or mannerisms do not identify anyone’s orientation.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/wicked-2024/",
+        "https://ew.com/watch-ariana-grande-glinda-meet-bowen-yang-deleted-scene-wicked-exclusive-8767149"
+      ],
+      "independent_source_check": "Guide describes students looking at Fiyero. Appearance does not establish identity.",
+      "checked_url": "https://www.pluggedin.com/movie-reviews/wicked-2024/",
+      "proposed_prominence": 1,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check which students are visible in the arrival sequence before attributing a specific look to Pfannee."
+    },
+    {
+      "movie_id": "v8-2023-spider-man--across-the-spider-verse",
+      "path": "editorial/stage4-screening-evidence-v8-2023-spider-man--across-the-spider-verse.json",
+      "blob": "f49c1960b025985ddc469a8712be75cba6449eaf",
+      "edition": "2023 animated theatrical feature",
+      "worker_observation": "Gwen’s bedroom has a background sign reading “Protect Trans Kids.”",
+      "source_scope": "Two publications identify the sign. Its wording differs from “Protect Trans Lives” in the repository starter. The set dressing does not establish Gwen’s identity.",
+      "sources": [
+        "https://www.newyorker.com/culture/culture-desk/the-comic-book-aesthetic-comes-of-age-in-across-the-spider-verse",
+        "https://www.intomore.com/entertainment/film/spider-man-across-the-spider-verse-said-trans-rights/"
+      ],
+      "independent_source_check": "The bedroom poster reads “PROTECT TRANS KIDS.” It does not establish Gwen’s identity.",
+      "checked_url": "https://www.newyorker.com/culture/culture-desk/the-comic-book-aesthetic-comes-of-age-in-across-the-spider-verse",
+      "proposed_prominence": 1,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Correct the wording after independent visual read-back of the bedroom shot; keep character identity unspecified."
     }
   ]
 }
