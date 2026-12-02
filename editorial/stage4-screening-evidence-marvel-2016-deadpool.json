@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2016-deadpool",
+  "title": "Deadpool",
+  "year": 2016,
+  "version": "2016 R-rated theatrical feature",
+  "checked_at": "2026-12-02",
+  "observation": "Addressing the audience, Wade makes a sexual joke about what he did to get his own movie. GLAAD describes references to men across the film as throwaway jokes.",
+  "source_scope": "A scene transcript supports the individual gag; a film-specific representation study supports occasional references. The director’s comments about identity are production context.",
+  "sources": [
+    "https://www.springfieldspringfield.co.uk/movie_script.php?movie=deadpool",
+    "https://media.glaad.org/wp-content/uploads/2018/03/20070717/2017_SRI-9f7.pdf#page=11"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": 2,
+  "score_status": "tentative_prominence_for_independent_review",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Confirm the other references and their spacing in the original theatrical cut; exclude the sequels."
+}

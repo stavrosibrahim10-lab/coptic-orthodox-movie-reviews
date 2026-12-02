@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2002-spider-man",
+  "title": "Spider-Man",
+  "year": 2002,
+  "version": "2002 original theatrical feature; 2022 UK ITV2 edit separately identified",
+  "checked_at": "2026-12-02",
+  "observation": "Peter mocks Bonesaw’s wrestling outfit by asking if his husband gave it to him. The UK television broadcast removed the husband reference.",
+  "source_scope": "A brief taunt in the original release. Bonesaw’s actual relationships are not established by the remark.",
+  "sources": [
+    "https://www.joe.co.uk/entertainment/spiderman-homophobic-joke-331809",
+    "https://www.imdb.com/title/tt0145487/alternateversions/"
+  ],
+  "prior_ledger_score": 1,
+  "proposed_score": 1,
+  "score_status": "tentative_prominence_for_independent_review",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Ensure the catalog refers to the original feature; keep the ITV2 edit distinct."
+}

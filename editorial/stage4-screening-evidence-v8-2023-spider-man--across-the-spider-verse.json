@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "v8-2023-spider-man--across-the-spider-verse",
+  "title": "Spider-Man: Across the Spider-Verse",
+  "year": 2023,
+  "version": "2023 animated theatrical feature",
+  "checked_at": "2026-12-02",
+  "observation": "Gwen’s bedroom has a background sign reading “Protect Trans Kids.”",
+  "source_scope": "Two publications identify the sign. Its wording differs from “Protect Trans Lives” in the repository starter. The set dressing does not establish Gwen’s identity.",
+  "sources": [
+    "https://www.newyorker.com/culture/culture-desk/the-comic-book-aesthetic-comes-of-age-in-across-the-spider-verse",
+    "https://www.intomore.com/entertainment/film/spider-man-across-the-spider-verse-said-trans-rights/"
+  ],
+  "prior_ledger_score": 1,
+  "proposed_score": 1,
+  "score_status": "tentative_prominence_for_independent_review",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Correct the wording after independent visual read-back of the bedroom shot; keep character identity unspecified."
+}
