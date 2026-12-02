@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2015-thepeanutsmovie",
+  "title": "The Peanuts Movie",
+  "year": 2015,
+  "version": "2015 The Peanuts Movie, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Charlie Brown wants the Little Red-Haired Girl to notice him. She chooses him as a pen pal. In Snoopy’s imagined adventure the Flying Ace tries to rescue Fifi.",
+  "source_scope": "The boy’s crush motivates repeated attempts to impress his classmate. Her offer concerns correspondence. Snoopy’s romance belongs to his fictional adventure.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_Peanuts_Movie",
+    "https://thescriptsavant.com/movies/Peanuts.pdf#page=103",
+    "https://www.commonsensemedia.org/movie-reviews/the-peanuts-movie"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the farewell and pen-pal dialogue, fantasy sequences, and how classmates address each other in the 2015 feature."
+}

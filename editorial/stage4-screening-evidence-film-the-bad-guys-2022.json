@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-the-bad-guys-2022",
+  "title": "The Bad Guys",
+  "year": 2022,
+  "version": "2022 The Bad Guys, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "During a heist Mr Shark uses a disguise and pretends to go into labour. At the gala Wolf dances with Diane while his friends perform.",
+  "source_scope": "The Australian classification record identifies simulated labour as a gag. The guide identifies a heist disguise and separately describes flirtation during the dance. The costume supplies no basis for an identity claim.",
+  "sources": [
+    "https://www.classification.gov.au/titles/bad-guys-7",
+    "https://www.pluggedin.com/movie-reviews/bad-guys-2022/",
+    "https://thebadguysfyc.dreamworks.com/wp-content/uploads/2023/01/TBG_Script-clean.pdf#page=79"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the duration and context of Shark’s disguises, the Wolf–Diane interactions and the gang’s reunion in the first feature, excluding the sequel."
+}
