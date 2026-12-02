@@ -18568,6 +18568,554 @@
           "studio_status": "repository_proposal_only"
         }
       ]
+    },
+    {
+      "number": 44,
+      "date": "2026-12-02",
+      "review_completion_branch": "editorial/stage-4-completion",
+      "review_completion_ledger": "editorial/review-completion.tsv",
+      "films": [
+        {
+          "movie_id": "catalog-2023-chickenrundawnofthenugget",
+          "title": "Chicken Run: Dawn of the Nugget",
+          "year": 2023,
+          "version": "2023 Chicken Run: Dawn of the Nugget, original feature release; published accounts, no independent playback",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Chicken_Run%3A_Dawn_of_the_Nugget",
+            "https://www.commonsensemedia.org/movie-reviews/chicken-run-dawn-of-the-nugget"
+          ],
+          "on_screen": "Molly and Frizzle enter a farm with amusement rides. Collars control the hens. Ginger’s rescue expands to the captive flock.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Ginger’s care for Molly becomes responsibility for strangers exposed to the same danger.",
+            "age": "10+",
+            "age_rationale": "Explain the purpose of the processing machines before the hens approach them.",
+            "theme_ratings": [
+              {
+                "name": "Care for family",
+                "score": 5,
+                "rating_rationale": "Ginger’s effort to reach Molly drives the rescue.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Chicken_Run%3A_Dawn_of_the_Nugget",
+                  "https://www.commonsensemedia.org/movie-reviews/chicken-run-dawn-of-the-nugget"
+                ]
+              },
+              {
+                "name": "Solidarity with captives",
+                "score": 4,
+                "rating_rationale": "The chickens take responsibility for others exposed to the same mistreatment.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Chicken_Run%3A_Dawn_of_the_Nugget",
+                  "https://www.commonsensemedia.org/movie-reviews/chicken-run-dawn-of-the-nugget"
+                ]
+              },
+              {
+                "name": "Exploitation disguised as comfort",
+                "score": 4,
+                "rating_rationale": "The factory hides its purpose behind attractions designed for the chickens.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Chicken_Run%3A_Dawn_of_the_Nugget",
+                  "https://www.commonsensemedia.org/movie-reviews/chicken-run-dawn-of-the-nugget"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Partial scene accounts only. See the separate screening record where available."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2022-minionstheriseofgru",
+          "title": "Minions: The Rise of Gru",
+          "year": 2022,
+          "version": "2022 Minions: The Rise of Gru, original feature release; published accounts, no independent playback",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Minions%3A_The_Rise_of_Gru",
+            "https://www.commonsensemedia.org/movie-reviews/minions-the-rise-of-gru"
+          ],
+          "on_screen": "Gru steals the Zodiac Stone following a villain audition. The Minions try to rescue him when he is kidnapped.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Their loyalty is admirable even as the film makes criminal status and theft attractive comic rewards.",
+            "age": "7+",
+            "age_rationale": "The chase and transformed villains may be more frightening than the early slapstick.",
+            "theme_ratings": [
+              {
+                "name": "Loyalty and teamwork",
+                "score": 4,
+                "rating_rationale": "The Minions keep helping Gru through the consequences of his choices.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Minions%3A_The_Rise_of_Gru",
+                  "https://www.commonsensemedia.org/movie-reviews/minions-the-rise-of-gru"
+                ]
+              },
+              {
+                "name": "Comic admiration of villainy",
+                "score": 4,
+                "rating_rationale": "The plot gets laughs from Gru’s ambition to become a supervillain.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Minions%3A_The_Rise_of_Gru",
+                  "https://www.commonsensemedia.org/movie-reviews/minions-the-rise-of-gru"
+                ]
+              },
+              {
+                "name": "Stealing and pursuit",
+                "score": 3,
+                "rating_rationale": "Gru takes the object that draws the villains after him.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Minions%3A_The_Rise_of_Gru",
+                  "https://www.commonsensemedia.org/movie-reviews/minions-the-rise-of-gru"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Partial scene accounts only. See the separate screening record where available."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2022-sonicthehedgehog2",
+          "title": "Sonic the Hedgehog 2",
+          "year": 2022,
+          "version": "2022 Sonic the Hedgehog 2, original feature release; published accounts, no independent playback",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2_%28film%29",
+            "https://www.commonsensemedia.org/movie-reviews/sonic-the-hedgehog-2"
+          ],
+          "on_screen": "Sonic helps Knuckles escape underwater after Robotnik takes the Emerald. The two later join Tails against him.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Mercy toward a rival makes the final cooperation possible. Repeated fights also present strength as a measure of success.",
+            "age": "7+",
+            "age_rationale": "The underwater escape and loud final robot battle may be intense for young viewers.",
+            "theme_ratings": [
+              {
+                "name": "Responsibility and compassion",
+                "score": 4,
+                "rating_rationale": "Sonic grows in his understanding of whom his choices affect.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2_%28film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/sonic-the-hedgehog-2"
+                ]
+              },
+              {
+                "name": "Trust and teamwork",
+                "score": 4,
+                "rating_rationale": "The fight over the emerald gives Sonic and his companions reasons to cooperate.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2_%28film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/sonic-the-hedgehog-2"
+                ]
+              },
+              {
+                "name": "The pursuit of power",
+                "score": 4,
+                "rating_rationale": "Robotnik seeks to use the emerald’s power for his own ends.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2_%28film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/sonic-the-hedgehog-2"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Partial scene accounts only. See the separate screening record where available."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2021-vivo",
+          "title": "Vivo",
+          "year": 2021,
+          "version": "2021 Vivo, original feature release; published accounts, no independent playback",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Vivo_%28film%29",
+            "https://www.commonsensemedia.org/movie-reviews/vivo"
+          ],
+          "on_screen": "Andrés dies before he can perform his song for Marta. Vivo travels with Gabi to deliver it.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The journey gives remembrance a concrete task that the bereaved friends can accomplish together.",
+            "age": "7+",
+            "age_rationale": "The loss occurs early. Children may want to discuss why the song still matters after Andrés dies.",
+            "theme_ratings": [
+              {
+                "name": "Faithfulness and remembrance",
+                "score": 5,
+                "rating_rationale": "Vivo carries Andrés’s song to honor his friend’s wish.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Vivo_%28film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/vivo"
+                ]
+              },
+              {
+                "name": "Friendship across differences",
+                "score": 4,
+                "rating_rationale": "The journey asks Vivo and Gabi to cooperate despite different temperaments.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Vivo_%28film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/vivo"
+                ]
+              },
+              {
+                "name": "Grief and separation",
+                "score": 4,
+                "rating_rationale": "The death of Andrés drives the plot and shapes the characters’ emotions.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Vivo_%28film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/vivo"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Partial scene accounts only. See the separate screening record where available."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2020-thecroodsanewage",
+          "title": "The Croods: A New Age",
+          "year": 2020,
+          "version": "2020 The Croods: A New Age, original feature release; published accounts, no independent playback",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://themoviespoiler.com/movies/the-croods-a-new-age/",
+            "https://www.commonsensemedia.org/movie-reviews/the-croods-a-new-age"
+          ],
+          "on_screen": "Eep and Dawn travel beyond the wall. Both households take part in rescuing family members from the punch monkeys.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The parents learn hospitality through shared risk, following the example of their daughters’ friendship.",
+            "age": "7+",
+            "age_rationale": "The kidnapping and large animals can be frightening. Explain why the wall also keeps the families apart.",
+            "theme_ratings": [
+              {
+                "name": "Hospitality and cooperation",
+                "score": 5,
+                "rating_rationale": "Sharing a home and working together bring both households beyond their suspicions.",
+                "sources": [
+                  "https://themoviespoiler.com/movies/the-croods-a-new-age/",
+                  "https://www.commonsensemedia.org/movie-reviews/the-croods-a-new-age"
+                ]
+              },
+              {
+                "name": "Friendship across differences",
+                "score": 4,
+                "rating_rationale": "New friendships make it harder for the parents to insist on separation.",
+                "sources": [
+                  "https://themoviespoiler.com/movies/the-croods-a-new-age/",
+                  "https://www.commonsensemedia.org/movie-reviews/the-croods-a-new-age"
+                ]
+              },
+              {
+                "name": "Possessiveness and exclusion",
+                "score": 4,
+                "rating_rationale": "Household status and control strain relations between the families.",
+                "sources": [
+                  "https://themoviespoiler.com/movies/the-croods-a-new-age/",
+                  "https://www.commonsensemedia.org/movie-reviews/the-croods-a-new-age"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Partial scene accounts only. See the separate screening record where available."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2020-overthemoon",
+          "title": "Over the Moon",
+          "year": 2020,
+          "version": "2020 Over the Moon, original feature release; published accounts, no independent playback",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Over_the_Moon_%282020_film%29",
+            "https://www.commonsensemedia.org/movie-reviews/over-the-moon"
+          ],
+          "on_screen": "Following her mother’s death, Fei Fei travels to the moon. She and Chang’e encounter one another in the chamber of sadness.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Fei Fei’s growing welcome for her changed family coexists with love for her mother.",
+            "age": "7+",
+            "age_rationale": "A parent’s death and remarriage shape the adventure. The chamber scene may be difficult for bereaved children.",
+            "theme_ratings": [
+              {
+                "name": "Openness to love after loss",
+                "score": 5,
+                "rating_rationale": "Fei Fei learns that welcoming people can coexist with missing her mother.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Over_the_Moon_%282020_film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/over-the-moon"
+                ]
+              },
+              {
+                "name": "Family patience",
+                "score": 4,
+                "rating_rationale": "The changes at home give Fei Fei reasons to see what others need as well.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Over_the_Moon_%282020_film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/over-the-moon"
+                ]
+              },
+              {
+                "name": "Grief and struggle with change",
+                "score": 4,
+                "rating_rationale": "Bereavement and the fear of losing family connections drive her journey.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Over_the_Moon_%282020_film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/over-the-moon"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Partial scene accounts only. See the separate screening record where available."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2019-abominable",
+          "title": "Abominable",
+          "year": 2019,
+          "version": "2019 Abominable, original feature release; published accounts, no independent playback",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Abominable_%282019_film%29",
+            "https://www.commonsensemedia.org/movie-reviews/abominable"
+          ],
+          "on_screen": "Yi finds a yeti on the roof. She and her friends try to return him to his family while an expedition pursues him.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Yi’s first act of shelter grows into a sustained commitment to a creature the expedition wants to possess.",
+            "age": "7+",
+            "age_rationale": "The pursuit can be intense. Discuss why playing the violin brings back memories of Yi’s father.",
+            "theme_ratings": [
+              {
+                "name": "Compassion and helping a stranger",
+                "score": 5,
+                "rating_rationale": "Yi takes responsibility for getting a frightened creature back to his family.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Abominable_%282019_film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/abominable"
+                ]
+              },
+              {
+                "name": "Friendship during grief",
+                "score": 4,
+                "rating_rationale": "The journey gives Yi reasons to reconnect while she still misses her father.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Abominable_%282019_film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/abominable"
+                ]
+              },
+              {
+                "name": "Exploiting a creature",
+                "score": 4,
+                "rating_rationale": "The pursuers treat Everest as something to capture and use.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Abominable_%282019_film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/abominable"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Partial scene accounts only. See the separate screening record where available."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2018-thegrinch",
+          "title": "The Grinch",
+          "year": 2018,
+          "version": "2018 The Grinch, original feature release; published accounts, no independent playback",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://readthespirit.com/visual-parables/the-grinch-2018/?print=pdf#page=2",
+            "https://www.commonsensemedia.org/movie-reviews/dr-seuss-the-grinch"
+          ],
+          "on_screen": "The Grinch hears the Whos singing after he takes their gifts. He brings the stolen goods back and Cindy-Lou invites him to dinner.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Restitution and welcome work together. The Whos have already shown that their celebration can survive the loss of presents.",
+            "age": "7+",
+            "age_rationale": "The theft may worry younger children. The singing and invitation give concrete reassurance.",
+            "theme_ratings": [
+              {
+                "name": "Generosity and welcome",
+                "score": 5,
+                "rating_rationale": "Cindy Lou’s concern for others and the town’s openness change how the Grinch sees them.",
+                "sources": [
+                  "https://readthespirit.com/visual-parables/the-grinch-2018/?print=pdf#page=2",
+                  "https://www.commonsensemedia.org/movie-reviews/dr-seuss-the-grinch"
+                ]
+              },
+              {
+                "name": "Joy beyond possessions",
+                "score": 5,
+                "rating_rationale": "The celebration continues when its material things are missing.",
+                "sources": [
+                  "https://readthespirit.com/visual-parables/the-grinch-2018/?print=pdf#page=2",
+                  "https://www.commonsensemedia.org/movie-reviews/dr-seuss-the-grinch"
+                ]
+              },
+              {
+                "name": "Resentment and theft",
+                "score": 4,
+                "rating_rationale": "The Grinch tries to ease his hurt by taking other people’s gifts.",
+                "sources": [
+                  "https://readthespirit.com/visual-parables/the-grinch-2018/?print=pdf#page=2",
+                  "https://www.commonsensemedia.org/movie-reviews/dr-seuss-the-grinch"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Partial scene accounts only. See the separate screening record where available."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2018-smallfoot",
+          "title": "Smallfoot",
+          "year": 2018,
+          "version": "2018 Smallfoot, original feature release; published accounts, no independent playback",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Smallfoot",
+            "https://www.commonsensemedia.org/movie-reviews/smallfoot"
+          ],
+          "on_screen": "Migo encounters a human. The Stonekeeper explains the history hidden by the village’s rules and the danger he fears.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Migo’s questions challenge deception. The leader’s protective motive makes his choices understandable while leaving the cost to the villagers visible.",
+            "age": "7+",
+            "age_rationale": "Explain the violence in the Stonekeeper’s account and why Migo doubts the accepted story.",
+            "theme_ratings": [
+              {
+                "name": "Truthfulness and curiosity",
+                "score": 5,
+                "rating_rationale": "Migo’s experience forces the community to face a claim it would rather dismiss.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Smallfoot",
+                  "https://www.commonsensemedia.org/movie-reviews/smallfoot"
+                ]
+              },
+              {
+                "name": "Hospitality across fear",
+                "score": 4,
+                "rating_rationale": "Percy and Migo learn from meeting a person on the other side of the story.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Smallfoot",
+                  "https://www.commonsensemedia.org/movie-reviews/smallfoot"
+                ]
+              },
+              {
+                "name": "Deception for control or attention",
+                "score": 5,
+                "rating_rationale": "The Stonekeeper protects the shared account and Percy considers a false sighting for ratings.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Smallfoot",
+                  "https://www.commonsensemedia.org/movie-reviews/smallfoot"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Partial scene accounts only. See the separate screening record where available."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2016-sing",
+          "title": "Sing",
+          "year": 2016,
+          "version": "2016 Sing, original feature release; published accounts, no independent playback",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Sing_%282016_American_film%29",
+            "https://www.commonsensemedia.org/movie-reviews/sing"
+          ],
+          "on_screen": "A misprinted flyer promises a prize Buster cannot pay. After the theater floods the performers regroup, and Meena performs.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Meena’s courage deserves admiration; Buster’s failure to correct the prize claim puts others’ trust at risk.",
+            "age": "7+",
+            "age_rationale": "Prepare for the flood and collapsing building. Ask why contestants relied on the promised prize.",
+            "theme_ratings": [
+              {
+                "name": "Courage to use a gift",
+                "score": 4,
+                "rating_rationale": "Several performers move from anxiety or disappointment toward a genuine attempt to sing.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Sing_%282016_American_film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/sing"
+                ]
+              },
+              {
+                "name": "Encouragement and teamwork",
+                "score": 4,
+                "rating_rationale": "Performers help one another when the theater and their plans fall apart.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Sing_%282016_American_film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/sing"
+                ]
+              },
+              {
+                "name": "Dishonest promises",
+                "score": 3,
+                "rating_rationale": "Buster advertises a prize he cannot pay; the crisis exposes the risk, though comic tone softens the wrongdoing.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Sing_%282016_American_film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/sing"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Partial scene accounts only. See the separate screening record where available."
+          },
+          "studio_status": "repository_proposal_only"
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
@@ -18644,12 +19192,23 @@
     {
       "movie_id": "catalog-2020-onward",
       "path": "editorial/stage4-screening-evidence-catalog-2020-onward.json",
-      "blob": "c8b8192c754d06a088014fbcbefa8cb1dbb61d80",
-      "edition": "Original release as described by published coverage; exact cut not independently played",
-      "source_scope": "Published film coverage; no full-film playback",
-      "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Independently verify exact release and full-film coverage; apply the same descriptive standards to all relationships."
+      "blob": "54965bf3970a89752deecd0a3fced296fed935f8",
+      "edition": "2020 Onward, original US English theatrical release targeted. Playback edition unverified.",
+      "source_scope": "A brief spoken reference in a conversation about parenting supports the incidental-reference estimate.",
+      "proposed_prominence": 1,
+      "review_status": "scene_and_proposed_prominence_corroborated_owner_review_pending",
+      "next_action": "Compare the stop and any later references with US English audio and captions. Localized dialogue needs separate verification.",
+      "worker_observation": "During the traffic stop Ian impersonates his mother’s boyfriend and describes parenting stress. Officer Spector replies with an example about her girlfriend’s daughter.",
+      "sources": [
+        "https://media.glaad.org/wp-content/uploads/2021/12/20061314/GLAAD-2021-STUDIO-RESPONSIBILITY-INDEX_0-91d.pdf#page=32",
+        "https://www.latimes.com/entertainment-arts/movies/story/2020-03-10/onward-lgbtq-representation-disney-pixar",
+        "https://bluecatscreenplay.com/wp-content/uploads/2024/03/Onward-Script.pdf#page=79",
+        "https://www.washingtonpost.com/comics/2022/06/17/lightyear-same-sex-couple-kiss/",
+        "https://theweek.com/culture/1014325/lightyear-disney-lgbtq-representation"
+      ],
+      "checked_url": "https://www.eonline.com/news/1125191/pixar-s-onward-features-disney-s-first-animated-openly-lgbtq-character",
+      "independent_source_check": "The officer’s parenting remark about her girlfriend’s daughter supports an incidental reference (1).",
+      "prior_revision": "c8b8192c754d06a088014fbcbefa8cb1dbb61d80"
     },
     {
       "movie_id": "catalog-2022-dcleagueofsuperpets",
@@ -18664,22 +19223,41 @@
     {
       "movie_id": "catalog-2022-lightyear",
       "path": "editorial/stage4-screening-evidence-catalog-2022-lightyear.json",
-      "blob": "e38673335334ff894e45c00d692f630420c8588b",
-      "edition": "Original release as described by published coverage; exact cut not independently played",
-      "source_scope": "Published film coverage; no full-film playback",
-      "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Independently verify exact release and full-film coverage; apply the same descriptive standards to all relationships."
+      "blob": "b35d4c26c8c2b128ac19fffb272a4a675d844c77",
+      "edition": "2022 Lightyear, original US English theatrical release targeted. Playback edition unverified.",
+      "source_scope": "The relationship is depicted in several milestones concentrated in the first act. Its lasting importance to Buzz is distinct from the couple’s on-screen duration. This supports the minor relationship estimate.",
+      "proposed_prominence": 2,
+      "review_status": "scene_and_proposed_prominence_corroborated_owner_review_pending",
+      "next_action": "Compare the engagement dialogue, anniversary and later references in the US theatrical edition. Shot durations and localized cuts are unchecked.",
+      "worker_observation": "Between test flights Alisha tells Buzz she is engaged. Later visits show her marriage, a kiss and family milestones. Her granddaughter subsequently joins Buzz’s adventure.",
+      "sources": [
+        "https://assets.glaad.org/m/3235608fa1547fcf/original/GLAAD-2023-Studio-Responsibility-Index.pdf#page=69",
+        "https://www.latimes.com/entertainment-arts/movies/story/2022-06-20/lightyear-alisha-hawthorne-pixar-lgbtq-representation-kiss",
+        "https://www.dexerto.com/tv-movies/is-there-a-gay-kiss-in-lightyear-same-sex-kiss-scene-explained-1847320/",
+        "https://www.washingtonpost.com/comics/2022/06/17/lightyear-same-sex-couple-kiss/"
+      ],
+      "checked_url": "https://glaad.org/sri/2023/walt-disney-company/",
+      "independent_source_check": "Alisha’s engagement and marriage recur within the time-jump sequence, supporting a minor relationship estimate (2).",
+      "prior_revision": "e38673335334ff894e45c00d692f630420c8588b"
     },
     {
       "movie_id": "catalog-2022-strangeworld",
       "path": "editorial/stage4-screening-evidence-catalog-2022-strangeworld.json",
-      "blob": "7b1310a9950b0865190917c296524e6d4a62003a",
-      "edition": "Original release as described by published coverage; exact cut not independently played",
-      "source_scope": "Published film coverage; no full-film playback",
-      "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Independently verify exact release and full-film coverage; apply the same descriptive standards to all relationships."
+      "blob": "d6d520145fb3c8cae652175821fb9249210c2cf7",
+      "edition": "2022 Strange World, original US English theatrical release targeted. Playback edition unverified.",
+      "source_scope": "These separated story beats support a recurring secondary relationship during the Clade family adventure. The estimate measures narrative recurrence.",
+      "proposed_prominence": 3,
+      "review_status": "scene_and_proposed_prominence_corroborated_owner_review_pending",
+      "next_action": "Match the opening encounter, advice and closing sequence to the theatrical cut and check for further appearances.",
+      "worker_observation": "Searcher teases Ethan about Diazo near the beginning. Later Ethan seeks Jaeger’s advice about asking Diazo out. The ending presents the two together.",
+      "sources": [
+        "https://assets.glaad.org/m/3235608fa1547fcf/original/GLAAD-2023-Studio-Responsibility-Index.pdf#page=70",
+        "https://www.pluggedin.com/movie-reviews/strange-world-2022/",
+        "https://theweek.com/culture/1014325/lightyear-disney-lgbtq-representation"
+      ],
+      "checked_url": "https://assets.glaad.org/m/3235608fa1547fcf/original/GLAAD-2023-Studio-Responsibility-Index.pdf#page=70",
+      "independent_source_check": "The opening crush, advice conversation and couple in the ending support a recurring secondary relationship (3).",
+      "prior_revision": "7b1310a9950b0865190917c296524e6d4a62003a"
     },
     {
       "movie_id": "film-freakier-friday-2025",
@@ -19864,6 +20442,130 @@
       "proposed_prominence": null,
       "review_status": "source_checked_limited_scope",
       "next_action": "Check Warren’s clinic encounter, the dialogue surrounding the treatment and the separate relationship storylines in the 2006 release."
+    },
+    {
+      "movie_id": "batch1-1991-beauty-and-the-beast",
+      "path": "editorial/stage4-screening-evidence-batch1-1991-beauty-and-the-beast.json",
+      "blob": "ea120070bf179608886a15a3f05a3d1500e10d98",
+      "edition": "1991 Beauty and the Beast, original US English theatrical release targeted. Playback edition unverified.",
+      "worker_observation": "Gaston pursues Belle and LeFou praises Gaston in the tavern. The final ballroom partner change discussed in remake coverage is from 2017.",
+      "source_scope": "The song documents admiration. Neither that performance nor scenes added for the remake establish the animated character’s orientation.",
+      "sources": [
+        "https://d23.com/a-to-z/beauty-and-the-beast-film/",
+        "https://www.cbsnews.com/news/beauty-and-the-beast-9-ways-the-new-movie-is-different/",
+        "https://time.com/4702119/beauty-and-the-beast-differences-original-version/"
+      ],
+      "checked_url": "https://www.cbsnews.com/news/beauty-and-the-beast-director-confirms-openly-gay-character-in-the-live-action-remake/",
+      "independent_source_check": "The ballroom moment reported for the 2017 remake cannot establish a finding in the 1991 animation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the tavern and final ballroom in the original animated theatrical cut."
+    },
+    {
+      "movie_id": "batch1-1994-the-lion-king",
+      "path": "editorial/stage4-screening-evidence-batch1-1994-the-lion-king.json",
+      "blob": "51bff0d731f1270184626f448847fdff30b8143f",
+      "edition": "1994 The Lion King, original US English theatrical release targeted. Playback edition unverified.",
+      "worker_observation": "Timon performs a hula as he and Pumbaa distract the hyenas for Simba. A different musical number replaces it in the 2019 remake.",
+      "source_scope": "The dance is a brief diversion. Costume and performance are insufficient to classify the characters’ relationship.",
+      "sources": [
+        "https://www.radiotimes.com/movies/the-lion-king-1994-v-2019-what-they-changed-and-what-stayed-the-same/",
+        "https://www.watchmojo.com/articles/top-10-differences-between-the-lion-king-1994-2019",
+        "https://clip.cafe/the-lion-king-1994/hyenas-s1/"
+      ],
+      "checked_url": "https://clip.cafe/the-lion-king-1994/hyenas-s1/",
+      "independent_source_check": "The hula functions as a diversion for the hyenas in the animated feature.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the lead-in, costume and duration in the original 1994 animated release."
+    },
+    {
+      "movie_id": "catalog-1985-thegoonies",
+      "path": "editorial/stage4-screening-evidence-catalog-1985-thegoonies.json",
+      "blob": "b48bb3ca8447139179e3fe4127e030454e01a600",
+      "edition": "1985 The Goonies, original US English theatrical release targeted. Playback edition unverified.",
+      "worker_observation": "In the dark tunnel Andy mistakes Mikey for Brand and kisses him. The screenplay explicitly describes the mistaken identification.",
+      "source_scope": "This is a discrete mistaken-identity gag. Script directions do not establish the length of the released shot.",
+      "sources": [
+        "https://assets.scriptslug.com/live/pdf/scripts/the-goonies-1985.pdf#page=102",
+        "https://www.imdb.com/title/tt0089218/parentalguide/"
+      ],
+      "checked_url": "https://assets.scriptslug.com/live/pdf/scripts/the-goonies-1985.pdf?v=1729115019#page=102",
+      "independent_source_check": "The screenplay explicitly identifies the mistaken kiss in the tunnel.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the tunnel kiss and subsequent braces dialogue in the theatrical cut, then review other jokes independently."
+    },
+    {
+      "movie_id": "catalog-1989-thelittlemermaid",
+      "path": "editorial/stage4-screening-evidence-catalog-1989-thelittlemermaid.json",
+      "blob": "ec95cff497f7d911637dc902d6cbac875abd6852",
+      "edition": "1989 The Little Mermaid, original US English theatrical release targeted. Playback edition unverified.",
+      "worker_observation": "Ursula takes the human appearance of Vanessa and attempts to marry Eric. Ariel and Eric’s courtship and the interrupted wedding occur in the animated feature.",
+      "source_scope": "Divine’s influence on Ursula’s design is documented production history. The depicted transformation is part of the deception plot. Neither establishes Ursula’s identity.",
+      "sources": [
+        "https://d23.com/a-to-z/little-mermaid-the-film/",
+        "https://en.wikipedia.org/wiki/The_Little_Mermaid_%281989_film%29",
+        "https://time.com/6282514/little-mermaid-ursula-drag-queen-divine/"
+      ],
+      "checked_url": "https://en.wikipedia.org/wiki/Ursula_%28The_Little_Mermaid%29",
+      "independent_source_check": "Divine’s influence concerns Ursula’s design. Character identity cannot be inferred from that inspiration.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the lagoon, transformation and wedding barge in the 1989 theatrical cut separately from the live-action version."
+    },
+    {
+      "movie_id": "catalog-2020-hamilton",
+      "path": "editorial/stage4-screening-evidence-catalog-2020-hamilton.json",
+      "blob": "8f6bb2e0b66c1634db910606770072f12afdf992",
+      "edition": "2020 Hamilton, original US English streaming release targeted. Playback edition unverified.",
+      "worker_observation": "A second-act musical number depicts Hamilton’s affair with Maria Reynolds. Eliza subsequently burns letters after the affair becomes public.",
+      "source_scope": "A guide to the 2020 Disney+ film places the affair number at 1:29:21–1:33:17. These are reported timestamps. Historical correspondence and touring performances are separate evidence.",
+      "sources": [
+        "https://sambairdconsulting.com/ctwg-hamilton/",
+        "https://kids-in-mind.com/h/hamilton-parents-guide-movie-review-rating.htm",
+        "https://en.wikipedia.org/wiki/Hamilton_%282020_film%29"
+      ],
+      "checked_url": "https://sambairdconsulting.com/ctwg-hamilton/",
+      "independent_source_check": "The viewing guide times the affair number on its own Disney+ copy; timing remains source-reported.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the wedding toast, second-act number and ensemble staging in the 2020 recording; exclude later theatrical presentation timings."
+    },
+    {
+      "movie_id": "catalog-2020-thecroodsanewage",
+      "path": "editorial/stage4-screening-evidence-catalog-2020-thecroodsanewage.json",
+      "blob": "146e3a818dc284edbe136b0a79235205e67d992f",
+      "edition": "2020 The Croods: A New Age, original US English theatrical release targeted. Playback edition unverified.",
+      "worker_observation": "Eep and Guy kiss. Eep befriends Dawn after meeting the Bettermans. The director discusses the choice to develop the girls’ friendship.",
+      "source_scope": "The parental guide describes the couple’s affection. The director’s account distinguishes the friendship from a hypothetical love triangle.",
+      "sources": [
+        "https://kids-in-mind.com/c/croods-a-new-age-parents-guide-movie-review-rating.htm",
+        "https://www.animationscoop.com/interview-director-joel-crawford-on-the-croods-a-new-age/",
+        "https://raisingchildren.net.au/guides/movie-reviews/croods%2C-the-a-new-age"
+      ],
+      "checked_url": "https://www.animationscoop.com/interview-director-joel-crawford-on-the-croods-a-new-age/",
+      "independent_source_check": "The director describes Eep and Dawn as friends. The film separately depicts Eep and Guy’s affection.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the girls’ outing, parental matchmaking and closing scenes in the 2020 feature."
+    },
+    {
+      "movie_id": "catalog-2023-peterpanandwendy",
+      "path": "editorial/stage4-screening-evidence-catalog-2023-peterpanandwendy.json",
+      "blob": "3a98efb5c8280c1ce29dbb2fdf4dea70c46e86cf",
+      "edition": "2023 Peter Pan & Wendy, original US English streaming release targeted. Playback edition unverified.",
+      "worker_observation": "Wendy meets a group called the Lost Boys that includes girls. Trailer dialogue has Wendy question the name; a review of the released film confirms the group’s composition.",
+      "source_scope": "The name concerns group membership. It does not establish any individual child’s orientation or gender identity.",
+      "sources": [
+        "https://www.newyorker.com/goings-on-about-town/movies/peter-pan-and-wendy",
+        "https://abc17news.com/entertainment/cnn-entertainment/2023/02/28/peter-pan-wendy-trailer-sparks-disney-nostalgia-with-live-action-update-of-animated-classic/"
+      ],
+      "checked_url": "https://www.newyorker.com/goings-on-about-town/movies/peter-pan-and-wendy",
+      "independent_source_check": "Reviews confirm girls are members of the Lost Boys. Group membership alone establishes no relationship or identity finding.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the exact line in the 2023 Disney+ feature and review later group scenes."
     }
   ]
 }

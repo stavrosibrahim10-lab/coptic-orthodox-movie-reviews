@@ -2,6 +2,16 @@
 
 Status: in progress. The opening catalog has 315 films, including 59 without a first review and 100 with a Stage 4 audit proposal. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 2, batch 44
+
+The checkpoint now contains 261 distinct audited proposals. This batch adds Chicken Run: Dawn of the Nugget (2023), Minions: The Rise of Gru (2022), Sonic the Hedgehog 2 (2022), Vivo (2021), The Croods: A New Age (2020), Over the Moon (2020), Abominable (2019), The Grinch (2018), Smallfoot (2018), Sing (2016). It records sourced scenes, proposed verdicts, three supported theme ratings per title and separate age guidance. Sources identify the released features; direct viewing and Studio saves are unverified.
+
+Ten evidence file revisions were reconciled, comprising seven first notes and three updated estimates. Onward’s traffic-stop reference supports 1, Lightyear’s first-act family milestones support 2, and Strange World’s recurring romance supports 3 on the prominence scale. These estimates describe narrative frequency. Release reconciliation remains open pending edition and coverage checks. The checkpoint records film-specific next steps, including comparison of Onward’s original US audio with localized dialogue. Of 315 titles, 94 have linked notes, 221 lack a linked note, 290 lack a numerical assessment, and 315 have unresolved release screening.
+
+There have been 54 new audits today, six short of the daily target. Completing the remaining 54 by the end of December 3 Eastern requires about 1.7 per hour. Clearing screening would require close to ten independent reconciliations per hour. Evidence coverage remains the release bottleneck.
+
+The ledger generated identically twice. All 315 unique catalog IDs passed draft validation, including the original 59 exactly once. The workflow suite passed 27 of 30 tests: Studio registration returned 119 versus 1 expected, the library had 202 versus 201 expected, and the interpretation-display assertion failed. Other outstanding checks include 27 titles missing a source-linked content category, 214 biblical parallels and 214 patristic checks.
+
 ## December 2, batch 43
 
 Ten new source-linked draft audits bring coverage to 251 of 315. The films are Kubo and the Two Strings (2016), Pocahontas (1995), Cinderella (1950), Snow White and the Seven Dwarfs (1937), Sleeping Beauty (1959), Alice in Wonderland (1951), The Rescuers Down Under (1990), Hercules (1997), Tarzan (1999), Atlantis: The Lost Empire (2001). Each entry records the documented action, proposed verdict, age guidance and three individually justified theme scores. Additional baseline ratings remain outside this batch’s verification. For Pocahontas, the checkpoint distinguishes Disney’s dramatization from the historical account.
@@ -46,7 +56,7 @@ The ledger now tracks 27 screening notes by catalog ID and the checkpoint pins t
 
 ## Current Stage 4 audit
 
-The catalog contains 315 distinct IDs. All 59 original queue titles now have first drafts, and all 315 catalog titles have review records with ledger-recorded validation passes. The rolling checkpoint contains Stage 4 proposals for 251 films, leaving 64 existing records awaiting this audit. All original queue IDs occur exactly once in the catalog. Full screening and editorial approval remain outstanding.
+The catalog contains 315 distinct IDs. All 59 original queue titles now have first drafts, and all 315 catalog titles have review records with ledger-recorded validation passes. The rolling checkpoint contains Stage 4 proposals for 261 films, leaving 54 existing records awaiting this audit. All original queue IDs occur exactly once in the catalog. Full screening and editorial approval remain outstanding.
 
 Batch 11 independently checked the seven new queue drafts. Their saved draft files contain the proposed assessments. The checkpoint records scene evidence, the reason for each theme score, age guidance and outstanding screening fields. Six film-wide LGBTQ prominence scores remain open in this batch. The New Mutants carries a documented proposal of 4. Private Studio saves are unverified. Human acceptance is pending.
 
@@ -115,7 +125,7 @@ Batch 37 (December 1): IF; The Journey to Bethlehem; Jesus Revolution; Matilda t
 
 ## Recovery schedule
 
-The original November 30 completion deadline cannot be met without lowering evidence standards. Prioritize the remaining 64 audit proposals at a target of 60 per productive day (coverage target December 3), with independent screening in parallel. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
+The original November 30 completion deadline cannot be met without lowering evidence standards. Prioritize the remaining 54 audit proposals at a target of 60 per productive day (coverage target December 3), with independent screening in parallel. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
 
 ## Release decision
 
