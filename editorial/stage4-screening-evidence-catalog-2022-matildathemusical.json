@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2022-matildathemusical",
+  "title": "Matilda the Musical",
+  "year": 2022,
+  "version": "2022 catalog feature; linked feature-specific materials; exact cut not independently played",
+  "checked_at": "2026-12-02",
+  "observation": "In the film ending, Matilda and Miss Honey agree to look after each other and sing together as the story shows their new family life.",
+  "source_scope": "The Los Angeles Times reports on the film-specific duet and montage with the creators. The child–caregiver bond is the context. Stage-performance guides describe a different ending.",
+  "sources": [
+    "https://www.latimes.com/entertainment-arts/movies/story/2022-12-26/netflix-matilda-the-musical-movie-ending-song"
+  ],
+  "proposed_score": null,
+  "prominence": "Whole-film prominence unresolved.",
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Review the Netflix 2022 feature, including the stories Matilda narrates, separately from stage or 1996 adaptations."
+}

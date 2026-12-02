@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-1995-toy-story",
+  "title": "Toy Story",
+  "year": 1995,
+  "version": "1995 catalog feature; linked feature-specific materials; exact cut not independently played",
+  "checked_at": "2026-12-02",
+  "observation": "Hannah seats Buzz with dolls for a pretend tea party and calls him Mrs. Nesbit. This is a child assigning a toy a role during play.",
+  "source_scope": "Screenplay scene in Hannah’s bedroom and clip listing identify the context. A costume and play name do not establish a romantic relationship or identity.",
+  "sources": [
+    "https://8flix.com/assets/screenplays/t/tt0114709/Toy%20Story-1995-screenplay-by-Joss-Whedon-Andrew-Stanton-Joel-Cohen-and-Alec-Sokolow.pdf#page=82",
+    "https://www.youtube.com/watch?v=bULeOpzwErw"
+  ],
+  "proposed_score": null,
+  "prominence": "Whole-film prominence unresolved.",
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Review the 1995 feature, including Woody and Bo Peep’s interactions, to inventory actual relationships separately from pretend play."
+}
