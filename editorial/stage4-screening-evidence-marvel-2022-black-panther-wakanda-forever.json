@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2022-black-panther-wakanda-forever",
+  "title": "Black Panther: Wakanda Forever",
+  "year": 2022,
+  "version": "2022 theatrical version retaining the Ayo/Aneka exchange; Kuwait theatrical edit excluded",
+  "checked_at": "2026-12-02",
+  "observation": "Aneka kisses Ayo’s forehead and Ayo addresses her affectionately as her love.",
+  "source_scope": "A seconds-long intimate exchange directly documented for the uncut release. Vanity Fair confirms the Kuwait release removed it.",
+  "sources": [
+    "https://www.vanityfair.com/hollywood/2022/11/black-panther-kuwait-lgbtq-cut",
+    "https://emanuellevy.com/review/black-panther-wakanda-forever-brief-gay-scene-cut-for-kuwait-release/"
+  ],
+  "prior_ledger_score": 1,
+  "proposed_score": 1,
+  "score_status": "evidence_supported_prominence_estimate_pending_independent_review",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Match the catalog viewing territory to this cut before reconciling the existing 1."
+}

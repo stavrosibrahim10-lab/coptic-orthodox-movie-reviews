@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1998-mulan",
+  "title": "Mulan",
+  "year": 1998,
+  "version": "1998 Disney animated theatrical feature",
+  "checked_at": "2026-12-02",
+  "observation": "Mulan takes her father’s place in the army and serves alongside Shang under a male disguise.",
+  "source_scope": "The military disguise is explicit. Reading attraction or gender identity into the disguise is interpretation.",
+  "sources": [
+    "https://intersections.anu.edu.au/issue2/Mulanreview.html",
+    "https://www.rogerebert.com/reviews/mulan-1998"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_scope_for_film_wide_score",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the training and homecoming sequences in the animated release for explicit dialogue before proposing a score."
+}

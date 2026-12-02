@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2019-captain-marvel",
+  "title": "Captain Marvel",
+  "year": 2019,
+  "version": "2019 theatrical feature",
+  "checked_at": "2026-12-02",
+  "observation": "At the Rambeau home, Monica helps Carol piece together her past through family memories. Maria and Carol have a shared history as pilots.",
+  "source_scope": "The actor describes the friendship during production. Recollection and family closeness alone do not establish a romantic partnership.",
+  "sources": [
+    "https://www.motionpictures.org/page/258/?a=init&c=index&commentid=content_21-53777-1&iframe=1&m=comment",
+    "https://editorial.rottentomatoes.com/article/captain-marvel-set-visit-interview-lashana-lynch/"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_scope_for_film_wide_score",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Review the reunion and subsequent dialogue in the released film for explicit relationship language."
+}
