@@ -18016,6 +18016,558 @@
           "studio_status": "repository_proposal_only"
         }
       ]
+    },
+    {
+      "number": 43,
+      "date": "2026-12-02",
+      "review_completion_branch": "editorial/stage-4-completion",
+      "review_completion_ledger": "editorial/review-completion.tsv",
+      "films": [
+        {
+          "movie_id": "catalog-2016-kuboandthetwostrings",
+          "title": "Kubo and the Two Strings",
+          "year": 2016,
+          "version": "2016 Kubo and the Two Strings, original feature release. Published scene accounts; independent playback unverified.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Kubo_and_the_Two_Strings",
+            "https://www.commonsensemedia.org/movie-reviews/kubo-and-the-two-strings"
+          ],
+          "on_screen": "The villagers offer the amnesiac Moon King a new account of his life. Kubo calls on memories of his family.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The community chooses mercy after suffering loss. Remembering the dead gives Kubo a reason to move beyond revenge.",
+            "age": "10+",
+            "age_rationale": "Threatening relatives and the loss of caregivers can be especially upsetting after bereavement.",
+            "theme_ratings": [
+              {
+                "name": "Family love and remembrance",
+                "score": 5,
+                "rating_rationale": "Remembering his parents sustains Kubo through the climax.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Kubo_and_the_Two_Strings",
+                  "https://www.commonsensemedia.org/movie-reviews/kubo-and-the-two-strings"
+                ]
+              },
+              {
+                "name": "Compassion after conflict",
+                "score": 4,
+                "rating_rationale": "The villagers extend mercy to a defeated enemy in the final encounter.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Kubo_and_the_Two_Strings",
+                  "https://www.commonsensemedia.org/movie-reviews/kubo-and-the-two-strings"
+                ]
+              },
+              {
+                "name": "Supernatural imagery and combat",
+                "score": 4,
+                "rating_rationale": "Supernatural relatives repeatedly threaten Kubo and his protectors.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Kubo_and_the_Two_Strings",
+                  "https://www.commonsensemedia.org/movie-reviews/kubo-and-the-two-strings"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Published scene accounts do not establish whole-feature coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-1995-pocahontas",
+          "title": "Pocahontas",
+          "year": 1995,
+          "version": "1995 Pocahontas, original feature release. Published scene accounts; independent playback unverified.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://d23.com/a-to-z/pocahontas-film/",
+            "https://www.commonsensemedia.org/movie-reviews/pocahontas",
+            "https://www.smithsonianmag.com/history/true-story-pocahontas-more-complicated-than-you-might-think-180962649/"
+          ],
+          "on_screen": "Pocahontas intervenes when Smith faces execution, as settlers and Powhatan people prepare for armed conflict.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "The intervention offers a model of peacemaking. The fictional romance calls for a separate conversation about the historical child.",
+            "age": "10+",
+            "age_rationale": "Explain the fictionalized history before viewing and discuss the slurs and armed confrontation.",
+            "theme_ratings": [
+              {
+                "name": "Peacemaking across hostility",
+                "score": 4,
+                "rating_rationale": "She puts herself between the two sides at the decisive moment.",
+                "sources": [
+                  "https://d23.com/a-to-z/pocahontas-film/",
+                  "https://www.commonsensemedia.org/movie-reviews/pocahontas",
+                  "https://www.smithsonianmag.com/history/true-story-pocahontas-more-complicated-than-you-might-think-180962649/"
+                ]
+              },
+              {
+                "name": "Historical distortion",
+                "score": 4,
+                "rating_rationale": "The invented romance changes the age and relationship of central historical figures.",
+                "sources": [
+                  "https://d23.com/a-to-z/pocahontas-film/",
+                  "https://www.commonsensemedia.org/movie-reviews/pocahontas",
+                  "https://www.smithsonianmag.com/history/true-story-pocahontas-more-complicated-than-you-might-think-180962649/"
+                ]
+              },
+              {
+                "name": "Racism and armed conflict",
+                "score": 4,
+                "rating_rationale": "Hostile group rhetoric leads to preparations for lethal violence.",
+                "sources": [
+                  "https://d23.com/a-to-z/pocahontas-film/",
+                  "https://www.commonsensemedia.org/movie-reviews/pocahontas",
+                  "https://www.smithsonianmag.com/history/true-story-pocahontas-more-complicated-than-you-might-think-180962649/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Published scene accounts do not establish whole-feature coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-1950-cinderella",
+          "title": "Cinderella",
+          "year": 1950,
+          "version": "1950 Cinderella, original feature release. Published scene accounts; independent playback unverified.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Cinderella_%281950_film%29",
+            "https://www.commonsensemedia.org/movie-reviews/cinderella"
+          ],
+          "on_screen": "Lady Tremaine locks Cinderella upstairs during the slipper fitting. The mice try to get her the key.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Her care for the animals bears fruit when they risk helping her escape. The household’s abuse makes that loyalty consequential.",
+            "age": "7+",
+            "age_rationale": "Confinement by a caregiver may trouble children more than the magical changes at the ball.",
+            "theme_ratings": [
+              {
+                "name": "Kindness in adversity",
+                "score": 5,
+                "rating_rationale": "Cinderella repeatedly cares for animals while being mistreated herself.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Cinderella_%281950_film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/cinderella"
+                ]
+              },
+              {
+                "name": "Hope and friendship",
+                "score": 4,
+                "rating_rationale": "The mice repay her friendship during the rescue.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Cinderella_%281950_film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/cinderella"
+                ]
+              },
+              {
+                "name": "Family cruelty",
+                "score": 4,
+                "rating_rationale": "The lockout continues a pattern of controlling her work and freedom.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Cinderella_%281950_film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/cinderella"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Published scene accounts do not establish whole-feature coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-1937-snowwhiteandthesevendwarfs",
+          "title": "Snow White and the Seven Dwarfs",
+          "year": 1937,
+          "version": "1937 Snow White and the Seven Dwarfs, original feature release. Published scene accounts; independent playback unverified.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_%28film%29",
+            "https://www.commonsensemedia.org/movie-reviews/snow-white-and-the-seven-dwarfs"
+          ],
+          "on_screen": "The huntsman lets Snow White escape. The disguised Queen brings the girl a poisoned apple.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "The huntsman’s mercy and the shared life at the cottage offer examples of care. The prolonged pursuit and apparent death complicate the recommendation.",
+            "age": "7+",
+            "age_rationale": "Prepare for the frightening forest, the Queen’s disguise and the apparent death after the apple.",
+            "theme_ratings": [
+              {
+                "name": "Kindness and hospitality",
+                "score": 4,
+                "rating_rationale": "Hospitality shapes the cottage sequences.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_%28film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/snow-white-and-the-seven-dwarfs"
+                ]
+              },
+              {
+                "name": "Jealousy and obsession with beauty",
+                "score": 5,
+                "rating_rationale": "The Queen consults the mirror and renews her pursuit after the first murder order fails.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_%28film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/snow-white-and-the-seven-dwarfs"
+                ]
+              },
+              {
+                "name": "Poison and fairy-tale sorcery",
+                "score": 4,
+                "rating_rationale": "Disguise and poison drive the climactic deception.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_%28film%29",
+                  "https://www.commonsensemedia.org/movie-reviews/snow-white-and-the-seven-dwarfs"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Published scene accounts do not establish whole-feature coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-1959-sleepingbeauty",
+          "title": "Sleeping Beauty",
+          "year": 1959,
+          "version": "1959 Sleeping Beauty, original feature release. Published scene accounts; independent playback unverified.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://movies.disney.com/sleeping-beauty",
+            "https://childrenandmedia.org.au/movie-reviews/movies/sleeping-beauty-1959"
+          ],
+          "on_screen": "The fairies raise Aurora away from court. After the spindle curse takes effect, Phillip faces Maleficent in dragon form.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "The fairies’ guardianship and Phillip’s courage merit admiration. Aurora has little say in the confrontation deciding her future.",
+            "age": "7+",
+            "age_rationale": "The spell at the spindle and the dragon’s flames may frighten children comfortable with the songs.",
+            "theme_ratings": [
+              {
+                "name": "Loyal care and protection",
+                "score": 4,
+                "rating_rationale": "The fairies give years to Aurora’s protection.",
+                "sources": [
+                  "https://movies.disney.com/sleeping-beauty",
+                  "https://childrenandmedia.org.au/movie-reviews/movies/sleeping-beauty-1959"
+                ]
+              },
+              {
+                "name": "Courage against intimidation",
+                "score": 4,
+                "rating_rationale": "Phillip faces a dragon to reach Aurora.",
+                "sources": [
+                  "https://movies.disney.com/sleeping-beauty",
+                  "https://childrenandmedia.org.au/movie-reviews/movies/sleeping-beauty-1959"
+                ]
+              },
+              {
+                "name": "Coercion through a curse",
+                "score": 4,
+                "rating_rationale": "The threat made over an infant governs her upbringing and culminates at the spindle.",
+                "sources": [
+                  "https://movies.disney.com/sleeping-beauty",
+                  "https://childrenandmedia.org.au/movie-reviews/movies/sleeping-beauty-1959"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Published scene accounts do not establish whole-feature coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-1951-aliceinwonderland",
+          "title": "Alice in Wonderland",
+          "year": 1951,
+          "version": "1951 Alice in Wonderland, original feature release. Published scene accounts; independent playback unverified.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://catalog.afi.com/Film/6980-ALICE-INWONDERLAND",
+            "https://www.commonsensemedia.org/movie-reviews/alice-in-wonderland"
+          ],
+          "on_screen": "Alice faces an accusation, chaotic testimony and threats of execution at the Queen’s court. She challenges the proceedings.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Alice’s objections expose an unjust ruler. The dream’s shifting rules give her few opportunities to build a fair alternative.",
+            "age": "7+",
+            "age_rationale": "Explain the dream setting and prepare younger viewers for the court turning on Alice.",
+            "theme_ratings": [
+              {
+                "name": "Curiosity and perseverance",
+                "score": 3,
+                "rating_rationale": "Alice persists through disorienting encounters while trying to find her way.",
+                "sources": [
+                  "https://catalog.afi.com/Film/6980-ALICE-INWONDERLAND",
+                  "https://www.commonsensemedia.org/movie-reviews/alice-in-wonderland"
+                ]
+              },
+              {
+                "name": "Resistance to cruel power",
+                "score": 3,
+                "rating_rationale": "She voices objections as the court turns against her.",
+                "sources": [
+                  "https://catalog.afi.com/Film/6980-ALICE-INWONDERLAND",
+                  "https://www.commonsensemedia.org/movie-reviews/alice-in-wonderland"
+                ]
+              },
+              {
+                "name": "Threats and arbitrary punishment",
+                "score": 3,
+                "rating_rationale": "Threats of execution recur and dominate the trial.",
+                "sources": [
+                  "https://catalog.afi.com/Film/6980-ALICE-INWONDERLAND",
+                  "https://www.commonsensemedia.org/movie-reviews/alice-in-wonderland"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Published scene accounts do not establish whole-feature coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-1990-therescuersdownunder",
+          "title": "The Rescuers Down Under",
+          "year": 1990,
+          "version": "1990 The Rescuers Down Under, original feature release. Published scene accounts; independent playback unverified.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Rescuers_Down_Under",
+            "https://www.commonsensemedia.org/movie-reviews/the-rescuers-down-under"
+          ],
+          "on_screen": "Cody frees Marahute from a trap. McLeach captures Cody in pursuit of the eagle and later puts him in danger above crocodiles.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Cody risks his safety for the eagle. The rescue extends the same duty of care to a child who cannot escape alone.",
+            "age": "10+",
+            "age_rationale": "The abduction and crocodile sequence sustain the threat to a child over several scenes.",
+            "theme_ratings": [
+              {
+                "name": "Mercy toward creatures",
+                "score": 5,
+                "rating_rationale": "Cody’s rescue begins the conflict and he continues to protect the eagle.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/The_Rescuers_Down_Under",
+                  "https://www.commonsensemedia.org/movie-reviews/the-rescuers-down-under"
+                ]
+              },
+              {
+                "name": "Greed and cruelty",
+                "score": 4,
+                "rating_rationale": "McLeach uses a captive child to pursue his quarry.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/The_Rescuers_Down_Under",
+                  "https://www.commonsensemedia.org/movie-reviews/the-rescuers-down-under"
+                ]
+              },
+              {
+                "name": "Kidnapping and danger",
+                "score": 4,
+                "rating_rationale": "The kidnapping escalates to a visible threat of death over the water.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/The_Rescuers_Down_Under",
+                  "https://www.commonsensemedia.org/movie-reviews/the-rescuers-down-under"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Published scene accounts do not establish whole-feature coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-1997-hercules",
+          "title": "Hercules",
+          "year": 1997,
+          "version": "1997 Hercules, original feature release. Published scene accounts; independent playback unverified.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://harbor.klnpa.org/iup/islandora/object/iup%3A997/datastream/PDF/download/citation.pdf#page=98",
+            "https://www.commonsensemedia.org/movie-reviews/hercules"
+          ],
+          "on_screen": "Hercules enters the river of the dead to retrieve Meg and chooses life with her over a place on Olympus.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "His decisive act costs him something public acclaim could never purchase. Service becomes the measure of heroism.",
+            "age": "10+",
+            "age_rationale": "Explain the mythological setting. Meg’s death and Hercules aging in the river may need discussion.",
+            "theme_ratings": [
+              {
+                "name": "Self-sacrificial love",
+                "score": 5,
+                "rating_rationale": "He risks his life in the river to retrieve Meg.",
+                "sources": [
+                  "https://harbor.klnpa.org/iup/islandora/object/iup%3A997/datastream/PDF/download/citation.pdf#page=98",
+                  "https://www.commonsensemedia.org/movie-reviews/hercules"
+                ]
+              },
+              {
+                "name": "Humility beyond fame",
+                "score": 4,
+                "rating_rationale": "He declines divine status after the rescue.",
+                "sources": [
+                  "https://harbor.klnpa.org/iup/islandora/object/iup%3A997/datastream/PDF/download/citation.pdf#page=98",
+                  "https://www.commonsensemedia.org/movie-reviews/hercules"
+                ]
+              },
+              {
+                "name": "Pagan deity and underworld imagery",
+                "score": 4,
+                "rating_rationale": "The underworld and river of souls are central to the resolution.",
+                "sources": [
+                  "https://harbor.klnpa.org/iup/islandora/object/iup%3A997/datastream/PDF/download/citation.pdf#page=98",
+                  "https://www.commonsensemedia.org/movie-reviews/hercules"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Published scene accounts do not establish whole-feature coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-1999-tarzan",
+          "title": "Tarzan",
+          "year": 1999,
+          "version": "1999 Tarzan, original feature release. Published scene accounts; independent playback unverified.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://d23.com/a-to-z/tarzan-film/",
+            "https://www.commonsensemedia.org/movie-reviews/tarzan"
+          ],
+          "on_screen": "Kala takes in the orphaned Tarzan. Clayton’s expedition later captures gorillas, and Tarzan acts to free them.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Kala makes belonging an obligation of love. Tarzan honors that bond by returning to defend his family.",
+            "age": "10+",
+            "age_rationale": "Early deaths, animal attacks and later capture threaten caregivers as well as children.",
+            "theme_ratings": [
+              {
+                "name": "Family love beyond biology",
+                "score": 5,
+                "rating_rationale": "Kala raises Tarzan despite opposition in the group.",
+                "sources": [
+                  "https://d23.com/a-to-z/tarzan-film/",
+                  "https://www.commonsensemedia.org/movie-reviews/tarzan"
+                ]
+              },
+              {
+                "name": "Protection of the vulnerable",
+                "score": 4,
+                "rating_rationale": "Tarzan intervenes when the gorillas are taken captive.",
+                "sources": [
+                  "https://d23.com/a-to-z/tarzan-film/",
+                  "https://www.commonsensemedia.org/movie-reviews/tarzan"
+                ]
+              },
+              {
+                "name": "Greed and exploitation",
+                "score": 4,
+                "rating_rationale": "Clayton exploits the expedition’s access to capture the animals.",
+                "sources": [
+                  "https://d23.com/a-to-z/tarzan-film/",
+                  "https://www.commonsensemedia.org/movie-reviews/tarzan"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Published scene accounts do not establish whole-feature coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2001-atlantisthelostempire",
+          "title": "Atlantis: The Lost Empire",
+          "year": 2001,
+          "version": "2001 Atlantis: The Lost Empire, original feature release. Published scene accounts; independent playback unverified.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.imdb.com/title/tt0230011/plotsummary/",
+            "https://www.commonsensemedia.org/movie-reviews/atlantis-the-lost-empire"
+          ],
+          "on_screen": "Rourke confines Kida after the crystal joins with her. Milo opposes its removal and members of the expedition turn against Rourke.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "The crew’s change of allegiance makes restitution possible. The expedition also raises questions about who can claim a community’s resources.",
+            "age": "10+",
+            "age_rationale": "Explain why removal of the crystal threatens the whole city. Confinement and armed pursuit can be intense.",
+            "theme_ratings": [
+              {
+                "name": "Respect for others and their home",
+                "score": 4,
+                "rating_rationale": "Milo defends the inhabitants’ claim to their power source.",
+                "sources": [
+                  "https://www.imdb.com/title/tt0230011/plotsummary/",
+                  "https://www.commonsensemedia.org/movie-reviews/atlantis-the-lost-empire"
+                ]
+              },
+              {
+                "name": "Courage against betrayal",
+                "score": 4,
+                "rating_rationale": "The crew breaks ranks with its armed commander to help return Kida.",
+                "sources": [
+                  "https://www.imdb.com/title/tt0230011/plotsummary/",
+                  "https://www.commonsensemedia.org/movie-reviews/atlantis-the-lost-empire"
+                ]
+              },
+              {
+                "name": "Colonial greed and exploitation",
+                "score": 4,
+                "rating_rationale": "Rourke treats a captive person and the city’s means of survival as objects for sale.",
+                "sources": [
+                  "https://www.imdb.com/title/tt0230011/plotsummary/",
+                  "https://www.commonsensemedia.org/movie-reviews/atlantis-the-lost-empire"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Published scene accounts do not establish whole-feature coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
@@ -19133,6 +19685,185 @@
       "proposed_prominence": null,
       "review_status": "source_checked_limited_scope",
       "next_action": "Match the screening copy to the BBFC edition record, then check other dialogue and background appearances outside the framing and wedding scenes."
+    },
+    {
+      "movie_id": "batch1-2004-the-incredibles",
+      "path": "editorial/stage4-screening-evidence-batch1-2004-the-incredibles.json",
+      "blob": "2604f8dced27a6d8fe9f97716efd22098a99e223",
+      "edition": "2004 The Incredibles, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+      "worker_observation": "Helen finds Bob embracing Mirage after Mirage releases him. The screenplay also introduces Violet watching Tony at school.",
+      "source_scope": "The embrace is part of a misunderstanding within the marriage. Violet’s attraction is a separate school subplot. The material reviewed does not document an affair.",
+      "sources": [
+        "https://assets.scriptslug.com/live/pdf/scripts/the-incredibles-2004.pdf#page=96",
+        "https://reactormag.com/an-animated-superfamily-the-incredibles/",
+        "https://f004.backblazeb2.com/file/screenplays/posts/the-incredibles-2004/scripts/The%20Incredibles%20-%20Screenplay.pdf#page=23"
+      ],
+      "checked_url": "https://www.sellingyourscreenplay.com/wp-content/uploads/screenplay/scripts/The-Incredibles.pdf#page=97",
+      "independent_source_check": "The script places Helen’s arrival at the embrace. It supports a misunderstanding, without establishing infidelity.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the release cut’s cell sequence, Violet’s final conversation with Tony and incidental dialogue throughout."
+    },
+    {
+      "movie_id": "batch1-2008-wall-e",
+      "path": "editorial/stage4-screening-evidence-batch1-2008-wall-e.json",
+      "blob": "29438bcbd6543d3a0d56ab4a80d79b9a94d496b4",
+      "edition": "2008 WALL-E, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+      "worker_observation": "EVE watches the people in Hello, Dolly! hold hands and looks at her own hands. In a separate scene aboard the Axiom, John lowers his hand and touches Mary’s.",
+      "source_scope": "Hand-holding recurs in the robots’ courtship. The human passengers’ touch is a separate event. The excerpts document gestures without establishing identities.",
+      "sources": [
+        "https://f004.backblazeb2.com/file/screenplays/posts/wall-e-2008/scripts/Wall-E%20-%20Release.pdf#page=64",
+        "https://f004.backblazeb2.com/file/screenplays/posts/wall-e-2008/scripts/Wall-E%20-%20Release.pdf#page=94",
+        "https://f004.backblazeb2.com/file/screenplays/posts/wall-e-2008/scripts/Wall-E%20-%20Release.pdf#page=58"
+      ],
+      "checked_url": "https://f004.backblazeb2.com/file/screenplays/posts/wall-e-2008/scripts/Wall-E%20-%20Release.pdf#page=64",
+      "independent_source_check": "Indexed screenplay pages support the hand-holding motif. The direct screenplay PDF could not be opened; no release-cut viewing.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the embedded movie, subsequent robot gestures and background passenger pairings visually against the released feature."
+    },
+    {
+      "movie_id": "batch1-2022-puss-in-boots-the-last-wish",
+      "path": "editorial/stage4-screening-evidence-batch1-2022-puss-in-boots-the-last-wish.json",
+      "blob": "3db474a2d1ac3a1309857081cb3ab9e5231751ab",
+      "edition": "2022 Puss in Boots: The Last Wish, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+      "worker_observation": "Puss discusses the wedding in Santa Coloma with Kitty and his fear outside the church. In a separate conversation, Goldilocks tells the bears she wants a family and Papa Bear offers to help.",
+      "source_scope": "The former partners’ wedding is a relationship subplot. Goldilocks’s wish concerns family belonging. The studio screenplay distinguishes the speakers and contexts.",
+      "sources": [
+        "https://pibfyc.dreamworks.com/wp-content/uploads/2023/02/PUSS-IN-BOOTS_THE-LAST-WISH_Screenplay.pdf#page=92",
+        "https://pibfyc.dreamworks.com/wp-content/uploads/2023/02/PUSS-IN-BOOTS_THE-LAST-WISH_Screenplay.pdf#page=85",
+        "https://pibfyc.dreamworks.com/wp-content/uploads/2023/02/PUSS-IN-BOOTS_THE-LAST-WISH_Screenplay.pdf#page=115"
+      ],
+      "checked_url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=puss-in-boots-the-last-wish",
+      "independent_source_check": "The accessible transcript places the couple’s exchange at the missed Santa Coloma wedding. The studio PDF could not be opened directly.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Compare both conversations and their resolutions with the release cut, including gestures and any background scenes omitted from dialogue."
+    },
+    {
+      "movie_id": "bbfc-2009-up",
+      "path": "editorial/stage4-screening-evidence-bbfc-2009-up.json",
+      "blob": "1eef28ac033ae83efd3b346ab03d327d523cd31f",
+      "edition": "2009 Up, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+      "worker_observation": "An early montage follows Carl and Ellie from their wedding through their married life, ending with Carl alone after Ellie dies.",
+      "source_scope": "Contemporary reporting times the dialogue-free montage at about four minutes. It establishes the marriage and gives context for Carl’s grief. That duration applies to this sequence only.",
+      "sources": [
+        "https://www.sfchronicle.com/movies/article/couple-s-up-montage-helps-fill-in-backstory-3228013.php",
+        "https://catalog.afi.com/Film/55789-UP",
+        "https://assets.scriptslug.com/live/pdf/scripts/up-2009.pdf?v=1729115055#page=11"
+      ],
+      "checked_url": "https://www.latimes.com/archives/la-xpm-2009-jun-07-ca-upmontage7-story.html",
+      "independent_source_check": "Contemporary reporting describes the dialogue-free married-life montage as about four minutes. This is a timing for that sequence alone.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review later scrapbook scenes and incidental visual references in the 2009 feature, excluding separately released shorts."
+    },
+    {
+      "movie_id": "catalog-1992-homealone2lostinnewyork",
+      "path": "editorial/stage4-screening-evidence-catalog-1992-homealone2lostinnewyork.json",
+      "blob": "3b3e72cf5416c7a3803584fc5cd047f507f8dafa",
+      "edition": "1992 Home Alone 2: Lost in New York, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+      "worker_observation": "Kevin plays a gangster film when hotel staff enter his suite. The recorded speaker lists alleged kissing partners, including Cliff. The staff react because a colleague has that name.",
+      "source_scope": "A brief joke about misdirected dialogue. The allegation on the television and the reaction in the hotel are separate events. Neither documents a kiss between hotel employees.",
+      "sources": [
+        "https://www.imdb.com/title/tt0104431/quotes/?item=qt0411571",
+        "https://www.imdb.com/title/tt0104431/quotes/?item=qt4580767",
+        "https://homealone.fandom.com/wiki/Home_Alone_2%3A_Lost_in_New_York/Transcript"
+      ],
+      "checked_url": "https://www.imdb.com/title/tt0104431/quotes/?item=qt0411571",
+      "independent_source_check": "Indexed dialogue places the accusations on a television recording and identifies Cliff as a hotel employee. Direct IMDb access failed.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Compare the uncut gangster-film sequence with Kevin’s rearranged playback and check other dialogue in the 1992 feature."
+    },
+    {
+      "movie_id": "catalog-1993-thesandlot",
+      "path": "editorial/stage4-screening-evidence-catalog-1993-thesandlot.json",
+      "blob": "4238af0663e3cf60a6a189aa2dc25026bef86c94",
+      "edition": "1993 The Sandlot, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+      "worker_observation": "Squints pretends to need rescue at the pool and takes the lifeguard by surprise with a kiss. In a separate exchange between rival teams, playing like a girl is used as an insult.",
+      "source_scope": "The pool scene turns on deception and consent. The playground insult invokes a gender stereotype. Neither establishes anyone’s orientation.",
+      "sources": [
+        "https://www.highdefdigest.com/news/show/Luke_Hickman/Fun_Stuff/The_Sandlot/HDD_Interviews_The_Sandlot_WriterDirector_David_Mickey_Evans_and_Actor_Daniel_Zacapa/12225",
+        "https://kids-in-mind.com/s/sandlot_1993__112.htm",
+        "https://assets.scriptslug.com/live/pdf/scripts/the-sandlot-1993.pdf#page=63"
+      ],
+      "checked_url": "https://bluray.highdefdigest.com/news/show/Luke_Hickman/Fun_Stuff/The_Sandlot/HDD_Interviews_The_Sandlot_WriterDirector_David_Mickey_Evans_and_Actor_Daniel_Zacapa/12225",
+      "independent_source_check": "The director interview identifies Squints’s feigned emergency as the setup for the surprise kiss. Consent is the relevant conduct question.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check Wendy’s reaction, the closing narration and the full rival-team exchange in the original feature."
+    },
+    {
+      "movie_id": "catalog-2015-thepeanutsmovie",
+      "path": "editorial/stage4-screening-evidence-catalog-2015-thepeanutsmovie.json",
+      "blob": "4a37abf2e5dce60350dc9e4137135f2584d9d5e5",
+      "edition": "2015 The Peanuts Movie, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+      "worker_observation": "Charlie Brown wants the Little Red-Haired Girl to notice him. She chooses him as a pen pal. In Snoopy’s imagined adventure the Flying Ace tries to rescue Fifi.",
+      "source_scope": "The boy’s crush motivates repeated attempts to impress his classmate. Her offer concerns correspondence. Snoopy’s romance belongs to his fictional adventure.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Peanuts_Movie",
+        "https://thescriptsavant.com/movies/Peanuts.pdf#page=103",
+        "https://www.commonsensemedia.org/movie-reviews/the-peanuts-movie"
+      ],
+      "checked_url": "https://www.rottentomatoes.com/m/the_peanuts_movie",
+      "independent_source_check": "The feature synopsis corroborates Charlie Brown’s crush; the separate Snoopy fantasy is identified in the film account.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the farewell and pen-pal dialogue, fantasy sequences, and how classmates address each other in the 2015 feature."
+    },
+    {
+      "movie_id": "film-the-bad-guys-2022",
+      "path": "editorial/stage4-screening-evidence-film-the-bad-guys-2022.json",
+      "blob": "69f0cf81644685841c81d4b90254b5b436b2158b",
+      "edition": "2022 The Bad Guys, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+      "worker_observation": "During a heist Mr Shark uses a disguise and pretends to go into labour. At the gala Wolf dances with Diane while his friends perform.",
+      "source_scope": "The Australian classification record identifies simulated labour as a gag. The guide identifies a heist disguise and separately describes flirtation during the dance. The costume supplies no basis for an identity claim.",
+      "sources": [
+        "https://www.classification.gov.au/titles/bad-guys-7",
+        "https://www.pluggedin.com/movie-reviews/bad-guys-2022/",
+        "https://thebadguysfyc.dreamworks.com/wp-content/uploads/2023/01/TBG_Script-clean.pdf#page=79"
+      ],
+      "checked_url": "https://www.classification.gov.au/titles/bad-guys-7",
+      "independent_source_check": "The classifier describes Shark pretending to go into labour. This is a disguise gag during a heist; it gives no evidence of identity.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the duration and context of Shark’s disguises, the Wolf–Diane interactions and the gang’s reunion in the first feature, excluding the sequel."
+    },
+    {
+      "movie_id": "marvel-2000-x-men",
+      "path": "editorial/stage4-screening-evidence-marvel-2000-x-men.json",
+      "blob": "c1f19bdf846f3ece07c46c499939cd6440082cb9",
+      "edition": "2000 X-Men, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+      "worker_observation": "Rogue kisses a boy and her touch incapacitates him. In the screenplay she later tells Logan that the first boy she kissed was in a coma.",
+      "source_scope": "This encounter introduces the danger of Rogue’s power and explains her fear of touch. Dialogue from the production script needs comparison with the released soundtrack.",
+      "sources": [
+        "https://assets.scriptslug.com/live/pdf/scripts/x-men-2000.pdf?v=1729115064#page=84",
+        "https://assets.scriptslug.com/live/pdf/scripts/x-men-2000.pdf?v=1729115064#page=6",
+        "https://en.wikipedia.org/wiki/X-Men_%28film%29"
+      ],
+      "checked_url": "https://assets.scriptslug.com/live/pdf/scripts/x-men-2000.pdf?v=1729115064#page=84",
+      "independent_source_check": "The screenplay contains Rogue’s account of a boy falling into a coma after a kiss. Script dialogue is limited evidence for the final cut.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the opening kiss and later conversation in the 2000 theatrical cut. Keep family conversations introduced in subsequent films separate."
+    },
+    {
+      "movie_id": "marvel-2006-x-men-the-last-stand",
+      "path": "editorial/stage4-screening-evidence-marvel-2006-x-men-the-last-stand.json",
+      "blob": "fdcd14c7b65976297b94395e87e6c05c19e29377",
+      "edition": "2006 X-Men: The Last Stand, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+      "worker_observation": "Warren Worthington’s son has wings. His father finances a treatment to suppress mutant traits and campaigns for its use.",
+      "source_scope": "The treatment concerns fictional mutation. Critics discuss analogies to prejudice. A critical analogy does not identify the son’s sexual orientation or establish a romantic relationship.",
+      "sources": [
+        "https://www.rogerebert.com/reviews/x-men-the-last-stand-2006",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710712/"
+      ],
+      "checked_url": "https://www.rogerebert.com/reviews/x-men-the-last-stand-2006",
+      "independent_source_check": "The contemporary review describes the father’s campaign to suppress a fictional mutation. An analogy cannot establish his son’s orientation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check Warren’s clinic encounter, the dialogue surrounding the treatment and the separate relationship storylines in the 2006 release."
     }
   ]
 }
