@@ -2,6 +2,14 @@
 
 Status: in progress. The opening catalog has 315 films, including 59 without a first review and 100 with a Stage 4 audit proposal. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 2, batch 42
+
+Ten existing reviews received Stage 4 proposals: Pinocchio, The NeverEnding Story, E.T. the Extra-Terrestrial, Mary Poppins, Wolfwalkers, How to Train Your Dragon: The Hidden World, Treasure Planet, The Jungle Book, The Rescuers, Meet the Robinsons. The checkpoint identifies the original features, distinguishes documented scenes from proposed judgments, and records age guidance and supported theme ratings. These are repository drafts. Coverage is 241 of 315, with 74 still to audit. Today’s 34 additions leave 26 to reach the daily target. Finishing the remaining audits by the end of December 3 Eastern requires about two per hour.
+
+Ten additional screening notes received independent source checks, bringing the total to 77. All remain partial. The wolf’s costume in Shrek is documented separately from dialogue attributed to its sequel. Merida’s archery challenge in Brave is corroborated by posted dialogue. A screenplay or selective parental guide cannot establish film-wide absence or prominence. Each note records the required follow-up. All 315 release screenings remain unresolved; 290 lack a recorded numerical assessment. Closing them by the deadline would require over eight independently supported screenings per hour.
+
+The regenerated ledger contains 315 unique IDs, including every original queue ID exactly once. Repository draft validation passes for all 315. The ledger regenerates identically. Workflow tests: 27 passed, three failed (Studio registration count 119 versus 1, library count 202 versus 201, and the interpretation-display locator). Separately, 27 records have an open content category; 214 each have outstanding biblical-parallel and patristic checks. Owner acceptance remains pending.
+
 ## December 2, batch 41
 
 Nine additional existing reviews have Stage 4 proposals. Each entry identifies the feature, links scene sources, distinguishes the proposed verdict from the depicted action, and gives age guidance and reasons for individual rubric scores. Titles: The Sound of Music; The Hunchback of Notre Dame; The Boy and the Heron; Guillermo del Toro’s Pinocchio; The Chronicles of Narnia: Prince Caspian; The Chronicles of Narnia: The Voyage of the Dawn Treader; The Lord of the Rings: The Two Towers; The Lord of the Rings: The Return of the King; Ron’s Gone Wrong. Only the scores listed in the batch were assessed. There are 231 distinct audited proposals, 84 still to audit, and 24 added on December 2 so far. Meeting the 60-per-day goal requires 36 more today; reaching 315 by the end of December 3 requires roughly 49 per 24 hours from this run.
@@ -30,7 +38,7 @@ The ledger now tracks 27 screening notes by catalog ID and the checkpoint pins t
 
 ## Current Stage 4 audit
 
-The catalog contains 315 distinct IDs. All 59 original queue titles now have first drafts, and all 315 catalog titles have review records with ledger-recorded validation passes. The rolling checkpoint contains Stage 4 proposals for 231 films, leaving 84 existing records awaiting this audit. All original queue IDs occur exactly once in the catalog. Full screening and editorial approval remain outstanding.
+The catalog contains 315 distinct IDs. All 59 original queue titles now have first drafts, and all 315 catalog titles have review records with ledger-recorded validation passes. The rolling checkpoint contains Stage 4 proposals for 241 films, leaving 74 existing records awaiting this audit. All original queue IDs occur exactly once in the catalog. Full screening and editorial approval remain outstanding.
 
 Batch 11 independently checked the seven new queue drafts. Their saved draft files contain the proposed assessments. The checkpoint records scene evidence, the reason for each theme score, age guidance and outstanding screening fields. Six film-wide LGBTQ prominence scores remain open in this batch. The New Mutants carries a documented proposal of 4. Private Studio saves are unverified. Human acceptance is pending.
 
@@ -99,7 +107,7 @@ Batch 37 (December 1): IF; The Journey to Bethlehem; Jesus Revolution; Matilda t
 
 ## Recovery schedule
 
-The original November 30 completion deadline cannot be met without lowering evidence standards. Prioritize the remaining 84 audit proposals at a target of 60 per productive day (coverage target December 3), with independent screening in parallel. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
+The original November 30 completion deadline cannot be met without lowering evidence standards. Prioritize the remaining 74 audit proposals at a target of 60 per productive day (coverage target December 3), with independent screening in parallel. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
 
 ## Release decision
 

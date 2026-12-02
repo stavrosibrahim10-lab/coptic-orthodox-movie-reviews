@@ -17372,6 +17372,650 @@
           "studio_status": "repository_proposal_only"
         }
       ]
+    },
+    {
+      "number": 42,
+      "date": "2026-12-02",
+      "review_completion_branch": "editorial/stage-4-completion",
+      "review_completion_ledger": "editorial/review-completion.tsv",
+      "films": [
+        {
+          "movie_id": "catalog-1940-pinocchio",
+          "title": "Pinocchio",
+          "year": 1940,
+          "version": "1940 Pinocchio, original feature release. Evidence from published accounts; no independent playback.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/pinocchio",
+            "https://en.wikipedia.org/wiki/Pinocchio_%281940_film%29",
+            "https://www.imdb.com/title/tt0032910/plotsummary/"
+          ],
+          "on_screen": "Lampwick turns into a donkey on Pleasure Island. Pinocchio later goes into the sea to bring Geppetto home from Monstro.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The rescue gives conscience a concrete cost. Pinocchio risks his own life after earlier choices put him in danger.",
+            "age": "7+",
+            "age_rationale": "Consider whether the child can manage Lampwick’s prolonged change and the apparent loss at sea.",
+            "theme_ratings": [
+              {
+                "name": "Truthfulness and conscience",
+                "score": 5,
+                "rating_rationale": "Pinocchio faces repeated choices between deception, shortcuts and listening to wise counsel.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/pinocchio",
+                  "https://en.wikipedia.org/wiki/Pinocchio_%281940_film%29",
+                  "https://www.imdb.com/title/tt0032910/plotsummary/"
+                ]
+              },
+              {
+                "name": "Courage for someone else",
+                "score": 4,
+                "rating_rationale": "Pinocchio risks himself when Geppetto needs help.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/pinocchio",
+                  "https://en.wikipedia.org/wiki/Pinocchio_%281940_film%29",
+                  "https://www.imdb.com/title/tt0032910/plotsummary/"
+                ]
+              },
+              {
+                "name": "Peer pressure and exploitation",
+                "score": 4,
+                "rating_rationale": "Pleasure Island uses apparent freedom to draw the boys into danger.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/pinocchio",
+                  "https://en.wikipedia.org/wiki/Pinocchio_%281940_film%29",
+                  "https://www.imdb.com/title/tt0032910/plotsummary/"
+                ]
+              },
+              {
+                "name": "Smoking and frightening transformation",
+                "score": 3,
+                "rating_rationale": "The boys’ smoking and drinking accompany frightening consequences at Pleasure Island.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/pinocchio",
+                  "https://en.wikipedia.org/wiki/Pinocchio_%281940_film%29",
+                  "https://www.imdb.com/title/tt0032910/plotsummary/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "The cited scenes do not establish film-wide coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-1984-theneverendingstory",
+          "title": "The NeverEnding Story",
+          "year": 1984,
+          "version": "1984 The NeverEnding Story, original feature release. Evidence from published accounts; no independent playback.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/the-neverending-story",
+            "https://www.rogerebert.com/reviews/the-neverending-story-1984",
+            "https://en.wikipedia.org/wiki/The_NeverEnding_Story_%28film%29"
+          ],
+          "on_screen": "Atreyu tries to pull Artax out of the Swamps of Sadness. Bastian eventually calls a new name for the Childlike Empress.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Bastian’s decision to answer the Empress gives hope an active role, even though the story lets Atreyu experience a loss he cannot prevent.",
+            "age": "10+",
+            "age_rationale": "Discuss animal loss beforehand. Atreyu stays with his horse and still cannot rescue him.",
+            "theme_ratings": [
+              {
+                "name": "Courage and participation",
+                "score": 5,
+                "rating_rationale": "Bastian learns that the story requires an answer from him, even though he is afraid.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/the-neverending-story",
+                  "https://www.rogerebert.com/reviews/the-neverending-story-1984",
+                  "https://en.wikipedia.org/wiki/The_NeverEnding_Story_%28film%29"
+                ]
+              },
+              {
+                "name": "Imagination and hope",
+                "score": 4,
+                "rating_rationale": "Reading opens a world in which refusing despair has consequences.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/the-neverending-story",
+                  "https://www.rogerebert.com/reviews/the-neverending-story-1984",
+                  "https://en.wikipedia.org/wiki/The_NeverEnding_Story_%28film%29"
+                ]
+              },
+              {
+                "name": "Bullying and despair",
+                "score": 4,
+                "rating_rationale": "Bastian’s exclusion and the threat of the Nothing show different forms of isolation.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/the-neverending-story",
+                  "https://www.rogerebert.com/reviews/the-neverending-story-1984",
+                  "https://en.wikipedia.org/wiki/The_NeverEnding_Story_%28film%29"
+                ]
+              },
+              {
+                "name": "Animal loss and fantasy terror",
+                "score": 4,
+                "rating_rationale": "The swamp, menacing wolf and other frightening images can be deeply unsettling.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/the-neverending-story",
+                  "https://www.rogerebert.com/reviews/the-neverending-story-1984",
+                  "https://en.wikipedia.org/wiki/The_NeverEnding_Story_%28film%29"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "The cited scenes do not establish film-wide coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-1982-ettheextraterrestrial",
+          "title": "E.T. the Extra-Terrestrial",
+          "year": 1982,
+          "version": "1982 E.T. the Extra-Terrestrial, original feature release. Evidence from published accounts; no independent playback.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/et-the-extra-terrestrial",
+            "https://www.afi.com/afis-100-years-100-thrills/?id=1751558",
+            "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial"
+          ],
+          "on_screen": "Elliott shelters the stranded visitor. As their health deteriorates adults intervene. The children use bicycles to bring E.T. to his departure point, where Elliott says goodbye.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Elliott first makes room for a stranger and eventually accepts the pain of letting his friend go home.",
+            "age": "10+",
+            "age_rationale": "The medical separation and apparent death may be harder for a child than the bicycle pursuit.",
+            "theme_ratings": [
+              {
+                "name": "Hospitality and compassion",
+                "score": 5,
+                "rating_rationale": "Elliott offers shelter to a visitor who cannot provide it for himself.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/et-the-extra-terrestrial",
+                  "https://www.afi.com/afis-100-years-100-thrills/?id=1751558",
+                  "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial"
+                ]
+              },
+              {
+                "name": "Loyalty and letting go",
+                "score": 4,
+                "rating_rationale": "The children help E.T. return home even as the experience of friendship makes parting painful.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/et-the-extra-terrestrial",
+                  "https://www.afi.com/afis-100-years-100-thrills/?id=1751558",
+                  "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial"
+                ]
+              },
+              {
+                "name": "Capture, illness and fear",
+                "score": 4,
+                "rating_rationale": "Armed pursuit, medical intervention and an apparently dying character create prolonged tension.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/et-the-extra-terrestrial",
+                  "https://www.afi.com/afis-100-years-100-thrills/?id=1751558",
+                  "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "The cited scenes do not establish film-wide coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-1964-marypoppins",
+          "title": "Mary Poppins",
+          "year": 1964,
+          "version": "1964 Mary Poppins, original feature release. Evidence from published accounts; no independent playback.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/mary-poppins",
+            "https://assets.scriptslug.com/live/pdf/scripts/mary-poppins-1964.pdf#page=197"
+          ],
+          "on_screen": "George wants Michael to invest his tuppence at the bank. Later he mends the kite and takes the children out to fly it.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "George’s decision to spend time with his children repairs the neglect exposed by the argument about Michael’s money.",
+            "age": "7+",
+            "age_rationale": "Explain why a small deposit matters to Michael. The bank confrontation can be upsetting before the kite scene restores calm.",
+            "theme_ratings": [
+              {
+                "name": "Parental attention and reconciliation",
+                "score": 5,
+                "rating_rationale": "The parents learn to make room for the children’s needs and spend time with them.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/mary-poppins",
+                  "https://assets.scriptslug.com/live/pdf/scripts/mary-poppins-1964.pdf#page=197"
+                ]
+              },
+              {
+                "name": "Imagination and joy",
+                "score": 4,
+                "rating_rationale": "Music and playful ideas help the children and adults approach ordinary tasks differently.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/mary-poppins",
+                  "https://assets.scriptslug.com/live/pdf/scripts/mary-poppins-1964.pdf#page=197"
+                ]
+              },
+              {
+                "name": "Work and status crowding out family",
+                "score": 4,
+                "rating_rationale": "Mr. Banks’s attachment to his role at the bank keeps him from noticing the children’s unhappiness.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/mary-poppins",
+                  "https://assets.scriptslug.com/live/pdf/scripts/mary-poppins-1964.pdf#page=197"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "The cited scenes do not establish film-wide coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2020-wolfwalkers",
+          "title": "Wolfwalkers",
+          "year": 2020,
+          "version": "2020 Wolfwalkers, original feature release. Evidence from published accounts; no independent playback.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/wolfwalkers",
+            "https://bfidatadigipres.github.io/bfi%20families/2021/06/19/wolfwalkers/"
+          ],
+          "on_screen": "Robyn befriends Mebh. The Lord Protector exhibits Mebh’s mother captive in wolf form and the girls work to free her.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Learning who is inside the wolf changes what Robyn is willing to risk for Mebh and her family.",
+            "age": "10+",
+            "age_rationale": "The captive wolf is a child’s mother. Threats against her can feel more immediate than a woodland chase.",
+            "theme_ratings": [
+              {
+                "name": "Empathy and friendship",
+                "score": 5,
+                "rating_rationale": "Robyn’s relationship with Mebh changes whose safety she takes seriously.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/wolfwalkers",
+                  "https://bfidatadigipres.github.io/bfi%20families/2021/06/19/wolfwalkers/"
+                ]
+              },
+              {
+                "name": "Protecting family and community",
+                "score": 4,
+                "rating_rationale": "Robyn and her father face costs as they learn to care for others beyond their own household.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/wolfwalkers",
+                  "https://bfidatadigipres.github.io/bfi%20families/2021/06/19/wolfwalkers/"
+                ]
+              },
+              {
+                "name": "Coercion and prejudice",
+                "score": 4,
+                "rating_rationale": "The Protector insists on obedience and uses force against those who oppose him.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/wolfwalkers",
+                  "https://bfidatadigipres.github.io/bfi%20families/2021/06/19/wolfwalkers/"
+                ]
+              },
+              {
+                "name": "Folklore and armed peril",
+                "score": 4,
+                "rating_rationale": "Human-to-wolf transformations accompany armed confrontation and danger to the animals.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/wolfwalkers",
+                  "https://bfidatadigipres.github.io/bfi%20families/2021/06/19/wolfwalkers/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "The cited scenes do not establish film-wide coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2019-howtotrainyourdragonthehiddenworld",
+          "title": "How to Train Your Dragon: The Hidden World",
+          "year": 2019,
+          "version": "2019 How to Train Your Dragon: The Hidden World, original feature release. Evidence from published accounts; no independent playback.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/how-to-train-your-dragon-the-hidden-world",
+            "https://assets.scriptslug.com/live/pdf/scripts/how-to-train-your-dragon-the-hidden-world-2019.pdf?v=1729114927#page=90"
+          ],
+          "on_screen": "Grimmel captures the Light Fury. Hiccup ultimately lets Toothless leave with the dragons for the Hidden World.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Hiccup’s willingness to lose daily companionship gives weight to the film’s treatment of stewardship and freedom.",
+            "age": "10+",
+            "age_rationale": "Prepare for captured animals, armed pursuit and the lasting separation of the two friends.",
+            "theme_ratings": [
+              {
+                "name": "Love and freedom",
+                "score": 5,
+                "rating_rationale": "Hiccup considers Toothless’s future even when it means changing their relationship.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/how-to-train-your-dragon-the-hidden-world",
+                  "https://assets.scriptslug.com/live/pdf/scripts/how-to-train-your-dragon-the-hidden-world-2019.pdf?v=1729114927#page=90"
+                ]
+              },
+              {
+                "name": "Responsible leadership",
+                "score": 4,
+                "rating_rationale": "Keeping both villagers and dragons safe requires decisions that cost Hiccup something.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/how-to-train-your-dragon-the-hidden-world",
+                  "https://assets.scriptslug.com/live/pdf/scripts/how-to-train-your-dragon-the-hidden-world-2019.pdf?v=1729114927#page=90"
+                ]
+              },
+              {
+                "name": "Control and exploitation",
+                "score": 4,
+                "rating_rationale": "Grimmel’s hunting and pursuit are driven by a desire to dominate the dragons.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/how-to-train-your-dragon-the-hidden-world",
+                  "https://assets.scriptslug.com/live/pdf/scripts/how-to-train-your-dragon-the-hidden-world-2019.pdf?v=1729114927#page=90"
+                ]
+              },
+              {
+                "name": "Weapons and dragon peril",
+                "score": 4,
+                "rating_rationale": "Swords, axes, fire and venom are present through the action.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/how-to-train-your-dragon-the-hidden-world",
+                  "https://assets.scriptslug.com/live/pdf/scripts/how-to-train-your-dragon-the-hidden-world-2019.pdf?v=1729114927#page=90"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "The cited scenes do not establish film-wide coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2002-treasureplanet",
+          "title": "Treasure Planet",
+          "year": 2002,
+          "version": "2002 Treasure Planet, original feature release. Evidence from published accounts; no independent playback.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://d23.com/a-to-z/treasure-planet-film/",
+            "https://www.brightwalldarkroom.com/2024/02/22/treasure-planet-2002/",
+            "https://mouseplanet.com/the-strange-voyage-to-treasure-planet-part-one/7085/"
+          ],
+          "on_screen": "Silver mentors Jim aboard the ship and leads a mutiny. During the planet’s collapse he gives up the treasure to save Jim.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Silver’s rescue matters precisely because his earlier betrayal was real. Choosing Jim costs him the fortune he pursued.",
+            "age": "10+",
+            "age_rationale": "The mutiny makes a trusted caretaker dangerous. The final rescue unfolds as the ground falls away.",
+            "theme_ratings": [
+              {
+                "name": "Responsibility and courage",
+                "score": 4,
+                "rating_rationale": "Jim grows into a more reliable member of the expedition during dangerous moments.",
+                "sources": [
+                  "https://d23.com/a-to-z/treasure-planet-film/",
+                  "https://www.brightwalldarkroom.com/2024/02/22/treasure-planet-2002/",
+                  "https://mouseplanet.com/the-strange-voyage-to-treasure-planet-part-one/7085/"
+                ]
+              },
+              {
+                "name": "Mentorship and trust",
+                "score": 4,
+                "rating_rationale": "Silver teaches Jim skills but compromises the relationship through greed.",
+                "sources": [
+                  "https://d23.com/a-to-z/treasure-planet-film/",
+                  "https://www.brightwalldarkroom.com/2024/02/22/treasure-planet-2002/",
+                  "https://mouseplanet.com/the-strange-voyage-to-treasure-planet-part-one/7085/"
+                ]
+              },
+              {
+                "name": "Greed and betrayal",
+                "score": 4,
+                "rating_rationale": "The treasure hunt exposes how self-interest damages relationships.",
+                "sources": [
+                  "https://d23.com/a-to-z/treasure-planet-film/",
+                  "https://www.brightwalldarkroom.com/2024/02/22/treasure-planet-2002/",
+                  "https://mouseplanet.com/the-strange-voyage-to-treasure-planet-part-one/7085/"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "The cited scenes do not establish film-wide coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-1967-thejunglebook",
+          "title": "The Jungle Book",
+          "year": 1967,
+          "version": "1967 The Jungle Book, original feature release. Evidence from published accounts; no independent playback.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/the-jungle-book-1967",
+            "https://bfidatadigipres.github.io/making%20magic%3Cbr%3E100%20years%20of%20disney/2023/08/03/jungle-book/",
+            "https://en.wikipedia.org/wiki/The_Jungle_Book_%281967_film%29",
+            "https://doi.org/10.5406/19407610.19.1.02"
+          ],
+          "on_screen": "Kaa hypnotizes Mowgli. King Louie performs a swing number and asks for the secret of fire. Baloo intervenes when Shere Khan attacks the boy.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Baloo risks injury to protect Mowgli. Alongside that kindness, the staging of King Louie’s song warrants discussion of racial caricature, as documented in scholarship.",
+            "age": "7+",
+            "age_rationale": "The tiger attack and Kaa’s control can frighten younger children. Adults can discuss how music and images shape the portrayal of King Louie.",
+            "theme_ratings": [
+              {
+                "name": "Protective friendship",
+                "score": 4,
+                "rating_rationale": "Baloo and Bagheera risk themselves for Mowgli’s well-being.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/the-jungle-book-1967",
+                  "https://bfidatadigipres.github.io/making%20magic%3Cbr%3E100%20years%20of%20disney/2023/08/03/jungle-book/",
+                  "https://en.wikipedia.org/wiki/The_Jungle_Book_%281967_film%29",
+                  "https://doi.org/10.5406/19407610.19.1.02"
+                ]
+              },
+              {
+                "name": "Courage and belonging",
+                "score": 3,
+                "rating_rationale": "Mowgli faces dangers while learning where he may belong.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/the-jungle-book-1967",
+                  "https://bfidatadigipres.github.io/making%20magic%3Cbr%3E100%20years%20of%20disney/2023/08/03/jungle-book/",
+                  "https://en.wikipedia.org/wiki/The_Jungle_Book_%281967_film%29",
+                  "https://doi.org/10.5406/19407610.19.1.02"
+                ]
+              },
+              {
+                "name": "Racialized stereotypes",
+                "score": 4,
+                "rating_rationale": "The depiction of King Louie and monkeys draws on harmful dated caricature.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/the-jungle-book-1967",
+                  "https://bfidatadigipres.github.io/making%20magic%3Cbr%3E100%20years%20of%20disney/2023/08/03/jungle-book/",
+                  "https://en.wikipedia.org/wiki/The_Jungle_Book_%281967_film%29",
+                  "https://doi.org/10.5406/19407610.19.1.02"
+                ]
+              },
+              {
+                "name": "Animal threat and hypnosis",
+                "score": 2,
+                "rating_rationale": "A tiger menace and cartoon snake hypnosis create danger without realistic injury.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/the-jungle-book-1967",
+                  "https://bfidatadigipres.github.io/making%20magic%3Cbr%3E100%20years%20of%20disney/2023/08/03/jungle-book/",
+                  "https://en.wikipedia.org/wiki/The_Jungle_Book_%281967_film%29",
+                  "https://doi.org/10.5406/19407610.19.1.02"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "The cited scenes do not establish film-wide coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-1977-therescuers",
+          "title": "The Rescuers",
+          "year": 1977,
+          "version": "1977 The Rescuers, original feature release. Evidence from published accounts; no independent playback.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/the-rescuers",
+            "https://catalog.afi.com/Film/55897-THE-RESCUERS?cxt=filmography",
+            "https://en.wikipedia.org/wiki/The_Rescuers"
+          ],
+          "on_screen": "Medusa forces Penny down into a cave for a diamond. Water rises while Bernard and Bianca are below with Penny.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The rescuers stand beside Penny in the place where she is most vulnerable. Medusa’s demand exposes how greed turns a child into a means to an end.",
+            "age": "10+",
+            "age_rationale": "Penny cannot leave the flooded cave on her own. A child sensitive to confinement or coercion may need to wait.",
+            "theme_ratings": [
+              {
+                "name": "Protection of the vulnerable",
+                "score": 5,
+                "rating_rationale": "Bernard and Bianca take a risk to help a girl whose captor has more power.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/the-rescuers",
+                  "https://catalog.afi.com/Film/55897-THE-RESCUERS?cxt=filmography",
+                  "https://en.wikipedia.org/wiki/The_Rescuers"
+                ]
+              },
+              {
+                "name": "Courage and partnership",
+                "score": 4,
+                "rating_rationale": "The rescuers cooperate despite their differences and fears.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/the-rescuers",
+                  "https://catalog.afi.com/Film/55897-THE-RESCUERS?cxt=filmography",
+                  "https://en.wikipedia.org/wiki/The_Rescuers"
+                ]
+              },
+              {
+                "name": "Child exploitation",
+                "score": 5,
+                "rating_rationale": "Madame Medusa manipulates and endangers Penny for a treasure.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/the-rescuers",
+                  "https://catalog.afi.com/Film/55897-THE-RESCUERS?cxt=filmography",
+                  "https://en.wikipedia.org/wiki/The_Rescuers"
+                ]
+              },
+              {
+                "name": "Sustained child peril",
+                "score": 4,
+                "rating_rationale": "Water danger, crocodiles and threatening weapons recur.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/the-rescuers",
+                  "https://catalog.afi.com/Film/55897-THE-RESCUERS?cxt=filmography",
+                  "https://en.wikipedia.org/wiki/The_Rescuers"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "The cited scenes do not establish film-wide coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2007-meettherobinsons",
+          "title": "Meet the Robinsons",
+          "year": 2007,
+          "version": "2007 Meet the Robinsons, original feature release. Evidence from published accounts; no independent playback.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/meet-the-robinsons",
+            "https://en.wikipedia.org/wiki/Meet_the_Robinsons"
+          ],
+          "on_screen": "The Robinsons cheer Lewis after his invention fails. Goob’s lasting resentment drives his efforts to sabotage Lewis.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The family makes it safe for Lewis to try again. Goob shows how nursing a grievance can make someone else’s failure the goal.",
+            "age": "7+",
+            "age_rationale": "Talk through why the family cheers a failed experiment and why Goob keeps returning to an old hurt.",
+            "theme_ratings": [
+              {
+                "name": "Belonging and welcome",
+                "score": 5,
+                "rating_rationale": "A family embraces Lewis as he is rather than demanding perfection.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/meet-the-robinsons",
+                  "https://en.wikipedia.org/wiki/Meet_the_Robinsons"
+                ]
+              },
+              {
+                "name": "Persistence after mistakes",
+                "score": 4,
+                "rating_rationale": "Failed inventions become chances to learn, not reasons to give up.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/meet-the-robinsons",
+                  "https://en.wikipedia.org/wiki/Meet_the_Robinsons"
+                ]
+              },
+              {
+                "name": "Resentment and sabotage",
+                "score": 3,
+                "rating_rationale": "The antagonist lets past grievance grow into a plan to harm others.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/meet-the-robinsons",
+                  "https://en.wikipedia.org/wiki/Meet_the_Robinsons"
+                ]
+              },
+              {
+                "name": "Futuristic threats",
+                "score": 2,
+                "rating_rationale": "Robots, a dinosaur and dangerous inventions create comic peril.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/meet-the-robinsons",
+                  "https://en.wikipedia.org/wiki/Meet_the_Robinsons"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "The cited scenes do not establish film-wide coverage."
+          },
+          "studio_status": "repository_proposal_only"
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
@@ -18312,6 +18956,183 @@
       "proposed_prominence": null,
       "review_status": "source_checked_limited_scope",
       "next_action": "Check the club, island encounter and pawn dialogue in the theatrical cut; confirm whether there are additional references outside these sequences."
+    },
+    {
+      "movie_id": "batch1-2010-toy-story-3",
+      "path": "editorial/stage4-screening-evidence-batch1-2010-toy-story-3.json",
+      "blob": "de59ea1d01bd0f2e7499b2fe2fa1cd391c2bd37d",
+      "edition": "2010 English-language feature, Toy Story 3; original release targeted, no independently played copy",
+      "worker_observation": "Ken and Barbie meet at Sunnyside and compliment each other’s clothes. Other toys tease Ken about his accessories.",
+      "source_scope": "The meeting and teasing are attested separately. In an interview, the director explains the running joke in terms of Ken’s status as a toy marketed to girls. Clothing jokes are distinct from any on-screen statement of orientation.",
+      "sources": [
+        "https://assets.scriptslug.com/live/pdf/scripts/toy-story-3-2010.pdf?v=1729115051#page=36",
+        "https://www.imdb.com/title/tt0435761/characters/nm0000474",
+        "https://freshairarchive.org/segments/people-behind-pixars-toy-story-3"
+      ],
+      "checked_url": "https://assets.scriptslug.com/live/pdf/scripts/toy-story-3-2010.pdf?v=1729115051#page=36",
+      "independent_source_check": "The screenplay gives Ken and Barbie a compliment about clothing. It establishes their conversation only.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the wardrobe montage, disguise and closing letter in the 2010 feature to inventory the jokes and their speakers."
+    },
+    {
+      "movie_id": "bbfc-2001-shrek",
+      "path": "editorial/stage4-screening-evidence-bbfc-2001-shrek.json",
+      "blob": "34bcac3811e2f84468394c8ba49de15172d04d45",
+      "edition": "2001 English-language feature, Shrek; original release targeted, no independently played copy",
+      "worker_observation": "When Shrek opens his bed curtains at the swamp, the Big Bad Wolf is in the bed wearing a pink nightgown and cap.",
+      "source_scope": "A published shot analysis identifies a fairy-tale costume in a brief sight gag. The separate dialogue calling the wolf gender-confused is documented in Shrek 2.",
+      "sources": [
+        "https://zooscope.group.shef.ac.uk/shrek-dir-andrew-adamson-vicky-jenson-dreamworks-pictures-2001/",
+        "https://f004.backblazeb2.com/file/screenplays/posts/shrek-2001/scripts/Shrek%20-%20Scriptment.pdf#page=13",
+        "https://www.scripts.com/script-pdf-body.php?id=18070#page=15"
+      ],
+      "checked_url": "https://zooscope.group.shef.ac.uk/shrek-dir-andrew-adamson-vicky-jenson-dreamworks-pictures-2001/",
+      "independent_source_check": "The Sheffield shot analysis describes the wolf wearing a pink nightgown. The cited line from the sequel cannot establish dialogue in the 2001 film.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the wolf’s other appearances in the original English feature. Do not import the sequel’s line or assign an identity from clothing."
+    },
+    {
+      "movie_id": "bbfc-2012-brave",
+      "path": "editorial/stage4-screening-evidence-bbfc-2012-brave.json",
+      "blob": "2640bb8959e8a49acfabe0ffa178bb37a2d62989",
+      "edition": "2012 English-language feature, Brave; original release targeted, no independently played copy",
+      "worker_observation": "At the Highland Games, Merida invokes her standing as a firstborn and competes in archery for her own hand after the suitors shoot. She and her mother argue over the marriage arrangement.",
+      "source_scope": "The conflict over who chooses her future is central. Refusal of the proposed marriage alone does not identify a romantic preference.",
+      "sources": [
+        "https://www.pixar.com/brave",
+        "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=39799",
+        "https://en.wikipedia.org/wiki/Brave_%282012_film%29"
+      ],
+      "checked_url": "https://www.screenwritersnetwork.org/wp-content/uploads/2021/08/Brave-2012.pdf#page=8",
+      "independent_source_check": "The posted dialogue describes Merida competing in archery for her own hand. Declining a proposed marriage supplies no evidence of attraction.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the final settlement with the clans and other character dialogue in the 2012 English feature before drawing a film-wide conclusion."
+    },
+    {
+      "movie_id": "catalog-2000-theemperorsnewgroove",
+      "path": "editorial/stage4-screening-evidence-catalog-2000-theemperorsnewgroove.json",
+      "blob": "128d5e17dae1c1ba4d4a1a3e8d7508bf28263813",
+      "edition": "2000 English-language feature, The Emperor’s New Groove; original release targeted, no independently played copy",
+      "worker_observation": "After Kuzco falls unconscious in the river in llama form, Pacha gives him rescue breaths. Kuzco reacts as if kissed; Pacha explains the rescue.",
+      "source_scope": "A brief physical gag followed by a verbal correction. The guide for the original feature and the later 4K review describe the same scene; they are not independent accounts of the whole film.",
+      "sources": [
+        "https://www.jesusfreakhideout.com/movies/EmperorsNewGroove.asp",
+        "https://www.moviequotedb.com/movies/emperors-new-groove-the/quote_101674.html",
+        "https://justlovemovies.com/2025/12/12/the-emperors-new-groove-4k-digital-review/"
+      ],
+      "checked_url": "https://www.jesusfreakhideout.com/movies/EmperorsNewGroove.asp",
+      "independent_source_check": "The guide describes rescue breathing. A lifesaving act does not establish romance.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the river rescue and following exchange in the original cut and keep medical assistance distinct from a romantic kiss."
+    },
+    {
+      "movie_id": "catalog-2024-mufasathelionking",
+      "path": "editorial/stage4-screening-evidence-catalog-2024-mufasathelionking.json",
+      "blob": "c8021cb8138dbccd8af919f37277c604f2bc2dff",
+      "edition": "2024 English-language feature, Mufasa: The Lion King; original release targeted, no independently played copy",
+      "worker_observation": "Taka sings about wanting a brother as his bond with Mufasa develops. Later Taka flirts with Sarabi, while Mufasa and Sarabi grow affectionate and sing together.",
+      "source_scope": "The feature frames the first bond as brotherhood and distinguishes it from the courtship. The love triangle affects the plot; it does not resolve unrelated background references.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/mufasa-the-lion-king",
+        "https://www.familymoviedb.com/movies/mufasa-the-lion-king-2024",
+        "https://www.youtube.com/watch?v=sNWPE0C1oTM"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/mufasa-the-lion-king",
+      "independent_source_check": "The guide separately describes Taka’s interest in Sarabi and the lions’ brotherhood.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check Timon and Pumbaa’s framing scenes in this 2024 feature separately from commentary about other Lion King films."
+    },
+    {
+      "movie_id": "marvel-2021-shang-chi-and-the-legend-of-the-ten-rings",
+      "path": "editorial/stage4-screening-evidence-marvel-2021-shang-chi-and-the-legend-of-the-ten-rings.json",
+      "blob": "6135a057963abef4204a77cb1102ba6adcd5c101",
+      "edition": "2021 English-language feature, Shang-Chi and the Legend of the Ten Rings; original release targeted, no independently played copy",
+      "worker_observation": "Katy’s grandmother asks when Katy and Shang-Chi will marry. Shang-Chi describes them as friends.",
+      "source_scope": "One explicit marriage question, answered in a family conversation. Later possibilities discussed by actors do not change this exchange.",
+      "sources": [
+        "https://comicbook.com/marvel/news/shang-chi-and-katy-relationship-teased-simu-liu-awkwafina/",
+        "https://reactormag.com/superhero-movie-rewatch-shang-chi-and-the-legend-of-the-ten-rings/"
+      ],
+      "checked_url": "https://comicbook.com/marvel/news/shang-chi-and-katy-relationship-teased-simu-liu-awkwafina/",
+      "independent_source_check": "The account distinguishes the grandmother’s marriage question from the friends’ description of their relationship.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the friends’ later conversations, the Ta Lo sequences and the credits in the 2021 feature for independent evidence."
+    },
+    {
+      "movie_id": "marvel-2024-venom-the-last-dance",
+      "path": "editorial/stage4-screening-evidence-marvel-2024-venom-the-last-dance.json",
+      "blob": "4e73474f10e0f2cfb766d3ccb1d8455dd45ab879",
+      "edition": "2024 English-language feature, Venom: The Last Dance; original release targeted, no independently played copy",
+      "worker_observation": "In Las Vegas Mrs. Chen requests a dance and Venom participates despite Eddie’s reluctance. Eddie and the symbiote also discuss visiting the Statue of Liberty together.",
+      "source_scope": "The guide and dialogue locate distinct scenes concerning a dance and the companions’ shared plans. The director’s love-story framing is production commentary and does not identify an on-screen sexual orientation.",
+      "sources": [
+        "https://thedirect.com/article/venom-3-the-last-dance-spoilers-plot-summary",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=venom-the-last-dance",
+        "https://www.denofgeek.com/movies/venom-3-finale-about-love-lost-between-eddie-and-symbiote/"
+      ],
+      "checked_url": "https://thedirect.com/article/venom-3-the-last-dance-spoilers-plot-summary",
+      "independent_source_check": "The plot account describes the Las Vegas dance. A director’s interpretation is separate from the recorded action.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the farewell, ending montage and credits of this third film. Keep events from the 2018 feature and Let There Be Carnage attached to their own editions."
+    },
+    {
+      "movie_id": "researched-the-bad-guys-2",
+      "path": "editorial/stage4-screening-evidence-researched-the-bad-guys-2.json",
+      "blob": "81b32a36035cf10eccdec9be5fb8686306bb6726",
+      "edition": "2025 English-language feature, The Bad Guys 2; original release targeted, no independently played copy",
+      "worker_observation": "Over toasted marshmallows, Snake and Doom deny attraction while staring at each other. Wolf and Diane flirt and later kiss; a human bride and groom also kiss.",
+      "source_scope": "Two film-specific guides describe the bird and snake’s exchange. The romantic joke recurs within a deception subplot. A wedding kiss and other guests’ presence should be documented separately.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/bad-guys-2-2025/",
+        "https://kids-in-mind.com/b/bad-guys-2-parents-guide-movie-review-rating.htm"
+      ],
+      "checked_url": "https://www.pluggedin.com/movie-reviews/bad-guys-2-2025/",
+      "independent_source_check": "The guide describes the marshmallow joke and Wolf and Diane kissing. These are distinct observations.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the wedding crowd and final sequence visually in the 2025 sequel; the published wedding description identifies the marrying couple only."
+    },
+    {
+      "movie_id": "review-rayaandthelastdragon-2021",
+      "path": "editorial/stage4-screening-evidence-review-rayaandthelastdragon-2021.json",
+      "blob": "509787fe0b0702750f303498cd9f76741af7633b",
+      "edition": "2021 English-language feature, Raya and the Last Dragon; original release targeted, no independently played copy",
+      "worker_observation": "Raya notices Namaari’s dragon pendant at the gathering of clans. Namaari later gives it to her as the two bond over dragons.",
+      "source_scope": "The screenplay documents the encounter and gift. Kelly Marie Tran separately described playing romantic feelings; her interpretation does not establish an on-screen declaration.",
+      "sources": [
+        "https://assets.scriptslug.com/live/pdf/scripts/raya-and-the-last-dragon-2021.pdf?v=1729114977#page=13",
+        "https://assets.scriptslug.com/live/pdf/scripts/raya-and-the-last-dragon-2021.pdf?v=1729114977#page=16",
+        "https://comicbook.com/movies/news/raya-and-the-last-dragon-kelly-marie-tran-lgbtq-raya-namaari-romance/"
+      ],
+      "checked_url": "https://assets.scriptslug.com/live/pdf/scripts/raya-and-the-last-dragon-2021.pdf?v=1729114977#page=13",
+      "independent_source_check": "The script describes a necklace exchange. A performer’s interpretation is separate from the dialogue and action.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the released pendant handoff, later reunions and final confrontation for visible gestures and exact words before assigning a relationship or prominence."
+    },
+    {
+      "movie_id": "review-theprincessbride-1987",
+      "path": "editorial/stage4-screening-evidence-review-theprincessbride-1987.json",
+      "blob": "028b3217cb3791b26049d0fb45a1ab7343cf59bb",
+      "edition": "1987 English-language feature, The Princess Bride; original release targeted, no independently played copy",
+      "worker_observation": "The grandson initially objects to kissing in the story. At the end he allows his grandfather to finish describing Westley and Buttercup’s kiss and invites him to read again.",
+      "source_scope": "AFI documents the framing device and romantic resolution. BBFC’s guidance summarizes sexual content for listed UK editions; it does not inventory all background or relationship references.",
+      "sources": [
+        "https://catalog.afi.com/Film/57788-the-princessbride",
+        "https://www.bbfc.co.uk/release/the-princess-bride-q29sbgvjdglvbjpwwc0yotq4nzi"
+      ],
+      "checked_url": "https://catalog.afi.com/Film/57788-the-princessbride",
+      "independent_source_check": "AFI describes the kiss within a story read by a grandfather. The frame and the romantic encounter serve different purposes.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Match the screening copy to the BBFC edition record, then check other dialogue and background appearances outside the framing and wedding scenes."
     }
   ]
 }
