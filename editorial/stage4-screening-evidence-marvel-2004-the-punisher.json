@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2004-the-punisher",
+  "title": "The Punisher",
+  "year": 2004,
+  "version": "2004 Thomas Jane theatrical feature; extended cut outside scope",
+  "checked_at": "2026-12-02",
+  "observation": "Quentin Glass kisses his male partner. A caller threatens him with photographs of him and his boyfriend.",
+  "source_scope": "The guide documents the kiss and the transcript verifies the threat. The relationship matters to the blackmail subplot; the wrongdoing is the coercion.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/punisher/",
+    "https://transcripts.simpleremix.com/script.php/the-punisher-2004-1O3N"
+  ],
+  "prior_ledger_score": 2,
+  "proposed_score": 2,
+  "score_status": "tentative_prominence_for_independent_review",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the kiss and blackmail call against the theatrical cut before applying to a different edition."
+}

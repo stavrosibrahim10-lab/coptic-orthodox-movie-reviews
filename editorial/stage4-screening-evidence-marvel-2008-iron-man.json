@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2008-iron-man",
+  "title": "Iron Man",
+  "year": 2008,
+  "version": "2008 theatrical Iron Man",
+  "checked_at": "2026-12-02",
+  "observation": "Tony teases Rhodey about a spring-break encounter and asks for a man’s name. Rhodey objects that listeners might believe him.",
+  "source_scope": "The transcript supports the joke, not the truth of Tony’s story. The draft’s asserted jet location needs visual verification and is excluded here.",
+  "sources": [
+    "https://clip.cafe/iron-man-2008/hello-sir-speaking-of-manned-or-unmanned-you-gotta-get-him-to-tell-you-about-the-time-he-guessed/",
+    "https://clip.cafe/iron-man-2008/hello-sir-speaking-of-manned-unmanned/"
+  ],
+  "prior_ledger_score": 1,
+  "proposed_score": 1,
+  "score_status": "tentative_prominence_for_independent_review",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Use the release image track to verify the setting of this exchange before retaining the draft’s location."
+}
