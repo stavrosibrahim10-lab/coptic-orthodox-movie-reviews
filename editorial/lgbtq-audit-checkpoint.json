@@ -19116,6 +19116,352 @@
           "studio_status": "repository_proposal_only"
         }
       ]
+    },
+    {
+      "number": 45,
+      "date": "2026-12-02",
+      "review_completion_branch": "editorial/stage-4-completion",
+      "review_completion_ledger": "editorial/review-completion.tsv",
+      "films": [
+        {
+          "movie_id": "film-pangolin-kulu-s-journey-2025",
+          "title": "Pangolin: Kulu’s Journey",
+          "year": 2025,
+          "version": "Netflix 2025 English 2D streaming feature, BBFC 89m 55s",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.netflix.com/tudum/articles/pangolin-kulus-journey-release-date-news",
+            "https://www.bbfc.co.uk/release/pangolin-kulus-journey-q29sbgvjdglvbjpwwc0xmdi5nza1"
+          ],
+          "on_screen": "The South African rescue leads to hands-on rehabilitation of a young pangolin for release.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Sustained care that prepares Kulu to live independently offers a concrete example of stewardship. Trafficking causes the need for rescue.",
+            "age": "10+",
+            "age_rationale": "Conservative provisional site suggestion based on the cited public description, including animal peril and mild language. Complete content verification may require a different age recommendation.",
+            "theme_ratings": [
+              {
+                "name": "Compassion and service",
+                "score": 5,
+                "type": "positive",
+                "rating_rationale": "Caring for Kulu from rescue through rehabilitation structures the documentary.",
+                "sources": [
+                  "https://www.netflix.com/tudum/articles/pangolin-kulus-journey-release-date-news",
+                  "https://www.bbfc.co.uk/release/pangolin-kulus-journey-q29sbgvjdglvbjpwwc0xmdi5nza1"
+                ]
+              },
+              {
+                "name": "Courage and hope",
+                "score": 3,
+                "type": "positive",
+                "rating_rationale": "The caregiver leaves familiar surroundings and persists through the preparation for release.",
+                "sources": [
+                  "https://www.netflix.com/tudum/articles/pangolin-kulus-journey-release-date-news",
+                  "https://www.bbfc.co.uk/release/pangolin-kulus-journey-q29sbgvjdglvbjpwwc0xmdi5nza1"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "The classification identifies upsetting scenes and language but does not quantify either. The existing numerical concerns require playback.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Independent release screening open. See per-film reconciliation where available."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2024-kungfupanda4",
+          "title": "Kung Fu Panda 4",
+          "year": 2024,
+          "version": "2024 Kung Fu Panda 4, original feature identified in the cited accounts; exact playback edition unverified",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.dreamworks.com/movies/kung-fu-panda-4",
+            "https://www.tinyviewers.com/film/kung-fu-panda-4"
+          ],
+          "on_screen": "Po must prepare a successor. Zhen helps the Chameleon obtain his staff, and Po is trapped behind enchanted bars.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Po has to entrust responsibility to another. Zhen’s actions give the story a reason to ask whether trust can be rebuilt.",
+            "age": "7+",
+            "age_rationale": "Frequent martial-arts action, a threatening sorceress and returning adversaries may be intense for young children.",
+            "theme_ratings": [
+              {
+                "name": "Mentoring and letting go",
+                "score": 5,
+                "type": "positive",
+                "rating_rationale": "The need to train a successor sets the quest in motion.",
+                "sources": [
+                  "https://www.dreamworks.com/movies/kung-fu-panda-4",
+                  "https://www.tinyviewers.com/film/kung-fu-panda-4"
+                ]
+              },
+              {
+                "name": "Growth and second chances",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "Po and the thief must learn to rely on one another despite the betrayal.",
+                "sources": [
+                  "https://www.dreamworks.com/movies/kung-fu-panda-4",
+                  "https://www.tinyviewers.com/film/kung-fu-panda-4"
+                ]
+              },
+              {
+                "name": "Sorcery and transformation",
+                "score": 4,
+                "type": "harmful",
+                "rating_rationale": "The antagonist’s transformations and use of the staff drive the danger.",
+                "sources": [
+                  "https://www.dreamworks.com/movies/kung-fu-panda-4",
+                  "https://www.tinyviewers.com/film/kung-fu-panda-4"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Selected scenes support these proposed theme scores. Other baseline ratings require separate review.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Independent release screening open. See per-film reconciliation where available."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2023-trollsbandtogether",
+          "title": "Trolls Band Together",
+          "year": 2023,
+          "version": "2023 Trolls Band Together, original feature identified in the cited accounts; exact playback edition unverified",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.dreamworks.com/movies/trolls-band-together",
+            "https://www.familymoviedb.com/movies/trolls-band-together-2023"
+          ],
+          "on_screen": "Branch and Poppy seek his estranged brothers after Floyd is imprisoned. His captors drain his talent, leaving him weaker.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Reconciliation costs the brothers something. Their willingness to return for Floyd exposes the cruelty of using another person’s gifts for fame.",
+            "age": "7+",
+            "age_rationale": "The capture and draining of a singer, brief threats and mild innuendo may affect younger children. Seven is a starting point for children comfortable with comic captivity.",
+            "theme_ratings": [
+              {
+                "name": "Family reconciliation",
+                "score": 5,
+                "type": "positive",
+                "rating_rationale": "Repairing the split in the family drives the rescue.",
+                "sources": [
+                  "https://www.dreamworks.com/movies/trolls-band-together",
+                  "https://www.familymoviedb.com/movies/trolls-band-together-2023"
+                ]
+              },
+              {
+                "name": "Loyalty under pressure",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "Branch goes back for his brother despite their estrangement.",
+                "sources": [
+                  "https://www.dreamworks.com/movies/trolls-band-together",
+                  "https://www.familymoviedb.com/movies/trolls-band-together-2023"
+                ]
+              },
+              {
+                "name": "Exploitation for fame",
+                "score": 4,
+                "type": "harmful",
+                "rating_rationale": "The performers’ success depends on continuing to drain Floyd.",
+                "sources": [
+                  "https://www.dreamworks.com/movies/trolls-band-together",
+                  "https://www.familymoviedb.com/movies/trolls-band-together-2023"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Selected scenes support these proposed theme scores. Other baseline ratings require separate review.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Independent release screening open. See per-film reconciliation where available."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2022-dcleagueofsuperpets",
+          "title": "DC League of Super-Pets",
+          "year": 2022,
+          "version": "2022 DC League of Super-Pets, original feature identified in the cited accounts; exact playback edition unverified",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/dc-league-of-super-pets",
+            "https://www.familymoviedb.com/movies/dc-league-of-super-pets-2022"
+          ],
+          "on_screen": "With Superman and other heroes captive, Krypto recruits shelter animals whose new abilities make a rescue possible. The opening depicts Krypton’s destruction.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The rescue asks Krypto to trust animals he once had little reason to notice. Putting another life first becomes a shared task.",
+            "age": "7+",
+            "age_rationale": "Superpowered fights, energy blasts and threats to pets can unsettle children. A few suggestive remarks and affectionate scenes also appear.",
+            "theme_ratings": [
+              {
+                "name": "Loyalty and self-sacrifice",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "The pets take personal risks to rescue the captives.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/dc-league-of-super-pets",
+                  "https://www.familymoviedb.com/movies/dc-league-of-super-pets-2022"
+                ]
+              },
+              {
+                "name": "Welcome and belonging",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "Krypto relies on shelter animals as partners in the rescue.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/dc-league-of-super-pets",
+                  "https://www.familymoviedb.com/movies/dc-league-of-super-pets-2022"
+                ]
+              },
+              {
+                "name": "Superpowered combat",
+                "score": 4,
+                "type": "harmful",
+                "rating_rationale": "Captivity and fights involving superpowers shape the central rescue.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/dc-league-of-super-pets",
+                  "https://www.familymoviedb.com/movies/dc-league-of-super-pets-2022"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Selected scenes support these proposed theme scores. Other baseline ratings require separate review.",
+          "lgbtq_screening": {
+            "recorded_score": 1,
+            "scope": "Independent release screening open. See per-film reconciliation where available."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2019-thelegomovie2thesecondpart",
+          "title": "The LEGO Movie 2: The Second Part",
+          "year": 2019,
+          "version": "2019 The LEGO Movie 2: The Second Part, original feature identified in the cited accounts; exact playback edition unverified",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/the-lego-movie-2-the-second-part",
+            "https://en.wikipedia.org/wiki/The_Lego_Movie_2%3A_The_Second_Part"
+          ],
+          "on_screen": "Finn smashes Bianca’s creation. In the toy story, Emmet breaks up the ceremony, and Rex tries to persuade him to abandon his friends.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The siblings’ struggle over who controls the game gives forgiveness a practical meaning: each must allow the other to help build the story.",
+            "age": "7+",
+            "age_rationale": "Repeated explosions, fantasy weapons and separation from friends can be intense. A void sequence may scare viewers who are sensitive to losing someone.",
+            "theme_ratings": [
+              {
+                "name": "Cooperation and reconciliation",
+                "score": 5,
+                "type": "positive",
+                "rating_rationale": "The conflict over shared play governs the human and toy plots.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/the-lego-movie-2-the-second-part",
+                  "https://en.wikipedia.org/wiki/The_Lego_Movie_2%3A_The_Second_Part"
+                ]
+              },
+              {
+                "name": "Openness to another perspective",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "Finn has to acknowledge what the destroyed creation meant to Bianca.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/the-lego-movie-2-the-second-part",
+                  "https://en.wikipedia.org/wiki/The_Lego_Movie_2%3A_The_Second_Part"
+                ]
+              },
+              {
+                "name": "Fear, bitterness and betrayal",
+                "score": 4,
+                "type": "harmful",
+                "rating_rationale": "Rex turns the memory of abandonment into a plan for revenge.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/the-lego-movie-2-the-second-part",
+                  "https://en.wikipedia.org/wiki/The_Lego_Movie_2%3A_The_Second_Part"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Selected scenes support these proposed theme scores. Other baseline ratings require separate review.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Independent release screening open. See per-film reconciliation where available."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2015-shaunthesheepmovie",
+          "title": "Shaun the Sheep Movie",
+          "year": 2015,
+          "version": "2015 Shaun the Sheep Movie, original feature identified in the cited accounts; exact playback edition unverified",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/shaun-the-sheep-movie",
+            "https://en.wikipedia.org/wiki/Shaun_the_Sheep_Movie"
+          ],
+          "on_screen": "Shaun’s plan for a day off sends the Farmer’s trailer into the city. After the Farmer loses his memory, the flock follows him and faces an animal catcher.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Shaun takes responsibility for the harm his prank causes. His loyalty is expressed in the difficult return trip to help the Farmer.",
+            "age": "7+",
+            "age_rationale": "Wordless humor includes fart jokes, brief nonsexual nudity and chasing or falling hazards. The fear of being separated from a caregiver may affect sensitive younger viewers.",
+            "theme_ratings": [
+              {
+                "name": "Loyalty and reconciliation",
+                "score": 5,
+                "type": "positive",
+                "rating_rationale": "The search for the Farmer drives the flock’s journey.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/shaun-the-sheep-movie",
+                  "https://en.wikipedia.org/wiki/Shaun_the_Sheep_Movie"
+                ]
+              },
+              {
+                "name": "Responsibility for mistakes",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "The flock gives up its day off and goes after the missing Farmer.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/shaun-the-sheep-movie",
+                  "https://en.wikipedia.org/wiki/Shaun_the_Sheep_Movie"
+                ]
+              },
+              {
+                "name": "Careless mischief",
+                "score": 3,
+                "type": "harmful",
+                "rating_rationale": "The initial prank causes lasting trouble, though most of the film follows the attempted repair.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/shaun-the-sheep-movie",
+                  "https://en.wikipedia.org/wiki/Shaun_the_Sheep_Movie"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Selected scenes support these proposed theme scores. Other baseline ratings require separate review.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Independent release screening open. See per-film reconciliation where available."
+          },
+          "studio_status": "repository_proposal_only"
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
@@ -19213,12 +19559,21 @@
     {
       "movie_id": "catalog-2022-dcleagueofsuperpets",
       "path": "editorial/stage4-screening-evidence-catalog-2022-dcleagueofsuperpets.json",
-      "blob": "3e98253c40d4f289c13d9c1883cacb3dde9c0168",
+      "blob": "ec668f3339b5e3057a6db9441a988884b69c953f",
       "edition": "2022 feature as described by cited reviews; exact cut not independently screened",
-      "source_scope": "published film-specific reviews; not full-film playback",
+      "worker_observation": "A dog mentions its owner’s engagement. Film guides describe a cut to two women. A separate review of the 4K release also reports the engagement and, separately, Krypto talking about Lois staying over with Clark.",
+      "source_scope": "The 4K review corroborates the engagement reference. The previously cited guides supply the visual context. The new review does not time the shot.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/dc-league-of-super-pets",
+        "https://thecollision.org/dc-league-of-super-pets-christian-movie-review/",
+        "https://www.movieguide.org/reviews/dc-league-of-super-pets.html",
+        "https://www.jesusfreakhideout.com/movies/DCLeagueofSuper-Pets.asp"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/dc-league-of-super-pets",
+      "independent_source_check": "Common Sense Media independently describes the women as engaged. A whole-feature frequency count is unavailable.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Recheck full release and prior assessment; include factual note in ordinary parental content information, using consistent standards for romantic relationships. No verdict change or inference of harm from identity."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the park exchange and subsequent appearances in the 2022 feature, including background visuals."
     },
     {
       "movie_id": "catalog-2022-lightyear",
@@ -19402,12 +19757,19 @@
     {
       "movie_id": "v8-2023-elemental",
       "path": "editorial/stage4-screening-evidence-v8-2023-elemental.json",
-      "blob": "21cf146877b948bc93b419b20344645f97fa5d5b",
+      "blob": "bcbcdb50d419052b7244b923d089034f12a683ee",
       "edition": "2023 feature as described by cited reviews; exact cut not independently screened",
-      "source_scope": "published film-specific reviews; not full-film playback",
+      "worker_observation": "At dinner Wade introduces Lake as his sibling and identifies Ghibli as Lake’s girlfriend. The two are guests at the family meal.",
+      "source_scope": "The screenplay identifies the introduction (printed p. 81). The film-specific guide corroborates the relationship. Neither establishes a full count of appearances.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/elemental-2023/",
+        "https://8flix.com/assets/screenplays/e/tt15789038/Elemental-2023-screenplay.pdf#page=82"
+      ],
+      "checked_url": "https://www.pluggedin.com/movie-reviews/elemental-2023/",
+      "independent_source_check": "The dinner-scene guide explicitly identifies the girlfriend. It does not establish frequency elsewhere.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Recheck full release and prior assessment; include factual note in ordinary parental content information, using consistent standards for romantic relationships. No verdict change or inference of harm from identity."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the released dinner sequence and later crowd/family scenes for recurrence."
     },
     {
       "movie_id": "v8-2024-the-garfield-movie",
@@ -20566,6 +20928,139 @@
       "proposed_prominence": null,
       "review_status": "source_checked_limited_scope",
       "next_action": "Check the exact line in the 2023 Disney+ feature and review later group scenes."
+    },
+    {
+      "movie_id": "batch1-1995-toy-story",
+      "path": "editorial/stage4-screening-evidence-batch1-1995-toy-story.json",
+      "blob": "eaa804aecde2b12237ac3e21c809cfff3b49de3c",
+      "edition": "1995 catalog feature; linked feature-specific materials; exact cut not independently played",
+      "worker_observation": "Hannah seats Buzz with dolls for a pretend tea party and calls him Mrs. Nesbit. This is a child assigning a toy a role during play.",
+      "source_scope": "Screenplay scene in Hannah’s bedroom and clip listing identify the context. A costume and play name do not establish a romantic relationship or identity.",
+      "sources": [
+        "https://8flix.com/assets/screenplays/t/tt0114709/Toy%20Story-1995-screenplay-by-Joss-Whedon-Andrew-Stanton-Joel-Cohen-and-Alec-Sokolow.pdf#page=82",
+        "https://www.youtube.com/watch?v=bULeOpzwErw"
+      ],
+      "checked_url": "https://www.youtube.com/watch?v=bULeOpzwErw",
+      "independent_source_check": "The indexed tea-party scene and clip description establish Hannah’s pretend game. The screenplay link redirected to a catalog page.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the 1995 feature, including Woody and Bo Peep’s interactions, to inventory actual relationships separately from pretend play."
+    },
+    {
+      "movie_id": "batch1-2015-inside-out",
+      "path": "editorial/stage4-screening-evidence-batch1-2015-inside-out.json",
+      "blob": "3634caa247f6db72688be654adf53081e9cdb821",
+      "edition": "2015 catalog feature; linked feature-specific materials; exact cut not independently played",
+      "worker_observation": "An imaginary boyfriend appears in Imagination Land. The figure belongs to Riley’s fantasy world.",
+      "source_scope": "The feature screenplay and Pixar clip listing place this gag inside Riley’s imagination. They do not document her relationships across the film.",
+      "sources": [
+        "https://bluecatscreenplay.com/wp-content/uploads/2024/03/Inside-Out-Script.pdf#page=77",
+        "https://www.youtube.com/watch?v=ovTeuWpwLkc"
+      ],
+      "checked_url": "https://bluecatscreenplay.com/wp-content/uploads/2024/03/Inside-Out-Script.pdf#page=77",
+      "independent_source_check": "The screenplay locates the generator in Imagination Land and brings it back when Joy recruits the fantasy figure.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check real-world scenes and end credits separately from Imagination Land in the 2015 feature."
+    },
+    {
+      "movie_id": "batch1-2021-encanto",
+      "path": "editorial/stage4-screening-evidence-batch1-2021-encanto.json",
+      "blob": "f161dc1d815e41120b67645a081a4424be9d115f",
+      "edition": "2021 catalog feature; linked feature-specific materials; exact cut not independently played",
+      "worker_observation": "Isabela tells Mirabel that she was going along with the planned marriage to Mariano for her family. Her objection concerns that marriage and the pressure she feels.",
+      "source_scope": "A film synopsis and a film-specific academic analysis describe the marriage plot. Declining the match does not establish orientation.",
+      "sources": [
+        "https://themoviespoiler.com/movies/encanto/",
+        "https://sistemas.intercom.org.br/pdf/link_aceite/nacional/11/marina-silva-jales.pdf#page=9"
+      ],
+      "checked_url": "https://themoviespoiler.com/movies/encanto/",
+      "independent_source_check": "Indexed scene accounts place Isabela’s objection in her conversation about meeting family expectations. The linked synopsis could not be opened directly.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the proposal sequence, sisters’ conversation and Dolores’s interaction with Mariano in the finale against the released film."
+    },
+    {
+      "movie_id": "bbfc-2013-monsters-university",
+      "path": "editorial/stage4-screening-evidence-bbfc-2013-monsters-university.json",
+      "blob": "d49cbfe3804f8c089914bb64be4986f119a6f17a",
+      "edition": "2013 catalog feature; linked feature-specific materials; exact cut not independently played",
+      "worker_observation": "Don embraces Ms. Squibbles and tells Scott that he is marrying Scott’s mother. His confusing explanation also calls Scott his fraternity brother.",
+      "source_scope": "The final conform screenplay, printed p. 147, distinguishes the intended marriage from the fraternity joke. This is a late scene, with no verified whole-film count.",
+      "sources": [
+        "https://noamkroll.com/wp-content/uploads/2013/11/monsters-university-screenplay.pdf#page=148"
+      ],
+      "checked_url": "https://noamkroll.com/wp-content/uploads/2013/11/monsters-university-screenplay.pdf#page=148",
+      "independent_source_check": "The final conform script identifies Don’s intended marriage to Scott’s mother in the fraternity farewell.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Compare the exchange and any earlier courtship scenes with the released 2013 film."
+    },
+    {
+      "movie_id": "catalog-1940-fantasia",
+      "path": "editorial/stage4-screening-evidence-catalog-1940-fantasia.json",
+      "blob": "b484bae1d168c8b9b4f0886ffa817c6f1dc46f6a",
+      "edition": "1940 catalog feature; release presentation not established; exact cut not independently played",
+      "worker_observation": "In the Pastoral Symphony segment, cherubs play matchmakers for centaurs. The sequence presents courtship visually.",
+      "source_scope": "D23 identifies the segment and the 1940 premiere. A 1976 review describes the matchmaking in a later exhibition. Neither establishes identical shots across releases.",
+      "sources": [
+        "https://d23.com/a-to-z/fantasia-film/",
+        "https://newspaper.library.tamu.edu/lccn/sn86088544/1976-09-23/ed-1/seq-6/"
+      ],
+      "checked_url": "https://newspaper.library.tamu.edu/lccn/sn86088544/1976-09-23/ed-1/seq-6/",
+      "independent_source_check": "D23 identifies the Pastoral sequence. The 1976 exhibition review describes the cherubs matchmaking; the catalog cut still needs identification.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Identify the catalog presentation and runtime, then inspect the visual pairings in that edition and the other segments. Captions alone cannot establish the pairings."
+    },
+    {
+      "movie_id": "catalog-2014-bighero6",
+      "path": "editorial/stage4-screening-evidence-catalog-2014-bighero6.json",
+      "blob": "ec6b70ade141bffbbbd9bed0e7820cad904fb0aa",
+      "edition": "2014 catalog feature; linked feature-specific materials; exact cut not independently played",
+      "worker_observation": "After the credits, Fred discovers a hidden room, reunites with his father and hugs him. The scene is a family reunion.",
+      "source_scope": "The post-credit scene guide explicitly identifies Fred’s father and describes the hug. Its focus on credits cannot establish the scope of the main feature.",
+      "sources": [
+        "https://aftercredits.com/2014/11/big-hero-6-2014/"
+      ],
+      "checked_url": "https://aftercredits.com/2014/11/big-hero-6-2014/",
+      "independent_source_check": "The post-credit scene guide identifies the embrace as a reunion with Fred’s father.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the team’s interactions in the main 2014 feature and include credits in the inventory. Keep series episodes separate."
+    },
+    {
+      "movie_id": "catalog-2022-matildathemusical",
+      "path": "editorial/stage4-screening-evidence-catalog-2022-matildathemusical.json",
+      "blob": "1b47e05a6db6354fb2e1747eba3d7204d5f70d31",
+      "edition": "2022 catalog feature; linked feature-specific materials; exact cut not independently played",
+      "worker_observation": "In the film ending, Matilda and Miss Honey agree to look after each other and sing together as the story shows their new family life.",
+      "source_scope": "The Los Angeles Times reports on the film-specific duet and montage with the creators. The child–caregiver bond is the context. Stage-performance guides describe a different ending.",
+      "sources": [
+        "https://www.latimes.com/entertainment-arts/movies/story/2022-12-26/netflix-matilda-the-musical-movie-ending-song"
+      ],
+      "checked_url": "https://www.latimes.com/entertainment-arts/movies/story/2022-12-26/netflix-matilda-the-musical-movie-ending-song",
+      "independent_source_check": "The filmmakers’ account identifies a new final duet about mutual care in the 2022 adaptation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the Netflix 2022 feature, including the stories Matilda narrates, separately from stage or 1996 adaptations."
+    },
+    {
+      "movie_id": "film-the-colors-within-2025",
+      "path": "editorial/stage4-screening-evidence-film-the-colors-within-2025.json",
+      "blob": "c4e89dc6a251d1cdf8383a2112ddef86270077ff",
+      "edition": "2025 catalog feature; US distribution listing; exact cut not independently played",
+      "worker_observation": "Totsuko admires Kimi’s color. She joins Kimi and Rui in a band that rehearses in an old church.",
+      "source_scope": "GKIDS describes admiration, friendship and affection without assigning a romantic label to a specific pair. The US listing identifies the 2025, 101-minute release.",
+      "sources": [
+        "https://gkids.com/films/the-colors-within/",
+        "https://tv.apple.com/us/movie/the-colors-within/umc.cmc.6cx21w7qvjjvblsntaa4gx2au"
+      ],
+      "checked_url": "https://gkids.com/films/the-colors-within/",
+      "independent_source_check": "The indexed distributor synopsis describes Totsuko’s favorite color and the trio’s band. It leaves the particular nature of affection unspecified.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Compare the Japanese audio and authorized English subtitles or dub for expressions of affection, with a visual check of the performances."
     }
   ]
 }
