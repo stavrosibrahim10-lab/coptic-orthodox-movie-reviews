@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1985-thegoonies",
+  "title": "The Goonies",
+  "year": 1985,
+  "version": "1985 The Goonies, original US English theatrical release targeted. Playback edition unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "In the dark tunnel Andy mistakes Mikey for Brand and kisses him. The screenplay explicitly describes the mistaken identification.",
+  "source_scope": "This is a discrete mistaken-identity gag. Script directions do not establish the length of the released shot.",
+  "sources": [
+    "https://assets.scriptslug.com/live/pdf/scripts/the-goonies-1985.pdf#page=102",
+    "https://www.imdb.com/title/tt0089218/parentalguide/"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the tunnel kiss and subsequent braces dialogue in the theatrical cut, then review other jokes independently."
+}

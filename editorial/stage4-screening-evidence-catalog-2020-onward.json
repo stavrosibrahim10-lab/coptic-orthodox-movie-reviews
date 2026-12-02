@@ -3,18 +3,25 @@
   "movie_id": "catalog-2020-onward",
   "title": "Onward",
   "year": 2020,
-  "version": "Original release as described by published coverage; exact cut not independently played",
-  "checked_at": "2026-12-01",
-  "observation": "Officer Spector mentions her girlfriend during a traffic stop; the cited accounts do not depict the girlfriend appearing.",
+  "version": "2020 Onward, original US English theatrical release targeted. Playback edition unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "During the traffic stop Ian impersonates his mother’s boyfriend and describes parenting stress. Officer Spector replies with an example about her girlfriend’s daughter.",
   "classification": "documented_relationship_reference",
   "parental_content_note": "Officer Spector mentions her girlfriend during a traffic stop; the cited accounts do not depict the girlfriend appearing.",
   "sources": [
+    "https://media.glaad.org/wp-content/uploads/2021/12/20061314/GLAAD-2021-STUDIO-RESPONSIBILITY-INDEX_0-91d.pdf#page=32",
+    "https://www.latimes.com/entertainment-arts/movies/story/2020-03-10/onward-lgbtq-representation-disney-pixar",
+    "https://bluecatscreenplay.com/wp-content/uploads/2024/03/Onward-Script.pdf#page=79",
     "https://www.washingtonpost.com/comics/2022/06/17/lightyear-same-sex-couple-kiss/",
     "https://theweek.com/culture/1014325/lightyear-disney-lgbtq-representation"
   ],
-  "source_scope": "Published film coverage; no full-film playback",
-  "proposed_score": null,
+  "source_scope": "A brief spoken reference in a conversation about parenting supports the incidental-reference estimate.",
+  "proposed_score": 1,
   "status": "source_findings_pending_canonical_review",
   "full_film_screened": false,
-  "next_step": "Independently verify exact release and full-film coverage; apply the same descriptive standards to all relationships."
+  "next_step": "Compare the stop and any later references with US English audio and captions. Localized dialogue needs separate verification.",
+  "prior_ledger_score": 1,
+  "score_status": "source_supported_prominence_estimate_pending_independent_review",
+  "previous_note_revision": "c8b8192c754d06a088014fbcbefa8cb1dbb61d80",
+  "prior_observation": "Officer Spector mentions her girlfriend during a traffic stop; the cited accounts do not depict the girlfriend appearing."
 }
