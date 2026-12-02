@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2019-toystory4",
+  "title": "Toy Story 4",
+  "year": 2019,
+  "version": "US 2019 theatrical feature",
+  "checked_at": "2026-12-01",
+  "observation": "At kindergarten two women accompany a girl at drop-off. At pick-up they hug her. They are background figures in Bonnie’s school sequence.",
+  "classification": "background_family_interaction",
+  "parental_content_note": "At kindergarten two women accompany a girl at drop-off. At pick-up they hug her. They are background figures in Bonnie’s school sequence.",
+  "sources": [
+    "https://www.advocate.com/film/2019/7/09/one-million-moms-boycotts-toy-story-4-over-lesbian-scene"
+  ],
+  "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
+  "context": "Caregiving is visible. The report does not supply dialogue identifying the adults as spouses or defining their relationship.",
+  "proposed_score": null,
+  "score_status": "undetermined",
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check both school sequences for introductions or other unambiguous identification."
+}
