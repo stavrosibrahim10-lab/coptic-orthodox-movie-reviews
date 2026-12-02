@@ -25,6 +25,7 @@ for (const file of readdirSync(editorialDir).filter(name => /^review-drafts-.*\.
 }
 
 const screening = new Map();
+const screeningNotes = new Map();
 const stage4 = new Map();
 const stage4Content = new Map();
 function addScreening(records, scoreKey, provenance, sourceCheck) {
@@ -41,6 +42,10 @@ const rollingArg = process.argv.find(arg => arg.startsWith('--rolling='));
   const rolling = rollingArg
     ? JSON.parse(readFileSync(rollingArg.slice('--rolling='.length), 'utf8'))
     : readEditorial('lgbtq-audit-checkpoint.json');
+  for (const note of rolling.screening_note_reconciliation ?? []) {
+    if (screeningNotes.has(note.movie_id)) throw new Error(`Duplicate screening note ${note.movie_id}`);
+    screeningNotes.set(note.movie_id, note);
+  }
   for (const batch of rolling.stage4_batches ?? []) {
     for (const film of batch.films) {
       stage4.set(film.movie_id, `batch ${batch.number}: ${film.status}`);
@@ -127,7 +132,10 @@ for (const [id, {film, review: baseline, type}] of films) {
 }
 for (const id of proposals.keys()) if (!films.has(id)) throw new Error('Proposal has unknown id ' + id);
 
+for (const id of screeningNotes.keys()) if (!films.has(id)) throw new Error(`Unknown screening note ${id}`);
+
 const counts = {
+  linkedScreeningNotes: screeningNotes.size,
   catalog: rows.length,
   marvelAdditions: rows.filter(row => row.type === 'marvel_addition').length,
   proposedDrafts: proposals.size,
@@ -147,9 +155,9 @@ const counts = {
 if (process.argv.includes('--summary')) {
   process.stdout.write(JSON.stringify(counts, null, 2) + '\n');
 } else {
-  const columns = ['id', 'title', 'year', 'catalog_group', 'draft', 'studio_draft_validator', 'lgbtq_score', 'lgbtq_record', 'kjv_guiding_text', 'patristic', ...keys, 'open_checks', 'stage4_evidence_audit'];
+  const columns = ['id', 'title', 'year', 'catalog_group', 'draft', 'studio_draft_validator', 'lgbtq_score', 'lgbtq_record', 'kjv_guiding_text', 'patristic', ...keys, 'open_checks', 'screening_note_review', 'screening_note_proposed_prominence', 'stage4_evidence_audit'];
   const lines = rows.map(row => [row.id, row.title, row.year, row.type, row.draft,
     row.draftChecks ? 'pass' : 'open', row.lgbtqScore ?? 'unverified', row.screeningSource, row.kjv ? 'available' : 'open',
-    row.patristic, ...keys.map(key => row.categories[key]), row.issues.join(' | '), stage4.get(row.id) ?? '']);
+    row.patristic, ...keys.map(key => row.categories[key]), row.issues.join(' | '), screeningNotes.get(row.id)?.review_status ?? '', screeningNotes.get(row.id)?.proposed_prominence ?? '', stage4.get(row.id) ?? '']);
   process.stdout.write([columns, ...lines].map(line => line.join('\t')).join('\n') + '\n');
 }

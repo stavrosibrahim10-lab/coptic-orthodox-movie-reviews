@@ -2,9 +2,15 @@
 
 Status: in progress. The opening catalog has 315 films, including 59 without a first review and 100 with a Stage 4 audit proposal. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 2 recovery run
+
+Batch 38 reconciles three previously prepared proposals missing from the branch: Iron Man: Rise of Technovore (2013), Avengers Confidential: Black Widow & Punisher (2014), and The Colors Within (2024 Japanese feature, 2025 US release). Each records cited scenes, separate interpretation, justified draft ratings and age guidance. The full generator processed 315 unique titles and 113 separate draft proposals, with zero draft-validator failures. All original 59 queue titles have records. 210 Stage 4 audits are recorded and 105 remain. At least 53 audits per day across December 2 and 3 are needed for audit coverage.
+
+The ledger now tracks 27 screening notes by catalog ID and the checkpoint pins their source revisions. Independent source review corroborated the girlfriend introduction and affectionate gesture in Deadpool 2 and the dialogue and dinner sequence in The King’s Man. Both notes suggest prominence 2; the ledger keeps those estimates separate from settled scores. The other 25 notes await substantive source adjudication. 290 titles have no recorded numerical score; the other 25 historical numbers still require release-level provenance review. For the two checked sequences, verify frequency across the specified release, including visual context, before accepting a film-wide score. 27 films also have open content-category evidence. Later-stage parallel and patristic checks remain separate (214 each). No private Studio save or full-film screening was verified in this run.
+
 ## Current Stage 4 audit
 
-The catalog contains 315 distinct IDs. All 59 original queue titles now have first drafts, and all 315 catalog titles have review records with ledger-recorded validation passes. The rolling checkpoint contains Stage 4 proposals for 207 films, leaving 108 existing records awaiting this audit. All original queue IDs occur exactly once in the catalog. Full screening and editorial approval remain outstanding.
+The catalog contains 315 distinct IDs. All 59 original queue titles now have first drafts, and all 315 catalog titles have review records with ledger-recorded validation passes. The rolling checkpoint contains Stage 4 proposals for 210 films, leaving 105 existing records awaiting this audit. All original queue IDs occur exactly once in the catalog. Full screening and editorial approval remain outstanding.
 
 Batch 11 independently checked the seven new queue drafts. Their saved draft files contain the proposed assessments. The checkpoint records scene evidence, the reason for each theme score, age guidance and outstanding screening fields. Six film-wide LGBTQ prominence scores remain open in this batch. The New Mutants carries a documented proposal of 4. Private Studio saves are unverified. Human acceptance is pending.
 
@@ -73,7 +79,7 @@ Batch 37 (December 1): IF; The Journey to Bethlehem; Jesus Revolution; Matilda t
 
 ## Recovery schedule
 
-The original November 30 completion deadline cannot be met without lowering evidence standards. Prioritize the remaining 128 audit proposals at a target of 60 per productive day (coverage target December 3), with independent screening in parallel. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
+The original November 30 completion deadline cannot be met without lowering evidence standards. Prioritize the remaining 105 audit proposals at a target of 60 per productive day (coverage target December 3), with independent screening in parallel. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
 
 ## Release decision
 

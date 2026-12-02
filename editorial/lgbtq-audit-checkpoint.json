@@ -16036,6 +16036,528 @@
           "studio_status": "repository_proposal_only_private_studio_unverified"
         }
       ]
+    },
+    {
+      "number": 38,
+      "date": "2026-12-02",
+      "review_completion_branch": "editorial/stage-4-completion",
+      "review_completion_ledger": "editorial/review-completion.tsv",
+      "films": [
+        {
+          "movie_id": "marvel-2013-iron-man-rise-of-technovore",
+          "title": "Iron Man: Rise of Technovore",
+          "year": 2013,
+          "version": "2013 Madhouse animated feature, North American English-language direct-to-video release.",
+          "status": "proposal_saved",
+          "review_baseline": "editorial/review-drafts-marvel-batch-32.json",
+          "review_baseline_blob": "1ce2ab67ba97de2b4c56f7901f56ed00570d77e4",
+          "sources": [
+            "https://www.sonypictures.com/movies/ironmanriseoftechnovore",
+            "https://en.wikipedia.org/wiki/Iron_Man:_Rise_of_Technovore",
+            "https://www.commonsensemedia.org/movie-reviews/iron-man-rise-of-technovore",
+            "https://www.scripts.com/script.php?id=iron_man%3A_rise_of_technovore_10967&p=2"
+          ],
+          "on_screen": "Tony asks Rhodey to target his reactor while Technovore has him trapped. Rhodey fires and rescues him.",
+          "on_screen_source": "https://en.wikipedia.org/wiki/Iron_Man:_Rise_of_Technovore",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Tony interrupts Castle before he kills a witness. He needs information, so the rescue is an imperfect act of mercy. His strongest choice comes later when he gives Rhodey the power to put Tony himself in danger to save others. The film admires that trust while also making an armed pursuit driven by revenge exciting.",
+            "age": "13+",
+            "age_rationale": "Sustained animated gunfire and explosions accompany a friend’s apparent death and the loss of control over a living body. A younger teen disturbed by body horror or bereavement may want to skip it.",
+            "age_source": "https://www.commonsensemedia.org/movie-reviews/iron-man-rise-of-technovore",
+            "theme_ratings": [
+              {
+                "name": "Self-sacrifice",
+                "score": 4,
+                "evidence": "Tony deliberately puts his own life within the satellite’s line of fire. His choice makes the final rescue possible.",
+                "rating_rationale": "Tony chooses to risk his life at the decisive encounter and depends on Rhodey to bring him back.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Iron_Man:_Rise_of_Technovore"
+                ]
+              },
+              {
+                "name": "Restraint",
+                "score": 2,
+                "evidence": "Tony interrupts an execution, but his immediate purpose is to question the prisoner. This moment of restraint has limits.",
+                "rating_rationale": "Sparing a witness interrupts one execution. Tony also needs information, limiting the weight of this act as evidence of mercy.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Iron_Man:_Rise_of_Technovore"
+                ]
+              },
+              {
+                "name": "Domination",
+                "score": 4,
+                "evidence": "Ezekiel plans to replace humanity and then loses command of his own body. The danger of control shapes both the threat and its outcome.",
+                "rating_rationale": "Ezekiel’s attempt to replace humanity drives the conflict and his loss of control demonstrates its cost.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Iron_Man:_Rise_of_Technovore"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "The guide describes Pepper and Tony flirting. Screen the full English feature before assigning a film-wide prominence score.",
+            "next_step": "Screen the full North American English-language home release and record relevant scene locations.",
+            "sources": [
+              "https://www.commonsensemedia.org/movie-reviews/iron-man-rise-of-technovore"
+            ]
+          },
+          "other_open_fields": [],
+          "studio_status": "repository_draft_validated_no_authenticated_studio_save",
+          "content_categories": {
+            "spiritual_material": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Ezekiel likens the satellite to an idol and speaks of misplaced worship of technology. His exchange with Sasha uses religious imagery as an accusation."
+              ],
+              "evidence": [
+                {
+                  "provider": "English dialogue transcript",
+                  "url": "https://www.scripts.com/script.php?id=iron_man%3A_rise_of_technovore_10967&p=2",
+                  "scope": "transcribed_dialogue",
+                  "checked_at": "2026-11-28"
+                }
+              ],
+              "absence_verified": false
+            }
+          }
+        },
+        {
+          "movie_id": "marvel-2014-avengers-confidential-black-widow-punisher",
+          "title": "Avengers Confidential: Black Widow & Punisher",
+          "year": 2014,
+          "version": "2014 Madhouse animated feature directed by Kenichi Shimizu, North American English-language home-video release.",
+          "status": "proposal_saved",
+          "review_baseline": "editorial/review-drafts-marvel-batch-32.json",
+          "review_baseline_blob": "1ce2ab67ba97de2b4c56f7901f56ed00570d77e4",
+          "sources": [
+            "https://www.sonypictures.com/movies/avengersconfidentialblackwidowpunisher",
+            "https://en.wikipedia.org/wiki/Avengers_Confidential:_Black_Widow_%26_Punisher",
+            "https://www.filmratings.com/search-results/?search=avengers",
+            "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=37613"
+          ],
+          "on_screen": "Elihas disables the soldiers with Natasha and intercepts a blast meant for her. Castle later seeks out Cain and kills him.",
+          "on_screen_source": "https://en.wikipedia.org/wiki/Avengers_Confidential:_Black_Widow_%26_Punisher",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Natasha asks what control Frank had over his actions before allowing him to be judged for killing agents. Elihas eventually turns on the project he helped create and takes a fatal blow for her. Yet the ending gives Frank freedom to kill again. His execution of Cain leaves a serious question about the kind of justice the heroes have accepted.",
+            "age": "16+",
+            "age_rationale": "The sustained action includes a brainwashed ally killing his own side, a fatal attack in front of a loved one and a final vigilante killing. Following the difference between coercion and a freely chosen act matters more here than familiarity with the Avengers.",
+            "age_source": "https://www.filmratings.com/search-results/?search=avengers",
+            "theme_ratings": [
+              {
+                "name": "Self-sacrifice",
+                "score": 4,
+                "evidence": "Elihas first helps disable his soldiers and then shields Natasha at the cost of his life. The climax gives his change of allegiance a cost.",
+                "rating_rationale": "Elihas both disables the system he helped create and gives his life to protect the person who challenged him.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Avengers_Confidential:_Black_Widow_%26_Punisher"
+                ]
+              },
+              {
+                "name": "Fair judgment",
+                "score": 3,
+                "evidence": "Natasha challenges the decision to imprison Frank when evidence suggests another person controlled his actions.",
+                "rating_rationale": "Natasha takes a professional risk by challenging imprisonment after Castle acts under compulsion.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Avengers_Confidential:_Black_Widow_%26_Punisher"
+                ]
+              },
+              {
+                "name": "Vigilante killing",
+                "score": 4,
+                "evidence": "Frank’s lethal methods cause friction with S.H.I.E.L.D., yet he is released and his killing of Cain supplies the ending.",
+                "rating_rationale": "The final killing of Cain gives private retaliation the last word after an earlier dispute about Castle’s use of force.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Avengers_Confidential:_Black_Widow_%26_Punisher"
+                ]
+              },
+              {
+                "name": "Coercion",
+                "score": 4,
+                "evidence": "The auction treats captive people as weapons. Mind control also turns Frank against his allies, making lost agency central to the story.",
+                "rating_rationale": "Making captives into merchandise and forcing an agent to harm colleagues carry the loss of freedom through the main plot.",
+                "sources": [
+                  "https://en.wikipedia.org/wiki/Avengers_Confidential:_Black_Widow_%26_Punisher"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "The documented kiss concerns Natasha and Elihas. Screen the remaining dialogue and background scenes before estimating prominence.",
+            "next_step": "Screen the full North American English-language home release and record relevant scene locations.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Avengers_Confidential:_Black_Widow_%26_Punisher"
+            ]
+          },
+          "other_open_fields": [
+            {
+              "field": "spiritual_material",
+              "next_step": "Check the English release for ritual or religious dialogue; the plot synopsis establishes mind control through technology."
+            },
+            {
+              "field": "substance_use",
+              "next_step": "Check the Hong Kong meeting with Ren and the auction for identifiable alcohol or drug use. The serum is fictional technology."
+            }
+          ],
+          "studio_status": "repository_draft_validated_no_authenticated_studio_save"
+        },
+        {
+          "movie_id": "film-the-colors-within-2025",
+          "title": "The Colors Within",
+          "year": 2025,
+          "version": "Naoko Yamada’s 2024 animated feature, GKIDS US theatrical release January 24, 2025. Catalog year tracks US release.",
+          "status": "proposal_saved",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://gkids.com/2024/10/10/gkids-to-release-the-highly-anticipated-new-feature-the-colors-within-in-theaters-nationwide/",
+            "https://www.bbfc.co.uk/release/the-colors-within-q29sbgvjdglvbjpwwc0xmdi1otax",
+            "https://apnews.com/article/e55e1907828e14de2a19b21c8f686b01"
+          ],
+          "on_screen": "The three teenagers rehearse in an old church. Kimi conceals her departure from school from her grandmother. The group performs together at the climactic concert.",
+          "on_screen_source": "https://apnews.com/article/e55e1907828e14de2a19b21c8f686b01",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Totsuko invites her friends to make music when each is anxious about how others see them. Their willingness to listen gives Kimi room to acknowledge a painful deception. The concert earns its joy through shared practice and gives each teenager a voice.",
+            "age": "10+",
+            "age_rationale": "Kimi’s distress over lying to her grandmother and the friends’ separation may need discussion. The documented physical injury is brief and accidental.",
+            "age_source": "https://www.bbfc.co.uk/release/the-colors-within-q29sbgvjdglvbjpwwc0xmdi1otax",
+            "theme_ratings": [
+              {
+                "name": "Compassion and service",
+                "score": 3,
+                "evidence": "The group makes space for three young people with different worries.",
+                "rating_rationale": "Regular rehearsals sustain their friendship across the story.",
+                "sources": [
+                  "https://apnews.com/article/e55e1907828e14de2a19b21c8f686b01"
+                ]
+              },
+              {
+                "name": "Courage and hope",
+                "score": 4,
+                "evidence": "Each musician performs publicly after keeping personal concerns private.",
+                "rating_rationale": "Their concert is the culmination of repeated choices to trust one another.",
+                "sources": [
+                  "https://apnews.com/article/e55e1907828e14de2a19b21c8f686b01"
+                ]
+              },
+              {
+                "name": "Violence and cruelty",
+                "score": null,
+                "evidence": "A ball accidentally strikes a student and causes a nosebleed.",
+                "rating_rationale": "This documents injury. It leaves intent and the prominence of deliberate cruelty unestablished.",
+                "sources": [
+                  "https://www.bbfc.co.uk/release/the-colors-within-q29sbgvjdglvbjpwwc0xmdi1otax"
+                ]
+              },
+              {
+                "name": "Sexual content and immodesty",
+                "score": null,
+                "evidence": "The baseline cites a rumor about a student leaving school.",
+                "rating_rationale": "A rumor about a relationship alone cannot substantiate the prior immodesty score.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/the-colors-within"
+                ]
+              }
+            ]
+          },
+          "lgbtq_screening": {
+            "proposed_score": null,
+            "observation": "Totsuko admires the colors she sees in people. This visual motif alone does not establish a romantic relationship.",
+            "next_step": "Check the US release for explicit relationship dialogue or visual identification before assigning prominence.",
+            "sources": [
+              "https://gkids.com/2024/10/10/gkids-to-release-the-highly-anticipated-new-feature-the-colors-within-in-theaters-nationwide/",
+              "https://apnews.com/article/e55e1907828e14de2a19b21c8f686b01"
+            ]
+          },
+          "other_open_fields": [
+            {
+              "field": "Violence and cruelty",
+              "next_step": "Review the full cut for intentional acts separately from the gym accident."
+            },
+            {
+              "field": "Sexual content and immodesty",
+              "next_step": "Check the classmates’ actual words and any accompanying visuals in the US release."
+            }
+          ],
+          "studio_status": "repository_draft_validated_no_authenticated_studio_save"
+        }
+      ]
+    }
+  ],
+  "screening_note_reconciliation": [
+    {
+      "movie_id": "batch1-2016-zootopia",
+      "path": "editorial/stage4-screening-evidence-batch1-2016-zootopia.json",
+      "blob": "1332753edf1b6957c05a3fd7d9ca832ffd8fc107",
+      "edition": "2016 feature described by linked sources; exact cut not independently played",
+      "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Check the neighbors' actual on-screen scenes and separately verify the director attribution; do not equate external commentary with depicted romance."
+    },
+    {
+      "movie_id": "batch1-2021-luca",
+      "path": "editorial/stage4-screening-evidence-batch1-2021-luca.json",
+      "blob": "bc1d7c1998e2336f223143f022edfa34a27974a1",
+      "edition": "2021 feature described by linked sources; exact cut not independently played",
+      "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Review the released film; distinguish audience interpretation from explicit on-screen romance and verify any other relevant scenes."
+    },
+    {
+      "movie_id": "bbfc-2004-shrek-2",
+      "path": "editorial/stage4-screening-evidence-bbfc-2004-shrek-2.json",
+      "blob": "e554caab70a1d501599793b6106a30e4a9609b5a",
+      "edition": "2004 English-language theatrical feature",
+      "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Check the released feature for separately documented relationship references before assigning prominence."
+    },
+    {
+      "movie_id": "bbfc-2016-finding-dory",
+      "path": "editorial/stage4-screening-evidence-bbfc-2016-finding-dory.json",
+      "blob": "1d08acdba3871873b6ba196ebfeb86898afe74a3",
+      "edition": "2016 feature described by linked sources; exact cut not independently played",
+      "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Check the scene and any explicit dialogue. Do not infer a relationship merely from two people appearing together."
+    },
+    {
+      "movie_id": "bbfc-2017-the-lego-batman-movie",
+      "path": "editorial/stage4-screening-evidence-bbfc-2017-the-lego-batman-movie.json",
+      "blob": "97fc7f39ed0a6fa137a59f1fa14ed5269b09a726",
+      "edition": "2017 feature described by linked sources; exact cut not independently played",
+      "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Check the actual dialogue and comedic framing; do not infer identity or romance from the rivalry alone."
+    },
+    {
+      "movie_id": "bbfc-2023-the-little-mermaid",
+      "path": "editorial/stage4-screening-evidence-bbfc-2023-the-little-mermaid.json",
+      "blob": "7e7b580391bb8b8bec12b178b22b2c736e973309",
+      "edition": "2023 feature covered by linked film review; exact cut not independently played",
+      "source_scope": "published film-specific review; no independent full-film playback",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Verify exact release and context. Do not infer identity, romance or film-wide absence from the limited source."
+    },
+    {
+      "movie_id": "catalog-2019-toystory4",
+      "path": "editorial/stage4-screening-evidence-catalog-2019-toystory4.json",
+      "blob": "5914b7fc1c3f121810845c2f8223b8d410995641",
+      "edition": "US 2019 theatrical feature",
+      "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Check both school sequences for introductions or other unambiguous identification."
+    },
+    {
+      "movie_id": "catalog-2020-onward",
+      "path": "editorial/stage4-screening-evidence-catalog-2020-onward.json",
+      "blob": "c8b8192c754d06a088014fbcbefa8cb1dbb61d80",
+      "edition": "Original release as described by published coverage; exact cut not independently played",
+      "source_scope": "Published film coverage; no full-film playback",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Independently verify exact release and full-film coverage; apply the same descriptive standards to all relationships."
+    },
+    {
+      "movie_id": "catalog-2022-dcleagueofsuperpets",
+      "path": "editorial/stage4-screening-evidence-catalog-2022-dcleagueofsuperpets.json",
+      "blob": "3e98253c40d4f289c13d9c1883cacb3dde9c0168",
+      "edition": "2022 feature as described by cited reviews; exact cut not independently screened",
+      "source_scope": "published film-specific reviews; not full-film playback",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Recheck full release and prior assessment; include factual note in ordinary parental content information, using consistent standards for romantic relationships. No verdict change or inference of harm from identity."
+    },
+    {
+      "movie_id": "catalog-2022-lightyear",
+      "path": "editorial/stage4-screening-evidence-catalog-2022-lightyear.json",
+      "blob": "e38673335334ff894e45c00d692f630420c8588b",
+      "edition": "Original release as described by published coverage; exact cut not independently played",
+      "source_scope": "Published film coverage; no full-film playback",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Independently verify exact release and full-film coverage; apply the same descriptive standards to all relationships."
+    },
+    {
+      "movie_id": "catalog-2022-strangeworld",
+      "path": "editorial/stage4-screening-evidence-catalog-2022-strangeworld.json",
+      "blob": "7b1310a9950b0865190917c296524e6d4a62003a",
+      "edition": "Original release as described by published coverage; exact cut not independently played",
+      "source_scope": "Published film coverage; no full-film playback",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Independently verify exact release and full-film coverage; apply the same descriptive standards to all relationships."
+    },
+    {
+      "movie_id": "film-freakier-friday-2025",
+      "path": "editorial/stage4-screening-evidence-film-freakier-friday-2025.json",
+      "blob": "cc6607332b5452c663af85648280c71d8e57f4e4",
+      "edition": "2025 feature described by linked sources; exact cut not independently played",
+      "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Independently locate the school scene and establish its context and duration."
+    },
+    {
+      "movie_id": "film-inside-out-2",
+      "path": "editorial/stage4-screening-evidence-film-inside-out-2.json",
+      "blob": "ec810440318322aa11b6d23204b578e3324af201",
+      "edition": "US 2024 theatrical release",
+      "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Verify the US release with captions and visual review before proposing a film-wide zero."
+    },
+    {
+      "movie_id": "film-sing-2-2021",
+      "path": "editorial/stage4-screening-evidence-film-sing-2-2021.json",
+      "blob": "8818dc4be2e082d0c19c50911ee2c0a622c162e7",
+      "edition": "2021 feature covered by linked film review; exact cut not independently played",
+      "source_scope": "published film-specific review; no independent full-film playback",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Verify exact release and context. Do not infer identity, romance or film-wide absence from the limited source."
+    },
+    {
+      "movie_id": "marvel-2014-kingsman-the-secret-service",
+      "path": "editorial/stage4-screening-evidence-marvel-2014-kingsman-the-secret-service.json",
+      "blob": "a2efff84d6fd80931f7f249db6c88b3c7c340bba",
+      "edition": "UK 2D cinema version classified December 2014; year follows catalog",
+      "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Match the line and surrounding insults to the UK cinema edit before estimating recurrence."
+    },
+    {
+      "movie_id": "marvel-2017-kingsman-the-golden-circle",
+      "path": "editorial/stage4-screening-evidence-marvel-2017-kingsman-the-golden-circle.json",
+      "blob": "053c0faeb3ecdf17a57b26b95a8c1599994be578",
+      "edition": "2017 UK home-entertainment version",
+      "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Locate the insult, its speaker and its target in UK-release captions and check the surrounding exchange."
+    },
+    {
+      "movie_id": "marvel-2017-thor-ragnarok",
+      "path": "editorial/stage4-screening-evidence-marvel-2017-thor-ragnarok.json",
+      "blob": "96f1c437208ecae9f9a99e4a15f281e119219deb",
+      "edition": "2017 theatrical feature, excluding deleted material",
+      "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Check the flashback and surrounding dialogue in the theatrical cut for explicit relationship identification."
+    },
+    {
+      "movie_id": "marvel-2018-deadpool-2",
+      "path": "editorial/stage4-screening-evidence-marvel-2018-deadpool-2.json",
+      "blob": "d101fc94f68ecfc1b76286c61165d2dc9ef66c6a",
+      "edition": "US R-rated theatrical release; excludes extended and PG-13 recuts",
+      "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
+      "proposed_prominence": 2,
+      "review_status": "cited_scene_corroborated_prominence_provisional",
+      "next_action": "Check the R-rated cut for other references, particularly Wade’s jokes, before fixing overall prominence."
+    },
+    {
+      "movie_id": "marvel-2021-eternals",
+      "path": "editorial/stage4-screening-evidence-marvel-2021-eternals.json",
+      "blob": "14c65e42f06c43c8387508f4a43b81c00ac43c62",
+      "edition": "2021 feature described by linked sources; exact cut not independently played",
+      "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm edition and duration of the home and farewell scenes; some territorial cuts differ."
+    },
+    {
+      "movie_id": "marvel-2021-the-king-s-man",
+      "path": "editorial/stage4-screening-evidence-marvel-2021-the-king-s-man.json",
+      "blob": "3373265d99b126620c39b841836121a7239be82c",
+      "edition": "2021 English-language theatrical feature",
+      "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
+      "proposed_prominence": 2,
+      "review_status": "cited_scene_corroborated_prominence_provisional",
+      "next_action": "Verify boundaries of this episode and any additional references before adopting the estimate."
+    },
+    {
+      "movie_id": "marvel-2021-venom-let-there-be-carnage",
+      "path": "editorial/stage4-screening-evidence-marvel-2021-venom-let-there-be-carnage.json",
+      "blob": "14aa1c816e0e2d8ad3fba6c301dae7eccb0d5a06",
+      "edition": "2021 English-language theatrical sequel",
+      "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Check the club scene and later reconciliation for distinct literal relationship statements."
+    },
+    {
+      "movie_id": "marvel-2022-thor-love-and-thunder",
+      "path": "editorial/stage4-screening-evidence-marvel-2022-thor-love-and-thunder.json",
+      "blob": "13a225cc41892973131807f276679fb874cf3b42",
+      "edition": "2022 feature described by linked sources; exact cut not independently played",
+      "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm the referenced scenes and cut; the BBFC record identifies the 119-minute release, not all individual relationship scenes."
+    },
+    {
+      "movie_id": "marvel-2024-deadpool-wolverine",
+      "path": "editorial/stage4-screening-evidence-marvel-2024-deadpool-wolverine.json",
+      "blob": "41a163fe97fa021b1110c886d798129df085cf49",
+      "edition": "US 2024 theatrical feature",
+      "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Check the party, closing group scene and TVA dialogue against the theatrical release."
+    },
+    {
+      "movie_id": "researched-zootopia-2",
+      "path": "editorial/stage4-screening-evidence-researched-zootopia-2.json",
+      "blob": "18950aa76fa448bc6df4cae24ea6b418f19c4a96",
+      "edition": "2025 feature described by linked sources; exact cut not independently played",
+      "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Review the sequel's actual neighbor scenes independently of the original film."
+    },
+    {
+      "movie_id": "review-kpopdemonhunters-2025",
+      "path": "editorial/stage4-screening-evidence-review-kpopdemonhunters-2025.json",
+      "blob": "5fb20622b29b5efb7864dd4479e407d730fa8848",
+      "edition": "2025 feature covered by linked film review; exact cut not independently played",
+      "source_scope": "published film-specific review; no independent full-film playback",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Verify exact release and context. Do not infer identity, romance or film-wide absence from the limited source."
+    },
+    {
+      "movie_id": "v8-2023-elemental",
+      "path": "editorial/stage4-screening-evidence-v8-2023-elemental.json",
+      "blob": "21cf146877b948bc93b419b20344645f97fa5d5b",
+      "edition": "2023 feature as described by cited reviews; exact cut not independently screened",
+      "source_scope": "published film-specific reviews; not full-film playback",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Recheck full release and prior assessment; include factual note in ordinary parental content information, using consistent standards for romantic relationships. No verdict change or inference of harm from identity."
+    },
+    {
+      "movie_id": "v8-2024-the-garfield-movie",
+      "path": "editorial/stage4-screening-evidence-v8-2024-the-garfield-movie.json",
+      "blob": "2a8755fa225e55892f17fec5d7d22cf7e8905a53",
+      "edition": "2024 feature covered by linked film review; exact cut not independently played",
+      "source_scope": "published film-specific review; no independent full-film playback",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Verify exact release and context. Do not infer identity, romance or film-wide absence from the limited source."
     }
   ]
 }
