@@ -718,9 +718,10 @@ document.getElementById('mobileNav').onclick=()=>{
     nav=document.createElement('div');
     nav.id='mobileMenu';
     nav.className='mobile-menu';
-    nav.innerHTML='<a href="/#home">Home</a><a href="/#browse">Browse movies</a><a href="/#about">About &amp; Our Approach</a><a href="/#suggest">Reader Suggestions</a>';
+    nav.innerHTML='<a href="/#home">Home</a><a href="/#browse">Browse movies</a><a href="/#about">About &amp; Our Approach</a><a href="/#suggest">Reader Suggestions</a><a href="/wrapped/2026/" data-wrapped-nav>✦ 2026 Wrapped</a>';
     document.querySelector('.nav').append(nav);
   }
+  if(Date.now()>=Date.UTC(2027,0,16))nav.querySelectorAll('[data-wrapped-nav]').forEach(el=>el.remove());
   nav.style.display=mobileOpen?'flex':'none';
 };
 
