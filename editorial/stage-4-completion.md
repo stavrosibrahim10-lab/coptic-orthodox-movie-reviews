@@ -1,6 +1,16 @@
 # Stage 4 completion report
 
-Status: in progress. The opening catalog has 315 films, including 59 without a first review and 100 with a Stage 4 audit proposal. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
+Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; 285 now have a Stage 4 evidence audit. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
+
+## December 3, batch 49
+
+Four existing reviews received source-linked Stage 4 audits: The Smurfs (2025), Gabby’s Dollhouse: The Movie (2025), The Chosen: Season Three Finale (2023), and Hamilton (2020). The checkpoint identifies the targeted editions and preserves material runtime or cut differences. Each audit separates documented events from the proposed spiritual judgment, supplies separate age guidance, and justifies only the theme scores supported by the cited sources. No full-feature playback or authenticated Studio save was verified.
+
+Ten new screening evidence files were reconciled. The checkpoint now links 152 distinct evidence records, leaving 163 catalog titles without a separate record. The new notes remain source-limited and unscored; no source silence was converted into an absence finding. Relationship observations are recorded descriptively and are not treated as harmful by identity. All 315 independent release screenings remain unresolved, and 290 records still lack a numerical assessment.
+
+Stage 4 audit coverage is 285/315, leaving 30. This run adds 4 substantive audits. The December 3 Eastern recovery target remains at severe risk because the release gate additionally requires independently reconciled full-release screening for every title; current evidence does not support closing those entries.
+
+Validation: the generator completed and produced a 315-row ledger; it linked 152 screening notes and recorded 285 Stage 4 audits. The ledger regenerated identically twice. All 315 catalog records remain present and draft validation reports zero failures. Repository-wide tests were not rerun in this content-only batch, so prior failures are not represented as passing. No release acceptance is requested.
 
 ## December 3, batch 48
 

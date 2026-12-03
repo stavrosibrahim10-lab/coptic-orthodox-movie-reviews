@@ -20296,6 +20296,284 @@
           "studio_status": "repository_proposal_only"
         }
       ]
+    },
+    {
+      "number": 49,
+      "date": "2026-12-03",
+      "review_completion_branch": "editorial/stage-4-completion",
+      "review_completion_ledger": "editorial/review-completion.tsv",
+      "films": [
+        {
+          "movie_id": "catalog-2025-thesmurfs",
+          "title": "The Smurfs",
+          "year": 2025,
+          "version": "2025 English-language animated/live-action feature; BBFC UK 2D listing 91m51s and Common Sense Media US listing 92 minutes.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.paramount.com/movies/smurfs",
+            "https://www.bbfc.co.uk/release/smurfs-q29sbgvjdglvbjpwwc0xmdi4mtqz",
+            "https://www.commonsensemedia.org/movie-reviews/smurfs"
+          ],
+          "on_screen": "Evil wizards kidnap Papa Smurf, prompting Smurfette and the group to attempt a rescue. No Name doubts his usefulness and receives encouragement. The adventure includes chases, magical blasts, a presumed death, a crushing-machine threat, rude wordplay and insults.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "The rescue affirms loyalty, encouragement and communal responsibility, while the villains' coercion is clearly opposed. The film nevertheless relies heavily on magical combat, peril and rude wordplay, so its constructive lessons share attention with noisy spectacle.",
+            "age": "8+",
+            "age_rationale": "Repeated peril, kidnapping, a presumed death, crushing-machine threat, ominous portals and crude substitute-word jokes may upset or confuse younger children.",
+            "theme_ratings": [
+              {
+                "name": "Loyalty and rescue",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "Smurfette and the community risk themselves to recover Papa Smurf.",
+                "sources": [
+                  "https://www.paramount.com/movies/smurfs",
+                  "https://www.commonsensemedia.org/movie-reviews/smurfs"
+                ]
+              },
+              {
+                "name": "Encouragement and belonging",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "No Name's doubt about his place is answered with encouragement and eventual contribution.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/smurfs"
+                ]
+              },
+              {
+                "name": "Coercion and violent threat",
+                "score": 3,
+                "type": "harmful",
+                "rating_rationale": "Kidnapping, pursuit and threats of crushing the Smurfs recur in the rescue plot.",
+                "sources": [
+                  "https://www.bbfc.co.uk/release/smurfs-q29sbgvjdglvbjpwwc0xmdi4mtqz",
+                  "https://www.commonsensemedia.org/movie-reviews/smurfs"
+                ]
+              },
+              {
+                "name": "Fantasy spells and powers",
+                "score": 4,
+                "type": "harmful",
+                "rating_rationale": "Wizards, magical books, portals and blasts are central to the conflict and solution.",
+                "sources": [
+                  "https://www.paramount.com/movies/smurfs",
+                  "https://www.commonsensemedia.org/movie-reviews/smurfs"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Distributor synopsis, BBFC classification record and detailed parental guide; no full-film playback or caption review. UK and US runtimes are not collapsed.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "No numerical assessment added; independent full-release screening remains open."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2025-gabbysdollhousethemovie",
+          "title": "Gabby’s Dollhouse: The Movie",
+          "year": 2025,
+          "version": "2025 English-language live-action/animated feature; BBFC UK 2D versions listed at 98m24s and 98m05s; Common Sense Media lists a US G-rated 85-minute version, so cuts remain distinct.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.bbfc.co.uk/release/gabbys-dollhouse-the-movie-q29sbgvjdglvbjpwwc0xmdmwmdmz",
+            "https://www.commonsensemedia.org/movie-reviews/gabbys-dollhouse-the-movie",
+            "https://www.pluggedin.com/movie-reviews/gabbys-dollhouse-the-movie-2025/"
+          ],
+          "on_screen": "Gabby pursues her dollhouse after Vera takes it, and the story works toward repairing relationships and rediscovering shared play. Guides describe traffic peril, a magical storm, shrinking magic, body humor, a catnip intoxication gag and a brief meditation scene with incense, sound bowls and Buddha-style cat figures.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "The film values shared play, reconciliation and care for relationships over possessive collecting. Those lessons are delivered through persistent pretend magic and include a few spiritual and intoxication-like comic images that families may want to contextualize.",
+            "age": "7+",
+            "age_rationale": "Traffic danger and a magical storm may frighten sensitive children. Parents may also want to discuss the catnip intoxication gag and the brief meditation imagery.",
+            "theme_ratings": [
+              {
+                "name": "Shared play and creativity",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "Gabby helps Vera and Chumsley recover the joy of playing together rather than merely possessing objects.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/gabbys-dollhouse-the-movie-2025/"
+                ]
+              },
+              {
+                "name": "Relationship repair",
+                "score": 3,
+                "type": "positive",
+                "rating_rationale": "The conflict moves toward restoring friendships and reuniting the toys.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/gabbys-dollhouse-the-movie",
+                  "https://www.pluggedin.com/movie-reviews/gabbys-dollhouse-the-movie-2025/"
+                ]
+              },
+              {
+                "name": "Pretend magic",
+                "score": 4,
+                "type": "harmful",
+                "rating_rationale": "Shrinking, magical effects and audience participation recur through the adventure.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/gabbys-dollhouse-the-movie-2025/"
+                ]
+              },
+              {
+                "name": "Spiritual and intoxication-like imagery",
+                "score": 2,
+                "type": "harmful",
+                "rating_rationale": "A brief meditation scene uses incense and Buddha-style figures, and catnip produces a comic intoxication effect.",
+                "sources": [
+                  "https://www.pluggedin.com/movie-reviews/gabbys-dollhouse-the-movie-2025/"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Classification and detailed-guide coverage identifies materially different runtimes; exact cut-specific differences and otherwise unaddressed content remain open.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "No numerical assessment added; independent screening of each relevant release remains open."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2022-thechosenseasonthreefinale",
+          "title": "The Chosen: Season Three Finale",
+          "year": 2023,
+          "version": "2023 theatrical event compiling Season 3 episodes 7 and 8; BBFC listing 151m07s. Official streaming listings identify the two component episodes separately.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://watch.thechosen.tv/seasons/season-3",
+            "https://www.classification.gov.au/titles/chosen-season-three-finale-event",
+            "https://www.bbfc.co.uk/release/the-chosen-q29sbgvjdglvbjpwwc0xmda5nti0"
+          ],
+          "on_screen": "The event combines episodes 7 and 8. Simon and Eden face marital crisis, Matthew wrestles with faith, and the feeding of the multitude centers Christ's compassion and provision. Classification advice notes distressing references involving suicide and child loss plus limited injury detail.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The finale directs attention toward Christ's compassion, provision and patience with struggling disciples. Its imagined dialogue and character histories are dramatization rather than Scripture, so the biblical account should remain the interpretive anchor.",
+            "age": "13+",
+            "age_rationale": "Marital distress and references to suicide and the death of a child make a teen starting point prudent despite limited physical injury detail.",
+            "theme_ratings": [
+              {
+                "name": "Compassion and provision",
+                "score": 5,
+                "type": "positive",
+                "rating_rationale": "The feeding scene emphasizes Christ's care for a hungry and restless gathering.",
+                "sources": [
+                  "https://www.classification.gov.au/titles/chosen-season-three-finale-event",
+                  "https://watch.thechosen.tv/seasons/season-3"
+                ]
+              },
+              {
+                "name": "Faith amid uncertainty",
+                "score": 5,
+                "type": "positive",
+                "rating_rationale": "Disciples' struggles are framed as occasions to trust Christ rather than abandon Him.",
+                "sources": [
+                  "https://watch.thechosen.tv/seasons/season-3",
+                  "https://www.classification.gov.au/titles/chosen-season-three-finale-event"
+                ]
+              },
+              {
+                "name": "Marital conflict",
+                "score": 3,
+                "type": "harmful",
+                "rating_rationale": "Simon and Eden's crisis is a substantial secondary thread and is treated as painful rather than admirable.",
+                "sources": [
+                  "https://www.classification.gov.au/titles/chosen-season-three-finale-event"
+                ]
+              },
+              {
+                "name": "Grief and distressing references",
+                "score": 3,
+                "type": "harmful",
+                "rating_rationale": "Classification advice identifies brief suicide and child-loss references.",
+                "sources": [
+                  "https://www.classification.gov.au/titles/chosen-season-three-finale-event"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Official episode metadata plus classification records for the theatrical compilation; no complete playback or caption comparison, and dramatized additions are kept distinct from the Gospel text.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "No numerical assessment added; independent full-release screening remains open."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2020-hamilton",
+          "title": "Hamilton",
+          "year": 2020,
+          "version": "2020 Disney+ filmed Broadway performance, recorded with the original principal cast; US PG-13. Runtime records vary by platform/listing, and this audit does not conflate later theatrical or physical-media listings.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/family-review-ratings.js",
+          "review_baseline_blob": "58f88b6432fbf6f4f6a0578a9b188b4f64542eee",
+          "sources": [
+            "https://www.disneyplus.com/whats-on/entity-f7f12d79-cfbe-4eb4-b275-091fd34b6dde",
+            "https://www.commonsensemedia.org/movie-reviews/hamilton",
+            "https://kids-in-mind.com/h/hamilton-parents-guide-movie-review-rating.htm"
+          ],
+          "on_screen": "The filmed stage musical follows Hamilton's public service, ambition, adultery, family rupture and fatal rivalry with Burr. It contains stylized war and duels, including deaths; a sexually suggestive affair sequence; recurring profanity and crude language; alcohol use; and intense grief after Philip's death.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Hamilton's perseverance and public service are admirable, while the drama clearly shows how pride, infidelity and retaliation injure his family and end in tragedy. Eliza's endurance and later reconciliation offer moral substance, but recurring profanity, sexualized presentation and the pursuit of honor through dueling make the whole work mixed for family formation.",
+            "age": "14+",
+            "age_rationale": "The filmed performance includes strong language, sexualized adultery, fatal duels, war references, alcohol and sustained grief. Mature teens are better placed to separate historical dramatization from moral endorsement.",
+            "theme_ratings": [
+              {
+                "name": "Perseverance and public service",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "Hamilton repeatedly directs his writing and leadership toward the emerging nation's public life.",
+                "sources": [
+                  "https://www.disneyplus.com/whats-on/entity-f7f12d79-cfbe-4eb4-b275-091fd34b6dde",
+                  "https://www.commonsensemedia.org/movie-reviews/hamilton"
+                ]
+              },
+              {
+                "name": "Mercy and reconciliation",
+                "score": 3,
+                "type": "positive",
+                "rating_rationale": "Eliza's response after grave betrayal and family loss makes space for forgiveness without erasing consequences.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/hamilton",
+                  "https://kids-in-mind.com/h/hamilton-parents-guide-movie-review-rating.htm"
+                ]
+              },
+              {
+                "name": "Infidelity and sexualized presentation",
+                "score": 4,
+                "type": "harmful",
+                "rating_rationale": "The affair is central to Hamilton's family rupture and is staged through a suggestive musical sequence.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/hamilton",
+                  "https://kids-in-mind.com/h/hamilton-parents-guide-movie-review-rating.htm"
+                ]
+              },
+              {
+                "name": "Pride, retaliation and lethal honor",
+                "score": 4,
+                "type": "harmful",
+                "rating_rationale": "Reputation and retaliatory dueling culminate in fatal consequences for Hamilton and his family.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/hamilton",
+                  "https://kids-in-mind.com/h/hamilton-parents-guide-movie-review-rating.htm"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Disney+ metadata and detailed parental guides for the 2020 filmed performance; no full-playback or caption audit, and later runtime/cut listings remain separate.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "No numerical assessment added; an existing limited screening note does not replace independent full-release screening."
+          },
+          "studio_status": "repository_proposal_only"
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
@@ -22591,6 +22869,173 @@
       "proposed_prominence": null,
       "review_status": "source_checked_limited_scope",
       "next_action": "Compare the advice, school encounter and farewell to the English theatrical release; keep sequel dialogue separate."
+    },
+    {
+      "movie_id": "batch1-1998-the-prince-of-egypt",
+      "path": "editorial/stage4-screening-evidence-batch1-1998-the-prince-of-egypt.json",
+      "blob": "8e9e9f2c776049057fe669692f742f5c70c6ccdb",
+      "edition": "1998 English-language DreamWorks animated feature; Common Sense Media lists 99 minutes.",
+      "worker_observation": "Moses and Tzipporah marry. A morning-after-wedding scene shows both clothed; Moses kisses her and says that he loves her. A separate guide records a kiss on the cheek and a bathing scene in which Moses covers himself with a towel.",
+      "source_scope": "Common Sense Media identifies the 99-minute film and marriage. A film-specific parental guide and Kids-In-Mind describe the marital and modesty scenes. These sources are detailed but do not substitute for a full caption or playback review.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/the-prince-of-egypt",
+        "https://iicanada.org/sites/default/files/Prince%20of%20Egypt%20Note%20Home.pdf#page=2",
+        "https://kids-in-mind.com/p/prince_of_egypt_the_1998__141.htm"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/the-prince-of-egypt",
+      "independent_source_check": "Indexed title-specific classification and/or parental-guide records support the limited category observations retained here. No complete-film or caption screening was performed in this reconciliation, and source silence is not treated as absence.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope"
+    },
+    {
+      "movie_id": "batch1-2001-the-lord-of-the-rings-the-fellowship-of-the-ring",
+      "path": "editorial/stage4-screening-evidence-batch1-2001-the-lord-of-the-rings-the-fellowship-of-the-ring.json",
+      "blob": "7be4977388c2e7630f625272e93c473f920fc6c5",
+      "edition": "2001 English-language feature; source coverage includes a 208-minute extended listing and the Evenstar scene, while theatrical and extended cuts require separate reconciliation.",
+      "worker_observation": "Aragorn and Arwen hold hands, pledge their commitment and kiss in Rivendell. In the extended scene numbering, Arwen gives Aragorn the Evenstar as a sign of her choice to become mortal for him.",
+      "source_scope": "Common Sense Media describes a committed couple’s chaste kiss and lists 208 minutes. Tolkien Gateway distinguishes the Evenstar scene’s theatrical and extended placement. This note does not treat those cuts as identical or fully screened.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/the-lord-of-the-rings-the-fellowship-of-the-ring",
+        "https://tolkiengateway.net/wiki/The_Evenstar_%28The_Lord_of_the_Rings%3A_The_Fellowship_of_the_Ring_scene%29",
+        "https://raisingchildren.net.au/guides/movie-reviews/lord-of-the-rings-the-fellowship-of-the-ring"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/the-lord-of-the-rings-the-fellowship-of-the-ring",
+      "independent_source_check": "Indexed title-specific classification and/or parental-guide records support the limited category observations retained here. No complete-film or caption screening was performed in this reconciliation, and source silence is not treated as absence.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope"
+    },
+    {
+      "movie_id": "batch1-2005-the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe",
+      "path": "editorial/stage4-screening-evidence-batch1-2005-the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe.json",
+      "blob": "94ee279d5f27159b74fbf1f6a7114c102bbff2c9",
+      "edition": "2005 English-language theatrical feature; Common Sense Media lists 143 minutes.",
+      "worker_observation": "The four Pevensie children are siblings separated from their mother during wartime. Their loyalty, conflict and reconciliation drive the story. The detailed guide labels its sex, romance and nudity category “not present.”",
+      "source_scope": "Common Sense Media identifies the 143-minute film and central sibling relationships and makes an explicit category statement. No independent playback or caption review was completed, so the statement is not promoted to a release-wide absence finding.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe",
+      "independent_source_check": "Indexed title-specific classification and/or parental-guide records support the limited category observations retained here. No complete-film or caption screening was performed in this reconciliation, and source silence is not treated as absence.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope"
+    },
+    {
+      "movie_id": "batch1-2016-moana",
+      "path": "editorial/stage4-screening-evidence-batch1-2016-moana.json",
+      "blob": "30f2a0f40e3ec923109e1c33aa90973eac0e11cb",
+      "edition": "2016 English-language animated feature; BBFC UK 2D version 113m 29s.",
+      "worker_observation": "A young boy dances and winks flirtatiously at Moana. The detailed guide explicitly describes Moana’s journey as having no romantic subplot or marriage discussion; her relationship with Maui is presented as an adventure partnership.",
+      "source_scope": "BBFC identifies the UK 2D runtime. Common Sense Media and Kids-In-Mind explicitly describe the flirtatious dance moment and report no central romance. These are source-scoped statements, not independent proof that no other pertinent frame or dialogue exists.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/moana-q29sbgvjdglvbjpwwc00mzm1nze",
+        "https://www.commonsensemedia.org/movie-reviews/moana",
+        "https://kids-in-mind.com/m/moana.htm"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/moana-q29sbgvjdglvbjpwwc00mzm1nze",
+      "independent_source_check": "Indexed title-specific classification and/or parental-guide records support the limited category observations retained here. No complete-film or caption screening was performed in this reconciliation, and source silence is not treated as absence.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope"
+    },
+    {
+      "movie_id": "film-paddington-peru",
+      "path": "editorial/stage4-screening-evidence-film-paddington-peru.json",
+      "blob": "c2121069df33a7b28ea3a57b75426fe965997b55",
+      "edition": "2024 English-language feature; BBFC UK 2D cinema version 106m 16s.",
+      "worker_observation": "The Browns travel with Paddington to search for Aunt Lucy. A detailed parental guide describes the film as emphasizing that families can take many forms. Its romance category records a recurring joke about a character being handsome and a sleeping character’s face being licked.",
+      "source_scope": "BBFC identifies the exact UK cinema version and classification scope. Common Sense Media supplies family and romance-category observations. Neither source is a complete dialogue transcript, and no playback copy was screened.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/paddington-in-peru-q29sbgvjdglvbjpwwc0xmdixnjc3",
+        "https://www.commonsensemedia.org/movie-reviews/paddington-in-peru"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/paddington-in-peru-q29sbgvjdglvbjpwwc0xmdixnjc3",
+      "independent_source_check": "Indexed title-specific classification and/or parental-guide records support the limited category observations retained here. No complete-film or caption screening was performed in this reconciliation, and source silence is not treated as absence.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope"
+    },
+    {
+      "movie_id": "film-the-forge",
+      "path": "editorial/stage4-screening-evidence-film-the-forge.json",
+      "blob": "d764049953c8f3dd66849784b494a1c534f1497c",
+      "edition": "2024 US English-language feature; BBFC 2D version 117m 46s.",
+      "worker_observation": "Isaiah persistently flirts with a female barista, making her visibly uncomfortable until her supervisor intervenes. He later apologizes. His mother Cynthia and male mentor Joshua are recurring family and mentorship relationships.",
+      "source_scope": "BBFC provides exact-version content advice for the uncomfortable flirting and apology. Common Sense Media corroborates the barista scene and describes the mother-son and mentorship relationships. Full dialogue and the complete release were not screened.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-forge-q29sbgvjdglvbjpwwc0xmdizodmx",
+        "https://www.commonsensemedia.org/movie-reviews/the-forge"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/the-forge-q29sbgvjdglvbjpwwc0xmdizodmx",
+      "independent_source_check": "Indexed title-specific classification and/or parental-guide records support the limited category observations retained here. No complete-film or caption screening was performed in this reconciliation, and source silence is not treated as absence.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope"
+    },
+    {
+      "movie_id": "researched-how-to-train-your-dragon-2025",
+      "path": "editorial/stage4-screening-evidence-researched-how-to-train-your-dragon-2025.json",
+      "blob": "5514cb282ad644872cf10c0bd0505e08d754d36f",
+      "edition": "2025 English-language live-action feature; 125-minute release identified by the New Zealand Classification Office and Common Sense Media.",
+      "worker_observation": "A detailed parental guide records crushes and a kiss, plus a humorous reference to a breastplate. The central Hiccup-Stoick relationship is father and son, while Hiccup’s bond with Toothless is a non-romantic friendship.",
+      "source_scope": "The classification record and parental guide identify the 125-minute live-action remake. The indexed romance entry does not identify every participant or establish release-wide coverage.",
+      "sources": [
+        "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/how-to-train-your-dragon-2025/",
+        "https://www.commonsensemedia.org/movie-reviews/how-to-train-your-dragon-2025",
+        "https://tv.apple.com/us/movie/how-to-train-your-dragon/umc.cmc.6xnfodk272f9zoyd6y7rlu4tw"
+      ],
+      "checked_url": "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/how-to-train-your-dragon-2025/",
+      "independent_source_check": "Indexed title-specific classification and/or parental-guide records support the limited category observations retained here. No complete-film or caption screening was performed in this reconciliation, and source silence is not treated as absence.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope"
+    },
+    {
+      "movie_id": "researched-lilo-stitch-2025",
+      "path": "editorial/stage4-screening-evidence-researched-lilo-stitch-2025.json",
+      "blob": "929e16cb118f9fe54f63ba06e1b85d04abdc3823",
+      "edition": "2025 English-language live-action feature; BBFC UK 2D version 107m 32s.",
+      "worker_observation": "David expresses romantic interest in Nani, and she reciprocates. An end-credits photograph shows them hugging and kissing. Nani and Lilo’s sister/guardian relationship and the chosen-family bond with Stitch are central throughout.",
+      "source_scope": "BBFC establishes the UK 2D runtime. Common Sense Media describes the David-Nani interest, the end-credits photograph and the biological and chosen-family relationships. No complete-film or caption screening was performed.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/lilo-stitch-q29sbgvjdglvbjpwwc0xmdi2mtg5",
+        "https://www.commonsensemedia.org/movie-reviews/lilo-stitch-2025",
+        "https://movies.disney.com/lilo-and-stitch-2025"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/lilo-stitch-q29sbgvjdglvbjpwwc0xmdi2mtg5",
+      "independent_source_check": "Indexed title-specific classification and/or parental-guide records support the limited category observations retained here. No complete-film or caption screening was performed in this reconciliation, and source silence is not treated as absence.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope"
+    },
+    {
+      "movie_id": "researched-sonic-the-hedgehog-3",
+      "path": "editorial/stage4-screening-evidence-researched-sonic-the-hedgehog-3.json",
+      "blob": "41e0b27d2bb67ebb7801ccd6c46eca0697701955",
+      "edition": "2024 English-language feature; BBFC UK 2D version 109m 56s.",
+      "worker_observation": "Tom and Maddie are presented as a married couple and the adoptive parents of Sonic, Tails and Knuckles. The detailed guide describes them as a supportive family and labels its sex, romance and nudity category “not present.”",
+      "source_scope": "BBFC establishes the exact UK 2D runtime. Common Sense Media covers the principal family relationships and explicitly reports no material in its romance category. That category statement is source-scoped and is not independent full-film proof of absence.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/sonic-the-hedgehog-3-q29sbgvjdglvbjpwwc0xmdizmza3",
+        "https://www.commonsensemedia.org/movie-reviews/sonic-the-hedgehog-3"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/sonic-the-hedgehog-3-q29sbgvjdglvbjpwwc0xmdizmza3",
+      "independent_source_check": "Indexed title-specific classification and/or parental-guide records support the limited category observations retained here. No complete-film or caption screening was performed in this reconciliation, and source silence is not treated as absence.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope"
+    },
+    {
+      "movie_id": "v8-2023-wonka",
+      "path": "editorial/stage4-screening-evidence-v8-2023-wonka.json",
+      "blob": "cdb4ebda6e2c955603460c39e00cdab166f642fc",
+      "edition": "2023 English-language feature; Common Sense Media and BFI list 116 minutes.",
+      "worker_observation": "Supporting adult characters kiss in a couple of scenes. Two antagonistic adults flirt; the man wiggles his clothed butt and exposes part of his thigh in an attempt to attract the woman. Willy and Noodle are not presented as a romantic pair in the cited guides.",
+      "source_scope": "Common Sense Media, Kids-In-Mind and the Australian Council on Children and the Media describe the kisses and flirtation in the 116-minute feature. They do not provide a complete dialogue inventory or independent frame-by-frame screening.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/wonka",
+        "https://kids-in-mind.com/w/wonka-parents-guide-movie-review-rating.htm",
+        "https://childrenandmedia.org.au/movie-reviews/movies/wonka",
+        "https://bfidatadigipres.github.io/families/2024/03/31/wonka/"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/wonka",
+      "independent_source_check": "Indexed title-specific classification and/or parental-guide records support the limited category observations retained here. No complete-film or caption screening was performed in this reconciliation, and source silence is not treated as absence.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope"
     }
   ]
 }
+
