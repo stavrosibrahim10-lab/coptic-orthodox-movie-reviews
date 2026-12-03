@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2013-iron-man-3",
+  "title": "Iron Man 3",
+  "year": 2013,
+  "version": "Iron Man 3 (2013), original English-language feature; released scene accounts, exact playback copy unverified",
+  "checked_at": "2026-12-02",
+  "observation": "In the Mandarin’s bedroom Tony pulls back bedding and finds two women. Separately, news anchor Thomas Roberts appears as himself.",
+  "source_scope": "A release-period family review and scene listing corroborate the bedroom setup; neither establishes a relationship between the women. GLAAD counted the real-person news cameo under its representation methodology. That count is not evidence of a relationship scene.",
+  "prominence": "One bedroom reveal; GLAAD describes the news appearance as seconds long.",
+  "sources": [
+    "https://www.deseret.com/2013/5/3/20518978/iron-man-3-3-points-for-parents/",
+    "https://www.imdb.com/title/tt1300854/characters/nm3445312/",
+    "https://media.glaad.org/wp-content/uploads/2018/05/25203349/2018-GLAAD-Studio-Responsibility-Index-11f.pdf#page=22"
+  ],
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Identify the news segment and what is actually said on air, then review the bedroom and other scenes in the original 2013 theatrical release."
+}
