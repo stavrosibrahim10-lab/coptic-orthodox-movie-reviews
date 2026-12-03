@@ -9,15 +9,17 @@
     "https://www.commonsensemedia.org/movie-reviews/dc-league-of-super-pets",
     "https://thecollision.org/dc-league-of-super-pets-christian-movie-review/",
     "https://www.movieguide.org/reviews/dc-league-of-super-pets.html",
-    "https://www.jesusfreakhideout.com/movies/DCLeagueofSuper-Pets.asp"
+    "https://www.jesusfreakhideout.com/movies/DCLeagueofSuper-Pets.asp",
+    "https://assets.glaad.org/m/3235608fa1547fcf/original/GLAAD-2023-Studio-Responsibility-Index.pdf#page=81"
   ],
   "checked_at": "2026-12-02",
   "version": "2022 feature as described by cited reviews; exact cut not independently screened",
-  "source_scope": "The 4K review corroborates the engagement reference. The previously cited guides supply the visual context. The new review does not time the shot.",
+  "source_scope": "The 4K review corroborates the engagement reference. The previously cited guides supply the visual context. The new review does not time the shot. GLAAD’s retrospective assessment of the theatrical slate explicitly describes the inclusion in this film as fleeting, corroborating the film-specific guides on prominence.",
   "prior_ledger_score": 1,
-  "proposed_score": null,
+  "proposed_score": 1,
   "status": "source_findings_pending_canonical_review",
   "next_step": "Check the park exchange and subsequent appearances in the 2022 feature, including background visuals.",
   "full_film_screened": false,
-  "prominence": "Brief in the documented scene; total prominence unresolved."
+  "prominence": "Independent retrospective release review supports an incidental reference. Exact duration and background appearances remain unmeasured.",
+  "score_status": "source_supported_prominence_estimate_pending_independent_review"
 }
