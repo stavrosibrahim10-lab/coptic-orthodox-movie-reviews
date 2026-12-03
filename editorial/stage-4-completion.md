@@ -1,6 +1,16 @@
 # Stage 4 completion report
 
-Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; 289 now have a Stage 4 evidence audit. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
+Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; 297 now have a Stage 4 evidence audit. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
+
+## December 3, batch 51
+
+Eight existing reviews received source-linked Stage 4 audits: *Guardians of the Galapagos* (2025), *Pets* (2025), *A Tooth Fairy Tale* (2025), *Grow* (2025), *Dracula: Sovereign of the Damned* (1980), *The Monster of Frankenstein* (1981), *Generation X* (1996), and *Nick Fury: Agent of S.H.I.E.L.D.* (1998). Each record identifies the targeted release or preserves a cut/runtime conflict, distinguishes documented scenes from editorial interpretation, proposes a spiritual verdict with rationale, gives separate age guidance, and assigns only source-supported positive and concerning theme scores. No full-feature playback or authenticated Studio save was verified.
+
+Twenty newly saved screening evidence files were source-checked within their stated limits and reconciled. The checkpoint now links 182 distinct records, leaving 133 catalog titles without a separate screening file. All twenty additions remain partial guide/classification coverage: none supports complete-film or complete-caption screening, a numerical prominence score, or an absence finding. Relationship observations are recorded factually and are not treated as harm by identity.
+
+Stage 4 audit coverage is 297/315, leaving 18. This run adds 8 substantive audits. The remaining unaudited records are unreleased 2026 titles for which exact released versions and scene evidence are not yet available. All 315 independent release screenings remain unresolved and 290 records lack a numerical assessment. The December 3 Eastern recovery target is therefore not achievable on current evidence; release remains blocked by 133 missing screening files, incomplete exact-release coverage for all 315 entries, repository checks and owner acceptance.
+
+Validation: the generator completed with 315 review records, zero missing records and zero draft-validation failures. It recorded 297 unique Stage 4 audits and 182 linked screening notes. The ledger regenerated identically twice. The available suite passed 27/30 tests; the three pre-existing workflow failures remain: Studio registration returned 119 instead of 1, the library fixture returned 202 instead of 201, and the interpretation-display position assertion failed. No release acceptance is requested.
 
 ## December 3, batch 50
 
@@ -183,7 +193,7 @@ Batch 37 (December 1): IF; The Journey to Bethlehem; Jesus Revolution; Matilda t
 
 ## Recovery schedule
 
-The original November 30 completion deadline was missed. Prioritize the remaining 26 audit proposals, with independent screening in parallel. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 3 recovery target is at severe risk because 315 independent release screenings remain unresolved and 153 titles still lack a separate screening record. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
+The original November 30 completion deadline was missed. The remaining 18 audit proposals are unreleased 2026 titles and require exact released versions plus scene evidence before responsible Stage 4 scoring. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 3 recovery target is missed on current evidence because 315 independent release screenings remain unresolved and 133 titles still lack a separate screening record. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
 
 ## Release decision
 
