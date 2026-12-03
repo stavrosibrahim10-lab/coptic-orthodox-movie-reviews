@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2023-wish",
+  "title": "Wish",
+  "year": 2023,
+  "version": "Wish (2023), English-language theatrical feature targeted. Exact playback copy unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "A woman makes a kissing gesture toward a statue of the king. Disney identifies Queen Amaya as Magnifico’s wife.",
+  "source_scope": "Guides agree on the gesture but differ on actual contact with the statue. The production notes establish the royal marriage separately.",
+  "sources": [
+    "https://kids-in-mind.com/w/wish-parents-guide-movie-review-rating.htm",
+    "https://www.imdb.com/title/tt11304740/parentalguide/",
+    "https://lumiere-a.akamaihd.net/v1/documents/1121_wish_production_notes_updated_final_11-20-23_8157ebfd.pdf#page=13"
+  ],
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Inspect the statue shot for contact and identify the speaker or subject of other attraction references in the English feature."
+}

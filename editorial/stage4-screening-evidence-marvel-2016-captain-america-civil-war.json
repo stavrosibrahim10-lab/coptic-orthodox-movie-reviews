@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2016-captain-america-civil-war",
+  "title": "Captain America: Civil War",
+  "year": 2016,
+  "version": "Captain America: Civil War (2016), English-language theatrical feature targeted. Exact playback copy unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Steve and Sharon kiss while Sam and Bucky watch from a car and react approvingly.",
+  "source_scope": "Two release-period reviews place the observers’ reaction immediately after the kiss. The reaction shot supports no conclusion about either observer’s own attractions.",
+  "sources": [
+    "https://www.cinemablend.com/new/10-Funniest-Moments-Captain-America-Civil-War-129447.html",
+    "https://www.angelahighland.com/2016/05/15/movie-review-captain-america-civil-war/"
+  ],
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Inspect the reunion, kiss and reaction shots together and document any other explicit relationship references in the theatrical cut."
+}

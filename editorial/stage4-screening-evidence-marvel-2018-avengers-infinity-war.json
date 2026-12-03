@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2018-avengers-infinity-war",
+  "title": "Avengers: Infinity War",
+  "year": 2018,
+  "version": "Avengers: Infinity War (2018), English-language theatrical feature targeted. Exact playback copy unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Aboard the Guardians’ ship the group comments on the unconscious Thor’s physique. Gamora feels his arm and Quill wants her to stop.",
+  "source_scope": "The shipboard exchange presents admiration and Quill’s reaction. The scene alone does not establish any speaker’s orientation or a relationship with Thor.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/avengers-infinity-war/",
+    "https://www.themarysue.com/STAR-LORD-MOCKS-THOR-INFINITY-WAR/"
+  ],
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check the complete shipboard dialogue, speakers and later exchanges against the English theatrical release."
+}
