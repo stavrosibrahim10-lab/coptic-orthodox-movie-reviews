@@ -7,7 +7,7 @@ export function eventPayload(e){
  if(!e||!allowed.includes(e.kind))throw new ApiError('Invalid event');
  let q=e.kind==='search'?str(e.query_term,60).toLowerCase().replace(/[\r\n\t]/g,' '):null;
  if(q&&(/@|https?:|\b\d{7,}\b|(?:\d[ .()-]*){10}/i.test(q)))q=null;
- const payload={kind:e.kind,movie_id:e.kind==='movie_view'?str(e.movie_id,120)||null:null,movie_title:e.kind==='movie_view'?str(e.movie_title,160)||null:null,query_term:q,result_count:e.kind==='search'?Math.floor(Math.max(0,Math.min(2000,Number(e.result_count)||0))):null,visitor_id:uuid(e.visitor_id),session_id:uuid(e.session_id),page:choice(e.page,['home','browse','movie','about','suggestions']),source:choice(e.source,['direct','search','social','referral','internal']),device:choice(e.device,['mobile','desktop'])};
+ const payload={kind:e.kind,movie_id:e.kind==='movie_view'?str(e.movie_id,120)||null:null,movie_title:e.kind==='movie_view'?str(e.movie_title,160)||null:null,query_term:q,result_count:e.kind==='search'?Math.floor(Math.max(0,Math.min(2000,Number(e.result_count)||0))):null,visitor_id:uuid(e.visitor_id),session_id:uuid(e.session_id),page:typeof e.page==='string'&&/^wrapped-20[2-9][0-9]$/.test(e.page)?e.page:choice(e.page,['home','browse','movie','about','suggestions']),source:choice(e.source,['direct','search','social','referral','internal']),device:choice(e.device,['mobile','desktop'])};
  if(e.kind==='movie_view'&&!payload.movie_id)throw new ApiError('Movie required');
  if(e.kind==='search'&&(!q||q.length<2))throw new ApiError('Search phrase required');
  if(e.kind==='page_view'&&!payload.page)throw new ApiError('Page required');
