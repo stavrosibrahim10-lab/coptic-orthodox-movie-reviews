@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2018-smallfoot",
+  "title": "Smallfoot",
+  "year": 2018,
+  "version": "Original 2018 animated theatrical feature, rated PG. Common Sense Media lists 96 minutes and a September 28, 2018 US theatrical date.",
+  "checked_at": "2026-12-03",
+  "observation": "Migo and Meechee exchange admiring looks and light flirting, culminating in hand-holding that the guide interprets as their friendship becoming romantic. The transcript confirms their trust, reconciliation and affectionate dialogue but does not itself label the hand-holding. Percy and Brenda's relationship is presented as friendship and moral accountability in the cited material.",
+  "source_scope": "Common Sense Media identifies the 96-minute feature and describes the flirtation and hand-holding. A transcript corroborates surrounding dialogue and reconciliation but not every visual cue. No matched full-feature screening occurred.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/smallfoot",
+    "https://transcripts.foreverdreaming.org/viewtopic.php?t=57968"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Migo and Meechee's bond recurs within the adventure and receives a brief romantic implication at the end; exact duration is unmeasured.",
+  "next_step": "Review the matched 96-minute feature and complete captions, including the final hand-holding, before assigning a numerical score."
+}

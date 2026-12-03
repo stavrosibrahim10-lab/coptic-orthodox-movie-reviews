@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2001-atlantisthelostempire",
+  "title": "Atlantis: The Lost Empire",
+  "year": 2001,
+  "version": "2001 Disney animated feature. BBFC records a 95m52s 2D cinema version and later home/streaming records including 94m1s and 91m46s; the exact catalog cut was not played.",
+  "checked_at": "2026-12-03",
+  "observation": "Milo and Kida explore Atlantis together and develop affection. A transcript marks a kiss near the conclusion. Separate adult dialogue includes Whitmore describing a promise to kiss Milo's grandfather and an older woman referring to sleeping nude; these are dialogue or comic references, not identity findings. Kida's clothing and other characters' reactions are noted by a detailed guide.",
+  "source_scope": "BBFC establishes multiple runtimes and classifies the 2001 feature. Common Sense Media documents revealing clothing, bashful reactions and sleeping-nude dialogue. A transcript corroborates a concluding kiss but does not identify every visual relationship cue. No matched full-feature screening occurred.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/atlantis-q29sbgvjdglvbjpwwc0zndu1mdu",
+    "https://www.commonsensemedia.org/movie-reviews/atlantis-the-lost-empire",
+    "https://transcripts.foreverdreaming.org/viewtopic.php?t=39781"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Milo and Kida's bond develops across the central expedition, with a kiss at the end; exact romantic screen time and cut differences remain unmeasured.",
+  "next_step": "Match the catalog asset to the 95m52s cinema or later home version and review complete captions plus the ending before assigning a score."
+}
