@@ -2,6 +2,16 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; 297 now have a Stage 4 evidence audit. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 3 checkpoint recovery and screening reconciliation
+
+The canonical checkpoint on the branch contained an embedded transport-truncation marker that removed 375,918 bytes and made the JSON invalid at line 9,524. The exact intact checkpoint from the immediately preceding validated batch was restored byte-for-byte before any reconciliation. It parses successfully with 297 Stage 4 film audits and 182 prior screening-note links preserved.
+
+Ten newly saved screening records were independently checked and linked for *Pinocchio* (1940), *Alice in Wonderland* (1951), *Mary Poppins* (1964), *The Jungle Book* (1967), *E.T. the Extra-Terrestrial* (1982), *The Karate Kid* (1984), *The NeverEnding Story* (1984), *Brother Bear* (2003), *Bolt* (2008), and *The Good Dinosaur* (2015). The edition records and limited scene observations are substantiated, but none includes full-film or complete-caption screening. All ten therefore retain null prominence, limited-scope review status and a film-specific next action. Source silence was not converted into absence, and depicted relationships were not classified as harmful by identity.
+
+The checkpoint now links 192 unique screening files, leaving 123 catalog titles without a separate evidence file. Stage 4 proposal coverage remains 297/315 because the remaining 18 films are unreleased 2026 titles without exact released versions. All 315 release screenings remain unresolved and 290 records lack a numerical assessment. Release acceptance is not requested.
+
+Validation: the repaired checkpoint parses, all 192 note IDs are unique, and the generator reports 315 review records, zero missing records and zero draft-validation failures. The 315-row ledger has no duplicate IDs and regenerated identically twice. The suite passed 27/30 tests; the same three workflow failures remain (Studio registration 119 versus 1, library fixture 202 versus 201, and the interpretation-display position assertion).
+
 ## December 3, batch 51
 
 Eight existing reviews received source-linked Stage 4 audits: *Guardians of the Galapagos* (2025), *Pets* (2025), *A Tooth Fairy Tale* (2025), *Grow* (2025), *Dracula: Sovereign of the Damned* (1980), *The Monster of Frankenstein* (1981), *Generation X* (1996), and *Nick Fury: Agent of S.H.I.E.L.D.* (1998). Each record identifies the targeted release or preserves a cut/runtime conflict, distinguishes documented scenes from editorial interpretation, proposes a spiritual verdict with rationale, gives separate age guidance, and assigns only source-supported positive and concerning theme scores. No full-feature playback or authenticated Studio save was verified.
@@ -193,7 +203,7 @@ Batch 37 (December 1): IF; The Journey to Bethlehem; Jesus Revolution; Matilda t
 
 ## Recovery schedule
 
-The original November 30 completion deadline was missed. The remaining 18 audit proposals are unreleased 2026 titles and require exact released versions plus scene evidence before responsible Stage 4 scoring. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 3 recovery target is missed on current evidence because 315 independent release screenings remain unresolved and 133 titles still lack a separate screening record. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
+The original November 30 completion deadline was missed. The remaining 18 audit proposals are unreleased 2026 titles and require exact released versions plus scene evidence before responsible Stage 4 scoring. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 3 recovery target is missed on current evidence because 315 independent release screenings remain unresolved and 123 titles still lack a separate screening record. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
 
 ## Release decision
 
