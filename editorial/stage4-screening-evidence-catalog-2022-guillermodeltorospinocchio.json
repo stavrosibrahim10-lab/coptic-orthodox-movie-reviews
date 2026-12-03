@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2022-guillermodeltorospinocchio",
+  "title": "Guillermo del Toro's Pinocchio",
+  "year": 2022,
+  "version": "Original 2022 English-language stop-motion feature; official and guide listings vary between approximately 117 and 120 minutes, and that discrepancy is retained pending exact platform-edition matching.",
+  "checked_at": "2026-12-03",
+  "observation": "The central relationship is Geppetto's father-son bond with Carlo and then Pinocchio, shaped by bereavement, grief, creation, rejection, reconciliation, and sacrificial love. Netflix and film guides support the family-relationship focus. A guide labels its sex/romance category as not present, but because the guide is not a complete transcript, that label is recorded only as source scope and not converted into a verified absence finding.",
+  "source_scope": "Netflix, Apple TV, the Spanish ICAA record, Common Sense Media, and Rotten Tomatoes identify the 2022 feature and its family focus. Runtime listings differ, and no complete captions or full-film screening was performed.",
+  "sources": [
+    "https://www.netflix.com/Title/80218455",
+    "https://www.commonsensemedia.org/movie-reviews/guillermo-del-toros-pinocchio",
+    "https://tv.apple.com/us/movie/guillermo-del-toros-pinocchio/umc.cmc.3wy4xv6exijeds2ybvvkts2pl",
+    "https://sede.mcu.gob.es/CatalogoICAA/Peliculas/GetPdf?Pelicula=195922#page=1",
+    "https://www.rottentomatoes.com/m/guillermo_del_toros_pinocchio"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Father-son and bereavement themes are central. Romance and identity-related content remain unverified rather than conclusively absent.",
+  "next_step": "Match the exact 117/120-minute platform edition and review complete captions or the feature before assigning any screening score."
+}
