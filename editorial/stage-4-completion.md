@@ -2,6 +2,16 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; 297 now have a Stage 4 evidence audit. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 3 screening reconciliation, 212 records
+
+Ten newly saved screening records were independently source-checked and reconciled for *Wallace & Gromit: Vengeance Most Fowl* (2024), *Harry Potter and the Chamber of Secrets* (2002), *The Chronicles of Narnia: Prince Caspian* (2008), *The Lord of the Rings: The Two Towers* (2002), *Despicable Me 4* (2024), *Kung Fu Panda 4* (2024), *The Lord of the Rings: The War of the Rohirrim* (2024), *Harold and the Purple Crayon* (2024), *Chicken Run: Dawn of the Nugget* (2023), and *Leo* (2023). The checkpoint pins each worker file and blob and records the targeted edition, factual observations, source scope, independent check and next action.
+
+All ten records remain limited-scope evidence. None includes complete captions or full-feature screening, and none supports a numerical prominence score or a film-wide absence finding. Material edition questions remain explicit: *Chamber of Secrets* has theatrical, home and extended runtimes; *The Two Towers* has distinct theatrical records; *War of the Rohirrim* has multiple approximately 134-minute submissions; and *Leo* and *Chicken Run: Dawn of the Nugget* have guide/runtime discrepancies. The *Prince Caspian* record still lacks an authoritative classification/runtime source. Ambiguous companionship in *War of the Rohirrim* and the two men at the parent-teacher meeting in *Leo* are not converted into identity or romance claims. The brief background flag in *Harold and the Purple Crayon* is recorded as representation, not harm.
+
+The checkpoint now links 212 unique screening files, leaving 103 catalog titles without a separate evidence file. All 315 release screenings remain unresolved and 290 records still lack a numerical assessment. Stage 4 proposal coverage remains 297/315. No new proposal audit was added because the remaining 18 records are unreleased 2026 films without exact released versions and scene evidence.
+
+Validation: the checkpoint parses with 212 unique note IDs and all ten new blob references match the saved worker files. The generator reports 315 review records, zero missing records and zero draft-validation failures. The 315-row ledger has unique IDs and regenerates deterministically. The available test suite still has three workflow failures described in the prior reconciliation; no failure is represented as passing. Release acceptance is not requested.
+
 ## December 3 screening reconciliation, 202 records
 
 Ten newly saved screening records were independently source-checked and reconciled for *Snow White and the Seven Dwarfs* (1937), *The Rescuers* (1977), *The Rescuers Down Under* (1990), *Atlantis: The Lost Empire* (2001), *Treasure Planet* (2002), *Meet the Robinsons* (2007), *Minions* (2015), *Kubo and the Two Strings* (2016), *Sing* (2016), and *Smallfoot* (2018). The checkpoint records the worker file and blob, targeted edition, observed scenes, source scope, independent check and exact next action.

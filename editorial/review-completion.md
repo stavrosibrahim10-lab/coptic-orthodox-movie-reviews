@@ -14,8 +14,8 @@ Snapshot refreshed December 3, 2026 on `editorial/stage-4-completion` for draft 
 | Records with one or more open content categories | 27 |
 | Entries without a numeric LGBTQ score in audited files | 290 |
 | Entries with unresolved release screening | 315 |
-| Independently linked screening evidence notes | 202 |
-| Catalog titles without a separate screening evidence file | 113 |
+| Independently linked screening evidence notes | 212 |
+| Catalog titles without a separate screening evidence file | 103 |
 | Records needing a film-specific biblical parallel | 214 |
 | Records needing an exact or otherwise verified Church Fathers quotation | 214 |
 | Records with a Stage 4 evidence audit proposal | 297 |
