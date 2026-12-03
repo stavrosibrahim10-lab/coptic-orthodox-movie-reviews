@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1967-thejunglebook",
+  "title": "The Jungle Book",
+  "year": 1967,
+  "version": "Original 1967 English-language animated feature; BBFC and Common Sense Media list 78 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Mowgli's found-family bonds with Bagheera, Baloo and the wolves are central. At the ending, a young girl is framed as attracting Mowgli toward the human village; the guide describes her presentation as a romantic match. BBFC also records outdated stereotyping in King Louie's depiction. External commentary about coding is not treated as an on-screen identity finding.",
+  "source_scope": "BBFC establishes the 78-minute feature and documents stereotyping. Common Sense Media describes the found-family story and ending attraction framing. Neither is a complete transcript, and no full-film screening was performed.",
+  "sources": ["https://www.bbfc.co.uk/release/the-jungle-book-q29sbgvjdglvbjpwwc00otg1mda", "https://www.commonsensemedia.org/movie-reviews/the-jungle-book-1967"],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Found-family relationships are central; attraction to the village girl is confined to the ending sequence according to the guide. Exact duration and all dialogue remain unmeasured.",
+  "next_step": "Review complete captions and the final village sequence in the 78-minute feature before assigning prominence."
+}
