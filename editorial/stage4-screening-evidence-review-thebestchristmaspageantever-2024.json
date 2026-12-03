@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "review-thebestchristmaspageantever-2024",
+  "title": "The Best Christmas Pageant Ever",
+  "year": 2024,
+  "version": "2024 English-language feature; BBFC records a 95m 9s UK 2D VOD/streaming version, while Common Sense Media lists 99 minutes. The catalog cut is not yet reconciled.",
+  "checked_at": "2026-12-03",
+  "observation": "Grace directs the church pageant and says that Jesus was born for the neglected Herdman children as well as everyone else. Beth learns from her mother to judge the siblings less harshly. Dialogue about Mary being pregnant occurs while the children learn and perform the Nativity story.",
+  "source_scope": "BBFC documents the conservative-church pageant, bullying with a reassuring outcome, smoking and the shed fire. Common Sense Media gives the Grace, Beth and Herdman character arc and the pregnancy discussion. These guides do not transcribe the entire released feature.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/the-best-christmas-pageant-ever-q29sbgvjdglvbjpwwc0xmdi2mdaw",
+    "https://www.commonsensemedia.org/movie-reviews/the-best-christmas-pageant-ever"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Parent-child influence, neglected siblings, church-community acceptance, and the Nativity pageant are central. Film-wide relationship prominence is not established.",
+  "next_step": "Resolve the 95- versus 99-minute edition difference and review complete captions and visuals, including all pregnancy, marriage, family and attraction references."
+}

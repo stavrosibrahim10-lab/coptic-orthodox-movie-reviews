@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2020-overthemoon",
+  "title": "Over the Moon",
+  "year": 2020,
+  "version": "2020 English-language animated Netflix feature; IFCO records a 95m 33s submitted version and the MPA records certificate 52610. Common Sense Media lists 95 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Fei Fei remembers her affectionate married parents after her mother dies. Four years later her father plans to marry Mrs. Zhong, which Fei Fei initially resists. The moon-goddess story centers on Chang'e waiting for her lost male love Houyi; both she and Fei Fei learn to continue loving after loss.",
+  "source_scope": "IFCO and the MPA establish the 2020 Netflix feature, runtime and classification. Common Sense Media details the parents' affection, father's planned remarriage, and Chang'e-Houyi legend. These sources do not constitute complete captions or full-film visual screening.",
+  "sources": [
+    "https://www.ifco.ie/en/ifco/pages/6D78B26C0044BB59",
+    "https://www.filmratings.com/search-results/?cn=52610",
+    "https://www.commonsensemedia.org/movie-reviews/over-the-moon"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Marriage, bereavement, remarriage and the Chang'e-Houyi love story are central themes. Other relationship content and total prominence remain unverified.",
+  "next_step": "Review the complete 95m 33s release and captions for every family, marriage, courtship and attraction reference before assigning any numerical assessment."
+}
