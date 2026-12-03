@@ -1,6 +1,16 @@
 # Stage 4 completion report
 
-Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; 285 now have a Stage 4 evidence audit. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
+Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; 289 now have a Stage 4 evidence audit. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
+
+## December 3, batch 50
+
+Four existing reviews received source-linked Stage 4 audits: *Hola Frida* (2025), *Arco* (2025), *Dora and the Search for Sol Dorado* (2025), and *The SpongeBob Movie: Search for SquarePants* (2025). Each checkpoint record identifies the targeted release, distinguishes documented action from editorial interpretation, proposes a spiritual verdict with rationale, provides separate age guidance, and assigns only source-supported positive and concerning theme scores. The *Arco* and *SpongeBob* runtime discrepancies remain explicit. Brief affection in *Arco* and *Dora* is described factually and is not classified as harm. No full-feature playback or authenticated Studio save was verified.
+
+Ten new screening evidence files were independently source-checked within their stated limits and reconciled. The checkpoint now links 162 distinct records, leaving 153 catalog titles without a separate screening file. Edition conflicts remain open for *Soul* and *Migration*, and the separately labeled extended *Harry Potter* record was not conflated with the 152-minute US feature. None of the ten notes supports a complete-film or caption-screening claim, so no numerical prominence score or absence finding was added.
+
+Stage 4 audit coverage is 289/315, leaving 26. This run adds 4 substantive audits. All 315 independent release screenings remain unresolved and 290 records lack a numerical assessment. The December 3 Eastern target is therefore a severe deadline risk: even if the remaining proposal audits are completed, the release gate cannot close without 153 missing evidence records plus complete, independently reconciled release coverage for the entire catalog.
+
+Validation: the generator completed and produced a 315-row ledger with 315 unique catalog IDs, 289 unique Stage 4 audits, and 162 unique screening-note links. It reported 315 review records, zero missing records and zero draft-validation failures. The ledger regenerated identically twice. The original 59-film queue remains preserved in the report and ledger. `npm test` executed in the available workspace snapshot but discovered zero test files, so it does not establish repository-wide integration success and no prior test failure is represented as passing. No release acceptance is requested.
 
 ## December 3, batch 49
 
@@ -173,7 +183,7 @@ Batch 37 (December 1): IF; The Journey to Bethlehem; Jesus Revolution; Matilda t
 
 ## Recovery schedule
 
-The original November 30 completion deadline cannot be met without lowering evidence standards. Prioritize the remaining 54 audit proposals at a target of 60 per productive day (coverage target December 3), with independent screening in parallel. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
+The original November 30 completion deadline was missed. Prioritize the remaining 26 audit proposals, with independent screening in parallel. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 3 recovery target is at severe risk because 315 independent release screenings remain unresolved and 153 titles still lack a separate screening record. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
 
 ## Release decision
 

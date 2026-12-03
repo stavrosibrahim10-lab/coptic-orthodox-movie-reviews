@@ -20574,6 +20574,157 @@
           "studio_status": "repository_proposal_only"
         }
       ]
+    },
+    {
+      "batch": 50,
+      "date": "2026-12-03",
+      "branch": "editorial/stage-4-completion",
+      "ledger": "editorial/review-completion.tsv",
+      "status": "source_linked_stage4_drafts",
+      "films": [
+        {
+          "movie_id": "film-hola-frida-2025",
+          "title": "Hola Frida",
+          "year": 2025,
+          "version": "2025 English-language animated feature; Common Sense Media lists 82 minutes. The official film site identifies the work as an animated story inspired by Frida Kahlo's childhood; dubbed and regional releases are not assumed identical.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/hola-frida",
+            "https://holafrida.movie/"
+          ],
+          "on_screen": "The story follows young Frida as she lives with polio, experiences isolation and fear, and uses imagination, friendship and art to persevere. A personified La Muerte appears in connection with Frida's illness and fear of death; that folklore image is part of the film's imaginative world, not a Christian doctrinal claim.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The film admires resilience, creativity and compassion toward a suffering child, and it does not present illness or exclusion as defining Frida's worth. Its personification of Death requires parental explanation so that cultural imagination is not confused with Christian teaching about death and resurrection.",
+            "age": "10+",
+            "age_rationale": "Illness, disability-related exclusion, fear of death and the recurring personified Death figure may trouble younger children even though the overall treatment is hopeful.",
+            "theme_ratings": [
+              {
+                "name": "Courage and hope",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "Frida persists through illness and exclusion, with imagination and art repeatedly framed as sources of hope.",
+                "sources": ["https://www.commonsensemedia.org/movie-reviews/hola-frida", "https://holafrida.movie/"]
+              },
+              {
+                "name": "Compassion amid suffering",
+                "score": 3,
+                "type": "positive",
+                "rating_rationale": "Friendship and care answer Frida's loneliness, though the available guides do not establish that this theme dominates every section.",
+                "sources": ["https://www.commonsensemedia.org/movie-reviews/hola-frida"]
+              },
+              {
+                "name": "Fear of illness and death",
+                "score": 3,
+                "type": "harmful",
+                "rating_rationale": "Polio, isolation and threatened death create sustained emotional risk for children.",
+                "sources": ["https://www.commonsensemedia.org/movie-reviews/hola-frida"]
+              },
+              {
+                "name": "Personified Death and folklore",
+                "score": 3,
+                "type": "harmful",
+                "rating_rationale": "La Muerte is a prominent imaginative figure and merits theological context, without treating Mexican identity or folklore itself as harmful.",
+                "sources": ["https://www.commonsensemedia.org/movie-reviews/hola-frida"]
+              }
+            ]
+          },
+          "scope_limit": "Official synopsis plus one detailed parental guide; no complete-film or caption screening. Unlisted categories remain unknown rather than absent.",
+          "lgbtq_screening": {"recorded_score": null, "scope": "No numerical assessment added; independent full-release screening remains open."},
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "film-arco-2025",
+          "title": "Arco",
+          "year": 2025,
+          "version": "2025 animated feature. Common Sense Media lists 79 minutes, while other commercial listings report a longer runtime; this audit preserves the discrepancy and does not treat the cuts as interchangeable.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/arco",
+            "https://www.bbfc.co.uk/release/arco-q29sbgvjdglvbjpwwc0xmdi4nzu3"
+          ],
+          "on_screen": "Iris helps Arco after the future child becomes stranded in her time. Their cooperation, resourcefulness and concern for a damaged environment drive the story. The cited guide describes friendly affection, including a hug and cheek kiss, without establishing sexualized presentation.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The film centers friendship, hospitality, courage and responsible care for a wounded world. Its environmental peril can produce anxiety, but wrongdoing and indifference are not admired; cooperation and hopeful action receive the narrative's praise.",
+            "age": "10+",
+            "age_rationale": "Environmental catastrophe, separation and danger may be intense for younger viewers. The brief friendly affection described by the guide is not itself an age-risk concern.",
+            "theme_ratings": [
+              {"name": "Friendship and service", "score": 4, "type": "positive", "rating_rationale": "Iris's sustained effort to shelter and help a stranded child is central to the plot.", "sources": ["https://www.commonsensemedia.org/movie-reviews/arco"]},
+              {"name": "Courage and hope", "score": 4, "type": "positive", "rating_rationale": "The children respond to danger and ecological damage with resourcefulness rather than despair.", "sources": ["https://www.commonsensemedia.org/movie-reviews/arco"]},
+              {"name": "Threat and peril", "score": 2, "type": "harmful", "rating_rationale": "The story contains danger and separation, but the accessible guide does not support a higher violence score.", "sources": ["https://www.commonsensemedia.org/movie-reviews/arco", "https://www.bbfc.co.uk/release/arco-q29sbgvjdglvbjpwwc0xmdi4nzu3"]},
+              {"name": "Environmental catastrophe and anxiety", "score": 3, "type": "harmful", "rating_rationale": "Ecological damage is a meaningful source of fear and urgency throughout the premise.", "sources": ["https://www.commonsensemedia.org/movie-reviews/arco"]}
+            ]
+          },
+          "scope_limit": "Classification record and detailed guide only; runtime discrepancy and complete dialogue coverage remain unresolved. Source silence is not treated as absence.",
+          "lgbtq_screening": {"recorded_score": null, "scope": "No numerical assessment added; independent full-release screening remains open."},
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "film-dora-and-the-search-for-sol-dorado-2025",
+          "title": "Dora and the Search for Sol Dorado",
+          "year": 2025,
+          "version": "2025 English-language live-action feature; Common Sense Media and Apple TV list 96 minutes. This audit does not assume shorter platform edits are identical.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/dora-and-the-search-for-sol-dorado",
+            "https://raisingchildren.net.au/guides/movie-reviews/dora-and-the-search-for-sol-dorado",
+            "https://www.classification.gov.au/titles/dora-and-search-sol-dorado"
+          ],
+          "on_screen": "Dora, Diego and their companions pursue a legendary treasure while facing caves, snakes, spiders, chases, darts and a machete threat; one person is rendered unconscious. The group succeeds through teamwork. A brief hair-tucking moment and goodbye cheek kiss are presented as mild affection, not sexual content.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "The adventure admires courage, loyalty and teamwork while showing that greed and exploitation endanger others. Its moral direction is constructive, but frequent peril and treasure-driven conflict make it mixed rather than consistently formative for younger children.",
+            "age": "10+",
+            "age_rationale": "Repeated creature scares, traps, weapons, chases and an unconscious character support guidance for older children. The brief affectionate gestures are mild and separately described rather than scored as harm.",
+            "theme_ratings": [
+              {"name": "Teamwork and loyalty", "score": 4, "type": "positive", "rating_rationale": "The group repeatedly depends on cooperation rather than individual glory.", "sources": ["https://www.commonsensemedia.org/movie-reviews/dora-and-the-search-for-sol-dorado", "https://raisingchildren.net.au/guides/movie-reviews/dora-and-the-search-for-sol-dorado"]},
+              {"name": "Courage", "score": 3, "type": "positive", "rating_rationale": "Dora and her friends continue through substantial danger to protect one another and complete the mission.", "sources": ["https://www.commonsensemedia.org/movie-reviews/dora-and-the-search-for-sol-dorado"]},
+              {"name": "Peril and violent threat", "score": 3, "type": "harmful", "rating_rationale": "The guides identify recurring chases, creatures, darts, a machete threat and an incapacitated person.", "sources": ["https://raisingchildren.net.au/guides/movie-reviews/dora-and-the-search-for-sol-dorado", "https://www.classification.gov.au/titles/dora-and-search-sol-dorado"]},
+              {"name": "Greed and treasure temptation", "score": 3, "type": "harmful", "rating_rationale": "Competition for the treasure drives betrayal and danger, while the story treats that greed critically.", "sources": ["https://www.commonsensemedia.org/movie-reviews/dora-and-the-search-for-sol-dorado"]}
+            ]
+          },
+          "scope_limit": "Detailed parental guides and classification record; no full playback or captions. Relationship content is described factually and not treated as inherently harmful.",
+          "lgbtq_screening": {"recorded_score": null, "scope": "No numerical assessment added; independent full-release screening remains open."},
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2025-thespongebobmoviesearchforsquarepants",
+          "title": "The SpongeBob Movie: Search for SquarePants",
+          "year": 2025,
+          "version": "2025 English-language animated feature. BBFC lists 95m35s and Common Sense Media rounds to 96 minutes, while Paramount+ displays 1h28m; this audit preserves the platform/cut discrepancy.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://www.bbfc.co.uk/release/the-spongebob-movie-search-for-squarepants-q29sbgvjdglvbjpwwc0xmdi4mziw",
+            "https://www.commonsensemedia.org/movie-reviews/the-spongebob-movie-search-for-squarepants",
+            "https://www.paramountplus.com/movies/video/"
+          ],
+          "on_screen": "SpongeBob tries to prove that he is brave and becomes entangled with the ghost pirate Flying Dutchman, a curse and an underworld quest. Patrick and other friends help him amid comic fighting, supernatural threats and frightening imagery; the story challenges bravado rather than praising reckless pride.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Friendship and honest courage are admirable, and the story exposes the weakness of proving oneself through bravado. Yet ghosts, curses, underworld imagery and recurring comic conflict make the spiritual and emotional effect mixed for children.",
+            "age": "8+",
+            "age_rationale": "Ghost-pirate imagery, curses, underworld danger and comic fighting may frighten younger viewers. The exact platform cut should be confirmed before treating runtime-specific coverage as complete.",
+            "theme_ratings": [
+              {"name": "Friendship and help", "score": 4, "type": "positive", "rating_rationale": "Patrick and the wider group repeatedly support SpongeBob during the supernatural adventure.", "sources": ["https://www.commonsensemedia.org/movie-reviews/the-spongebob-movie-search-for-squarepants"]},
+              {"name": "Courage and humility", "score": 3, "type": "positive", "rating_rationale": "The plot distinguishes genuine courage from boastful attempts to prove fearlessness.", "sources": ["https://www.commonsensemedia.org/movie-reviews/the-spongebob-movie-search-for-squarepants", "https://www.paramountplus.com/movies/video/"]},
+              {"name": "Ghosts, curses and underworld imagery", "score": 4, "type": "harmful", "rating_rationale": "The Flying Dutchman, curse and supernatural realm are central rather than incidental elements.", "sources": ["https://www.bbfc.co.uk/release/the-spongebob-movie-search-for-squarepants-q29sbgvjdglvbjpwwc0xmdi4mziw", "https://www.commonsensemedia.org/movie-reviews/the-spongebob-movie-search-for-squarepants"]},
+              {"name": "Comic danger and fighting", "score": 3, "type": "harmful", "rating_rationale": "Recurring action and peril are played for comedy but remain prominent enough to affect younger viewers.", "sources": ["https://www.bbfc.co.uk/release/the-spongebob-movie-search-for-squarepants-q29sbgvjdglvbjpwwc0xmdi4mziw", "https://www.commonsensemedia.org/movie-reviews/the-spongebob-movie-search-for-squarepants"]}
+            ]
+          },
+          "scope_limit": "Classification and parental-guide review of the listed feature; runtime/cut discrepancy is unresolved and no complete playback or captions were checked.",
+          "lgbtq_screening": {"recorded_score": null, "scope": "No numerical assessment added; independent full-release screening remains open."},
+          "studio_status": "repository_proposal_only"
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
@@ -23035,6 +23186,146 @@
       "independent_source_check": "Indexed title-specific classification and/or parental-guide records support the limited category observations retained here. No complete-film or caption screening was performed in this reconciliation, and source silence is not treated as absence.",
       "proposed_prominence": null,
       "review_status": "source_checked_limited_scope"
+    },
+    {
+      "movie_id": "batch1-2001-harry-potter-and-the-sorcerer-s-stone",
+      "path": "editorial/stage4-screening-evidence-batch1-2001-harry-potter-and-the-sorcerer-s-stone.json",
+      "blob": "09ee46d56e3f1b0a5a11f5f753d5df3986e01264",
+      "edition": "2001 English-language feature directed by Chris Columbus; BFI and Common Sense Media list 152 minutes. The separately labeled BBFC extended-version record is not treated as interchangeable.",
+      "worker_observation": "The limited guides identify youthful heterosexual interest and family/friendship relationships; they do not supply a complete relationship-dialogue inventory.",
+      "source_scope": "Title-specific BFI, Common Sense Media and BBFC records; no complete-film or caption screening, and the extended version remains separate.",
+      "sources": ["https://www.bfi.org.uk/film/d18fa0be-c74c-5a88-92fe-179d3d69e268/harry-potter-and-the-sorcerers-stone", "https://www.commonsensemedia.org/movie-reviews/harry-potter-and-the-sorcerers-stone", "https://www.bbfc.co.uk/release/harry-potter-and-the-philosophers-stone-extended-version-q29sbgvjdglvbjpwwc0xmdi2ndew"],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/harry-potter-and-the-sorcerers-stone",
+      "independent_source_check": "Indexed title-specific records corroborate the exact 152-minute release and limited relationship observations. No full-film or caption screen was performed; silence is not treated as absence.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Screen the 152-minute US release or complete captions, keeping the extended version separate."
+    },
+    {
+      "movie_id": "batch1-2008-kung-fu-panda",
+      "path": "editorial/stage4-screening-evidence-batch1-2008-kung-fu-panda.json",
+      "blob": "803179857bf2870f0311108c998d2d49a6bea9b7",
+      "edition": "2008 English-language animated feature; Common Sense Media lists 88 minutes.",
+      "worker_observation": "The cited guide identifies a brief attraction remark and a crude rice-bowl joke; the note does not establish complete relationship coverage.",
+      "source_scope": "Common Sense Media and IMDb certification records; no full-film or caption screening.",
+      "sources": ["https://www.commonsensemedia.org/movie-reviews/kung-fu-panda", "https://www.imdb.com/title/tt0441773/parentalguide/certificates"],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/kung-fu-panda",
+      "independent_source_check": "The title-specific guide supports the limited observations and runtime. No absence finding is made beyond its scope.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the 88-minute release and captions for the cited jokes and otherwise unlisted relationship dialogue."
+    },
+    {
+      "movie_id": "batch1-2017-the-star",
+      "path": "editorial/stage4-screening-evidence-batch1-2017-the-star.json",
+      "blob": "b497164dee7edc10c3747444e6d99bd8aae239a2",
+      "edition": "2017 English-language animated feature; BBFC UK 2D version 85m58s and Common Sense Media listing 86 minutes.",
+      "worker_observation": "Mary and Joseph's betrothal and pregnancy are central family context; comic animal relationships are secondary. The guides do not provide complete dialogue coverage.",
+      "source_scope": "BBFC, Common Sense Media and Kids-In-Mind title-specific records; no full-film or caption screening.",
+      "sources": ["https://www.bbfc.co.uk/release/the-star-q29sbgvjdglvbjpwwc0zotcyode", "https://www.commonsensemedia.org/movie-reviews/the-star", "https://kids-in-mind.com/s/star.htm"],
+      "checked_url": "https://www.bbfc.co.uk/release/the-star-q29sbgvjdglvbjpwwc0zotcyode",
+      "independent_source_check": "Classification and detailed guides corroborate the edition and limited family/relationship context; source silence is not treated as absence.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the 85m58s UK version or catalog US release and complete captions."
+    },
+    {
+      "movie_id": "batch1-2019-klaus",
+      "path": "editorial/stage4-screening-evidence-batch1-2019-klaus.json",
+      "blob": "85c682f211d1751c1af6b79488277052949a8437",
+      "edition": "2019 English-language Netflix animated feature; Common Sense Media lists 98 minutes.",
+      "worker_observation": "The guides describe a heterosexual courtship/marriage and references to Klaus's late wife; prominence has not been independently measured.",
+      "source_scope": "Common Sense Media and Plugged In title-specific reviews; no full-film or caption screening.",
+      "sources": ["https://www.commonsensemedia.org/movie-reviews/klaus", "https://www.pluggedin.com/movie-reviews/klaus-2019/"],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/klaus",
+      "independent_source_check": "The guides support the cited courtship, marriage and bereavement context but not a complete screening or absence determination.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Screen the 98-minute Netflix release or complete captions before assigning prominence."
+    },
+    {
+      "movie_id": "batch1-2020-soul",
+      "path": "editorial/stage4-screening-evidence-batch1-2020-soul.json",
+      "blob": "a0906821a28e033196ea639b4e6bb46d9cc34c1f",
+      "edition": "2020 English-language Pixar animated feature; BBFC lists 97 minutes while Common Sense Media lists 100 minutes, so edition differences remain open.",
+      "worker_observation": "The limited guides do not establish a complete relationship inventory; no absence conclusion is drawn from their silence.",
+      "source_scope": "BBFC classification and Common Sense Media guide for differing runtime listings; no full-film or caption screening.",
+      "sources": ["https://www.bbfc.co.uk/release/soul-q29sbgvjdglvbjpwwc00odmznza", "https://www.commonsensemedia.org/movie-reviews/soul"],
+      "checked_url": "https://www.bbfc.co.uk/release/soul-q29sbgvjdglvbjpwwc00odmznza",
+      "independent_source_check": "The title-specific records verify the runtime discrepancy, not complete content coverage. Unknowns remain explicit.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Identify the catalog cut, reconcile 97- and 100-minute listings, and search complete captions."
+    },
+    {
+      "movie_id": "bbfc-2014-the-lego-movie",
+      "path": "editorial/stage4-screening-evidence-bbfc-2014-the-lego-movie.json",
+      "blob": "c1f641c969ce9cc4139cb8f598c00f185b7c1cef",
+      "edition": "2014 English-language animated feature; BBFC UK 2D version 100m26s and 3D version 100m27s.",
+      "worker_observation": "The guides identify Emmet's crush and dating-related dialogue; no complete relationship inventory or prominence count is established.",
+      "source_scope": "BBFC, Common Sense Media and Into Film title-specific records; no full-film or caption screening.",
+      "sources": ["https://www.bbfc.co.uk/release/the-lego-movie-q29sbgvjdglvbjpwwc0zota2mdu", "https://www.commonsensemedia.org/movie-reviews/the-lego-movie", "https://www.intofilm.org/films/17974"],
+      "checked_url": "https://www.bbfc.co.uk/release/the-lego-movie-q29sbgvjdglvbjpwwc0zota2mdu",
+      "independent_source_check": "The records corroborate edition and limited relationship observations, but do not support a complete-screening claim.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the 100m26s 2D edition or catalog cut and complete captions."
+    },
+    {
+      "movie_id": "bbfc-2016-the-secret-life-of-pets",
+      "path": "editorial/stage4-screening-evidence-bbfc-2016-the-secret-life-of-pets.json",
+      "blob": "2dffe7b2bd4ebd05271564a78d0ee66e42354b42",
+      "edition": "2016 English-language animated feature; BBFC UK 2D version 90m44s. Other platform listings are not collapsed.",
+      "worker_observation": "Gidget's attraction to Max is described by the guides; other relationship content and prominence remain unverified.",
+      "source_scope": "BBFC, Common Sense Media, Raising Children and Universal title records; no full-film or caption screening.",
+      "sources": ["https://www.bbfc.co.uk/release/the-secret-life-of-pets-q29sbgvjdglvbjpwwc00mzuwmdy", "https://www.commonsensemedia.org/movie-reviews/the-secret-life-of-pets", "https://raisingchildren.net.au/guides/movie-reviews/secret-life-of-pets-the", "https://www.universalpicturesathome.com/movies/the-secret-life-of-pets"],
+      "checked_url": "https://www.bbfc.co.uk/release/the-secret-life-of-pets-q29sbgvjdglvbjpwwc00mzuwmdy",
+      "independent_source_check": "Multiple title-specific records support the edition and limited attraction observation; none replace a complete screen.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Screen the 90m44s version or catalog edition and complete captions."
+    },
+    {
+      "movie_id": "film-despicable-me-2010",
+      "path": "editorial/stage4-screening-evidence-film-despicable-me-2010.json",
+      "blob": "839014b93c2ff0f3757428157c426877282ff767",
+      "edition": "2010 English-language animated feature; Common Sense Media and Apple TV list 95 minutes.",
+      "worker_observation": "The guides describe Gru's adoptive-family arc; the note does not establish a complete relationship-dialogue inventory.",
+      "source_scope": "Common Sense Media, Apple TV and Universal title records; no full-film or caption screening.",
+      "sources": ["https://www.commonsensemedia.org/movie-reviews/despicable-me", "https://tv.apple.com/us/movie/despicable-me/umc.cmc.72wwdqjcbzl0ps0iq6pop01x3", "https://www.universalpicturesathome.com/movies/despicable-me"],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/despicable-me",
+      "independent_source_check": "The records corroborate the 95-minute edition and family premise, but not complete relationship coverage.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the 95-minute release or complete captions, including adoption/return scenes and relationship dialogue."
+    },
+    {
+      "movie_id": "v8-2023-migration",
+      "path": "editorial/stage4-screening-evidence-v8-2023-migration.json",
+      "blob": "4ac816c5be8fd5c329e51f5aabe65e4b3fdf368e",
+      "edition": "2023 English-language animated feature; Common Sense Media lists 83 minutes, while Peacock and BBFC list 91 minutes. The catalog edition is unresolved.",
+      "worker_observation": "The story centers a married duck couple and their children; the guides do not provide a complete relationship-dialogue inventory.",
+      "source_scope": "Common Sense Media, BBFC, Peacock and Into Film title records with conflicting runtimes; no full-film or caption screening.",
+      "sources": ["https://www.commonsensemedia.org/movie-reviews/migration", "https://www.bbfc.co.uk/release/migration-q29sbgvjdglvbjpwwc0xmde0ota3", "https://www.peacocktv.com/stream-movies/migration", "https://www.intofilm.org/films/20232"],
+      "checked_url": "https://www.bbfc.co.uk/release/migration-q29sbgvjdglvbjpwwc0xmde0ota3",
+      "independent_source_check": "The records verify family context and a material cut/runtime discrepancy; they do not support complete screening.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Identify the catalog cut, reconcile 83- and 91-minute listings, and review complete captions."
+    },
+    {
+      "movie_id": "v8-2024-transformers-one",
+      "path": "editorial/stage4-screening-evidence-v8-2024-transformers-one.json",
+      "blob": "3b5bb89fa6ca0e402125fc0fe1ef1915d2f89a7c",
+      "edition": "2024 English-language animated feature; BBFC UK versions are 103m54s and Common Sense Media lists 104 minutes.",
+      "worker_observation": "The guides emphasize friendship and betrayal; they do not provide a complete inventory of relationship language or visually framed attraction.",
+      "source_scope": "BBFC, Common Sense Media, Apple TV and Plugged In records; no full-film or caption screening.",
+      "sources": ["https://www.bbfc.co.uk/release/transformers-one-q29sbgvjdglvbjpwwc0xmde5odg1", "https://www.commonsensemedia.org/movie-reviews/transformers-one", "https://tv.apple.com/us/movie/transformers-one/umc.cmc.6bimuckp73g2dnlk9uxx9cu9x", "https://www.pluggedin.com/movie-reviews/transformers-one-2024/"],
+      "checked_url": "https://www.bbfc.co.uk/release/transformers-one-q29sbgvjdglvbjpwwc0xmde5odg1",
+      "independent_source_check": "The records corroborate edition and limited friendship context but not a complete relationship screen or absence finding.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the 103m54s version or complete captions before proposing prominence."
     }
   ]
 }
