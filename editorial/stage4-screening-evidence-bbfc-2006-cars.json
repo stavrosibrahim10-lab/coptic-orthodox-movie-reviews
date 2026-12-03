@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "movie_id": "bbfc-2006-cars",
+  "title": "Cars",
+  "year": 2006,
+  "version": "2006 animated feature, original English theatrical edition targeted; playback copy unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Sally invites Lightning on a drive and takes him to the Wheel Well overlook. The scene guide describes playful flirtation during the outing.",
+  "source_scope": "The guide and dialogue transcription cover a single excursion. Their scene numbering and duration are not verified against a playback copy.",
+  "sources": [
+    "https://www.screenwritersnetwork.org/wp-content/uploads/2021/08/Cars-2006.pdf#page=42",
+    "https://cdn.hswstatic.com/pdf/how-cars-works.pdf#page=3"
+  ],
+  "next_step": "Check the invitation, the conversation at Wheel Well and later interactions in the 2006 feature.",
+  "proposed_score": null,
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review"
+}

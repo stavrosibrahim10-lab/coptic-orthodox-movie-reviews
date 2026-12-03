@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-2017-coco",
+  "title": "Coco",
+  "year": 2017,
+  "version": "2017 animated feature, original English theatrical edition targeted; playback copy unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Héctor sings with his young daughter Coco in her room. Miguel later sings the same song to the elderly Coco.",
+  "source_scope": "Two occurrences serve a family-memory storyline. The screenplay pages identify the familial context of the affectionate lyrics.",
+  "sources": [
+    "https://assets.scriptslug.com/live/pdf/scripts/coco-2017.pdf?v=1729114888#page=125",
+    "https://assets.scriptslug.com/local/pdf/scripts/coco-2017.pdf?v=1729114888#page=102"
+  ],
+  "next_step": "Compare both songs with the English theatrical picture and distinguish the concert rendition from the family scenes.",
+  "proposed_score": null,
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review"
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1950-cinderella",
+  "title": "Cinderella",
+  "year": 1950,
+  "version": "1950 animated feature, original English theatrical edition targeted; playback copy unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Cinderella meets the prince at the royal ball and must leave before the magic expires at midnight.",
+  "source_scope": "AFI identifies the reason for the ball and its time limit. The age guide identifies the animated 1950 release. These sources establish the courtship setting.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/cinderella",
+    "https://silver.afi.com/movies/detail/0100005310/"
+  ],
+  "next_step": "Check the ballroom dance, departure and wedding against the 1950 animation, excluding the live-action retelling.",
+  "proposed_score": null,
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review"
+}
