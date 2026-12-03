@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-despicable-me-2010",
+  "title": "Despicable Me",
+  "year": 2010,
+  "version": "2010 English-language animated feature; Common Sense Media and Apple TV list 95 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Gru adopts Margo, Edith and Agnes initially to use them in his plan, later returns them to the orphanage, and ultimately chooses a parental relationship with them. The detailed guide labels its sex, romance and nudity category “not present.”",
+  "source_scope": "Common Sense Media and Apple TV identify the 95-minute feature and the adoptive-family arc. The category statement is limited to the guide, and no full-film or caption screening was performed.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/despicable-me",
+    "https://tv.apple.com/us/movie/despicable-me/umc.cmc.72wwdqjcbzl0ps0iq6pop01x3",
+    "https://www.universalpicturesathome.com/movies/despicable-me"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "The adoptive father–daughters relationship is central and changes across the film. The guide’s category statement is not independent proof of absence elsewhere.",
+  "next_step": "Review the 95-minute release or complete captions, checking the adoption/return scenes and all relationship dialogue before assigning any prominence score."
+}
