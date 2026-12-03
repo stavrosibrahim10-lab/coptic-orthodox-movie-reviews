@@ -20031,6 +20031,271 @@
           "studio_status": "repository_proposal_only"
         }
       ]
+    },
+    {
+      "number": 48,
+      "date": "2026-12-03",
+      "review_completion_branch": "editorial/stage-4-completion",
+      "review_completion_ledger": "editorial/review-completion.tsv",
+      "films": [
+        {
+          "movie_id": "marvel-2009-hulk-vs",
+          "title": "Hulk Vs.",
+          "year": 2009,
+          "version": "2009 100-minute animated double-feature containing Hulk vs. Wolverine and Hulk vs. Thor; the two segments are separate stories.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "editorial/review-drafts-marvel-batch-33.json",
+          "review_baseline_blob": "e6801ee31a88d699f68868f9123f3f5a57a5cbce",
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/hulk-vs"
+          ],
+          "on_screen": "Weapon X tries to harness Hulk in the Wolverine segment. Loki uses magic to possess and separate Hulk from Bruce Banner in the Thor segment. Banner gives up a peaceful afterlife state to rejoin Hulk and stop the rampage. The fights include blood, stabbings and severed or torn limbs.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "The stories condemn treating Hulk as a weapon, and Banner’s sacrifice to stop the damage is admirable. Yet the double-feature devotes most of its running time to stylized combat, including graphic animated injury, so its moral resistance to exploitation is mixed with entertainment built around bodily destruction.",
+            "age": "16+",
+            "age_rationale": "The Wolverine segment includes blood spurts, stabbings and dismemberment. The Thor segment adds possession, underworld imagery and a painful separation of Banner from Hulk.",
+            "theme_ratings": [
+              {
+                "name": "Resistance to exploitation",
+                "score": 3,
+                "type": "positive",
+                "rating_rationale": "Weapon X and Loki both attempt to use Hulk as an instrument, and their manipulation is treated as a threat.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/hulk-vs"
+                ]
+              },
+              {
+                "name": "Self-sacrifice",
+                "score": 3,
+                "type": "positive",
+                "rating_rationale": "Banner relinquishes his peaceful separation from Hulk to help end the uncontrolled destruction.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/hulk-vs"
+                ]
+              },
+              {
+                "name": "Manipulation and domination",
+                "score": 4,
+                "type": "harmful",
+                "rating_rationale": "Both segments make coercive control of Hulk a central engine of the conflict.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/hulk-vs"
+                ]
+              },
+              {
+                "name": "Graphic violence as spectacle",
+                "score": 5,
+                "type": "harmful",
+                "rating_rationale": "The double-feature repeatedly foregrounds bloody combat and dismemberment.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/hulk-vs"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Published detailed guide for the combined 100-minute double-feature. Separate-cut playback and otherwise unaddressed content remain open.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "No numerical assessment added; independent full-release screening remains open."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "marvel-2016-hulk-where-monsters-dwell",
+          "title": "Hulk: Where Monsters Dwell",
+          "year": 2016,
+          "version": "2016 US animated feature, 75 minutes, directed by Mitch Schauer.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "editorial/review-drafts-marvel-batch-33.json",
+          "review_baseline_blob": "e6801ee31a88d699f68868f9123f3f5a57a5cbce",
+          "sources": [
+            "https://tv.apple.com/us/movie/marvels-hulk-where-monsters-dwell/umc.cmc.2krstv74sf62sz8zpyjw5ob5g",
+            "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell"
+          ],
+          "on_screen": "Nightmare attempts to cross from the Dream Dimension and turn dreamers into monsters. Doctor Strange, Hulk and the Howling Commandos work together to stop him. The feature contains frequent fights with demonic-looking monsters and a group of children pressuring a boy to approach a frightening house.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "The heroes cooperate to protect sleeping people from domination, and the story affirms that difference need not be feared. Constant violent and nightmarish imagery, however, overwhelms much of the positive material and may train attention more toward frightening spectacle than courage.",
+            "age": "13+",
+            "age_rationale": "The demonic imagery and frequent monster battles are sustained rather than isolated. Peer pressure involving a frightened child adds a realistic anxiety beneath the fantasy.",
+            "theme_ratings": [
+              {
+                "name": "Teamwork",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "Hulk, Doctor Strange and the Howling Commandos combine their abilities against the same threat.",
+                "sources": [
+                  "https://tv.apple.com/us/movie/marvels-hulk-where-monsters-dwell/umc.cmc.2krstv74sf62sz8zpyjw5ob5g",
+                  "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell"
+                ]
+              },
+              {
+                "name": "Protection of the vulnerable",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "The heroes act to keep Nightmare from converting sleeping people into monsters.",
+                "sources": [
+                  "https://tv.apple.com/us/movie/marvels-hulk-where-monsters-dwell/umc.cmc.2krstv74sf62sz8zpyjw5ob5g"
+                ]
+              },
+              {
+                "name": "Domination",
+                "score": 4,
+                "type": "harmful",
+                "rating_rationale": "Nightmare’s plan is to conquer the waking world by transforming dreamers against their will.",
+                "sources": [
+                  "https://tv.apple.com/us/movie/marvels-hulk-where-monsters-dwell/umc.cmc.2krstv74sf62sz8zpyjw5ob5g"
+                ]
+              },
+              {
+                "name": "Frightening violent imagery",
+                "score": 4,
+                "type": "harmful",
+                "rating_rationale": "The guide describes the cartoon violence and demonic imagery as constant and unrelenting.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Distributor metadata and a detailed parental guide; no full-feature playback or caption review.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "No numerical assessment added; independent full-release screening remains open."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "marvel-2018-deadpool-2",
+          "title": "Deadpool 2",
+          "year": 2018,
+          "version": "2018 English-language feature. BBFC records a 119m12 cinema version and a 114m22 home-entertainment version; this audit does not collapse the cuts.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "editorial/review-drafts-marvel-batch-33.json",
+          "review_baseline_blob": "e6801ee31a88d699f68868f9123f3f5a57a5cbce",
+          "sources": [
+            "https://www.bbfc.co.uk/release/deadpool-2-q29sbgvjdglvbjpwwc00odcymjk",
+            "https://www.commonsensemedia.org/movie-reviews/deadpool-2"
+          ],
+          "on_screen": "Deadpool assembles a team to protect Russell, a young mutant who has been abused by authority figures, and the story argues that a child can change. The film also contains decapitation, dismemberment, torture, suicide attempts, drug use, sexual references and pervasive strong language.",
+          "draft_proposal": {
+            "verdict": "destructive",
+            "verdict_rationale": "The effort to protect Russell and believe in his capacity to change is morally serious. The film nevertheless asks viewers to laugh through sustained graphic cruelty, sexualized jokes and pervasive profanity. The positive goal does not outweigh the habits of attention cultivated by the presentation.",
+            "age": "18+",
+            "age_rationale": "Both classified cuts contain strong bloody violence, very strong language and sexual references. Detailed guides also identify torture, dismemberment, suicide attempts, child abuse references and drug use.",
+            "theme_ratings": [
+              {
+                "name": "Compassion for an abused child",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "Protecting Russell from further harm becomes a central aim.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/deadpool-2"
+                ]
+              },
+              {
+                "name": "Hope for change",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "The story explicitly treats Russell as capable of choosing a different path.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/deadpool-2"
+                ]
+              },
+              {
+                "name": "Graphic violence",
+                "score": 5,
+                "type": "harmful",
+                "rating_rationale": "The film repeatedly depicts decapitation, dismemberment, torture and bloody gun or fist fights.",
+                "sources": [
+                  "https://www.bbfc.co.uk/release/deadpool-2-q29sbgvjdglvbjpwwc00odcymjk",
+                  "https://www.commonsensemedia.org/movie-reviews/deadpool-2"
+                ]
+              },
+              {
+                "name": "Abuse of authority",
+                "score": 4,
+                "type": "harmful",
+                "rating_rationale": "Russell’s treatment by adults at the youth institution drives his anger and the rescue plot.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/deadpool-2"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "BBFC classification records distinguish two cuts. Exact cut-specific scene differences and otherwise unaddressed content remain open.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "No numerical assessment added; independent screening of each relevant cut remains open."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "marvel-2024-deadpool-wolverine",
+          "title": "Deadpool & Wolverine",
+          "year": 2024,
+          "version": "2024 English-language feature; BBFC 2D cinema version 127m45s (home-entertainment listing 127m44s).",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "editorial/review-drafts-marvel-batch-33.json",
+          "review_baseline_blob": "e6801ee31a88d699f68868f9123f3f5a57a5cbce",
+          "sources": [
+            "https://www.bbfc.co.uk/release/deadpool-wolverine-q29sbgvjdglvbjpwwc0xmde5ndm4",
+            "https://www.commonsensemedia.org/movie-reviews/deadpool-wolverine"
+          ],
+          "on_screen": "Deadpool and Wolverine form an uneasy partnership to save their timelines. The film contains sustained bloody fights, a skinning with visible intestines, Achilles-tendon slashing before decapitation, recurrent cocaine jokes, alcoholism, very strong language and explicit sexual references.",
+          "draft_proposal": {
+            "verdict": "destructive",
+            "verdict_rationale": "The partnership develops into genuine cooperation and willingness to help others after failure. The film packages that movement inside relentless gore, degradation and explicit sexual humor. Its selflessness is real, but the dominant invitation is to enjoy cruelty and obscenity as comedy.",
+            "age": "18+",
+            "age_rationale": "The classified version contains sustained bloody violence, strong injury detail, very strong language, explicit sexual references, drug jokes and alcohol dependence.",
+            "theme_ratings": [
+              {
+                "name": "Teamwork",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "The two protagonists move from hostility to coordinated action against a shared threat.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/deadpool-wolverine"
+                ]
+              },
+              {
+                "name": "Selflessness after failure",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "The story asks whether damaged heroes can still help others and act beyond self-interest.",
+                "sources": [
+                  "https://www.commonsensemedia.org/movie-reviews/deadpool-wolverine"
+                ]
+              },
+              {
+                "name": "Graphic violence",
+                "score": 5,
+                "type": "harmful",
+                "rating_rationale": "The BBFC describes sustained bloodshed, skinning, tendon slashing and decapitation.",
+                "sources": [
+                  "https://www.bbfc.co.uk/release/deadpool-wolverine-q29sbgvjdglvbjpwwc0xmde5ndm4"
+                ]
+              },
+              {
+                "name": "Crude sexual humor",
+                "score": 5,
+                "type": "harmful",
+                "rating_rationale": "The classified content includes repeated explicit references to sexual acts and exploitation.",
+                "sources": [
+                  "https://www.bbfc.co.uk/release/deadpool-wolverine-q29sbgvjdglvbjpwwc0xmde5ndm4"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "BBFC records for the 2D theatrical and home versions plus a detailed parental guide. Full-film playback and unaddressed content remain open.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "No numerical assessment added; independent full-release screening remains open."
+          },
+          "studio_status": "repository_proposal_only"
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
@@ -20128,19 +20393,20 @@
     {
       "movie_id": "catalog-2022-dcleagueofsuperpets",
       "path": "editorial/stage4-screening-evidence-catalog-2022-dcleagueofsuperpets.json",
-      "blob": "ec668f3339b5e3057a6db9441a988884b69c953f",
+      "blob": "0eab7a33b82d62dc1f674bc99968e866c8d04c41",
       "edition": "2022 feature as described by cited reviews; exact cut not independently screened",
       "worker_observation": "A dog mentions its owner’s engagement. Film guides describe a cut to two women. A separate review of the 4K release also reports the engagement and, separately, Krypto talking about Lois staying over with Clark.",
-      "source_scope": "The 4K review corroborates the engagement reference. The previously cited guides supply the visual context. The new review does not time the shot.",
+      "source_scope": "The 4K review corroborates the engagement reference. The previously cited guides supply the visual context. The new review does not time the shot. GLAAD’s retrospective assessment of the theatrical slate explicitly describes the inclusion in this film as fleeting, corroborating the film-specific guides on prominence.",
       "sources": [
         "https://www.commonsensemedia.org/movie-reviews/dc-league-of-super-pets",
         "https://thecollision.org/dc-league-of-super-pets-christian-movie-review/",
         "https://www.movieguide.org/reviews/dc-league-of-super-pets.html",
-        "https://www.jesusfreakhideout.com/movies/DCLeagueofSuper-Pets.asp"
+        "https://www.jesusfreakhideout.com/movies/DCLeagueofSuper-Pets.asp",
+        "https://assets.glaad.org/m/3235608fa1547fcf/original/GLAAD-2023-Studio-Responsibility-Index.pdf#page=81"
       ],
       "checked_url": "https://www.commonsensemedia.org/movie-reviews/dc-league-of-super-pets",
-      "independent_source_check": "Common Sense Media independently describes the women as engaged. A whole-feature frequency count is unavailable.",
-      "proposed_prominence": null,
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": 1,
       "review_status": "source_checked_limited_scope",
       "next_action": "Check the park exchange and subsequent appearances in the 2022 feature, including background visuals."
     },
@@ -20326,17 +20592,18 @@
     {
       "movie_id": "v8-2023-elemental",
       "path": "editorial/stage4-screening-evidence-v8-2023-elemental.json",
-      "blob": "bcbcdb50d419052b7244b923d089034f12a683ee",
+      "blob": "ae6fd2c9a29d9148009031a86966e84b49daaf05",
       "edition": "2023 feature as described by cited reviews; exact cut not independently screened",
       "worker_observation": "At dinner Wade introduces Lake as his sibling and identifies Ghibli as Lake’s girlfriend. The two are guests at the family meal.",
-      "source_scope": "The screenplay identifies the introduction (printed p. 81). The film-specific guide corroborates the relationship. Neither establishes a full count of appearances.",
+      "source_scope": "The screenplay identifies the introduction (printed p. 81). The film-specific guide corroborates the relationship. Neither establishes a full count of appearances. GLAAD’s retrospective review of the released film independently calls the family introduction brief and identifies Ghibli as Lake’s girlfriend.",
       "sources": [
         "https://www.pluggedin.com/movie-reviews/elemental-2023/",
-        "https://8flix.com/assets/screenplays/e/tt15789038/Elemental-2023-screenplay.pdf#page=82"
+        "https://8flix.com/assets/screenplays/e/tt15789038/Elemental-2023-screenplay.pdf#page=82",
+        "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=78"
       ],
       "checked_url": "https://www.pluggedin.com/movie-reviews/elemental-2023/",
-      "independent_source_check": "The dinner-scene guide explicitly identifies the girlfriend. It does not establish frequency elsewhere.",
-      "proposed_prominence": null,
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": 1,
       "review_status": "source_checked_limited_scope",
       "next_action": "Check the released dinner sequence and later crowd/family scenes for recurrence."
     },
@@ -21980,6 +22247,350 @@
       "proposed_prominence": null,
       "review_status": "source_checked_limited_scope",
       "next_action": "Check the family dinner and parting dialogue in the 2021 feature for any explicit references beyond the sister relationship."
+    },
+    {
+      "movie_id": "batch1-2010-tangled",
+      "path": "editorial/stage4-screening-evidence-batch1-2010-tangled.json",
+      "blob": "a21fcdf46ff7302b6d25c9b70473f4fa3bade7e8",
+      "edition": "2010 animated feature, original English theatrical edition targeted; playback copy unverified.",
+      "worker_observation": "Rapunzel and Flynn sit opposite each other in a boat, hold hands and sing during the lantern festival.",
+      "source_scope": "A frame reproduced in a film study documents hand contact; the song analysis places the duet within their developing romance.",
+      "sources": [
+        "https://research-information.bris.ac.uk/ws/portalfiles/portal/196092124/Final_Copy_2019_01_23_Benhamou_PhD_Redacted.pdf#page=109",
+        "https://en.wikipedia.org/wiki/I_See_the_Light"
+      ],
+      "checked_url": "https://research-information.bris.ac.uk/ws/portalfiles/portal/196092124/Final_Copy_2019_01_23_Benhamou_PhD_Redacted.pdf#page=109",
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the lead-in and interruption on the boat and the later reunion in the animated feature. Exclude the stage adaptation."
+    },
+    {
+      "movie_id": "batch1-2017-coco",
+      "path": "editorial/stage4-screening-evidence-batch1-2017-coco.json",
+      "blob": "d6af9629b2eea17e4f3fd8e090fdfc0b5e881957",
+      "edition": "2017 animated feature, original English theatrical edition targeted; playback copy unverified.",
+      "worker_observation": "Héctor sings with his young daughter Coco in her room. Miguel later sings the same song to the elderly Coco.",
+      "source_scope": "Two occurrences serve a family-memory storyline. The screenplay pages identify the familial context of the affectionate lyrics.",
+      "sources": [
+        "https://assets.scriptslug.com/live/pdf/scripts/coco-2017.pdf?v=1729114888#page=125",
+        "https://assets.scriptslug.com/local/pdf/scripts/coco-2017.pdf?v=1729114888#page=102"
+      ],
+      "checked_url": "https://assets.scriptslug.com/live/pdf/scripts/coco-2017.pdf?v=1729114888#page=125",
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Compare both songs with the English theatrical picture and distinguish the concert rendition from the family scenes."
+    },
+    {
+      "movie_id": "bbfc-2006-cars",
+      "path": "editorial/stage4-screening-evidence-bbfc-2006-cars.json",
+      "blob": "e1b4f9d590b5e63842569031263bfdc74b0e2282",
+      "edition": "2006 animated feature, original English theatrical edition targeted; playback copy unverified.",
+      "worker_observation": "Sally invites Lightning on a drive and takes him to the Wheel Well overlook. The scene guide describes playful flirtation during the outing.",
+      "source_scope": "The guide and dialogue transcription cover a single excursion. Their scene numbering and duration are not verified against a playback copy.",
+      "sources": [
+        "https://www.screenwritersnetwork.org/wp-content/uploads/2021/08/Cars-2006.pdf#page=42",
+        "https://cdn.hswstatic.com/pdf/how-cars-works.pdf#page=3"
+      ],
+      "checked_url": "https://www.screenwritersnetwork.org/wp-content/uploads/2021/08/Cars-2006.pdf#page=42",
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the invitation, the conversation at Wheel Well and later interactions in the 2006 feature."
+    },
+    {
+      "movie_id": "bbfc-2018-incredibles-2",
+      "path": "editorial/stage4-screening-evidence-bbfc-2018-incredibles-2.json",
+      "blob": "d5a6992c1fd26fe7335b8ec8c8ed0370bb4262a5",
+      "edition": "Incredibles 2 (2018), English-language theatrical feature targeted. Exact playback copy unverified.",
+      "worker_observation": "Voyd is introduced as an admirer of Elastigirl. Separately, Violet encounters Tony at dinner with her family.",
+      "source_scope": "Pixar and the clip coverage identify admiration of a superhero. Pixar’s side-by-side presentation identifies the Tony encounter as an embarrassing family dinner. Neither description establishes a romantic attachment between Voyd and Helen.",
+      "sources": [
+        "https://www.pixar.com/incredibles-2",
+        "https://pixarpost.com/2018/05/take-peek-at-voyds-powers-from.html",
+        "https://www.youtube.com/watch?v=N6aq9GIpmlE"
+      ],
+      "checked_url": "https://www.pixar.com/incredibles-2",
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check Voyd’s introduction and later interactions, and Violet and Tony’s date storyline in the released feature."
+    },
+    {
+      "movie_id": "catalog-1950-cinderella",
+      "path": "editorial/stage4-screening-evidence-catalog-1950-cinderella.json",
+      "blob": "045e9f691d53cba84c0b6d4926540977d7e92ed9",
+      "edition": "1950 animated feature, original English theatrical edition targeted; playback copy unverified.",
+      "worker_observation": "Cinderella meets the prince at the royal ball and must leave before the magic expires at midnight.",
+      "source_scope": "AFI identifies the reason for the ball and its time limit. The age guide identifies the animated 1950 release. These sources establish the courtship setting.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/cinderella",
+        "https://silver.afi.com/movies/detail/0100005310/"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/cinderella",
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the ballroom dance, departure and wedding against the 1950 animation, excluding the live-action retelling."
+    },
+    {
+      "movie_id": "catalog-1959-sleepingbeauty",
+      "path": "editorial/stage4-screening-evidence-catalog-1959-sleepingbeauty.json",
+      "blob": "0f9a3788047658370235d77c9ae598d7ace03312",
+      "edition": "1959 animated feature, original English theatrical edition targeted; playback copy unverified.",
+      "worker_observation": "The three fairies raise Aurora as their daughter. Prince Phillip later breaks the sleeping spell with a kiss.",
+      "source_scope": "Disney’s release synopsis distinguishes caregiving from the prince’s kiss. The two Disney descriptions repeat the same account.",
+      "sources": [
+        "https://movies.disney.com/Sleeping-Beauty",
+        "https://www.disneyanimation.com/films/sleeping-beauty/"
+      ],
+      "checked_url": "https://movies.disney.com/Sleeping-Beauty",
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the forest meeting and awakening against the English-language animated feature; log the kiss and its context separately."
+    },
+    {
+      "movie_id": "catalog-1995-pocahontas",
+      "path": "editorial/stage4-screening-evidence-catalog-1995-pocahontas.json",
+      "blob": "21baf46121d8b8394b835cde7b4bf29296c2a88c",
+      "edition": "1995 animated feature, original English theatrical edition targeted; playback copy unverified.",
+      "worker_observation": "Pocahontas and John Smith embrace and kiss while Kocoum and Thomas look on.",
+      "source_scope": "The transcription documents a particular encounter. A home-video edition restores a separate song omitted from the original theatrical narrative, so edition affects estimates of the romance’s prominence.",
+      "sources": [
+        "https://movies.fandom.com/wiki/Pocahontas_%281995%29/Transcript",
+        "https://www.andyfilm.com/5-10-05.html"
+      ],
+      "checked_url": "https://movies.fandom.com/wiki/Pocahontas_%281995%29/Transcript",
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the kiss in the 1995 theatrical version. Record the restored duet separately if a home-video cut is reviewed."
+    },
+    {
+      "movie_id": "catalog-1997-hercules",
+      "path": "editorial/stage4-screening-evidence-catalog-1997-hercules.json",
+      "blob": "cb037dc9e239179da99176ef782a1750fe9c072a",
+      "edition": "1997 animated feature, original English theatrical edition targeted; playback copy unverified.",
+      "worker_observation": "Meg’s history includes giving up her soul for a man who subsequently left her. The guide separately describes her flirting and Phil pursuing nymphs.",
+      "source_scope": "The guide distinguishes a relationship recalled in dialogue from conduct depicted during the story. Those descriptions alone cannot establish the complete extent of either.",
+      "sources": [
+        "https://www.familymoviedb.com/movies/hercules-1997",
+        "https://kids-in-mind.com/h/hercules_1997__131.htm"
+      ],
+      "checked_url": "https://www.familymoviedb.com/movies/hercules-1997",
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check Meg’s account of the earlier relationship and identify the speakers, responses and duration of the nymph scenes."
+    },
+    {
+      "movie_id": "catalog-1999-tarzan",
+      "path": "editorial/stage4-screening-evidence-catalog-1999-tarzan.json",
+      "blob": "4aad8f015c06a3d22dbb1e96f97b60a5aef889f7",
+      "edition": "1999 animated feature, original English theatrical edition targeted; playback copy unverified.",
+      "worker_observation": "Professor Porter encourages Jane to stay. She hugs her father and returns to Tarzan; the romance culminates in a kiss.",
+      "source_scope": "The dialogue listing distinguishes the family farewell from the reunion. The age guide separately identifies the kiss.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/tarzan",
+        "https://www.imdb.com/title/tt0120855/characters/nm0000378/"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/tarzan",
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the boat departure and reunion in the 1999 animated film, including the sequence of gestures."
+    },
+    {
+      "movie_id": "catalog-2001-monstersinc",
+      "path": "editorial/stage4-screening-evidence-catalog-2001-monstersinc.json",
+      "blob": "7d904fda162b1dcf8df0ef0e41f6f772af0d3008",
+      "edition": "2001 animated feature, original English theatrical edition targeted; playback copy unverified.",
+      "worker_observation": "Mike and Celia go on a date at Harryhausen’s. They also address each other by affectionate nicknames.",
+      "source_scope": "A scene guide identifies the date; a translation study reproduces their exchange in English and Italian. Neither source is a full visual screening.",
+      "sources": [
+        "https://cdn.hswstatic.com/pdf/how-monsters-inc-works.pdf#page=3",
+        "https://iris.unito.it/bitstream/2318/1705174/1/DiNuovoGiacconeValenti_ItalianDubbing-SubtitlingMonstersInc1-6-3-18.pdf#page=9"
+      ],
+      "checked_url": "https://cdn.hswstatic.com/pdf/how-monsters-inc-works.pdf#page=3",
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the English restaurant sequence and distinguish the couple’s nicknames from other characters’ friendly forms of address."
+    },
+    {
+      "movie_id": "catalog-2017-the-emoji-movie",
+      "path": "editorial/stage4-screening-evidence-catalog-2017-the-emoji-movie.json",
+      "blob": "51e7d7ceb96ba52c722093170328a347a51b4a47",
+      "edition": "The Emoji Movie (2017), English-language theatrical feature targeted. Exact playback copy unverified.",
+      "worker_observation": "Gene’s parents Mary and Mel speak about their passion and love for one another and kiss.",
+      "source_scope": "Children and Media Australia names the spouses and describes their dialogue and kiss. The IMDb guide also reports a kiss but does not identify the couple in its summary. No creator biography is used to classify Gene.",
+      "sources": [
+        "https://childrenandmedia.org.au/movie-reviews/movies/emoji-movie-the",
+        "https://www.imdb.com/title/tt4877122/parentalguide/"
+      ],
+      "checked_url": "https://childrenandmedia.org.au/movie-reviews/movies/emoji-movie-the",
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the parents’ reunion, Gene and Jailbreak’s exchanges, and the phone user’s messages as separate scenes in the 2017 feature."
+    },
+    {
+      "movie_id": "catalog-2023-wish",
+      "path": "editorial/stage4-screening-evidence-catalog-2023-wish.json",
+      "blob": "a097992d53e9f3605b5c58f436a647a42a57d833",
+      "edition": "Wish (2023), English-language theatrical feature targeted. Exact playback copy unverified.",
+      "worker_observation": "A woman makes a kissing gesture toward a statue of the king. Disney identifies Queen Amaya as Magnifico’s wife.",
+      "source_scope": "Guides agree on the gesture but differ on actual contact with the statue. The production notes establish the royal marriage separately.",
+      "sources": [
+        "https://kids-in-mind.com/w/wish-parents-guide-movie-review-rating.htm",
+        "https://www.imdb.com/title/tt11304740/parentalguide/",
+        "https://lumiere-a.akamaihd.net/v1/documents/1121_wish_production_notes_updated_final_11-20-23_8157ebfd.pdf#page=13"
+      ],
+      "checked_url": "https://kids-in-mind.com/w/wish-parents-guide-movie-review-rating.htm",
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Inspect the statue shot for contact and identify the speaker or subject of other attraction references in the English feature."
+    },
+    {
+      "movie_id": "film-ratatouille-2007",
+      "path": "editorial/stage4-screening-evidence-film-ratatouille-2007.json",
+      "blob": "b5015035a7a11ea155a833f5ccc46272d5510206",
+      "edition": "2007 animated feature, original English theatrical edition targeted; playback copy unverified.",
+      "worker_observation": "When Linguini reaches toward his hat, Remy pulls his hair; Linguini moves forward and kisses Colette.",
+      "source_scope": "The screenplay attributes the initial movement to Remy. Its account distinguishes who causes the movement from the two people who kiss.",
+      "sources": [
+        "https://f004.backblazeb2.com/file/screenplays/posts/ratatouille-2007/scripts/Ratatouille%20-%20Release.pdf#page=76",
+        "https://movies.disney.com/ratatouille"
+      ],
+      "checked_url": "https://f004.backblazeb2.com/file/screenplays/posts/ratatouille-2007/scripts/Ratatouille%20-%20Release.pdf#page=76",
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check Colette’s reaction and subsequent displays of affection against the finished animation."
+    },
+    {
+      "movie_id": "marvel-2016-captain-america-civil-war",
+      "path": "editorial/stage4-screening-evidence-marvel-2016-captain-america-civil-war.json",
+      "blob": "04215838561a76bfde65fa4f75bdc7f0bf783386",
+      "edition": "Captain America: Civil War (2016), English-language theatrical feature targeted. Exact playback copy unverified.",
+      "worker_observation": "Steve and Sharon kiss while Sam and Bucky watch from a car and react approvingly.",
+      "source_scope": "Two release-period reviews place the observers’ reaction immediately after the kiss. The reaction shot supports no conclusion about either observer’s own attractions.",
+      "sources": [
+        "https://www.cinemablend.com/new/10-Funniest-Moments-Captain-America-Civil-War-129447.html",
+        "https://www.angelahighland.com/2016/05/15/movie-review-captain-america-civil-war/"
+      ],
+      "checked_url": "https://www.cinemablend.com/new/10-Funniest-Moments-Captain-America-Civil-War-129447.html",
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Inspect the reunion, kiss and reaction shots together and document any other explicit relationship references in the theatrical cut."
+    },
+    {
+      "movie_id": "marvel-2018-avengers-infinity-war",
+      "path": "editorial/stage4-screening-evidence-marvel-2018-avengers-infinity-war.json",
+      "blob": "f0f4cd437c9728bef6824a726ef49ad506bcaffb",
+      "edition": "Avengers: Infinity War (2018), English-language theatrical feature targeted. Exact playback copy unverified.",
+      "worker_observation": "Aboard the Guardians’ ship the group comments on the unconscious Thor’s physique. Gamora feels his arm and Quill wants her to stop.",
+      "source_scope": "The shipboard exchange presents admiration and Quill’s reaction. The scene alone does not establish any speaker’s orientation or a relationship with Thor.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/avengers-infinity-war/",
+        "https://www.themarysue.com/STAR-LORD-MOCKS-THOR-INFINITY-WAR/"
+      ],
+      "checked_url": "https://www.pluggedin.com/movie-reviews/avengers-infinity-war/",
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the complete shipboard dialogue, speakers and later exchanges against the English theatrical release."
+    },
+    {
+      "movie_id": "marvel-2023-ant-man-and-the-wasp-quantumania",
+      "path": "editorial/stage4-screening-evidence-marvel-2023-ant-man-and-the-wasp-quantumania.json",
+      "blob": "ef1272d75c9f0c013eb99e2fb46b47cbe3c82634",
+      "edition": "Ant-Man and the Wasp: Quantumania (2023), English-language theatrical feature targeted. Exact playback copy unverified.",
+      "worker_observation": "Loki appears in the final credits sequence with Mobius watching Victor Timely. GLAAD attributes its inclusion of Loki to a disclosure in the television series.",
+      "source_scope": "Brief credits appearance. The cited feature scene concerns Timely. A separate report attributes a request to remove San Francisco rainbow flags for some territories to an unnamed source. No regional comparison was made.",
+      "sources": [
+        "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=78",
+        "https://www.gamesradar.com/quantumania-post-credits-loki-season-2-scene-victor-timely/",
+        "https://www.newyorker.com/magazine/2023/06/12/how-the-marvel-cinematic-universe-swallowed-hollywood"
+      ],
+      "checked_url": "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=78",
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the US theatrical street sequence, the end tag and regional variants separately. Record visible flags and any spoken relationship references independently."
+    },
+    {
+      "movie_id": "marvel-2024-argylle",
+      "path": "editorial/stage4-screening-evidence-marvel-2024-argylle.json",
+      "blob": "5f4029e8155acd15d6c7ce0c92c3f9899b49f5f9",
+      "edition": "Argylle (2024), English-language theatrical feature targeted. Exact playback copy unverified.",
+      "worker_observation": "Saba suggests there are things Elly has forgotten about their past. GLAAD describes their exchange as brief and the nature of the relationship as unstated.",
+      "source_scope": "One conversation associated with Elly’s missing memories. GLAAD explicitly considered this scene and did not count either character on its basis.",
+      "sources": [
+        "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=45",
+        "https://www.imdb.com/title/tt15009428/plotsummary/"
+      ],
+      "checked_url": "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=45",
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check Saba’s exchange and subsequent memory scenes against theatrical picture and captions for any explicit clarification."
+    },
+    {
+      "movie_id": "marvel-2024-madame-web",
+      "path": "editorial/stage4-screening-evidence-marvel-2024-madame-web.json",
+      "blob": "68cbc7aec30d27d6c8a75d1f9d1082c31f3e70bd",
+      "edition": "Madame Web (2024), English-language theatrical feature targeted. Exact playback copy unverified.",
+      "worker_observation": "Ben mentions meeting someone new. At a family gathering Mary is pregnant and identified as Ben’s sister-in-law.",
+      "source_scope": "The dialogue concerns a date and, separately, a relative. Entertainment Weekly distinguishes the unnamed girlfriend from the franchise inference about her name.",
+      "sources": [
+        "https://ew.com/madame-web-spider-man-connections-explained-8582035",
+        "https://maximumfun.org/wp-content/uploads/2024/05/MBMBaM-Ep706-Climax-Denouement-Spider-Man-Test.pdf#page=8"
+      ],
+      "checked_url": "https://ew.com/madame-web-spider-man-connections-explained-8582035",
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the ambulance conversation and baby-shower dialogue for exact wording and later identification."
+    },
+    {
+      "movie_id": "researched-the-super-mario-bros-movie",
+      "path": "editorial/stage4-screening-evidence-researched-the-super-mario-bros-movie.json",
+      "blob": "36039d92e69764a59e3002f56934285a53ea8f0d",
+      "edition": "The Super Mario Bros. Movie (2023), English-language theatrical feature targeted. Exact playback copy unverified.",
+      "worker_observation": "Bowser rehearses a marriage proposal while his wizard plays Peach’s part. Later Peach agrees to the wedding under threat to the Toads.",
+      "source_scope": "The rehearsal is a gag within the larger coerced-wedding plot. Playing the prospective bride in rehearsal establishes a role, not a relationship.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/super-mario-bros-movie-2023/",
+        "https://themoviespoiler.com/movies/the-super-mario-bros-movie/"
+      ],
+      "checked_url": "https://www.pluggedin.com/movie-reviews/super-mario-bros-movie-2023/",
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check both the rehearsal and actual proposal in the 2023 animated release, recording their different participants and the threat."
+    },
+    {
+      "movie_id": "review-spidermanintothespiderverse-2018",
+      "path": "editorial/stage4-screening-evidence-review-spidermanintothespiderverse-2018.json",
+      "blob": "a172bfee1c08d8866b8356389d65e6bf257160f7",
+      "edition": "Spider-Man: Into the Spider-Verse (2018), English-language theatrical feature targeted. Exact playback copy unverified.",
+      "worker_observation": "The screenplay has Aaron coach Miles on a shoulder-touch greeting. At the farewell Miles asks Gwen about being friends.",
+      "source_scope": "These are two separate exchanges in the December 3, 2018 conform screenplay. The second copy is the same screenplay, not independent corroboration.",
+      "sources": [
+        "https://origin-flash.sonypictures.com/ist/awards_screenplays/SV_screenplay.pdf",
+        "https://bluecatscreenplay.com/wp-content/uploads/2024/03/Spider-Man-Into-the-Spider-Verse-Script.pdf#page=16",
+        "https://f004.backblazeb2.com/file/screenplays/posts/spider-man-into-the-spider-verse-2018/scripts/Spider-Man%20Into%20The%20Spider-Verse%20-%20Release.pdf#page=118"
+      ],
+      "checked_url": "https://origin-flash.sonypictures.com/ist/awards_screenplays/SV_screenplay.pdf",
+      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Compare the advice, school encounter and farewell to the English theatrical release; keep sequel dialogue separate."
     }
   ]
 }

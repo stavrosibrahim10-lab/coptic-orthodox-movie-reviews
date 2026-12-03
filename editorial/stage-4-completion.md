@@ -2,6 +2,16 @@
 
 Status: in progress. The opening catalog has 315 films, including 59 without a first review and 100 with a Stage 4 audit proposal. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 3, batch 48
+
+Four existing Marvel drafts received Stage 4 audits: Hulk Vs. (2009), Hulk: Where Monsters Dwell (2016), Deadpool 2 (2018), and Deadpool & Wolverine (2024). The checkpoint identifies exact editions where classification records permit, documented scenes, proposed spiritual verdicts, supported positive and concerning scores, and separate age guidance. Deadpool 2 retains the BBFC distinction between the 119m12 cinema and 114m22 home versions. Hulk Vs. remains a two-segment 100-minute release. No full-feature playback or authenticated Studio save was verified.
+
+Twenty new screening notes and two revised notes were reconciled. The checkpoint now links 142 distinct evidence records; 173 catalog titles still lack a separate note. Elemental and DC League of Super-Pets retain proposed prominence 1 from their revised evidence records, but neither is release-cleared: full-film or caption review and independent reconciliation remain open. All other new records remain unscored. Source silence was not treated as absence, and relationship or identity alone was not classified as harm.
+
+Stage 4 audit coverage is now 281/315, leaving 34. This batch adds 4 substantive audits. The missed November targets remain historical; completing 34 audits and resolving 315 independent screenings by the end of December 3 Eastern is a severe deadline risk and depends on accessible evidence. The release gate remains closed.
+
+Validation: the generator completed and produced a 315-row ledger; all IDs were unique, all original 59 queue IDs remained present once, 142 screening notes were linked, and 281 Stage 4 audits were recorded. The ledger regenerated identically twice. Repository-wide test failures documented in the prior batch remain separate from this content-only commit and were not represented as passing.
+
 ## December 2, batch 47
 
 Three existing drafts received Stage 4 audits: Fantasia (1940), The Emoji Movie (2017), and The Lord of the Rings: The War of the Rohirrim (2024). The checkpoint identifies scenes, supported theme scores, proposed verdicts and separate age guidance. Fantasia’s audit applies to the named musical sequences; it leaves release-specific edits open. The Emoji Movie retains the existing destructive proposal and distinguishes the editorial interpretation of commercial promotion from the events on screen. The Rohirrim audit distinguishes the execution implied by framing from visible injury. The proposals are repository drafts. Studio readback and full-feature viewing remain unverified.
