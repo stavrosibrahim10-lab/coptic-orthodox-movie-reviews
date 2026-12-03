@@ -125,9 +125,10 @@
     ],
     "themeScripture": {
       "reference": "Matthew 5:9",
-      "translation": "NKJV",
-      "url": "https://catenabible.com/bible/nkjv/mt/5/9/patristics",
-      "connection": "Christ’s blessing on peacemakers invites a question about Betty’s visit. What can she offer her father while leaving him responsible for repairing the harm he did?"
+      "translation": "KJV",
+      "url": "https://www.biblegateway.com/passage/?search=Matthew%205%3A9&version=KJV",
+      "connection": "Christ’s blessing on peacemakers invites a question about Betty’s visit. What can she offer her father while leaving him responsible for repairing the harm he did?",
+      "text": "Blessed are the peacemakers: for they shall be called the children of God."
     },
     "patristic": {
       "author": "St. John Chrysostom",
@@ -370,9 +371,10 @@
     ],
     "themeScripture": {
       "reference": "Galatians 6:2",
-      "translation": "NKJV",
-      "url": "https://catenabible.com/bible/nkjv/gal/6/2/patristics",
-      "connection": "Paul’s command to carry each other’s burdens describes something the team can actually do. Yelena cannot promise Bob that he will never hurt again. She can promise him company."
+      "translation": "KJV",
+      "url": "https://www.biblegateway.com/passage/?search=Galatians%206%3A2&version=KJV",
+      "connection": "Paul’s command to carry each other’s burdens describes something the team can actually do. Yelena cannot promise Bob that he will never hurt again. She can promise him company.",
+      "text": "Bear ye one another’s burdens, and so fulfil the law of Christ."
     },
     "patristic": {
       "author": "St. John Chrysostom",
