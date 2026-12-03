@@ -1,0 +1,57 @@
+name: Annual Wrapped evidence
+on:
+  schedule:
+    - cron: '17 13 * * 3'
+    - cron: '25 13 2 12 *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Collect evidence or prepare annual draft
+        type: choice
+        options: [track, release]
+        default: track
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: annual-wrapped
+  cancel-in-progress: false
+jobs:
+  wrapped:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Collect evidence
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WRAPPED_MODE: ${{ inputs.mode || (github.event.schedule == '25 13 2 12 *' && 'release' || 'track') }}
+        run: node scripts/collect-wrapped.mjs
+      - name: Save evidence or annual draft in a reviewable PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ inputs.mode || (github.event.schedule == '25 13 2 12 *' && 'release' || 'track') }}
+        run: |
+          if [ -z "$(git status --porcelain -- docs/wrapped)" ]; then exit 0; fi
+          YEAR=$(TZ=America/New_York date +%Y)
+          if [ "$MODE" = release ]; then
+            BRANCH="wrapped/annual-draft-$YEAR"
+            TITLE="Annual Wrapped draft: $YEAR"
+          else
+            BRANCH="wrapped/evidence"
+            TITLE="Wrapped evidence: weekly archive"
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          git add docs/wrapped
+          git commit -m "$TITLE"
+          git fetch origin "$BRANCH" || true
+          git push --force-with-lease origin "$BRANCH"
+          if ! gh pr view "$BRANCH" --json state --jq '.state' 2>/dev/null | grep -qx OPEN; then
+            gh pr create --base main --head "$BRANCH" --title "$TITLE" --body "Source-backed evidence or annual draft. Verify metrics and editorial presentation before publication."
+          fi
