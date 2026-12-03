@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-1998-the-prince-of-egypt",
+  "title": "The Prince of Egypt",
+  "year": 1998,
+  "version": "1998 English-language DreamWorks animated feature; Common Sense Media lists 99 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Moses and Tzipporah marry. A morning-after-wedding scene shows both clothed; Moses kisses her and says that he loves her. A separate guide records a kiss on the cheek and a bathing scene in which Moses covers himself with a towel.",
+  "source_scope": "Common Sense Media identifies the 99-minute film and marriage. A film-specific parental guide and Kids-In-Mind describe the marital and modesty scenes. These sources are detailed but do not substitute for a full caption or playback review.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/the-prince-of-egypt",
+    "https://iicanada.org/sites/default/files/Prince%20of%20Egypt%20Note%20Home.pdf#page=2",
+    "https://kids-in-mind.com/p/prince_of_egypt_the_1998__141.htm"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "The Moses-Tzipporah marriage is a recurring supporting relationship; the documented physical affection is brief. Other relationship content remains open.",
+  "next_step": "Screen the 99-minute release or captions from the marriage through Moses’ return to Egypt and check all relationship references."
+}

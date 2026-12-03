@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-paddington-peru",
+  "title": "Paddington in Peru",
+  "year": 2024,
+  "version": "2024 English-language feature; BBFC UK 2D cinema version 106m 16s.",
+  "checked_at": "2026-12-03",
+  "observation": "The Browns travel with Paddington to search for Aunt Lucy. A detailed parental guide describes the film as emphasizing that families can take many forms. Its romance category records a recurring joke about a character being handsome and a sleeping character’s face being licked.",
+  "source_scope": "BBFC identifies the exact UK cinema version and classification scope. Common Sense Media supplies family and romance-category observations. Neither source is a complete dialogue transcript, and no playback copy was screened.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/paddington-in-peru-q29sbgvjdglvbjpwwc0xmdixnjc3",
+    "https://www.commonsensemedia.org/movie-reviews/paddington-in-peru"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Family relationships are central; the documented romance-related material is brief. Other relationship content remains unmeasured.",
+  "next_step": "Review the 106m16 UK cinema cut or matching captions, including the handsome-person gag and all family-relationship dialogue."
+}
