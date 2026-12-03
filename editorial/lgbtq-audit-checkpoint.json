@@ -24005,6 +24005,183 @@
       "proposed_prominence": null,
       "review_status": "source_checked_limited_scope",
       "next_action": "Match the catalog's feature-only cut, exclude Sanjay's Super Team, and review complete captions before scoring."
+    },
+    {
+      "movie_id": "catalog-1937-snowwhiteandthesevendwarfs",
+      "path": "editorial/stage4-screening-evidence-catalog-1937-snowwhiteandthesevendwarfs.json",
+      "blob": "756e3eb5909a6d2d1afc6b68545d320a838e0713",
+      "edition": "Original 1937 English-language animated feature. Disney lists 1h23m; Common Sense Media lists 84 minutes; BBFC records an 83m16s 1987 cinema version and an altered 86m31s 1964 cinema version, so the exact playback asset remains to be matched.",
+      "worker_observation": "Snow White sings about the Prince and their hoped-for future. After she is rendered unconscious by the poisoned apple, the Prince kisses her; the film presents the kiss as restoring her. She later kisses several dwarfs goodbye. These are depicted fairy-tale relationship moments; the unconscious kiss is recorded factually and not treated as consent.",
+      "source_scope": "Disney identifies the 1937 feature, release date and 1h23m runtime. BBFC documents multiple classified versions, including a cut 1964 record. Common Sense Media describes the romantic songs and the Prince's kiss. No complete captions or matched full feature were reviewed.",
+      "sources": [
+        "https://movies.disney.com/snow-white-and-the-seven-dwarfs",
+        "https://www.bbfc.co.uk/release/snow-white-and-the-seven-dwarfs-q29sbgvjdglvbjpwwc0yndy5ntq",
+        "https://www.commonsensemedia.org/movie-reviews/snow-white-and-the-seven-dwarfs"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/snow-white-and-the-seven-dwarfs-q29sbgvjdglvbjpwwc0yndy5ntq",
+      "independent_source_check": "Disney corroborates the 1937 release and 83-minute platform runtime; BBFC corroborates multiple materially different classified versions. The detailed guide supports the romance and unconscious-kiss observations. No full-film or complete-caption screening was performed, so no absence or numerical prominence is inferred.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Match the intended catalog asset to the Disney 83-minute presentation or another classified version, then review complete captions and the unconscious-kiss sequence before assigning prominence."
+    },
+    {
+      "movie_id": "catalog-1977-therescuers",
+      "path": "editorial/stage4-screening-evidence-catalog-1977-therescuers.json",
+      "blob": "57db9a2fbbbb37685608bab5578e2ff79460b756",
+      "edition": "Original 1977 Walt Disney animated feature, rated G. Disney identifies the June 22, 1977 release; Common Sense Media lists the feature at 76 minutes.",
+      "worker_observation": "Miss Bianca selects Bernard as her partner for the mission to rescue Penny. Their bond is presented as cooperative rescue work and growing affection, while the central family concern is Penny's kidnapping and hope of adoption. The detailed guide lists no sex, romance or nudity content, but that category result does not establish film-wide absence independently.",
+      "source_scope": "Disney confirms the original feature and release. Common Sense Media describes the 76-minute feature, named characters, rescue partnership, adoption concern and its category coverage. The guide is not a transcript and no full-film playback occurred.",
+      "sources": [
+        "https://movies.disney.com/the-rescuers",
+        "https://www.commonsensemedia.org/movie-reviews/the-rescuers"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/the-rescuers",
+      "independent_source_check": "The Disney record and detailed guide corroborate the 1977 feature, 76-minute runtime, rescue partnership and adoption context. The guide's category label is scoped source evidence only and is not converted into a film-wide absence finding.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the matched 76-minute feature or complete captions for Bianca/Bernard dialogue and the ending; do not convert the guide's category silence into an absence finding."
+    },
+    {
+      "movie_id": "catalog-1990-therescuersdownunder",
+      "path": "editorial/stage4-screening-evidence-catalog-1990-therescuersdownunder.json",
+      "blob": "a8a2946e51f89f6f84a68ed5bb4ab26f147b35cc",
+      "edition": "Original 1990 Walt Disney animated sequel, rated G and released November 16, 1990. Runtime records conflict: one detailed guide lists 116 minutes, while another film guide lists 77 minutes; the exact catalog asset must be matched before final screening.",
+      "worker_observation": "Bernard repeatedly tries to propose marriage to Bianca. Jake flirts with Bianca, which makes Bernard jealous. A restaurant gag involves Bernard retrieving the dropped ring beneath another female mouse's table, prompting her to slap her date. The finale resolves the love-triangle tension around Bernard and Bianca. Cody's protection of Marahute and the rescue partnership remain separate family/adventure relationships.",
+      "source_scope": "Disney confirms title, 1990 release and story. Common Sense Media and a scene-specific parental guide describe the proposal plot, flirting and restaurant-ring gag. Because one guide's runtime appears inconsistent with the commonly listed feature length, the edition has not been declared exact.",
+      "sources": [
+        "https://movies.disney.com/the-rescuers-down-under",
+        "https://www.commonsensemedia.org/movie-reviews/the-rescuers-down-under",
+        "https://www.imdb.com/title/tt0100477/parentalguide/"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/the-rescuers-down-under",
+      "independent_source_check": "The official Disney record corroborates the title and 1990 release, and the detailed guide corroborates mild flirting and the budding Bernard/Bianca romance. The guide's 116-minute metadata conflicts with widely listed 77-minute metadata, so exact-edition and numerical prominence remain unresolved.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Resolve the 77-versus-116-minute metadata conflict against the actual catalog asset, then review complete captions for each proposal attempt, flirtation and final resolution."
+    },
+    {
+      "movie_id": "catalog-2001-atlantisthelostempire",
+      "path": "editorial/stage4-screening-evidence-catalog-2001-atlantisthelostempire.json",
+      "blob": "46d06daebb116f1aa048da9e9f3ec4cb0972d4a6",
+      "edition": "2001 Disney animated feature. BBFC records a 95m52s 2D cinema version and later home/streaming records including 94m1s and 91m46s; the exact catalog cut was not played.",
+      "worker_observation": "Milo and Kida explore Atlantis together and develop affection. A transcript marks a kiss near the conclusion. Separate adult dialogue includes Whitmore describing a promise to kiss Milo's grandfather and an older woman referring to sleeping nude; these are dialogue or comic references, not identity findings. Kida's clothing and other characters' reactions are noted by a detailed guide.",
+      "source_scope": "BBFC establishes multiple runtimes and classifies the 2001 feature. Common Sense Media documents revealing clothing, bashful reactions and sleeping-nude dialogue. A transcript corroborates a concluding kiss but does not identify every visual relationship cue. No matched full-feature screening occurred.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/atlantis-q29sbgvjdglvbjpwwc0zndu1mdu",
+        "https://www.commonsensemedia.org/movie-reviews/atlantis-the-lost-empire",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=39781"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/atlantis-q29sbgvjdglvbjpwwc0zndu1mdu",
+      "independent_source_check": "BBFC corroborates the 95m52s cinema version and multiple shorter home records. The detailed guide and transcript support only the recorded relationship, clothing and dialogue observations. Visual completeness and cut matching remain open.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Match the catalog asset to the 95m52s cinema or later home version and review complete captions plus the ending before assigning a score."
+    },
+    {
+      "movie_id": "catalog-2002-treasureplanet",
+      "path": "editorial/stage4-screening-evidence-catalog-2002-treasureplanet.json",
+      "blob": "1b2947eb68b5dd6cfa6a7480bb343aca47ecb34a",
+      "edition": "Original 2002 Walt Disney animated feature, rated PG and released November 27, 2002. Common Sense Media lists 95 minutes.",
+      "worker_observation": "Captain Amelia and Dr. Doppler exchange light banter and affection during the voyage; the ending implies that they form a family and shows their children. Jim and Silver's central bond is mentor/father-figure rather than romantic. The observations describe depicted relationships without classifying either family structure as harmful.",
+      "source_scope": "Disney confirms the original feature and release. Common Sense Media documents the subtle adult romance, implied later family and Jim/Silver father-figure relationship. IMDb's user-contributed guide independently notes the romance and babies but is secondary corroboration only.",
+      "sources": [
+        "https://movies.disney.com/treasure-planet",
+        "https://www.commonsensemedia.org/movie-reviews/treasure-planet",
+        "https://www.imdb.com/title/tt0133240/parentalguide/"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/treasure-planet",
+      "independent_source_check": "The official Disney record corroborates the 2002 feature, and the detailed 95-minute guide corroborates the subtle adult romance, implied family and Jim/Silver mentor relationship. No complete-caption or full-feature review was performed.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the matched 95-minute feature or complete captions for Amelia/Doppler interactions and the epilogue before assigning a numerical score."
+    },
+    {
+      "movie_id": "catalog-2007-meettherobinsons",
+      "path": "editorial/stage4-screening-evidence-catalog-2007-meettherobinsons.json",
+      "blob": "27e09d13172cd10967785c3352907af0988a2d29",
+      "edition": "Original 2007 Walt Disney animated feature, rated G. Disney identifies the March 30, 2007 release; Common Sense Media lists 102 minutes.",
+      "worker_observation": "Young Lewis and Franny exchange flirtatious smiles; the later family reveal establishes their future marriage and family. The story's dominant relationship material concerns Lewis's abandonment fears, adoption and welcome into the Robinson family. The romantic cue is brief relative to the family narrative, but full-film frequency was not measured.",
+      "source_scope": "Disney confirms the released feature. Common Sense Media identifies the 102-minute edition, the flirtatious exchange and the multi-generational family/adoption storyline. It is a detailed guide, not complete captions.",
+      "sources": [
+        "https://movies.disney.com/meet-the-robinsons",
+        "https://www.commonsensemedia.org/movie-reviews/meet-the-robinsons"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/meet-the-robinsons",
+      "independent_source_check": "The official Disney record and 102-minute detailed guide corroborate the title, flirtatious smiles and adoption/family context. The guide's category label does not supply a complete visual or dialogue inventory.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review complete captions and the future-family reveal in the matched 102-minute feature before assigning numerical prominence."
+    },
+    {
+      "movie_id": "catalog-2015-minions",
+      "path": "editorial/stage4-screening-evidence-catalog-2015-minions.json",
+      "blob": "b944b67db3749ef287dc73bc2eb33f7f92e62c69",
+      "edition": "Original 2015 animated theatrical feature, rated PG. Common Sense Media lists 91 minutes and a July 10, 2015 US theatrical date.",
+      "worker_observation": "Scarlet Overkill and her husband Herb are an established married couple. A release screenplay describes them becoming absorbed in each other and nearly kissing before Stuart laughs at them. Detailed guides also document Stuart imitating the couple's kissing, brief rear/thong gags and a Minion mistaking a fire hydrant for another Minion. These are comic or marital scenes and do not support an identity inference.",
+      "source_scope": "Common Sense Media identifies the 91-minute feature and content categories. The published release screenplay supplies scene context for Scarlet and Herb. IMDb's guide offers supplementary user-contributed descriptions. No complete film or captions were reviewed.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/minions",
+        "https://f004.backblazeb2.com/file/screenplays/posts/minions-2015/scripts/Minions%20-%20Release.pdf",
+        "https://www.imdb.com/title/tt2293640/parentalguide/"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/minions",
+      "independent_source_check": "The detailed guide corroborates the 91-minute 2015 feature and Scarlet/Herb marriage; the release screenplay supports the near-kiss context. User-contributed guide details remain supplementary, and visual-only frequency is unresolved.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review complete captions and the matched 91-minute release for all Scarlet/Herb scenes and visual-only gags before assigning prominence."
+    },
+    {
+      "movie_id": "catalog-2016-kuboandthetwostrings",
+      "path": "editorial/stage4-screening-evidence-catalog-2016-kuboandthetwostrings.json",
+      "blob": "6553f1606f04e4fae7ae3abf63ed3f2c4a1975b1",
+      "edition": "2016 animated feature. BBFC records 102m4s 2D and 3D cinema versions; Common Sense Media lists 101 minutes.",
+      "worker_observation": "Kubo's mother recounts meeting and falling in love with his father. Monkey and Beetle bicker, flirt and share affectionate moments including a soothing massage; their relationship is later understood in the context of Kubo's parents. The film's dominant relational material is Kubo's love for and grief over his family.",
+      "source_scope": "BBFC identifies the exact 102m4s cinema versions and their fantasy-threat content. Common Sense Media describes the past love story, flirting and massage, while a second detailed guide corroborates light affection. No complete captions or matched feature were reviewed.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/kubo-and-the-two-strings-q29sbgvjdglvbjpwwc0zodu4mdy",
+        "https://www.commonsensemedia.org/movie-reviews/kubo-and-the-two-strings",
+        "https://www.familymoviedb.com/movies/kubo-and-the-two-strings-2016"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/kubo-and-the-two-strings-q29sbgvjdglvbjpwwc0zodu4mdy",
+      "independent_source_check": "BBFC corroborates the 102m4s cinema edition, and the detailed guide corroborates the parents' past love story, light flirting and massage. No complete-caption or matched-feature screening was performed.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the matched 102m4s 2D cinema version or complete captions for the flashbacks, massage and relationship reveal before scoring."
+    },
+    {
+      "movie_id": "catalog-2016-sing",
+      "path": "editorial/stage4-screening-evidence-catalog-2016-sing.json",
+      "blob": "ada45677a614bf46ebf4acf368b74321efb3caaf",
+      "edition": "2016 animated feature. BBFC records a 107m56s 3D cinema version; Common Sense Media lists 108 minutes.",
+      "worker_observation": "Mike flirts with a female mouse and they become a couple. Rosita's husband kisses her after her performance. Ash discovers her boyfriend flirting, hugging and singing with another porcupine, ending their cohabiting relationship. Audition and performance material includes rear-focused lyrics/dancing and skimpy costumes. These are distinct relationship and comic-performance observations, not identity claims.",
+      "source_scope": "BBFC identifies the approximately 108-minute cinema release and selected content. Common Sense Media provides film-specific relationship and performance descriptions. IMDb offers secondary corroboration for the performance and kiss. No full-film or complete-caption review occurred.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/sing-q29sbgvjdglvbjpwwc00mzi2odu",
+        "https://www.commonsensemedia.org/movie-reviews/sing",
+        "https://www.imdb.com/title/tt3470600/parentalguide/violence"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/sing",
+      "independent_source_check": "The classification record and detailed 108-minute guide corroborate the release and the distinct Mike, Rosita and Ash relationship scenes plus performance gags. The guide is not complete captions and frequency remains unresolved.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review complete captions and the matched 107m56s/108-minute feature, separating song lyrics, visual gags and relationship plot beats before scoring."
+    },
+    {
+      "movie_id": "catalog-2018-smallfoot",
+      "path": "editorial/stage4-screening-evidence-catalog-2018-smallfoot.json",
+      "blob": "42a3491b09a22b7f678d58febcea18cdacaf753d",
+      "edition": "Original 2018 animated theatrical feature, rated PG. Common Sense Media lists 96 minutes and a September 28, 2018 US theatrical date.",
+      "worker_observation": "Migo and Meechee exchange admiring looks and light flirting, culminating in hand-holding that the guide interprets as their friendship becoming romantic. The transcript confirms their trust, reconciliation and affectionate dialogue but does not itself label the hand-holding. Percy and Brenda's relationship is presented as friendship and moral accountability in the cited material.",
+      "source_scope": "Common Sense Media identifies the 96-minute feature and describes the flirtation and hand-holding. A transcript corroborates surrounding dialogue and reconciliation but not every visual cue. No matched full-feature screening occurred.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/smallfoot",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=57968"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/smallfoot",
+      "independent_source_check": "The 96-minute detailed guide corroborates the admiring looks, flirtation and concluding hand-holding; the transcript supports surrounding trust and reconciliation dialogue but not the complete visual inventory.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the matched 96-minute feature and complete captions, including the final hand-holding, before assigning a numerical score."
     }
   ]
 }

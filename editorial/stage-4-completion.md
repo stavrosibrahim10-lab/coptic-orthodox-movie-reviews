@@ -2,6 +2,16 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; 297 now have a Stage 4 evidence audit. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 3 screening reconciliation, 202 records
+
+Ten newly saved screening records were independently source-checked and reconciled for *Snow White and the Seven Dwarfs* (1937), *The Rescuers* (1977), *The Rescuers Down Under* (1990), *Atlantis: The Lost Empire* (2001), *Treasure Planet* (2002), *Meet the Robinsons* (2007), *Minions* (2015), *Kubo and the Two Strings* (2016), *Sing* (2016), and *Smallfoot* (2018). The checkpoint records the worker file and blob, targeted edition, observed scenes, source scope, independent check and exact next action.
+
+All ten files remain limited-scope evidence. None documents a complete-caption or full-feature screening, and none supports a numerical prominence score or film-wide absence finding. The 116-minute listing for *The Rescuers Down Under* conflicts with commonly listed 77-minute metadata; *Snow White* and *Atlantis* also have materially different classified versions. Those edition conflicts remain explicit. The observations apply the same factual standards to marital, romantic, family and friendship relationships and do not classify identity or relationship status as harm.
+
+The checkpoint now links 202 unique screening files, leaving 113 catalog titles without a separate evidence file. All 315 release screenings remain unresolved and 290 records still lack a numerical assessment. Stage 4 proposal coverage remains 297/315. This run adds no proposal audits because the remaining 18 records are unreleased 2026 films without exact released versions or scene evidence; unsupported future-version judgments were not substituted.
+
+Validation: the checkpoint parses with 202 unique note IDs; all ten worker blobs match their saved files; the generator reports 315 review records, zero missing records and zero draft-validation failures; and the 315-row ledger has no duplicate IDs and regenerated identically twice. The available suite passed 27/30 tests. The same three workflow failures remain: Studio registration returned 119 instead of 1, the legacy library fixture returned 202 instead of 201, and the interpretation-display position assertion failed. Release acceptance is not requested.
+
 ## December 3 checkpoint recovery and screening reconciliation
 
 The canonical checkpoint on the branch contained an embedded transport-truncation marker that removed 375,918 bytes and made the JSON invalid at line 9,524. The exact intact checkpoint from the immediately preceding validated batch was restored byte-for-byte before any reconciliation. It parses successfully with 297 Stage 4 film audits and 182 prior screening-note links preserved.
@@ -203,7 +213,7 @@ Batch 37 (December 1): IF; The Journey to Bethlehem; Jesus Revolution; Matilda t
 
 ## Recovery schedule
 
-The original November 30 completion deadline was missed. The remaining 18 audit proposals are unreleased 2026 titles and require exact released versions plus scene evidence before responsible Stage 4 scoring. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 3 recovery target is missed on current evidence because 315 independent release screenings remain unresolved and 123 titles still lack a separate screening record. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
+The original November 30 completion deadline was missed. The remaining 18 audit proposals are unreleased 2026 titles and require exact released versions plus scene evidence before responsible Stage 4 scoring. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 3 recovery target is missed on current evidence because 315 independent release screenings remain unresolved and 113 titles still lack a separate screening record. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
 
 ## Release decision
 
