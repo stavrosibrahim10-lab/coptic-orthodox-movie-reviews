@@ -19876,6 +19876,161 @@
           "studio_status": "repository_proposal_only"
         }
       ]
+    },
+    {
+      "number": 47,
+      "date": "2026-12-02",
+      "review_completion_branch": "editorial/stage-4-completion",
+      "review_completion_ledger": "editorial/review-completion.tsv",
+      "films": [
+        {
+          "movie_id": "catalog-1940-fantasia",
+          "title": "Fantasia",
+          "year": 1940,
+          "version": "1940 animated concert feature; sequence evidence shared across editions. Roadshow and later home-release edits remain distinct.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://d23.com/a-to-z/fantasia-film/",
+            "https://childrenandmedia.org.au/movie-reviews/movies/fantasia"
+          ],
+          "on_screen": "Mickey hacks the enchanted broom apart. Later, a tyrannosaur kills another dinosaur. In the closing pair of musical works Chernabog torments creatures before the transition to Ave Maria.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "The concert invites patient attention to music and gives families an opening to discuss reverence. The terror in the mountain sequence is sustained enough to shape a child’s experience of the ending.",
+            "age": "10+",
+            "age_rationale": "The loud score accompanies a dinosaur’s death and creatures being burned. A child sensitive to sound or prolonged dread may need to skip individual sequences.",
+            "theme_ratings": [
+              {
+                "name": "Attention and appreciation of music",
+                "score": 5,
+                "type": "positive",
+                "rating_rationale": "Eight orchestral works determine the structure of the entire feature.",
+                "sources": [
+                  "https://d23.com/a-to-z/fantasia-film/",
+                  "https://childrenandmedia.org.au/movie-reviews/movies/fantasia"
+                ]
+              },
+              {
+                "name": "Infernal fantasy imagery",
+                "score": 4,
+                "type": "harmful",
+                "rating_rationale": "Chernabog’s cruelty dominates one climactic sequence, with crushing and burning shown.",
+                "sources": [
+                  "https://d23.com/a-to-z/fantasia-film/",
+                  "https://childrenandmedia.org.au/movie-reviews/movies/fantasia"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Published scene accounts only. Exact playback cut, unaddressed scores and release-wide coverage remain open.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "No new numerical assessment from this audit; consult ledger for historical proposals."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2024-thelordoftheringsthewaroftherohirrim",
+          "title": "The Lord of the Rings: The War of the Rohirrim",
+          "year": 2024,
+          "version": "2024 animated theatrical prequel, English-language cast including Gaia Wise and Brian Cox.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/seed-reviews.js",
+          "review_baseline_blob": "65cf4053ad16b37541068fb57362e212670115b7",
+          "sources": [
+            "https://childrenandmedia.org.au/movie-reviews/movies/lord-of-the-rings-the-the-war-of-the-rohirrim"
+          ],
+          "on_screen": "Helm’s blow kills Freca. Wulf later has homes burned and cuts Hama’s throat, with the fatal action framed from behind. Héra and Olwyn lead the threatened people to shelter.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Héra takes responsibility for people facing siege. Wulf’s grief is understandable, but the killing of Hama exposes the injustice of making another family pay for his father’s death.",
+            "age": "13+",
+            "age_rationale": "The implied execution of a captive son and a widow grieving over her husband make the losses personal even where the violence is framed indirectly.",
+            "theme_ratings": [
+              {
+                "name": "Leadership under siege",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "Gathering and protecting the Rohirrim shapes Héra’s response through the siege.",
+                "sources": [
+                  "https://childrenandmedia.org.au/movie-reviews/movies/lord-of-the-rings-the-the-war-of-the-rohirrim"
+                ]
+              },
+              {
+                "name": "Vengeance and pride",
+                "score": 5,
+                "type": "harmful",
+                "rating_rationale": "Wulf’s response to Freca’s death drives the invasion and the attack on Helm’s children.",
+                "sources": [
+                  "https://childrenandmedia.org.au/movie-reviews/movies/lord-of-the-rings-the-the-war-of-the-rohirrim"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Published scene accounts only. Exact playback cut, unaddressed scores and release-wide coverage remain open.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "No new numerical assessment from this audit; consult ledger for historical proposals."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2017-the-emoji-movie",
+          "title": "The Emoji Movie",
+          "year": 2017,
+          "version": "2017 English-language Sony animated feature, 86-minute repository record.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/family-review-ratings.js",
+          "review_baseline_blob": "58f88b6432fbf6f4f6a0578a9b188b4f64542eee",
+          "sources": [
+            "https://childrenandmedia.org.au/movie-reviews/movies/emoji-movie-the"
+          ],
+          "on_screen": "Smiler sends robots after Gene. His friends pull him through into Candy Crush. When Alex resets the phone the emoji characters disappear and return after the restart.",
+          "draft_proposal": {
+            "verdict": "destructive",
+            "verdict_rationale": "Retain the existing editorial proposal. The rescue shows the value of loyalty, but the story repeatedly makes branded services the setting for friendship and escape. The spiritual concern is how readily that pattern invites children to associate belonging with products. This is an editorial reading.",
+            "age": "7+ with a parent",
+            "age_rationale": "A smiling authority figure approaches Gene with a deletion hook, and pursuing robots destroy characters. The reset is reversed, but a younger viewer experiences the loss before the restoration.",
+            "theme_ratings": [
+              {
+                "name": "Friendship in danger",
+                "score": 3,
+                "type": "positive",
+                "rating_rationale": "The friends act together to rescue Gene in Candy Crush despite the pursuing robots.",
+                "sources": [
+                  "https://childrenandmedia.org.au/movie-reviews/movies/emoji-movie-the"
+                ]
+              },
+              {
+                "name": "Commercial promotion",
+                "score": 4,
+                "type": "harmful",
+                "rating_rationale": "Multiple named consumer apps provide recognizable settings during the central journey.",
+                "sources": [
+                  "https://childrenandmedia.org.au/movie-reviews/movies/emoji-movie-the"
+                ]
+              },
+              {
+                "name": "Coercion and exclusion",
+                "score": 4,
+                "type": "harmful",
+                "rating_rationale": "The threat to delete Gene drives repeated chases and Smiler upgrades the bots. The proposal treats the coercion as condemned.",
+                "sources": [
+                  "https://childrenandmedia.org.au/movie-reviews/movies/emoji-movie-the"
+                ]
+              }
+            ]
+          },
+          "scope_limit": "Published scene accounts only. Exact playback cut, unaddressed scores and release-wide coverage remain open.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "No new numerical assessment from this audit; consult ledger for historical proposals."
+          },
+          "studio_status": "repository_proposal_only"
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
@@ -21651,6 +21806,180 @@
       "proposed_prominence": null,
       "review_status": "source_checked_limited_scope",
       "next_action": "Check the drawings, first meeting and later interactions in the released feature against the screenplay."
+    },
+    {
+      "movie_id": "marvel-2013-iron-man-3",
+      "path": "editorial/stage4-screening-evidence-marvel-2013-iron-man-3.json",
+      "blob": "7df5aa9668d7482fc98024f8edbc7d2258010354",
+      "edition": "Iron Man 3 (2013), original English-language feature; released scene accounts, exact playback copy unverified",
+      "worker_observation": "In the Mandarin’s bedroom Tony pulls back bedding and finds two women. Separately, news anchor Thomas Roberts appears as himself.",
+      "source_scope": "A release-period family review and scene listing corroborate the bedroom setup; neither establishes a relationship between the women. GLAAD counted the real-person news cameo under its representation methodology. That count is not evidence of a relationship scene.",
+      "sources": [
+        "https://www.deseret.com/2013/5/3/20518978/iron-man-3-3-points-for-parents/",
+        "https://www.imdb.com/title/tt1300854/characters/nm3445312/",
+        "https://media.glaad.org/wp-content/uploads/2018/05/25203349/2018-GLAAD-Studio-Responsibility-Index-11f.pdf#page=22"
+      ],
+      "checked_url": "https://www.deseret.com/2013/5/3/20518978/iron-man-3-3-points-for-parents/",
+      "independent_source_check": "Deseret News describes two women in bed in lingerie. It gives no relationship between them. This check does not verify the separate cameo.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Identify the news segment and what is actually said on air, then review the bedroom and other scenes in the original 2013 theatrical release."
+    },
+    {
+      "movie_id": "marvel-2014-captain-america-the-winter-soldier",
+      "path": "editorial/stage4-screening-evidence-marvel-2014-captain-america-the-winter-soldier.json",
+      "blob": "42605026c7058e0924ef657fd92b58d688238152",
+      "edition": "Captain America: The Winter Soldier (2014), original English-language feature; released scene accounts, exact playback copy unverified",
+      "worker_observation": "While agents search a crowded shopping mall, Steve and Natasha kiss on an escalator to avoid recognition.",
+      "source_scope": "Two parental guides identify the kiss, its setting and the evasion context. This scene alone does not establish that the two are dating.",
+      "sources": [
+        "https://kids-in-mind.com/c/captainamericathewintersoldier.htm",
+        "https://www.imdb.com/title/tt1843866/parentalguide/",
+        "https://mapsofmovies.com/f/captain-america-winter-soldier/"
+      ],
+      "checked_url": "https://reactormag.com/this-isnt-freedom-this-is-fear-captain-america-the-winter-soldier/",
+      "independent_source_check": "Reactor describes the kiss on the escalator as a way to pass Rumlow undetected.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the subsequent discussion of the kiss and other relationship dialogue in the 2014 feature."
+    },
+    {
+      "movie_id": "marvel-2014-guardians-of-the-galaxy",
+      "path": "editorial/stage4-screening-evidence-marvel-2014-guardians-of-the-galaxy.json",
+      "blob": "8e7bbdf887190a8b16c79008f700ab69233f36e9",
+      "edition": "Guardians of the Galaxy (2014), original English-language feature; released scene accounts, exact playback copy unverified",
+      "worker_observation": "Quill shares his headphones with Gamora, moves closer as music plays, and she interrupts his attempted kiss with a knife and a warning.",
+      "source_scope": "The scene account identifies an attempted kiss; the indexed character dialogue corroborates the rebuff. This describes Quill’s advance without presuming reciprocal consent.",
+      "sources": [
+        "https://abbiericeyfilm.wordpress.com/2018/01/18/critical-analysis-guardians-of-the-galaxy/",
+        "https://www.imdb.com/title/tt2015381/characters/nm0757855/"
+      ],
+      "checked_url": "https://jamesrovira.com/2014/08/05/guardians-of-the-galaxy-awesome-mix-1/",
+      "independent_source_check": "Rovira’s release-period soundtrack analysis locates the near kiss on Knowhere and describes Gamora withdrawing and raising her knife.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Compare the Knowhere encounter with subsequent Quill–Gamora interactions in the original 2014 feature. Exclude sequel scenes."
+    },
+    {
+      "movie_id": "marvel-2014-the-amazing-spider-man-2",
+      "path": "editorial/stage4-screening-evidence-marvel-2014-the-amazing-spider-man-2.json",
+      "blob": "3c96faf48b2bd56f87cf26b283820f06653293e3",
+      "edition": "The Amazing Spider-Man 2 (2014), original English-language feature; released scene accounts, exact playback copy unverified",
+      "worker_observation": "Peter kisses Gwen onstage at graduation. A later bridge scene also features an embrace and kiss.",
+      "source_scope": "The scene-by-scene family guide identifies both settings. The plot account identifies Gwen and Peter in the graduation scene.",
+      "sources": [
+        "https://kids-in-mind.com/a/amazingspiderman2.htm",
+        "https://spiderman.fandom.com/wiki/The_Amazing_Spider-Man_2_%282014_film%29"
+      ],
+      "checked_url": "https://kids-in-mind.com/a/amazingspiderman2.htm",
+      "independent_source_check": "Indexed Kids-In-Mind scene list identifies a graduation-stage kiss and an embrace and kiss on a bridge.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check relationship dialogue and background scenes across the 2014 Andrew Garfield feature, separately from the first film."
+    },
+    {
+      "movie_id": "marvel-2014-x-men-days-of-future-past",
+      "path": "editorial/stage4-screening-evidence-marvel-2014-x-men-days-of-future-past.json",
+      "blob": "15384b70bdd98ba2ac41bdd12d7a5238557cb7ad",
+      "edition": "X-Men: Days of Future Past (2014), original English-language feature; released scene accounts, exact playback copy unverified",
+      "worker_observation": "Mystique takes President Nixon’s appearance in Washington and shoots Magneto while cameras are present.",
+      "source_scope": "Release-week reporting ties the impersonation to the assassination plot. The character uses a disguise; the event does not declare an identity or relationship. The later Rogue Cut has additional material.",
+      "sources": [
+        "https://ew.com/article/2014/05/23/x-men-ending-future-past/",
+        "https://www.movie-censorship.com/report.php?ID=847564&Page=2"
+      ],
+      "checked_url": "https://ew.com/article/2014/05/23/x-men-ending-future-past/",
+      "independent_source_check": "Entertainment Weekly identifies the presidential impersonation and shooting in front of cameras. This is a disguise during a confrontation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Match viewing copy to the 2014 theatrical edition. Check the other disguises and spoken references there before considering the Rogue Cut separately."
+    },
+    {
+      "movie_id": "marvel-2015-avengers-age-of-ultron",
+      "path": "editorial/stage4-screening-evidence-marvel-2015-avengers-age-of-ultron.json",
+      "blob": "2da02650140ecde3e7d7cd294c72411dda80488c",
+      "edition": "Avengers: Age of Ultron (2015), original English-language feature; released scene accounts, exact playback copy unverified",
+      "worker_observation": "At the farmhouse the team meets Clint’s wife Laura and their children. Separately, Natasha kisses Bruce before pushing him over a ledge to bring out the Hulk.",
+      "source_scope": "The film review describes both scenes. The guide reports affection between spouses in several scenes. Bruce and Natasha’s exchange combines affection with an immediate tactical purpose.",
+      "sources": [
+        "https://readthespirit.com/visual-parables/avengers-age-of-ultron-2015/?print=pdf#page=3",
+        "https://kids-in-mind.com/a/avengersageofultron.htm"
+      ],
+      "checked_url": "https://readthespirit.com/visual-parables/avengers-age-of-ultron-2015/?print=pdf#page=3",
+      "independent_source_check": "Indexed Visual Parables review distinguishes the introduction of Clint’s family from Natasha kissing Bruce and pushing him to trigger his transformation.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the farm conversations, later kiss and closing scenes against the 2015 theatrical cut for frequency and context."
+    },
+    {
+      "movie_id": "marvel-2017-logan",
+      "path": "editorial/stage4-screening-evidence-marvel-2017-logan.json",
+      "blob": "d1c13201ec7675c8c127380aa09bfc45702015ba",
+      "edition": "Logan (2017), original English-language feature; released scene accounts, exact playback copy unverified",
+      "worker_observation": "A passenger briefly exposes her breasts to a driver. In the farewell scene Laura calls the dying Logan her father.",
+      "source_scope": "The BBFC confirms brief nudity, the parental guide supplies the driver context, and a cinematographer interview identifies Laura’s family address. The exposure and the farewell are unrelated scenes.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/logan-q29sbgvjdglvbjpwwc0zotuynzy",
+        "https://www.imdb.com/title/tt3315342/parentalguide/nudity",
+        "https://comicbook.com/marvel/news/logan-ending/"
+      ],
+      "checked_url": "https://www.doesthedogdie.com/media/686767",
+      "independent_source_check": "A user-contributed scene entry describes brief exposure by a limousine passenger. Exact timing and the farewell dialogue require confirmation against the release.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Identify theatrical color playback and review the other encounters and dialogue. The BBFC lists several home-media versions."
+    },
+    {
+      "movie_id": "marvel-2017-spider-man-homecoming",
+      "path": "editorial/stage4-screening-evidence-marvel-2017-spider-man-homecoming.json",
+      "blob": "54c02337d6c34016640fd12eb7e706e5265db26f",
+      "edition": "Spider-Man: Homecoming (2017), original English-language feature; released scene accounts, exact playback copy unverified",
+      "worker_observation": "During a game naming Avengers as hypothetical partners, Seymour asks the group about Spider-Man. He does not state his own choice in the exchange documented by GLAAD.",
+      "source_scope": "TheWrap describes how the role was cast. GLAAD’s scene analysis distinguishes the prompt from the character expressing personal attraction. Casting commentary is external context.",
+      "sources": [
+        "https://media.glaad.org/wp-content/uploads/2018/05/25203349/2018-GLAAD-Studio-Responsibility-Index-11f.pdf#page=22",
+        "https://www.thewrap.com/spider-man-homecoming-lgbt-character-jj-totah/"
+      ],
+      "checked_url": "https://www.thewrap.com/spider-man-homecoming-lgbt-character-jj-totah/",
+      "independent_source_check": "TheWrap documents a gym-class game about hypothetical partners. Its casting interpretation is separate from what the exchange establishes.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the English gym-class exchange and Seymour’s other appearances for any explicit statement in the released 2017 feature."
+    },
+    {
+      "movie_id": "marvel-2018-ant-man-and-the-wasp",
+      "path": "editorial/stage4-screening-evidence-marvel-2018-ant-man-and-the-wasp.json",
+      "blob": "ebe4835e12bd649c658a7960935b74463f8bcc2b",
+      "edition": "Ant-Man and the Wasp (2018), original English-language feature; released scene accounts, exact playback copy unverified",
+      "worker_observation": "Janet communicates with her husband Hank and daughter Hope through Scott. Scott speaks to Hope using Janet’s pet name for her. A separate montage in Luis’s retelling depicts Hope and Scott kissing.",
+      "source_scope": "The performer interview explains who is speaking through Scott. The Blu-ray guide identifies the kiss as part of Luis’s exaggerated account.",
+      "sources": [
+        "https://comicbook.com/marvel/news/ant-man-and-the-wasp-scott-lang-as-janet-scene-paul-rudd/",
+        "https://www.imdb.com/title/tt5095030/quotes/?item=qt4973802",
+        "https://justlovemovies.wordpress.com/2018/10/29/ant-man-and-the-wasp-blu-ray-review/"
+      ],
+      "checked_url": "https://comicbook.com/marvel/news/ant-man-and-the-wasp-scott-lang-as-janet-scene-paul-rudd/",
+      "independent_source_check": "Release-period interview describes Janet sending a message to Hank and Hope through Scott. This check does not establish the separate retelling sequence.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the original reunion, the montage and Scott and Hope’s subsequent interactions in the 2018 feature."
+    },
+    {
+      "movie_id": "marvel-2021-black-widow",
+      "path": "editorial/stage4-screening-evidence-marvel-2021-black-widow.json",
+      "blob": "04241f2d156e2d9a2a65ed7af6423856e5801e50",
+      "edition": "Black Widow (2021), original English-language feature; released scene accounts, exact playback copy unverified",
+      "worker_observation": "Yelena and Natasha discuss the pockets in Yelena’s vest. When they part, Yelena gives the vest to Natasha.",
+      "source_scope": "A release-period review and a later film analysis describe the bond as that of surrogate sisters. A character description from a comic cannot establish dialogue or identity in this feature.",
+      "sources": [
+        "https://eprints.whiterose.ac.uk/id/eprint/234036/1/Beyond%20the%20Red%20Room%20%20Cold%20War%20II%20%20Genre%20and%20Feminism%20in%20Marvel%20Studios%20%20Black%20Widow.pdf#page=20",
+        "https://www.salon.com/2021/07/19/black-widow-yelena-vest/"
+      ],
+      "checked_url": "https://www.imdb.com/title/tt3480822/quotes/?item=qt5880103",
+      "independent_source_check": "Indexed dialogue records Natasha complimenting the vest and Yelena pointing out its pockets. The later handoff was not independently verified here.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the family dinner and parting dialogue in the 2021 feature for any explicit references beyond the sister relationship."
     }
   ]
 }

@@ -2,6 +2,14 @@
 
 Status: in progress. The opening catalog has 315 films, including 59 without a first review and 100 with a Stage 4 audit proposal. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 2, batch 47
+
+Three existing drafts received Stage 4 audits: Fantasia (1940), The Emoji Movie (2017), and The Lord of the Rings: The War of the Rohirrim (2024). The checkpoint identifies scenes, supported theme scores, proposed verdicts and separate age guidance. Fantasia’s audit applies to the named musical sequences; it leaves release-specific edits open. The Emoji Movie retains the existing destructive proposal and distinguishes the editorial interpretation of commercial promotion from the events on screen. The Rohirrim audit distinguishes the execution implied by framing from visible injury. The proposals are repository drafts. Studio readback and full-feature viewing remain unverified.
+
+Ten new screening notes from 214ab27 have independent, scene-limited source checks. Each checkpoint entry identifies the exact claim checked and the next action for its edition. Some primary URLs returned “not accessible via this tool”; indexed passages and alternative accounts are identified in the checks. The Logan passenger account is user-contributed and needs release confirmation. Casting commentary, a disguise and family contact supply no independent identity inference. The ledger now links 122 notes; 193 films lack one, 290 have no numerical assessment and all 315 independent screening entries remain open.
+
+There are 277 audited proposals and 38 left. December 2 has 70 newly audited proposals. About 1.4 new proposal audits per hour are needed through the end of December 3 Eastern; screening needs roughly 12 independently resolved entries per hour. The December 3 release target remains at risk. The catalog has 315 distinct IDs and every original queue ID occurs once. All 315 drafts pass repository draft validation and the ledger regenerated identically twice. The available test suite again passed 27 of 30. Studio registration returned 119 versus 1, the library count returned 202 versus 201, and the interpretation-display position assertion failed. Later-stage gaps include 214 biblical parallels and 214 patristic verifications.
+
 ## December 2, batch 46
 
 Seven existing proposals gained source-linked Stage 4 audits: Despicable Me 4, Harold and the Purple Crayon, Wish, Teenage Mutant Ninja Turtles: Mutant Mayhem, Leo, Peter Pan & Wendy, and Minions (2015). The checkpoint records the specific release and scene, proposed spiritual verdict, three supported theme scores per film, and age guidance. The Despicable Me 4 age note identifies the crying baby reaching for his father during the kidnapping. The Leo audit ties its listening score to Summer’s conversation and the subsequent pupil visits. No authenticated Studio save or full-film playback was verified.
