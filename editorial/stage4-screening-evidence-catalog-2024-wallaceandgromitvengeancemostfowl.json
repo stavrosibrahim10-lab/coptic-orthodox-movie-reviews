@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2024-wallaceandgromitvengeancemostfowl",
+  "title": "Wallace & Gromit: Vengeance Most Fowl",
+  "year": 2024,
+  "version": "2024 English-language stop-motion feature; BBFC cinema record identifies the 2D version at 78m51s. The shorter approximately 76-minute listing is not treated as interchangeable.",
+  "checked_at": "2026-12-03",
+  "observation": "Wallace and Gromit's long-established owner-and-dog partnership remains central. A detailed guide records two characters leaning in for a kiss before they are interrupted; the guide excerpt does not identify them, so this record does not assign identities or a relationship.",
+  "source_scope": "BBFC establishes the 78m51s 2D cinema version and content classification. Common Sense Media supplies the limited relationship observation. No exact-cut playback or complete-caption inventory was completed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/wallace-gromit-vengeance-most-fowl-q29sbgvjdglvbjpwwc0xmdi1mzq3",
+    "https://www.commonsensemedia.org/movie-reviews/wallace-gromit-vengeance-most-fowl",
+    "https://www.netflix.com/tudum/articles/wallace-and-gromit-vengeance-most-fowl-release-date-plot-news"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Wallace and Gromit's partnership is central. The interrupted kiss is a brief secondary beat; participants and exact duration remain unverified.",
+  "next_step": "Screen the 78m51s 2D release or complete captions and identify the participants and context of the interrupted kiss without inferring identity."
+}
