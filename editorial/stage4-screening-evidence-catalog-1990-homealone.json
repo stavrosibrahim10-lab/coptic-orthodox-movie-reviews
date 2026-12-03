@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1990-homealone",
+  "title": "Home Alone",
+  "year": 1990,
+  "version": "Original 1990 English-language theatrical feature; Apple TV lists 1h42m and Common Sense Media 103 minutes, a rounding difference that remains explicit.",
+  "checked_at": "2026-12-03",
+  "observation": "Kevin's separation from and reunion with his parents and extended family are central. Adult spouses kiss on the lips, and background material includes Buzz's pin-up imagery and a teen cousin's nude-beach remark. These heterosexual references are described without treating the relationships themselves as harmful.",
+  "source_scope": "20th Century identifies the 1990 release; Apple TV and Common Sense Media identify the cut and runtime, while Common Sense Media and a film-specific guide describe adult kisses and background suggestive material. No complete-caption screen was performed.",
+  "sources": [
+    "https://family.20thcenturystudios.com/movies/home-alone",
+    "https://tv.apple.com/us/movie/home-alone/umc.cmc.43qg0hbj3zyyum9us4nzbz9x5",
+    "https://www.commonsensemedia.org/movie-reviews/home-alone",
+    "https://findtowatch.com/parents-guide/home-alone/"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Parent-child and extended-family relationships are central; adult marital affection is brief. Exact counts and otherwise unlisted dialogue remain unknown.",
+  "next_step": "Review the 1h42m US feature or complete captions, including the family departure/reunion and background poster/dialogue scenes."
+}

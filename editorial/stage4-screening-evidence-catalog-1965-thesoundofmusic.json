@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1965-thesoundofmusic",
+  "title": "The Sound of Music",
+  "year": 1965,
+  "version": "1965 English-language musical feature; BBFC lists a 170-minute 2D version, while Common Sense Media and Apple TV list 174 minutes. These cuts are not treated as interchangeable.",
+  "checked_at": "2026-12-03",
+  "observation": "Maria and Captain von Trapp dance, express love, kiss and marry. Liesl and Rolf's teenage courtship includes singing about future relationships and kissing in the gazebo. The widowed captain's relationship with his children and Maria's growing family bond are central.",
+  "source_scope": "BBFC identifies a 170-minute version and expressly records tender kissing and romantic discussion. Common Sense Media, 20th Century and Apple TV describe the 174-minute feature and love/family story. No full-film or caption comparison of the cuts was performed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/the-sound-of-music-q29sbgvjdglvbjpwwc0xmda2nta3",
+    "https://www.commonsensemedia.org/movie-reviews/the-sound-of-music",
+    "https://family.20thcenturystudios.com/movies/the-sound-of-music",
+    "https://tv.apple.com/us/movie/the-sound-of-music/umc.cmc.1y02wttfbj7r6hmjjxnpawkqc"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Maria–Georg romance and marriage are central, while Liesl–Rolf courtship is a recurring secondary thread. Cut-specific scene duration and all dialogue remain unverified.",
+  "next_step": "Identify the catalog's 170- or 174-minute cut and compare complete captions before assigning prominence."
+}
