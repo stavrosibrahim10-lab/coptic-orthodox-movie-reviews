@@ -21585,6 +21585,199 @@
           "studio_status": "repository_proposal_only"
         }
       ]
+    },
+    {
+      "batch": 53,
+      "date": "2026-12-03",
+      "branch": "editorial/stage-4-completion",
+      "ledger": "editorial/review-completion.tsv",
+      "status": "source_linked_stage4_drafts",
+      "films": [
+        {
+          "movie_id": "film-coyote-vs-acme-2026",
+          "title": "Coyote vs. Acme",
+          "year": 2026,
+          "version": "2026 English-language hybrid feature; BBFC records 102m47s cinema and 103m03s home submissions; Common Sense Media lists 103 minutes.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/batch2-review-data.json",
+          "review_baseline_blob": "4f81ac88981871620edeb6c8cea76f6942ad97c8",
+          "sources": ["https://www.bbfc.co.uk/release/coyote-vs-acme-q29sbgvjdglvbjpwwc0xmte4mde4", "https://www.commonsensemedia.org/movie-reviews/coyote-vs-acme", "https://www.pluggedin.com/movie-reviews/coyote-vs-acme-2026/"],
+          "on_screen": "Wile E. Coyote hires lawyer Kevin to challenge Acme over dangerous defective products. Kevin moves from taking the easy path toward friendship and perseverance, while Paige repeatedly encourages the group. Acme's exploitation and cruel cartoon-character laboratory tests are condemned. Frequent comic violence includes flattening, crashes, explosions, missiles, falls and injury gags; mild language, rude humor and an alcohol gag also occur.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Perseverance, friendship, loyalty and resistance to corporate exploitation are constructive, and cruelty is opposed. Yet deception and near-constant retaliatory cartoon violence remain central entertainment, making the moral effect mixed rather than consistently edifying.",
+            "age": "9+",
+            "age_rationale": "Frequent impact violence, lab-testing threat, explosions, weapons, mild language, rude jokes and an alcohol gag call for guidance even though the tone is comic.",
+            "theme_ratings": [
+              {"name":"Perseverance and courage","score":4,"type":"positive","rating_rationale":"Coyote and Kevin repeatedly continue after setbacks, and Kevin learns that committed effort is better than avoidance.","sources":["https://www.commonsensemedia.org/movie-reviews/coyote-vs-acme"]},
+              {"name":"Friendship, loyalty and justice","score":4,"type":"positive","rating_rationale":"The group becomes loyal to one another and challenges a powerful company whose exploitation is treated as wrong.","sources":["https://www.commonsensemedia.org/movie-reviews/coyote-vs-acme"]},
+              {"name":"Cartoon violence and peril","score":5,"type":"harmful","rating_rationale":"Flattening, crashes, missiles, explosions, falls, laboratory threat and injury gags recur throughout, even when consequences are unrealistically reversible.","sources":["https://www.bbfc.co.uk/release/coyote-vs-acme-q29sbgvjdglvbjpwwc0xmte4mde4","https://www.commonsensemedia.org/movie-reviews/coyote-vs-acme"]},
+              {"name":"Scheming, language and rude humor","score":2,"type":"harmful","rating_rationale":"Coyote manipulates and partly lies, while mild profanity, pants jokes and an alcohol gag appear briefly; these are not treated as virtues.","sources":["https://www.bbfc.co.uk/release/coyote-vs-acme-q29sbgvjdglvbjpwwc0xmte4mde4","https://www.commonsensemedia.org/movie-reviews/coyote-vs-acme"]}
+            ]
+          },
+          "scope_limit": "Classification record and two detailed guides; no complete playback or caption review.",
+          "lgbtq_screening": {"recorded_score":null,"scope":"Independent full-release screening remains open; no absence is inferred from guide silence."},
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "film-the-magic-faraway-tree-2026",
+          "title": "The Magic Faraway Tree",
+          "year": 2026,
+          "version": "2026 English-language feature; BBFC records 110m01s cinema and 110m07s home submissions; Common Sense Media lists 110 minutes.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/batch2-review-data.json",
+          "review_baseline_blob": "4f81ac88981871620edeb6c8cea76f6942ad97c8",
+          "sources": ["https://www.bbfc.co.uk/release/the-magic-faraway-tree-q29sbgvjdglvbjpwwc0xmdmzmzyz", "https://www.commonsensemedia.org/movie-reviews/the-magic-faraway-tree", "https://www.pluggedin.com/movie-reviews/magic-faraway-tree-2026/"],
+          "on_screen": "Three children discover a magical tree and fantastical lands while their relocated family learns to reconnect. Parents Polly and Tim persevere responsibly; the children move from device fixation, selfish wishes and greed toward courage, teamwork, responsibility and appreciation of family and nature. Mild threat includes trapping, a dangerous flight and threatened violence; rude humor, mild language, wine references, a parental kiss and bereavement references also occur.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The fantasy framework consistently favors family solidarity, responsibility, courage, contentment and wonder over greed, selfish wishes and technological isolation. Magic is story-world fantasy rather than instruction in spiritual practice, while wrongdoing produces consequences and repair.",
+            "age": "7+",
+            "age_rationale": "Mild trapping and flight peril, fantasy threat, bereavement references, rude humor and occasional mild language may need explanation for sensitive younger viewers.",
+            "theme_ratings": [
+              {"name":"Family love and responsibility","score":5,"type":"positive","rating_rationale":"Family reconciliation, parental perseverance and children learning to value one another form the central arc.","sources":["https://www.commonsensemedia.org/movie-reviews/the-magic-faraway-tree","https://www.pluggedin.com/movie-reviews/magic-faraway-tree-2026/"]},
+              {"name":"Courage, teamwork and contentment","score":4,"type":"positive","rating_rationale":"Characters rescue one another, admit wrongs and learn that superficial wishes and greed do not bring happiness.","sources":["https://www.commonsensemedia.org/movie-reviews/the-magic-faraway-tree","https://www.pluggedin.com/movie-reviews/magic-faraway-tree-2026/"]},
+              {"name":"Greed and technological isolation","score":3,"type":"harmful","rating_rationale":"Greedy taking, selfish wishes and excessive device use create real problems and are explicitly corrected.","sources":["https://www.commonsensemedia.org/movie-reviews/the-magic-faraway-tree","https://www.pluggedin.com/movie-reviews/magic-faraway-tree-2026/"]},
+              {"name":"Fantasy peril and rude humor","score":2,"type":"harmful","rating_rationale":"Trapping, threats, a dangerous flight, slapstick and fart humor recur mildly and resolve reassuringly.","sources":["https://www.bbfc.co.uk/release/the-magic-faraway-tree-q29sbgvjdglvbjpwwc0xmdmzmzyz","https://www.commonsensemedia.org/movie-reviews/the-magic-faraway-tree"]}
+            ]
+          },
+          "scope_limit": "Classification record and two detailed guides; no complete playback or caption review.",
+          "lgbtq_screening": {"recorded_score":null,"scope":"Independent full-release screening remains open; a parental kiss is neutral relationship context, not a harm finding."},
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2026-thesheepdetectives",
+          "title": "The Sheep Detectives",
+          "year": 2026,
+          "version": "2026 English-language feature; BBFC records 109m21s cinema and 108m55s home submissions; Common Sense Media lists 109 minutes.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "bootstrap/studio-import.json",
+          "review_baseline_blob": "448de8b806c098a102a7946327511f90ba29d777",
+          "sources": ["https://www.bbfc.co.uk/release/the-sheep-detectives-q29sbgvjdglvbjpwwc0xmtezmjuz", "https://www.commonsensemedia.org/movie-reviews/the-sheep-detectives", "https://raisingchildren.net.au/guides/movie-reviews/the-sheep-detectives"],
+          "on_screen": "A flock investigates the murder of shepherd George, motivated by love, memory and a desire for justice. Lily, Mopple and others show courage, inclusion and loyalty, while George's care for outsiders is admired. The body is shown without injury detail; animal fights, fierce dogs, a sacrificial defense ending in death, knives, a stun gun, alcohol and brief mild language add intensity. A character's attraction and past relationships are brief context.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The mystery centers on faithful memory, justice, care for the vulnerable and making room for outsiders. Violence, rejection and murder are treated as evils to confront, while sacrificial protection and loyal friendship receive the story's admiration.",
+            "age": "10+",
+            "age_rationale": "Murder, a visible body, threatening dogs, an animal's bloody backstory and sacrificial death, weapons and grief are likely too intense for younger children despite a reassuring tone.",
+            "theme_ratings": [
+              {"name":"Loyalty, remembrance and justice","score":5,"type":"positive","rating_rationale":"The flock's investigation grows from love for George, refusal to forget him and a sustained pursuit of justice.","sources":["https://www.commonsensemedia.org/movie-reviews/the-sheep-detectives"]},
+              {"name":"Inclusion and sacrificial care","score":4,"type":"positive","rating_rationale":"The story affirms welcoming outsiders and shows a rejected animal defending the flock at the cost of his life.","sources":["https://www.commonsensemedia.org/movie-reviews/the-sheep-detectives","https://raisingchildren.net.au/guides/movie-reviews/the-sheep-detectives"]},
+              {"name":"Murder, violence and animal peril","score":4,"type":"harmful","rating_rationale":"A murder drives the story, a body appears, animals fight and threatening dogs cause serious injury and death.","sources":["https://www.bbfc.co.uk/release/the-sheep-detectives-q29sbgvjdglvbjpwwc0xmtezmjuz","https://raisingchildren.net.au/guides/movie-reviews/the-sheep-detectives"]},
+              {"name":"Grief, rejection and alcohol","score":3,"type":"harmful","rating_rationale":"Bereavement and past rejection recur emotionally, while adults drink; the grief is handled sensitively rather than exploited.","sources":["https://www.bbfc.co.uk/release/the-sheep-detectives-q29sbgvjdglvbjpwwc0xmtezmjuz","https://www.commonsensemedia.org/movie-reviews/the-sheep-detectives"]}
+            ]
+          },
+          "scope_limit": "Classification record and two detailed guides; no complete playback or caption review.",
+          "lgbtq_screening": {"recorded_score":null,"scope":"Independent full-release screening remains open; attraction and past relationships are brief neutral context, and identities are not inferred."},
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "marvel-2026-spider-man-brand-new-day",
+          "title": "Spider-Man: Brand New Day",
+          "year": 2026,
+          "version": "2026 English-language theatrical feature; Common Sense Media lists 145 minutes, while BBFC records 144m49s ScreenX and 138m47s 2D submissions; an extended cut is outside the guide's scope.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "editorial/review-drafts-marvel-batch-33.json",
+          "review_baseline_blob": "e6801ee31a88d699f68868f9123f3f5a57a5cbce",
+          "sources": ["https://www.bbfc.co.uk/release/spider-man-brand-new-day-q29sbgvjdglvbjpwwc0xmtezmty0", "https://www.commonsensemedia.org/movie-reviews/spider-man-brand-new-day", "https://www.pluggedin.com/movie-reviews/spider-man-brand-new-day-2026/"],
+          "on_screen": "An isolated Peter continues protecting others while struggling with grief, rage, dangerous new abilities and reluctance to seek help. The story contrasts compassionate connection with violence and rewards accepting a support network. Frequent fights include guns, blades, explosions, torture, bloody injuries and mass destruction. Kissing, an invitation to undress for a hot pool, innuendo, implied strong language, alcohol and a comic energy-drink dependency also appear.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Peter's devotion to protecting others and his movement from self-punishing isolation toward compassionate community are admirable. However, sustained brutal action, morally risky power-control choices, sexual dialogue and coarse language make the viewing experience mixed rather than clearly edifying.",
+            "age": "14+",
+            "age_rationale": "Frequent intense violence, torture, bloody faces and pooling blood, guns, blades, implied strong profanity, sexual invitation and alcohol make this unsuitable for most younger viewers.",
+            "theme_ratings": [
+              {"name":"Compassion, service and connection","score":4,"type":"positive","rating_rationale":"Peter remains committed to saving others and learns that accepting family, friendship and help is healthier than isolation.","sources":["https://www.commonsensemedia.org/movie-reviews/spider-man-brand-new-day","https://www.pluggedin.com/movie-reviews/spider-man-brand-new-day-2026/"]},
+              {"name":"Courage through grief","score":4,"type":"positive","rating_rationale":"Peter continues serving while confronting loss, loneliness and fear, though his coping remains imperfect.","sources":["https://www.bbfc.co.uk/release/spider-man-brand-new-day-q29sbgvjdglvbjpwwc0xmtezmty0","https://www.commonsensemedia.org/movie-reviews/spider-man-brand-new-day"]},
+              {"name":"Violence, torture and bloody injury","score":5,"type":"harmful","rating_rationale":"Frequent fights, gunfire, blades, explosions, torture and visible blood are central and sometimes intense.","sources":["https://www.bbfc.co.uk/release/spider-man-brand-new-day-q29sbgvjdglvbjpwwc0xmtezmty0","https://www.commonsensemedia.org/movie-reviews/spider-man-brand-new-day"]},
+              {"name":"Isolation, anger and risky control","score":4,"type":"harmful","rating_rationale":"Peter's self-punishment, rage and creation of an inhibitor capable of abuse materially drive the conflict and are treated as dangerous.","sources":["https://www.commonsensemedia.org/movie-reviews/spider-man-brand-new-day","https://www.pluggedin.com/movie-reviews/spider-man-brand-new-day-2026/"]},
+              {"name":"Sexual content and coarse language","score":3,"type":"harmful","rating_rationale":"Kissing, innuendo, an invitation to undress and repeated coarse terms are present but secondary to the action.","sources":["https://www.bbfc.co.uk/release/spider-man-brand-new-day-q29sbgvjdglvbjpwwc0xmtezmty0","https://www.commonsensemedia.org/movie-reviews/spider-man-brand-new-day"]}
+            ]
+          },
+          "scope_limit": "Theatrical classification record and two detailed guides; no complete playback or caption review, and the extended cut is not covered.",
+          "lgbtq_screening": {"recorded_score":null,"scope":"Independent full-release screening remains open; relationship scenes are not themselves harm findings."},
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "catalog-2026-goat",
+          "title": "GOAT",
+          "year": 2026,
+          "version": "2026 English-language animated feature; BBFC records a 99m33s 3D cinema submission while Common Sense Media lists 95 minutes, leaving a material edition conflict.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "bootstrap/studio-import.json",
+          "review_baseline_blob": "448de8b806c098a102a7946327511f90ba29d777",
+          "sources": ["https://www.bbfc.co.uk/release/goat-q29sbgvjdglvbjpwwc0xmdmxotm5", "https://www.commonsensemedia.org/movie-reviews/goat-0"],
+          "on_screen": "Undersized goat Will pursues professional roarball while facing poverty, grief, ridicule and intimidating larger players. Teamwork, perseverance and a mother's enduring encouragement are affirmed, and teammates learn to trust one another. Contact-sport impacts, hazardous arenas, threats of being eaten, a broken horn and injured leg recur. Mild language, rude humor, attraction jokes, a kiss-cam montage and brief partial buttock nudity also appear.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The sports story strongly affirms perseverance, teamwork, dignity beyond physical size and parental love. Bullying and selfish play are obstacles to overcome, while the mild attraction and body jokes are incidental rather than celebrated as a moral center.",
+            "age": "8+",
+            "age_rationale": "Rough contact play, injury sounds, predator jokes, grief, bullying, mild language, rude humor and brief body content warrant preparation for younger children.",
+            "theme_ratings": [
+              {"name":"Perseverance and hope","score":5,"type":"positive","rating_rationale":"Will repeatedly resists being defined by poverty, grief or small size and continues working toward his calling.","sources":["https://www.commonsensemedia.org/movie-reviews/goat-0"]},
+              {"name":"Teamwork and parental love","score":4,"type":"positive","rating_rationale":"The team learns mutual trust, and Will's mother's encouragement remains a sustaining influence.","sources":["https://www.commonsensemedia.org/movie-reviews/goat-0"]},
+              {"name":"Bullying and size prejudice","score":3,"type":"harmful","rating_rationale":"Larger players taunt and dismiss Will, but the prejudice is challenged by his character and performance.","sources":["https://www.commonsensemedia.org/movie-reviews/goat-0"]},
+              {"name":"Sports violence and peril","score":3,"type":"harmful","rating_rationale":"Hard impacts, dangerous courts, injury sounds, a broken horn and threats from predators recur within comic sports action.","sources":["https://www.bbfc.co.uk/release/goat-q29sbgvjdglvbjpwwc0xmdmxotm5","https://www.commonsensemedia.org/movie-reviews/goat-0"]},
+              {"name":"Rude and attraction humor","score":2,"type":"harmful","rating_rationale":"Kiss-cam affection, attractiveness jokes, rude language and brief partial buttock nudity are present but not central.","sources":["https://www.bbfc.co.uk/release/goat-q29sbgvjdglvbjpwwc0xmdmxotm5","https://www.commonsensemedia.org/movie-reviews/goat-0"]}
+            ]
+          },
+          "scope_limit": "Classification record and detailed guide; material 95- versus 100-minute runtime conflict remains, with no complete playback or caption review.",
+          "lgbtq_screening": {"recorded_score":null,"scope":"Independent exact-version screening remains open; mixed animal couples kiss or nuzzle, but identities are not inferred and affection is not a harm finding."},
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "review-thesupermariogalaxymovie-2026",
+          "title": "The Super Mario Galaxy Movie",
+          "year": 2026,
+          "version": "2026 English-language animated feature; BBFC records approximately 98-minute 2D and ScreenX submissions and Common Sense Media lists 98 minutes.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "bootstrap/studio-import.json",
+          "review_baseline_blob": "448de8b806c098a102a7946327511f90ba29d777",
+          "sources": ["https://www.bbfc.co.uk/release/the-super-mario-galaxy-movie-q29sbgvjdglvbjpwwc0xmdmzndy5", "https://www.commonsensemedia.org/movie-reviews/the-super-mario-galaxy-movie"],
+          "on_screen": "Mario, Luigi, Peach and Rosalina confront Bowser Jr.'s attempt to destroy the universe. Peach and Rosalina show bravery, leadership and sacrifice; siblings and allies cooperate through danger. Frequent fantasy action includes kicks, punches, lasers, axes, blades, monsters, explosions and falls, with a decapitation reference and family-separation flashbacks. Mario's crush is teased and a cheek kiss occurs.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Courage, sacrifice, teamwork and sibling loyalty are constructive, and destructive ambition is opposed. Yet the film is primarily hectic franchise action whose repeated violence and power-based conflict outweigh sustained moral reflection.",
+            "age": "8+",
+            "age_rationale": "Relentless fantasy combat, frightening transformations and monsters, blades, explosions and family-separation imagery may overwhelm sensitive younger viewers despite comic reassurance.",
+            "theme_ratings": [
+              {"name":"Courage, leadership and sacrifice","score":4,"type":"positive","rating_rationale":"Peach and Rosalina repeatedly lead and risk themselves to protect others from destruction.","sources":["https://www.commonsensemedia.org/movie-reviews/the-super-mario-galaxy-movie"]},
+              {"name":"Teamwork and family loyalty","score":4,"type":"positive","rating_rationale":"Siblings and allies combine their abilities and persevere through intergalactic danger.","sources":["https://www.commonsensemedia.org/movie-reviews/the-super-mario-galaxy-movie"]},
+              {"name":"Fantasy violence and threat","score":4,"type":"harmful","rating_rationale":"Fights, lasers, axes, blades, explosions, monsters and dangerous falls are frequent, though stylized and reassuringly resolved.","sources":["https://www.bbfc.co.uk/release/the-super-mario-galaxy-movie-q29sbgvjdglvbjpwwc0xmdmzndy5","https://www.commonsensemedia.org/movie-reviews/the-super-mario-galaxy-movie"]},
+              {"name":"Destructive ambition and rage","score":3,"type":"harmful","rating_rationale":"Bowser Jr.'s universe-threatening campaign and Bowser's unstable reform drive the conflict and are opposed.","sources":["https://www.commonsensemedia.org/movie-reviews/the-super-mario-galaxy-movie"]}
+            ]
+          },
+          "scope_limit": "Classification record and detailed guide; no complete playback or caption review.",
+          "lgbtq_screening": {"recorded_score":null,"scope":"Independent full-release screening remains open; a crush and cheek kiss are neutral relationship context."},
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "film-chickenhare-and-the-secret-of-the-groundhog-2026",
+          "title": "Chickenhare and the Secret of the Groundhog",
+          "year": 2026,
+          "version": "2026 English-language animated streaming feature; Common Sense Media lists 88 minutes; no matching BBFC feature record was located in this run.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/batch2-review-data.json",
+          "review_baseline_blob": "4f81ac88981871620edeb6c8cea76f6942ad97c8",
+          "sources": ["https://www.commonsensemedia.org/movie-reviews/chickenhare-and-the-secret-of-the-groundhog"],
+          "on_screen": "Chickenhare, Abe and Meg seek a groundhog who can alter the past, but characters ultimately face jealousy, possessiveness, grief and inherited false beliefs without relying on changed history. Teamwork, courage, gratitude, honest communication and learning from mistakes are affirmed. Mild adventure peril includes trapping, a crossbow and blowpipe; a short flashback shows a mother dying after childbirth, and minimal mild language occurs.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The story favors truth, gratitude, friendship and responsible engagement with painful history over possessiveness, escapism and rewriting the past. The time-altering premise is fantasy, while the resolution depends on honest choices and communal growth.",
+            "age": "8+",
+            "age_rationale": "Adventure weapons and trapping, jealousy, cultural conflict and a brief maternal-death flashback warrant discussion for younger children.",
+            "theme_ratings": [
+              {"name":"Friendship, honesty and communication","score":5,"type":"positive","rating_rationale":"Characters grow by speaking truth to those they love and allowing friendship to correct possessiveness and fear.","sources":["https://www.commonsensemedia.org/movie-reviews/chickenhare-and-the-secret-of-the-groundhog"]},
+              {"name":"Courage, gratitude and learning","score":4,"type":"positive","rating_rationale":"The group faces painful history, abandons false inherited beliefs and seeks a better future without erasing the past.","sources":["https://www.commonsensemedia.org/movie-reviews/chickenhare-and-the-secret-of-the-groundhog"]},
+              {"name":"Jealousy, possessiveness and false belief","score":3,"type":"harmful","rating_rationale":"These motives materially shape the quest but are exposed, confronted and changed rather than admired.","sources":["https://www.commonsensemedia.org/movie-reviews/chickenhare-and-the-secret-of-the-groundhog"]},
+              {"name":"Adventure peril and bereavement","score":2,"type":"harmful","rating_rationale":"Trapping, a crossbow, a blowpipe and a brief maternal-death flashback add mild but meaningful intensity.","sources":["https://www.commonsensemedia.org/movie-reviews/chickenhare-and-the-secret-of-the-groundhog"]}
+            ]
+          },
+          "scope_limit": "One detailed film-specific guide; no complete playback or caption review and no matching BBFC feature record located.",
+          "lgbtq_screening": {"recorded_score":null,"scope":"The guide reports no sex, romance or nudity within its rubric, but independent exact-version screening remains open and absence is not inferred beyond that scope."},
+          "studio_status": "repository_proposal_only"
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
@@ -25314,6 +25507,146 @@
       "proposed_prominence": null,
       "review_status": "source_checked_limited_scope",
       "next_action": "Identify the catalog cut, reconcile the 82-, 86- and 90-minute submissions and review complete captions and visuals for all family, attraction and relationship material."
+    },
+    {
+      "movie_id": "film-toy-story-5",
+      "path": "editorial/stage4-screening-evidence-film-toy-story-5.json",
+      "blob": "23828cac44d0a2d1c5be60eb0b1dbd5323d48120",
+      "edition": "2026 English-language animated feature; Disney and BBFC records support an approximately 102-minute release.",
+      "worker_observation": "Bonnie stages toy weddings and kisses, including Forky and Karen Beverly; Buzz and Jessie also have a proposal-related romantic beat. These are brief comic or affectionate relationship scenes, not evidence of harm.",
+      "source_scope": "Disney and BBFC establish the edition; Common Sense Media and Plugged In describe the wedding, kissing and proposal material. No source is a complete relationship transcript or full-film screening.",
+      "sources": ["https://movies.disney.com/toy-story-5", "https://www.bbfc.co.uk/release/toy-story-5-q29sbgvjdglvbjpwwc0xmdi4ode0", "https://www.commonsensemedia.org/movie-reviews/toy-story-5", "https://www.pluggedin.com/movie-reviews/toy-story-5-2026/"],
+      "checked_url": "https://movies.disney.com/toy-story-5",
+      "independent_source_check": "Official and classification records support the edition, while two detailed guides independently support the reported wedding, kissing and proposal scenes. Prominence and any unreported relationship material remain unresolved.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review complete exact-version captions and visuals to determine frequency, context and any additional relationship content before assigning prominence."
+    },
+    {
+      "movie_id": "film-king-of-kings",
+      "path": "editorial/stage4-screening-evidence-film-king-of-kings.json",
+      "blob": "a5b363c092fbdae287f6e96ab4e94f986b285716",
+      "edition": "2025 English-language animated feature; BBFC records 103m 37s cinema and 101m 24s home submissions.",
+      "worker_observation": "The Dickens father-son framing and biblical adultery reference are reported; shaded Adam-and-Eve artwork is also described. These facts do not establish film-wide relationship coverage.",
+      "source_scope": "BBFC establishes the two submitted editions and the adultery reference; Common Sense Media describes the family frame and shaded artwork. Neither is a complete transcript.",
+      "sources": ["https://www.bbfc.co.uk/release/the-king-of-kings-q29sbgvjdglvbjpwwc0xmdi2mdu2", "https://www.commonsensemedia.org/movie-reviews/the-king-of-kings"],
+      "checked_url": "https://www.bbfc.co.uk/release/the-king-of-kings-q29sbgvjdglvbjpwwc0xmdi2mdu2",
+      "independent_source_check": "The classification record and detailed guide support the edition differences, family frame, adultery reference and artwork description. Complete relationship coverage remains unresolved.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Identify the catalog edition and review complete captions and visuals for all marital, family and relationship references."
+    },
+    {
+      "movie_id": "researched-dog-man",
+      "path": "editorial/stage4-screening-evidence-researched-dog-man.json",
+      "blob": "4bad68eb3aa42f0dd0c3c01d2c9792e5b89348da",
+      "edition": "2025 English-language animated feature; BBFC and Common Sense Media support an approximately 89-minute release.",
+      "worker_observation": "A supporting adult pair express affection and embrace; Dog Man's former owner or girlfriend has a new boyfriend or dog. Found-family bonds are prominent in the guide's account.",
+      "source_scope": "BBFC establishes the submitted runtime; Common Sense Media supplies the relationship observations. The guide is not a complete transcript and the identities and frequency of the brief scenes require exact-version review.",
+      "sources": ["https://www.bbfc.co.uk/release/dog-man-q29sbgvjdglvbjpwwc0xmdi0mtu5", "https://www.commonsensemedia.org/movie-reviews/dog-man"],
+      "checked_url": "https://www.bbfc.co.uk/release/dog-man-q29sbgvjdglvbjpwwc0xmdi0mtu5",
+      "independent_source_check": "The classification and detailed-guide records support the runtime and reported affection, former-relationship and found-family material, but not full-film coverage or a numerical prominence score.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review complete exact-version captions and visuals to identify the characters, context, frequency and any additional relationship content."
+    },
+    {
+      "movie_id": "film-david-2025",
+      "path": "editorial/stage4-screening-evidence-film-david-2025.json",
+      "blob": "6f6d5c8bbd350d42fb5d2235dfe4c182962b4be9",
+      "edition": "2025 English-language animated feature; sources conflict between approximately 109, 112 and 115 minutes, so the catalog edition is unresolved.",
+      "worker_observation": "Common Sense Media reports no material in its sex, romance and nudity category. That scoped guide result is not a film-wide absence finding.",
+      "source_scope": "Angel, BBFC and Common Sense Media establish different runtime records. Common Sense Media's category result covers its own review rubric only; no complete captions or full visual screening were available.",
+      "sources": ["https://www.angel.com/movies/david", "https://www.bbfc.co.uk/release/david-q29sbgvjdglvbjpwwc0xmdi4mji0", "https://www.commonsensemedia.org/movie-reviews/david"],
+      "checked_url": "https://www.angel.com/movies/david",
+      "independent_source_check": "The official, classification and detailed-guide records confirm a material runtime conflict and the guide-scoped no-content report. They do not justify inferring absence across the exact catalog cut.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Identify the catalog cut and review its complete captions and visuals before making any absence or prominence finding."
+    },
+    {
+      "movie_id": "film-in-your-dreams-2025",
+      "path": "editorial/stage4-screening-evidence-film-in-your-dreams-2025.json",
+      "blob": "b71e4dd1ff8d41a16d3da0a28115cd94a8722dca",
+      "edition": "2025 English-language animated feature; BBFC records approximately 91-minute cinema and streaming submissions.",
+      "worker_observation": "The parents kiss, a girl has a crush, and the guide reports obscured animated dream nudity and a buttock gag. The parents' possible separation is central family context.",
+      "source_scope": "BBFC establishes the editions; Common Sense Media describes the listed romance, body and family material. Neither source supplies a complete relationship transcript.",
+      "sources": ["https://www.bbfc.co.uk/release/in-your-dreams-q29sbgvjdglvbjpwwc0xmdi4mduy", "https://www.commonsensemedia.org/movie-reviews/in-your-dreams"],
+      "checked_url": "https://www.bbfc.co.uk/release/in-your-dreams-q29sbgvjdglvbjpwwc0xmdi4mduy",
+      "independent_source_check": "The classification and detailed-guide records support the edition, kiss, crush, body gags and separation context. Frequency and any unreported relationship content remain unresolved.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review complete exact-version captions and visuals to establish frequency, context and any additional relationship content."
+    },
+    {
+      "movie_id": "film-monster-mia-2026",
+      "path": "editorial/stage4-screening-evidence-film-monster-mia-2026.json",
+      "blob": "fafc342fb5ce540717a30582bfa385f0f1602338",
+      "edition": "2026 English-language animated feature; BBFC and Common Sense Media support an approximately 82-83 minute release.",
+      "worker_observation": "The detailed guide reports characters flirting, hugging and holding hands, with hearts appearing above heads. It does not identify the characters or establish their identities.",
+      "source_scope": "BBFC establishes the submitted runtime; Common Sense Media supplies the limited relationship observations. No complete transcript or full visual screening was available.",
+      "sources": ["https://www.bbfc.co.uk/release/monster-mia-q29sbgvjdglvbjpwwc0xmdi5mzc1", "https://www.commonsensemedia.org/movie-reviews/monster-mia"],
+      "checked_url": "https://www.bbfc.co.uk/release/monster-mia-q29sbgvjdglvbjpwwc0xmdi5mzc1",
+      "independent_source_check": "The records support the edition and reported flirting, hugging, hand-holding and heart imagery, but not character identities, frequency or full-film coverage.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review complete exact-version captions and visuals to identify characters, context, frequency and any additional relationship material."
+    },
+    {
+      "movie_id": "film-paw-patrol-the-dino-movie-2026",
+      "path": "editorial/stage4-screening-evidence-film-paw-patrol-the-dino-movie-2026.json",
+      "blob": "48e4499d3e88d763bffb54133e027b9eaef81dc6",
+      "edition": "2026 English-language animated feature; Paramount, BBFC and Common Sense Media support an approximately 88-minute release.",
+      "worker_observation": "Common Sense Media reports no material in its sex, romance and nudity category. This is a guide-scoped finding, not proof of film-wide absence.",
+      "source_scope": "Paramount and BBFC establish the edition; Common Sense Media supplies a category-scoped no-content report. No complete captions or full visual screening were available.",
+      "sources": ["https://www.paramountpictures.com/movies/paw-patrol-the-dino-movie", "https://www.bbfc.co.uk/release/paw-patrol-the-dino-movie-q29sbgvjdglvbjpwwc0xmdi5mju0", "https://www.commonsensemedia.org/movie-reviews/paw-patrol-the-dino-movie"],
+      "checked_url": "https://www.paramountpictures.com/movies/paw-patrol-the-dino-movie",
+      "independent_source_check": "Official, classification and detailed-guide records support the edition and the guide-scoped no-content report, but do not justify a film-wide absence or prominence finding.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review complete exact-version captions and visuals before making any absence or prominence finding."
+    },
+    {
+      "movie_id": "catalog-2025-thesmurfs",
+      "path": "editorial/stage4-screening-evidence-catalog-2025-thesmurfs.json",
+      "blob": "75d6f8c00fa897463b3680b7d7d6e4812d78e08f",
+      "edition": "2025 English-language animated feature; BBFC records a cut 91m 51s cinema submission and 89m 31s home submission, while Paramount lists 89 minutes.",
+      "worker_observation": "A guide reports Ken alluding to a former romance with Mama Poot. The brief reference does not establish broader relationship content or prominence.",
+      "source_scope": "Paramount and BBFC establish materially different submissions; Plugged In supplies the former-romance observation. No source is a complete relationship transcript.",
+      "sources": ["https://www.paramountpictures.com/movies/smurfs", "https://www.bbfc.co.uk/release/smurfs-q29sbgvjdglvbjpwwc0xmdi1odi5", "https://www.pluggedin.com/movie-reviews/smurfs-2025/"],
+      "checked_url": "https://www.bbfc.co.uk/release/smurfs-q29sbgvjdglvbjpwwc0xmdi1odi5",
+      "independent_source_check": "The official and classification records support the runtime and cut differences; the detailed guide supports the former-romance reference. The catalog cut and complete relationship coverage remain unresolved.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Identify the catalog cut and review complete captions and visuals for all attraction, romance and relationship material."
+    },
+    {
+      "movie_id": "catalog-2025-gabbysdollhousethemovie",
+      "path": "editorial/stage4-screening-evidence-catalog-2025-gabbysdollhousethemovie.json",
+      "blob": "5fc86b0481f5cb3bf03db6c0313d5e759cce1a06",
+      "edition": "2025 English-language feature; BBFC records approximately 98-minute cinema and VOD submissions, conflicting with an 85-minute guide listing.",
+      "worker_observation": "The guide emphasizes Gabby and Gigi's loving grandparent-child bond and reports a comic rear-end gag; BBFC notes kissing lyrics and a body-related remark. These are limited observations, not full screening.",
+      "source_scope": "BBFC establishes the 98-minute submissions and classified content; Common Sense Media supplies the family-bond and body-gag observations but lists a conflicting runtime. No complete transcript was available.",
+      "sources": ["https://www.bbfc.co.uk/release/gabbys-dollhouse-the-movie-q29sbgvjdglvbjpwwc0xmdi3ntc0", "https://www.commonsensemedia.org/movie-reviews/gabbys-dollhouse-the-movie"],
+      "checked_url": "https://www.bbfc.co.uk/release/gabbys-dollhouse-the-movie-q29sbgvjdglvbjpwwc0xmdi3ntc0",
+      "independent_source_check": "The classification and guide records support the reported family, kissing-lyric and body content while exposing a material runtime conflict. Exact catalog edition and complete relationship coverage remain unresolved.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Resolve the 85- versus 98-minute edition conflict and review complete exact-version captions and visuals for relationship content."
+    },
+    {
+      "movie_id": "catalog-2025-thespongebobmoviesearchforsquarepants",
+      "path": "editorial/stage4-screening-evidence-catalog-2025-thespongebobmoviesearchforsquarepants.json",
+      "blob": "f7c9f1670eab27339b3a60faca6e04b9926394bc",
+      "edition": "2025 English-language animated feature; BBFC records a 95m 35s English submission and an 88m 40s Irish-dubbed submission; Common Sense Media lists 96 minutes.",
+      "worker_observation": "Two sea creatures kiss; BBFC also reports kissing and a robot-attractiveness reference. SpongeBob and Patrick's friendship is central. Identity is not inferred from these scenes.",
+      "source_scope": "BBFC establishes the edition differences and classified content; Common Sense Media describes the sea-creature kiss and friendship. Neither is a complete transcript or full visual screening.",
+      "sources": ["https://www.bbfc.co.uk/release/the-spongebob-movie-search-for-squarepants-q29sbgvjdglvbjpwwc0xmdi4mtu2", "https://www.commonsensemedia.org/movie-reviews/the-spongebob-movie-search-for-squarepants"],
+      "checked_url": "https://www.bbfc.co.uk/release/the-spongebob-movie-search-for-squarepants-q29sbgvjdglvbjpwwc0xmdi4mtu2",
+      "independent_source_check": "The classification and guide records independently support the kiss, attraction reference and central friendship while distinguishing materially different language editions. Frequency and complete relationship coverage remain unresolved.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Identify the catalog language cut and review complete captions and visuals to establish frequency, context and any additional relationship material."
     }
   ]
 }
