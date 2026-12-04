@@ -10,6 +10,7 @@ const provisionalReviews = [...seedReviews, ...supplementalReviews].map(applyFam
 const catalogEntries=[...movieCatalog, ...marvelCatalog];
 const marvelKeys=new Set(marvelCatalog.map(catalogFilmKey));
 let published=[];
+let homeCuration={};
 let adminReviews=[];
 let currentDraft=null;
 let currentSearch='';
@@ -118,7 +119,7 @@ function howToUse(){
 }
 
 function home(){
-  const curated=curateHome(reviewedItems());
+  const curated=curateHome(reviewedItems(),new Date(),homeCuration);
   const recent=curated.recent;
   const reviewed=curated.library;
   return `<section class="hero"><div class="hero-inner"><div class="eyebrow">✣ &nbsp; Faithful discernment for the whole family</div><h1>Stories shape us.<br><em>Choose them wisely.</em></h1><p class="hero-lede">The Orthodox Lens is an independent movie review site for families, written from a Coptic Orthodox Christian perspective. Each review helps parents explore a film’s content, reflect on Scripture, and start a conversation after watching.</p><div class="theme-verse"><span class="theme-verse-ref">PHILIPPIANS 4:8</span><span>${esc(scriptureQuotes["Philippians 4:8"])}</span><small><a href="${esc(scriptureUrl("Philippians 4:8"))}" target="_blank" rel="noopener noreferrer">King James Version (KJV)</a></small></div><form class="hero-search" id="heroSearch"><span class="search-ico">⌕</span><input id="heroInput" placeholder="Search movies, genres, and themes..." aria-label="Search movies" autocomplete="off"><button class="btn gold" type="submit">Explore movies →</button></form><div class="hero-note"><span class="dot"></span> Independent guidance for Christian families</div></div></section>
@@ -129,6 +130,7 @@ function home(){
   ${guidanceKey()}
   ${curatedSection(curated.seasonTitle,'Explore positive themes connected with the Coptic Orthodox season.',curated.seasonal,'The seasonal lens')}
   ${curatedSection('Best recent movies','Explore recent releases with approved editorial reviews.',recent,'Fresh recommendations')}
+  ${curatedSection('Trending on TOL','Popular approved reviews among readers over the past seven days.',curated.trending,'Reader interest')}
   ${curatedSection('Recently published reviews','Discover the latest approved reviews.',curated.latest,'New in the library')}
   ${curatedSection('From our review library',allMovies().length+' films in the catalog. Explore age guidance, Scripture and family questions.',reviewed,'Rediscover the library')}
   ${faithPrompts()}${newsletter()}
@@ -565,6 +567,7 @@ async function api(url){
 async function refreshPublished(){
  try{
   const data=await api('/api/reviews');
+  homeCuration=data.curation||{};
   published=(data.reviews||[]).map((r,i)=>({...r,posterClass:coverClass(r,i),sourceLinks:r.sourceLinks||sourceSearchLinks(r)}));
  }catch(e){published=[];console.warn('Published reviews unavailable',e.message);}
 }
@@ -728,4 +731,4 @@ await refreshPublished();
 render();
 }
 export {allMovies,home,reviewedDetail,pendingDetail};
-export function setPublishedForBuild(reviews){published=reviews||[];}
+export function setPublishedForBuild(reviews,curation={}){published=reviews||[];homeCuration=curation;}
