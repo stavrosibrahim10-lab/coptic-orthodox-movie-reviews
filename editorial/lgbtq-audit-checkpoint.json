@@ -26836,6 +26836,176 @@
       "proposed_prominence": null,
       "review_status": "source_checked_limited_scope",
       "next_action": "Pin the catalog language and cut, reconcile the 99- versus 104-minute records, and review complete captions and visuals for all Tom-Jade interactions before assigning prominence."
+    },
+    {
+      "movie_id": "marvel-2004-spider-man-2",
+      "path": "editorial/stage4-screening-evidence-marvel-2004-spider-man-2.json",
+      "blob": "04335e8b6e65dbfebb192c1d6530ad4b5915d8fd",
+      "edition": "Original 2004 theatrical feature, excluding Spider-Man 2.1; BBFC records 127m12s and 128m06s cinema submissions and a later 127m20s full-uncut home version.",
+      "worker_observation": "Romantic kissing is documented. The available guide does not enumerate every kiss or relationship scene, so cumulative duration and prominence remain unknown.",
+      "source_scope": "BBFC establishes the original theatrical identity and multiple classified runtimes and notes kissing and mild sexual references. Common Sense Media supplies a film-specific relationship-content category. Neither source is a complete caption transcript or frame-by-frame inventory.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/spider-man-2-q29sbgvjdglvbjpwwc00ntkxnzk",
+        "https://www.commonsensemedia.org/movie-reviews/spider-man-2"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/spider-man-2-q29sbgvjdglvbjpwwc00ntkxnzk",
+      "independent_source_check": "BBFC confirms the original theatrical release and multiple classified runtimes; the detailed guide supports romantic kissing but is not exhaustive.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Pin the catalog master among the theatrical and home runtimes and review complete captions and visuals for every relationship reference before assigning prominence; do not extend findings to Spider-Man 2.1."
+    },
+    {
+      "movie_id": "marvel-2005-fantastic-four",
+      "path": "editorial/stage4-screening-evidence-marvel-2005-fantastic-four.json",
+      "blob": "d03b9ce413c26b099dabc142bf9f9f8d54fae5e4",
+      "edition": "Original 2005 Twentieth Century Fox theatrical feature, not the 2015 reboot; MPA certificate 41765 identifies the PG-13 release.",
+      "worker_observation": "Reed, Sue and Victor form a recurring love triangle. Characters kiss. Johnny is implied to be naked in a hot tub and invites a woman to join him; he later appears wearing only a parka. Sue undresses so she can move invisibly and reappears in bra and underwear. Innuendo includes a remark about Reed extending any body part. A man kisses a woman's cheek without consent and the moment is played lightly. These are relationship, nudity and consent-context observations; no identity or advocacy claim is inferred.",
+      "source_scope": "The MPA record distinguishes the 2005 feature and cites suggestive content. Common Sense Media supplies the detailed scene observations and says the love triangle receives substantial attention. No complete captions or full-feature viewing was available.",
+      "sources": [
+        "https://www.filmratings.com/search-results/?cn=41765",
+        "https://www.commonsensemedia.org/movie-reviews/fantastic-four"
+      ],
+      "checked_url": "https://www.filmratings.com/search-results/?cn=41765",
+      "independent_source_check": "MPA certificate 41765 identifies the 2005 PG-13 feature; the detailed guide supports the love-triangle, kissing, hot-tub, invisibility, innuendo and cheek-kiss observations but is not a full-film inventory.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Pin an authoritative runtime for the 2005 catalog master and review complete captions and visuals, including the love-triangle, hot-tub, invisibility and cheek-kiss scenes, before assigning prominence."
+    },
+    {
+      "movie_id": "marvel-2007-spider-man-3",
+      "path": "editorial/stage4-screening-evidence-marvel-2007-spider-man-3.json",
+      "blob": "8b3429bdde8b187fd11e80b2be6d0f17bfeb8f38",
+      "edition": "Original 2007 theatrical feature, excluding the later Editor's Cut; BBFC records 138m58s cinema and 133m22s home versions.",
+      "worker_observation": "Several characters kiss. Peter and Gwen perform a romantic dance that Peter uses to humiliate Mary Jane. The relationship context is documented without treating attraction or kissing as intrinsically harmful.",
+      "source_scope": "BBFC establishes the original theatrical identity, the cinema/home runtime difference and kissing with mild sexual references. Common Sense Media supplies the romantic-dance context. Complete captions and visuals were not reviewed.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/spider-man-3-q29sbgvjdglvbjpwwc00mtu0mdu",
+        "https://www.commonsensemedia.org/movie-reviews/spider-man-3"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/spider-man-3-q29sbgvjdglvbjpwwc00mtu0mdu",
+      "independent_source_check": "BBFC confirms the original theatrical identity and distinct cinema/home runtimes; the detailed guide supports the kisses and humiliating romantic-dance context.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Pin the catalog theatrical master and review complete captions and visuals for all relationship scenes before assigning prominence; do not extend findings to the Editor's Cut."
+    },
+    {
+      "movie_id": "marvel-2008-the-incredible-hulk",
+      "path": "editorial/stage4-screening-evidence-marvel-2008-the-incredible-hulk.json",
+      "blob": "1842887d1f2a504c3325255965a1888b7667c7f0",
+      "edition": "Original 2008 theatrical feature; BBFC records 112m05s cinema and 107m35s home versions. Later extended edits are outside this record.",
+      "worker_observation": "Bruce and Betty kiss while partly clothed. Bruce ends the encounter because increased excitement and heart rate could trigger his transformation. The scene is relationship and transformation context; no identity inference is made.",
+      "source_scope": "BBFC establishes the cinema/home versions and explicitly records the kissing and 'can't get too excited' reference. Common Sense Media independently describes the semi-clothed kissing context. No complete captions or full-cut viewing was available.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-incredible-hulk-q29sbgvjdglvbjpwwc0znje4mjy",
+        "https://www.commonsensemedia.org/movie-reviews/the-incredible-hulk"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/the-incredible-hulk-q29sbgvjdglvbjpwwc0znje4mjy",
+      "independent_source_check": "BBFC confirms the cinema/home versions and the excitement reference; the detailed guide corroborates the semi-clothed kissing scene without supplying full-film coverage.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Pin the catalog cinema or home master and review complete captions and visuals, including every Bruce-Betty interaction, before assigning prominence."
+    },
+    {
+      "movie_id": "marvel-2010-iron-man-2",
+      "path": "editorial/stage4-screening-evidence-marvel-2010-iron-man-2.json",
+      "blob": "26c862999503bd659958b8007c0cb89cf14d4392",
+      "edition": "Original 2010 theatrical feature; BBFC records 124m29s cinema, 125m29s IMAX and 119m24s home versions.",
+      "worker_observation": "Tony and Pepper share a prominent kiss. Women appear in cleavage-emphasizing or lingerie-like clothing, and Natalie is repeatedly discussed or framed as attractive. Sexual references include masturbation and Tony saying he wants Natalie. The guide characterizes several women primarily as love interests or sexualized figures; that is presentation context, not an identity claim.",
+      "source_scope": "BBFC establishes the classified cinema, IMAX and home runtimes and records moderate sex references. Common Sense Media supplies the kiss, clothing, innuendo and sexualization observations. No complete captions or full-feature visual inventory was reviewed.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/iron-man-2-q29sbgvjdglvbjpwwc00mjiynzu",
+        "https://www.commonsensemedia.org/movie-reviews/iron-man-2"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/iron-man-2-q29sbgvjdglvbjpwwc00mjiynzu",
+      "independent_source_check": "BBFC confirms the cinema, IMAX and home versions and moderate sex references; the detailed guide supports the kiss, clothing, innuendo and sexualization observations.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Pin the catalog cinema, IMAX or home master and review complete captions and visuals for all Tony-Pepper, Tony-Natalie and presentation-context scenes before assigning prominence."
+    },
+    {
+      "movie_id": "marvel-2011-thor",
+      "path": "editorial/stage4-screening-evidence-marvel-2011-thor.json",
+      "blob": "0c39d47a09ea89892a1dfef37086956cd4177825",
+      "edition": "Original 2011 theatrical feature; BBFC classifies 2D/3D cinema and home versions with differing runtimes.",
+      "worker_observation": "Thor and Jane share kisses. Characters make mild comments about physical attractiveness and physiques. These are ordinary relationship and body-presentation observations and are not classified as harmful by identity.",
+      "source_scope": "BBFC establishes the classified feature versions. Common Sense Media supplies the kissing and physique-comment observations. Neither source provides complete captions or a frame-by-frame relationship inventory.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/thor-q29sbgvjdglvbjpwwc0zodi2ndq",
+        "https://www.commonsensemedia.org/movie-reviews/thor"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/thor-q29sbgvjdglvbjpwwc0zodi2ndq",
+      "independent_source_check": "BBFC confirms distinct classified 2D/3D cinema and home versions; the detailed guide supports the kissing and physique-comment observations but is not exhaustive.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Pin the exact catalog 2D/3D and cinema/home master and review complete captions and visuals for all Thor-Jane interactions before assigning prominence."
+    },
+    {
+      "movie_id": "marvel-2011-captain-america-the-first-avenger",
+      "path": "editorial/stage4-screening-evidence-marvel-2011-captain-america-the-first-avenger.json",
+      "blob": "5216aa65189b843fe7dd2ce9d56399c1e817b9f6",
+      "edition": "Original 2011 theatrical feature; BBFC records 123m59s 2D/3D cinema submissions and distinct 124m11s 3D and 119m00s 2D home records.",
+      "worker_observation": "Steve and Peggy flirt and kiss, and their romantic tension recurs. Soldiers ogle a woman. A performance includes underwear and implied mooning, and Steve is shown shirtless. These are factual relationship and body-content observations; affection and attraction are not treated as intrinsically harmful.",
+      "source_scope": "BBFC establishes the 2D/3D cinema and home records and notes partner/'dance' innuendo. Common Sense Media supplies the kissing, flirting, ogling, underwear, mooning and shirtless-body observations. Complete captions and full visuals were not reviewed.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/captain-america-the-first-avenger-q29sbgvjdglvbjpwwc00mjg4nza",
+        "https://www.commonsensemedia.org/movie-reviews/captain-america-the-first-avenger"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/captain-america-the-first-avenger-q29sbgvjdglvbjpwwc00mjg4nza",
+      "independent_source_check": "BBFC confirms the 2D/3D cinema and home records and mild innuendo; the detailed guide supports the kissing, flirting, ogling, underwear, mooning and shirtless-body observations.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Pin the catalog 2D/3D and cinema/home master and review complete captions and visuals for all Steve-Peggy and performance scenes before assigning prominence."
+    },
+    {
+      "movie_id": "marvel-2012-the-avengers",
+      "path": "editorial/stage4-screening-evidence-marvel-2012-the-avengers.json",
+      "blob": "9b6e5060b468dd99196dc1186735b4da36ae671e",
+      "edition": "Original 2012 theatrical feature, released in the UK as Marvel Avengers Assemble; BBFC records a 142m37s 3D cinema submission and shorter later records.",
+      "worker_observation": "The film contains flirty banter and form-fitting costumes. Bruce is briefly shown naked after transforming, with no sensitive anatomy visible. The available guide does not identify a sustained central romance.",
+      "source_scope": "BBFC establishes the UK theatrical identity and classified versions and notes mild sexual innuendo. Common Sense Media supplies the flirty-banter, costume and non-explicit nudity observations. Source silence is not treated as proof that no other relationship content exists.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/marvel-avengers-assemble-q29sbgvjdglvbjpwwc00mjg4ndy",
+        "https://www.commonsensemedia.org/movie-reviews/the-avengers"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/marvel-avengers-assemble-q29sbgvjdglvbjpwwc00mjg4ndy",
+      "independent_source_check": "BBFC confirms the UK theatrical identity, versions and mild innuendo; the detailed guide supports flirty banter, form-fitting costumes and brief non-explicit nudity without proving film-wide absence of other content.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Pin the catalog theatrical master and review complete captions and visuals, including all banter and post-transformation scenes, before assigning prominence."
+    },
+    {
+      "movie_id": "marvel-2012-the-amazing-spider-man",
+      "path": "editorial/stage4-screening-evidence-marvel-2012-the-amazing-spider-man.json",
+      "blob": "1b8844cc925937a416eedf0cfe3a0c455e8acfdb",
+      "edition": "Original 2012 theatrical feature; BBFC records 136m07s cinema, 136m13s 3D home and 130m39s 2D home versions.",
+      "worker_observation": "Peter and Gwen flirt and share several romantic kisses. Familial love and their developing romance are recurring story elements. These relationships are recorded consistently as context and are not classified as harmful by identity.",
+      "source_scope": "BBFC establishes the cinema and home versions. Common Sense Media supplies the flirting, kissing and relationship-theme observations. Complete captions and full-feature visual review were not available.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-amazing-spider-man-q29sbgvjdglvbjpwwc00nzmwmtu",
+        "https://www.commonsensemedia.org/movie-reviews/the-amazing-spider-man"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/the-amazing-spider-man-q29sbgvjdglvbjpwwc00nzmwmtu",
+      "independent_source_check": "BBFC confirms the cinema and home versions; the detailed guide supports the flirting, several romantic kisses and recurring relationship themes.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Pin the catalog cinema or home master and review complete captions and visuals for all Peter-Gwen interactions before assigning prominence."
+    },
+    {
+      "movie_id": "marvel-2015-ant-man",
+      "path": "editorial/stage4-screening-evidence-marvel-2015-ant-man.json",
+      "blob": "da7ab0dd1a58195b89005204afb8da867c8c6d83",
+      "edition": "Original 2015 Marvel Studios theatrical feature; Disney+ identifies the 2015 PG-13 title and Common Sense Media lists 117 minutes.",
+      "worker_observation": "Characters kiss. An adult woman sits on her boyfriend while whispering and laughing. Women are called 'hot,' and a man makes a crude reference to the first breasts he touched. These are relationship and sexual-reference observations, not identity or advocacy claims.",
+      "source_scope": "Disney+ establishes the exact 2015 Marvel Studios feature. Common Sense Media supplies the 117-minute runtime and detailed relationship and sexual-reference observations. No complete captions or full-feature viewing was available.",
+      "sources": [
+        "https://www.disneyplus.com/browse/entity-af42798c-b9db-457f-b748-5e1f029c1ece",
+        "https://www.commonsensemedia.org/movie-reviews/ant-man"
+      ],
+      "checked_url": "https://www.disneyplus.com/browse/entity-af42798c-b9db-457f-b748-5e1f029c1ece",
+      "independent_source_check": "Disney+ confirms the exact 2015 Marvel Studios PG-13 title; the detailed guide supports kissing, the lap-sitting scene, 'hot' comments and crude breast reference while listing 117 minutes.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Pin the exact catalog theatrical or streaming master and review complete captions and visuals for all relationship and sexual-reference scenes before assigning prominence."
     }
   ],
   "stage4_quality_rechecks": [
