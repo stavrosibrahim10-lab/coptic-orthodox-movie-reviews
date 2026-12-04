@@ -1,6 +1,18 @@
 # Stage 4 completion report
 
-Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; 297 now have a Stage 4 evidence audit. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
+Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; 301 now have a Stage 4 evidence audit. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
+
+## December 3, batch 52 and screening reconciliation, 222 records
+
+Four 2026 releases previously left under a stale “unreleased” assumption received source-linked Stage 4 audits: *Toy Story 5*, *Shaun the Sheep: The Beast of Mossy Bottom*, *Monster Mia*, and *PAW Patrol: The Dino Movie*. Official listings, classification records and detailed film-specific guides now establish released versions and scene-level content for each. The checkpoint distinguishes those observations from the proposed spiritual verdicts, supplies separate age guidance, and justifies positive and concerning 0–5 scores under the existing rubric. No complete playback, complete-caption review or authenticated Studio save is claimed.
+
+The four proposals treat responsibility, friendship, courage, service and opposition to prejudice as constructive where the cited stories support them. Technology displacement, mob panic, bullying, greed, peril and rude humor are scored only to the degree established by the cited guides. Mild flirting, affection or a character relationship is recorded factually and is not treated as harmful by identity. Independent release screening remains open for all four; the prior numerical snapshot for *Shaun the Sheep* is preserved but not treated as independently reconciled.
+
+Ten newly saved screening evidence records were also independently source-checked and reconciled for *The Magician's Elephant* (2023), *The Best Christmas Pageant Ever* (2024), *The Boy and the Heron* (2023), *Orion and the Dark* (2024), *Minions: The Rise of Gru* (2022), *Sonic the Hedgehog 2* (2022), *Vivo* (2021), *Over the Moon* (2020), *Abominable* (2019), and *The Grinch* (2018). Each remains limited-scope evidence: runtime/cut differences, source coverage and a film-specific next action are explicit. The guide characterization of Agent Stone does not supply an accessible exact scene basis, so no identity or relationship inference was added. None of these ten records supports a numerical prominence score or a film-wide absence finding.
+
+Stage 4 audit coverage is now 301/315, leaving 14. This run adds 4 substantive audits and integrates 10 screening records. The checkpoint links 222 unique screening notes, leaving 93 catalog titles without a separate evidence file. All 315 release screenings remain unresolved and 290 records still lack a numerical assessment. The December 3 Eastern recovery target is missed; the release gate remains blocked by missing evidence files, incomplete full-release reconciliation, 14 proposal audits, repository checks and owner acceptance.
+
+Validation: the checkpoint parses with 52 audit batches, 301 unique audited IDs and 222 unique screening-note IDs. The generator reports 315 review records, zero missing records and zero draft-validation failures. The 315-row ledger has unique IDs and regenerates deterministically. The available suite passed 27/30 tests. The same three workflow failures remain: Studio registration returned 119 instead of 1, the legacy library fixture returned 202 instead of 201, and the interpretation-display position assertion failed. No unresolved check is represented as passing. Release acceptance is not requested.
 
 ## December 3 screening reconciliation, 212 records
 

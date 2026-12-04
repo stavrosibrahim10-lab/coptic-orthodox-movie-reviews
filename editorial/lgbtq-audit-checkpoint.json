@@ -21349,6 +21349,242 @@
           "studio_status": "repository_proposal_only"
         }
       ]
+    },
+    {
+      "batch": 52,
+      "date": "2026-12-03",
+      "branch": "editorial/stage-4-completion",
+      "ledger": "editorial/review-completion.tsv",
+      "status": "source_linked_stage4_drafts",
+      "films": [
+        {
+          "movie_id": "film-toy-story-5",
+          "title": "Toy Story 5",
+          "year": 2026,
+          "version": "2026 English-language feature; Disney and Common Sense Media list 1h42m, while BBFC submissions are approximately 102 minutes.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "bootstrap/studio-import.json",
+          "review_baseline_blob": "448de8b806c098a102a7946327511f90ba29d777",
+          "sources": [
+            "https://movies.disney.com/Toy-Story-5",
+            "https://www.bbfc.co.uk/release/toy-story-5-q29sbgvjdglvbjpwwc0xmdm0mtkz",
+            "https://www.commonsensemedia.org/movie-reviews/toy-story-5"
+          ],
+          "on_screen": "Bonnie's attention shifts to a tablet, and Jessie and the other toys face displacement, rescue attempts, falls and comic conflict. Guides identify empathy, perseverance, teamwork and honest friendship as constructive themes, alongside mild bad language, rude humor, exclusion and reassuring peril.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The story favors embodied friendship, honest connection, imaginative play and persevering care over isolating or manipulative technology use. The conflict and peril are problems to overcome, not conduct to admire.",
+            "age": "7+",
+            "age_rationale": "Rescue peril, online exclusion, mild comic bad language and rude humor may need explanation for sensitive younger children.",
+            "theme_ratings": [
+              {
+                "name": "Empathy, perseverance and teamwork",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "Jessie and the toys repeatedly cooperate, persist and care for Bonnie and one another.",
+                "sources": ["https://www.commonsensemedia.org/movie-reviews/toy-story-5"]
+              },
+              {
+                "name": "Honest friendship and imaginative play",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "The technology conflict favors honest real-world friendship and play over passive displacement.",
+                "sources": ["https://www.commonsensemedia.org/movie-reviews/toy-story-5", "https://movies.disney.com/Toy-Story-5"]
+              },
+              {
+                "name": "Technology displacement and exclusion",
+                "score": 3,
+                "type": "harmful",
+                "rating_rationale": "Bonnie's tablet use and online exclusion materially drive the toys' loss of place and are treated critically.",
+                "sources": ["https://www.commonsensemedia.org/movie-reviews/toy-story-5"]
+              },
+              {
+                "name": "Peril, mild language and rude humor",
+                "score": 2,
+                "type": "harmful",
+                "rating_rationale": "Falls, chases, slapstick, mild bad language and potty humor recur but have reassuring outcomes.",
+                "sources": ["https://www.bbfc.co.uk/release/toy-story-5-q29sbgvjdglvbjpwwc0xmdm0mtkz"]
+              }
+            ]
+          },
+          "scope_limit": "Official listing, classification record and detailed parental guide; no complete playback or caption review.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Independent full-release screening remains open; brief toy-couple affection is not itself a harm finding."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "film-shaun-the-sheep-beast",
+          "title": "Shaun the Sheep: The Beast of Mossy Bottom",
+          "year": 2026,
+          "version": "2026 English-language stop-motion feature; BBFC and Common Sense Media list approximately 80 minutes.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "bootstrap/studio-import.json",
+          "review_baseline_blob": "448de8b806c098a102a7946327511f90ba29d777",
+          "sources": [
+            "https://www.bbfc.co.uk/release/shaun-the-sheep-the-beast-of-mossy-bottom-q29sbgvjdglvbjpwwc0xmdmxmtuz",
+            "https://www.commonsensemedia.org/movie-reviews/shaun-the-sheep-the-beast-of-mossy-bottom"
+          ],
+          "on_screen": "Shaun's experiment harms the Farmer and prompts a mistaken monster panic. Shaun works to repair the problem while a mob gives chase. Guides document teamwork, learning from mistakes, tranquilizer darts, inflatable weapons, a giant pumpkin, jump scares, comic zombie imagery, rude humor and implied very mild language.",
+          "draft_proposal": {
+            "verdict": "neutral",
+            "verdict_rationale": "Responsibility after a mistake and cooperative repair are constructive, but the film is chiefly comic entertainment. Mob panic is ridiculed rather than endorsed.",
+            "age": "6+",
+            "age_rationale": "Brief jump scares, monster imagery, tranquilizer darts, mob pursuit and rude humor may trouble sensitive younger viewers despite comic outcomes.",
+            "theme_ratings": [
+              {
+                "name": "Responsibility and repair",
+                "score": 3,
+                "type": "positive",
+                "rating_rationale": "Shaun responds to the harm caused by his experiment and works to put matters right.",
+                "sources": ["https://www.commonsensemedia.org/movie-reviews/shaun-the-sheep-the-beast-of-mossy-bottom"]
+              },
+              {
+                "name": "Teamwork and perseverance",
+                "score": 3,
+                "type": "positive",
+                "rating_rationale": "Characters cooperate through setbacks to resolve the farm crisis.",
+                "sources": ["https://www.commonsensemedia.org/movie-reviews/shaun-the-sheep-the-beast-of-mossy-bottom"]
+              },
+              {
+                "name": "Fear and mob hostility",
+                "score": 2,
+                "type": "harmful",
+                "rating_rationale": "A crowd pursues the supposed monster with weapons, but the hostility is comic and mistaken.",
+                "sources": ["https://www.bbfc.co.uk/release/shaun-the-sheep-the-beast-of-mossy-bottom-q29sbgvjdglvbjpwwc0xmdmxmtuz"]
+              },
+              {
+                "name": "Comic peril and rude humor",
+                "score": 2,
+                "type": "harmful",
+                "rating_rationale": "Tranquilizer darts, falls, a giant pumpkin, jump scares, burping and toilet humor are mild but recurring.",
+                "sources": ["https://www.bbfc.co.uk/release/shaun-the-sheep-the-beast-of-mossy-bottom-q29sbgvjdglvbjpwwc0xmdmxmtuz", "https://www.commonsensemedia.org/movie-reviews/shaun-the-sheep-the-beast-of-mossy-bottom"]
+              }
+            ]
+          },
+          "scope_limit": "Classification record and detailed guide; no complete playback or caption review.",
+          "lgbtq_screening": {
+            "recorded_score": 2,
+            "scope": "A prior Studio snapshot contains a numerical score, but independent full-release reconciliation remains open."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "film-monster-mia-2026",
+          "title": "Monster Mia",
+          "year": 2026,
+          "version": "2026 English-language animated feature; BBFC and IFCO classify an 82m22-23s edition, while Common Sense Media lists 83 minutes.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/batch2-review-data.json",
+          "review_baseline_blob": "4f81ac88981871620edeb6c8cea76f6942ad97c8",
+          "sources": [
+            "https://www.bbfc.co.uk/release/monster-mia-q29sbgvjdglvbjpwwc0xmte2ndey",
+            "https://ifco.ie/en/ifco/pages/9ADAA21D004FA1BE",
+            "https://www.commonsensemedia.org/movie-reviews/monster-mia"
+          ],
+          "on_screen": "Human student Mia hides among monster classmates and confronts prejudice between humans and monsters. Friends intervene against bullying. Guides document fantasy energy blasts, transformations, detached cartoon body parts, fire, insults, mild flirting and hand-holding, gross-out humor and reassuring scary scenes.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "The film challenges prejudice, encourages friendship across feared differences and admires courage in standing up for others. Bullying and exclusion are treated as wrong.",
+            "age": "7+",
+            "age_rationale": "Monster transformations, detached cartoon body parts, bullying, fire and light fantasy violence may require preparation for sensitive children.",
+            "theme_ratings": [
+              {
+                "name": "Acceptance and dignity",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "Challenging prejudice and welcoming those who appear different are central.",
+                "sources": ["https://www.commonsensemedia.org/movie-reviews/monster-mia"]
+              },
+              {
+                "name": "Courage, friendship and teamwork",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "Mia and her friends defend one another and act together against exclusion.",
+                "sources": ["https://www.commonsensemedia.org/movie-reviews/monster-mia"]
+              },
+              {
+                "name": "Bullying and prejudice",
+                "score": 3,
+                "type": "harmful",
+                "rating_rationale": "Taunting, stereotypes and exclusion shape the conflict, but are opposed and resolved reassuringly.",
+                "sources": ["https://www.bbfc.co.uk/release/monster-mia-q29sbgvjdglvbjpwwc0xmte2ndey", "https://www.commonsensemedia.org/movie-reviews/monster-mia"]
+              },
+              {
+                "name": "Fantasy peril and gross-out imagery",
+                "score": 2,
+                "type": "harmful",
+                "rating_rationale": "Magic attacks, transformations, detached cartoon parts, fire and bodily humor are mild but recurring.",
+                "sources": ["https://www.bbfc.co.uk/release/monster-mia-q29sbgvjdglvbjpwwc0xmte2ndey"]
+              }
+            ]
+          },
+          "scope_limit": "Two classification records and a detailed guide; no complete playback or caption review.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Independent full-release screening remains open; mild flirting and affection do not establish identities or a harm finding."
+          },
+          "studio_status": "repository_proposal_only"
+        },
+        {
+          "movie_id": "film-paw-patrol-the-dino-movie-2026",
+          "title": "PAW Patrol: The Dino Movie",
+          "year": 2026,
+          "version": "2026 English-language feature; BBFC lists 88m28s for the physical/VOD edition and Common Sense Media lists 88 minutes.",
+          "status": "source_linked_stage4_draft",
+          "review_baseline": "public/batch2-review-data.json",
+          "review_baseline_blob": "4f81ac88981871620edeb6c8cea76f6942ad97c8",
+          "sources": [
+            "https://www.paramount.com/movies/paw-patrol-3-the-dino-movie",
+            "https://www.bbfc.co.uk/release/paw-patrol-the-dino-movie-q29sbgvjdglvbjpwwc0xmdmynty4",
+            "https://www.commonsensemedia.org/movie-reviews/paw-patrol-the-dino-movie"
+          ],
+          "on_screen": "The pups rescue dinosaurs and people after Humdinger's greed triggers a volcanic disaster. Guides document repeated rescues, teamwork, learning from mistakes, explosions, falls, rapids, a stampede, lava, a brief knockout, a burning boat, mild language and rude humor.",
+          "draft_proposal": {
+            "verdict": "edifying",
+            "verdict_rationale": "Service, courage, perseverance and teamwork answer greed, recklessness and danger. Mistakes are treated as opportunities for responsibility and growth rather than denial.",
+            "age": "6+",
+            "age_rationale": "The volcano, stampede, rapids, explosions, burning boat and repeated animal peril are more intense than the television series.",
+            "theme_ratings": [
+              {
+                "name": "Service and rescue",
+                "score": 5,
+                "type": "positive",
+                "rating_rationale": "Protecting endangered creatures and families is the film's central action and moral purpose.",
+                "sources": ["https://www.paramount.com/movies/paw-patrol-3-the-dino-movie", "https://www.commonsensemedia.org/movie-reviews/paw-patrol-the-dino-movie"]
+              },
+              {
+                "name": "Courage, perseverance and teamwork",
+                "score": 4,
+                "type": "positive",
+                "rating_rationale": "The pups cooperate through repeated danger and help one another recover from mistakes.",
+                "sources": ["https://www.commonsensemedia.org/movie-reviews/paw-patrol-the-dino-movie"]
+              },
+              {
+                "name": "Action peril and violence",
+                "score": 3,
+                "type": "harmful",
+                "rating_rationale": "Explosions, falls, rapids, a stampede, volcanic fire and a brief knockout are frequent but resolve reassuringly.",
+                "sources": ["https://www.bbfc.co.uk/release/paw-patrol-the-dino-movie-q29sbgvjdglvbjpwwc0xmdmynty4", "https://www.commonsensemedia.org/movie-reviews/paw-patrol-the-dino-movie"]
+              },
+              {
+                "name": "Greed and recklessness",
+                "score": 3,
+                "type": "harmful",
+                "rating_rationale": "Humdinger's selfish exploitation causes the central disaster and is clearly condemned.",
+                "sources": ["https://www.paramount.com/movies/paw-patrol-3-the-dino-movie"]
+              }
+            ]
+          },
+          "scope_limit": "Official synopsis, classification record and detailed guide; no complete playback or caption review.",
+          "lgbtq_screening": {
+            "recorded_score": null,
+            "scope": "Independent full-release screening remains open."
+          },
+          "studio_status": "repository_proposal_only"
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
@@ -24906,6 +25142,178 @@
       "proposed_prominence": null,
       "review_status": "source_checked_limited_scope",
       "next_action": "Identify the catalog cut, reconcile 101m49s versus 106 minutes, and review complete captions plus the parent-teacher scene without inferring identity."
+    },
+    {
+      "movie_id": "v8-2023-the-magician-s-elephant",
+      "path": "editorial/stage4-screening-evidence-v8-2023-the-magician-s-elephant.json",
+      "blob": "d6c5f7a30d30780677b6b74b47abe8b5b11c797b",
+      "edition": "2023 English-language animated feature; BBFC records a 99m 36s UK 2D cinema version and 99m 37s VOD/streaming version, while Common Sense Media lists 103 minutes. The catalog cut is not yet reconciled.",
+      "worker_observation": "Peter searches for his sister Adele after both children were separated during war. Leo and his wife are a married couple who discuss being unable to have children and want to give Peter a home. Peter ultimately prioritizes returning the elephant to her own family.",
+      "source_scope": "BBFC identifies the married couple's infertility discussion and the siblings' mother's death; Common Sense Media describes Peter's search for Adele, Leo and his wife's wish to adopt him, and the elephant's separation from her herd. Neither source is a complete relationship transcript.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-magicians-elephant-q29sbgvjdglvbjpwwc0xmdexmjc2",
+        "https://www.commonsensemedia.org/movie-reviews/the-magicians-elephant"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/the-magicians-elephant-q29sbgvjdglvbjpwwc0xmdexmjc2",
+      "independent_source_check": "The cited BBFC record and detailed guide support the edition limits, sibling reunion, prospective adoptive family and elephant-family observations. No complete-caption or full-film screening was performed; source silence is not treated as absence.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Identify the catalog cut, reconcile the approximately 100- and 103-minute listings, and review complete captions plus visual context for all relationship references."
+    },
+    {
+      "movie_id": "review-thebestchristmaspageantever-2024",
+      "path": "editorial/stage4-screening-evidence-review-thebestchristmaspageantever-2024.json",
+      "blob": "4c4478ac49dc244c36994da235f0770f5aa8e8d6",
+      "edition": "2024 English-language feature; BBFC records a 95m 9s UK 2D VOD/streaming version, while Common Sense Media lists 99 minutes. The catalog cut is not yet reconciled.",
+      "worker_observation": "Grace directs the church pageant and says that Jesus was born for the neglected Herdman children as well as everyone else. Beth learns from her mother to judge the siblings less harshly. Dialogue about Mary being pregnant occurs while the children learn and perform the Nativity story.",
+      "source_scope": "BBFC documents the conservative-church pageant, bullying with a reassuring outcome, smoking and the shed fire. Common Sense Media gives the Grace, Beth and Herdman character arc and the pregnancy discussion. These guides do not transcribe the entire released feature.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-best-christmas-pageant-ever-q29sbgvjdglvbjpwwc0xmdi2mdaw",
+        "https://www.commonsensemedia.org/movie-reviews/the-best-christmas-pageant-ever"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/the-best-christmas-pageant-ever-q29sbgvjdglvbjpwwc0xmdi2mdaw",
+      "independent_source_check": "The BBFC record and detailed guide support the edition conflict, pageant setting, pregnancy discussion and acceptance arc. No complete-caption or full-film screening was performed; source silence is not treated as absence.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Resolve the 95- versus 99-minute edition difference and review complete captions and visuals, including all pregnancy, marriage, family and attraction references."
+    },
+    {
+      "movie_id": "review-theboyandtheheron-2023",
+      "path": "editorial/stage4-screening-evidence-review-theboyandtheheron-2023.json",
+      "blob": "cdb4f984df84c4f28ab5a1e3201308cb2b3a4f03",
+      "edition": "2023 Japanese animated feature; BBFC records UK 2D cinema submissions of 123m 42s and 123m 48s and a 123m 55s physical-media/VOD version. Japanese- and English-language presentations exist; the catalog presentation is not yet pinned.",
+      "worker_observation": "Mahito grieves his mother's death in a fire and moves to the countryside with his father Shoichi and Shoichi's new wife Natsuko, who is expecting a baby. The family transition and Mahito's grief frame his journey.",
+      "source_scope": "BBFC identifies the 2023 feature versions, bereavement and Mahito's self-injury while grieving. Common Sense Media identifies Shoichi, Natsuko, the new marriage and pregnancy. Neither source provides complete dialogue or shot-by-shot relationship coverage.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-boy-and-the-heron-q29sbgvjdglvbjpwwc0xmde3mtkz",
+        "https://www.commonsensemedia.org/movie-reviews/the-boy-and-the-heron"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/the-boy-and-the-heron-q29sbgvjdglvbjpwwc0xmde3mtkz",
+      "independent_source_check": "The BBFC record and detailed guide support the listed versions, bereavement, remarriage and pregnancy. The catalog language presentation remains unpinned; no release-wide absence or prominence conclusion is supported.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Pin the catalog language and release version, then review complete captions and visual context for every relationship reference before assigning film-wide prominence."
+    },
+    {
+      "movie_id": "review-orionandthedark-2024",
+      "path": "editorial/stage4-screening-evidence-review-orionandthedark-2024.json",
+      "blob": "a6dfbe4f3d0247ed3e2f68a31abd5b6ede9cb9d4",
+      "edition": "2024 English-language animated feature; BBFC records a 92m 46s UK 2D VOD/streaming version and Common Sense Media lists 92 minutes.",
+      "worker_observation": "The film presents Orion's childhood story as a tale he tells his daughter. A film-specific guide records childhood crushes and affection between adults but does not name or describe each occurrence.",
+      "source_scope": "BBFC establishes the Netflix streaming edition and runtime. Common Sense Media describes Orion as a father telling the story to his daughter, notes that children have crushes and adults express affection, and provides detailed peril context. It does not supply complete captions or scene-by-scene relationship detail.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/orion-and-the-dark-q29sbgvjdglvbjpwwc0xmde5mtu5",
+        "https://www.commonsensemedia.org/movie-reviews/orion-and-the-dark"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/orion-and-the-dark-q29sbgvjdglvbjpwwc0xmde5mtu5",
+      "independent_source_check": "The BBFC record and detailed guide support the 92m46s streaming edition, father-daughter frame and unspecific crush/affection category. The people and duration of those interactions remain unresolved.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the complete 92m 46s streaming captions and visuals to identify the people, context and duration of each crush or affectionate interaction."
+    },
+    {
+      "movie_id": "catalog-2022-minionstheriseofgru",
+      "path": "editorial/stage4-screening-evidence-catalog-2022-minionstheriseofgru.json",
+      "blob": "14614cf75b2658d318fc0949a90c314484acecc4",
+      "edition": "2022 English-language animated feature; BBFC records 87m 0s 2D and 87m 26s 3D UK cinema versions and an 83m 46s 2D physical-media/VOD version. The catalog cut is not yet reconciled.",
+      "worker_observation": "Three Minions remain loyal to young Gru and work to rescue him. A guide records brief comic body exposure and innuendo, including a Minion asking Master Chow whether kung fu lessons can be exchanged for 'smoochie smoochie'; this is not documented as an ongoing relationship.",
+      "source_scope": "BBFC establishes the differing cinema and home runtimes and documents comic violence, peril, rude humour and nudity. Common Sense Media provides the Minions' rescue context and the isolated flirtatious line. Neither source is a complete dialogue review.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/minions-the-rise-of-gru-q29sbgvjdglvbjpwwc0xmdaznzkz",
+        "https://www.commonsensemedia.org/movie-reviews/minions-the-rise-of-gru"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/minions-the-rise-of-gru-q29sbgvjdglvbjpwwc0xmdaznzkz",
+      "independent_source_check": "The BBFC record and detailed guide support the version differences, Minion loyalty/rescue plot and isolated flirtatious line. No complete-caption or full-film inventory was performed.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Identify the catalog cut, reconcile the roughly 84- and 87-minute versions, and review complete captions and visuals for all attraction, innuendo and relationship material."
+    },
+    {
+      "movie_id": "catalog-2022-sonicthehedgehog2",
+      "path": "editorial/stage4-screening-evidence-catalog-2022-sonicthehedgehog2.json",
+      "blob": "390e75e0fe3844aead8d68fd9b2f80367da55ee6",
+      "edition": "2022 English-language live-action/animated feature; BBFC records a 122m 0s UK 2D cinema version and 122m 8s physical-media/VOD version.",
+      "worker_observation": "Tom and Maddie act as Sonic's parents and describe themselves with him as a family. Maddie's sister Rachel has a wedding plot that includes expressed romantic feelings and a kiss. A guide says Robotnik's henchman Stone is signaled as gay, but the accessible source does not identify the exact gesture or dialogue, so no identity or relationship inference is made here.",
+      "source_scope": "BBFC pins the cinema and home releases and documents violence, language and rude humour. Common Sense Media describes the parent-child household, Rachel's wedding and kiss, and its own representation assessment of Stone; it does not provide a transcript or exact scene basis for that assessment.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/sonic-the-hedgehog-2-q29sbgvjdglvbjpwwc0xmdaxmzq5",
+        "https://www.commonsensemedia.org/movie-reviews/sonic-the-hedgehog-2"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/sonic-the-hedgehog-2-q29sbgvjdglvbjpwwc0xmdaxmzq5",
+      "independent_source_check": "The BBFC record and detailed guide support the 122-minute editions, Sonic family subplot, wedding and kiss. The guide's Stone characterization lacks accessible scene detail, so identity, relationship and prominence remain unclassified.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the complete 122-minute released feature and captions, specifically the wedding, Tom-Maddie family dialogue, and every Stone-Robotnik interaction, without inferring identity from mannerisms or source labels alone."
+    },
+    {
+      "movie_id": "catalog-2021-vivo",
+      "path": "editorial/stage4-screening-evidence-catalog-2021-vivo.json",
+      "blob": "b680c990f89bbe6f6e8a17d3a47339628082a31c",
+      "edition": "2021 English-language animated feature; BBFC records a 95m 0s UK cinema version, a 92m 0s streaming version and a separate 95m 0s streaming submission. Common Sense Media lists 103 minutes. The catalog cut is not yet reconciled.",
+      "worker_observation": "Andrés plans to deliver a love song to his former musical partner Marta, whom he loved but never told. After Andrés dies, Vivo and Gabi carry out that purpose. Gabi lives with her widowed mother Rosa. Two spoonbills seek mates, pair up and sing about finding love.",
+      "source_scope": "BBFC identifies the love-song premise, bereavement and the 92/95-minute release records. Common Sense Media describes Andrés and Marta's unspoken love, Rosa's widowhood, and the spoonbill courtship. The 103-minute listing conflicts with BBFC and is not treated as an exact cut.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/vivo-q29sbgvjdglvbjpwwc01mziwmjc",
+        "https://www.commonsensemedia.org/movie-reviews/vivo"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/vivo-q29sbgvjdglvbjpwwc01mziwmjc",
+      "independent_source_check": "The BBFC record and detailed guide support the 92/95-minute records, love-song premise, widowhood and spoonbill courtship. The 103-minute guide listing remains unreconciled.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Identify the catalog cut, resolve the 92-, 95- and 103-minute listings, and review complete captions and visuals for all human and animal relationship references."
+    },
+    {
+      "movie_id": "catalog-2020-overthemoon",
+      "path": "editorial/stage4-screening-evidence-catalog-2020-overthemoon.json",
+      "blob": "6c7f21e795a7f4ac0195efc70a1ff1ba1a0b59ee",
+      "edition": "2020 English-language animated Netflix feature; IFCO records a 95m 33s submitted version and the MPA records certificate 52610. Common Sense Media lists 95 minutes.",
+      "worker_observation": "Fei Fei remembers her affectionate married parents after her mother dies. Four years later her father plans to marry Mrs. Zhong, which Fei Fei initially resists. The moon-goddess story centers on Chang'e waiting for her lost male love Houyi; both she and Fei Fei learn to continue loving after loss.",
+      "source_scope": "IFCO and the MPA establish the 2020 Netflix feature, runtime and classification. Common Sense Media details the parents' affection, father's planned remarriage, and Chang'e-Houyi legend. These sources do not constitute complete captions or full-film visual screening.",
+      "sources": [
+        "https://www.ifco.ie/en/ifco/pages/6D78B26C0044BB59",
+        "https://www.filmratings.com/search-results/?cn=52610",
+        "https://www.commonsensemedia.org/movie-reviews/over-the-moon"
+      ],
+      "checked_url": "https://www.ifco.ie/en/ifco/pages/6D78B26C0044BB59",
+      "independent_source_check": "The IFCO record and detailed guide support the 95m33s edition, parental affection, planned remarriage and Chang'e-Houyi story. No complete-caption or full-film screening was performed.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the complete 95m 33s release and captions for every family, marriage, courtship and attraction reference before assigning any numerical assessment."
+    },
+    {
+      "movie_id": "catalog-2019-abominable",
+      "path": "editorial/stage4-screening-evidence-catalog-2019-abominable.json",
+      "blob": "95f3b18f0e55fc5e4a2b6c886129c480b8d8d20e",
+      "edition": "2019 English-language animated feature; Australian Classification records the original 2D/3D public-exhibition version at 97 minutes, and Universal lists US home runtimes of 97m 4s and 97m 10s.",
+      "worker_observation": "Yi has withdrawn from her mother and grandmother since her father's death. Her journey with Jin and Peng helps restore friendship and family connection. A guide reports references to Jin's many girlfriends, girls flirting with him, and lingering looks between Yi and Jin; it does not establish a settled relationship.",
+      "source_scope": "Australian Classification and Universal establish the original and home versions. Common Sense Media details Yi's family grief, the friendship journey, and the reported opposite-sex attraction material. The guide is not a complete transcript and does not establish every relationship reference.",
+      "sources": [
+        "https://www.classification.gov.au/titles/abominable",
+        "https://www.universalpicturesathome.com/press-release/abominable-press-release",
+        "https://www.commonsensemedia.org/movie-reviews/abominable"
+      ],
+      "checked_url": "https://www.classification.gov.au/titles/abominable",
+      "independent_source_check": "Australian Classification, Universal and the detailed guide support the 97-minute editions, family grief, friendship and reported flirting. The catalog cut and frequency remain unresolved.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Pin the catalog home or theatrical version and review complete captions and visuals for all flirting, girlfriend references, looks and other relationship material."
+    },
+    {
+      "movie_id": "catalog-2018-thegrinch",
+      "path": "editorial/stage4-screening-evidence-catalog-2018-thegrinch.json",
+      "blob": "d8ff19c4d448e90324fc0a774f20d679b8793449",
+      "edition": "2018 English-language animated feature; BBFC records a cut 89m 55s UK 3D cinema submission, an 85m 57s 3D home version and a cut 82m 23s 2D physical-media version. The catalog cut is not yet reconciled.",
+      "worker_observation": "Cindy-Lou and her hard-working single mother Donna have a close parent-child relationship. Cindy-Lou's concern for her mother and kindness toward the isolated Grinch contribute to the film's family and community themes.",
+      "source_scope": "BBFC establishes materially different cinema and home submissions, including cuts made for a U classification, and documents slapstick, language and an implied drug reference. Common Sense Media identifies Donna as Cindy-Lou's single mother and describes their relationship. Neither source is a complete relationship transcript.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-grinch-q29sbgvjdglvbjpwwc00odgymtq",
+        "https://www.commonsensemedia.org/movie-reviews/dr-seuss-the-grinch"
+      ],
+      "checked_url": "https://www.bbfc.co.uk/release/the-grinch-q29sbgvjdglvbjpwwc00odgymtq",
+      "independent_source_check": "The BBFC record and detailed guide support the materially different cut/runtime records and Cindy-Lou/Donna single-parent relationship. The catalog cut and other relationship content remain unresolved.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Identify the catalog cut, reconcile the 82-, 86- and 90-minute submissions and review complete captions and visuals for all family, attraction and relationship material."
     }
   ]
 }
