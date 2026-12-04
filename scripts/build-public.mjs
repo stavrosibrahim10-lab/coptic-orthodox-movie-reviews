@@ -17,7 +17,7 @@ for(const [file,names] of [
 const {allMovies,home,reviewedDetail,pendingDetail,setPublishedForBuild}=await import('../public/app.js');
 try{
   const response=await reviewsHandler(new Request(SITE+'/api/reviews'));
-  if(response.ok){const result=await response.json();if(result.connected)setPublishedForBuild(result.reviews);}
+  if(response.ok){const result=await response.json();if(result.connected)setPublishedForBuild(result.reviews,result.curation);}
   else console.warn('Published reviews unavailable at build; provisional labels retained.');
 }catch{console.warn('Published review service not configured; building from public catalog.');}
 const movies=allMovies();
