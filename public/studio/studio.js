@@ -13,7 +13,7 @@ const escapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;'
 const h=escapeHtml;
 const years=new Date().getFullYear();
 const verdictLabels={edifying:'Edifying',neutral:'Neutral',destructive:'Destructive to Spiritual Wellness'};
-const tabs=[['overview','◫','Overview'],['queue','☷','Approval queue'],['library','▦','Movie library'],['suggestions','✉','Reader suggestions'],['sources','♧','Research & sources'],['analytics','▥','Analytics'],['newsletter','✉','Newsletter'],['assistant','✦','AI assistant'],['team','♙','Settings & team']];
+const tabs=[['overview','◫','Overview'],['queue','☷','Approval queue'],['library','▦','Movie library'],['suggestions','✉','Reader suggestions'],['sources','♧','Research & sources'],['analytics','▥','Analytics'],['curation','✦','Homepage curation'],['newsletter','✉','Newsletter'],['assistant','✦','AI assistant'],['team','♙','Settings & team']];
 let S={connected:false,demo:false,token:sessionStorage.getItem('tol_access')||'',refresh:sessionStorage.getItem('tol_refresh')||'',role:'',email:'',member:null,tab:'overview',data:{reviews:[],issues:[],members:[],activity:[]},selected:null,metric:null,metricDays:30,filter:'',status:'all',issueFilter:'open',suggestions:[],suggestionError:'',notice:null,proposal:null,aiEvidence:'',lastSaved:''};
 function note(text,kind='info'){S.notice={text,kind};const old=document.querySelector('#banner');if(old)old.outerHTML=noticeHtml();}
 function noticeHtml(){return S.notice?`<div id="banner" class="alert ${h(S.notice.kind)}">${h(S.notice.text)}</div>`:'<div id="banner"></div>'}
@@ -49,7 +49,7 @@ async function loadSuggestions(){
  render();
 }
 function setSession(x){S.token=x.access_token||'';S.refresh=x.refresh_token||'';sessionStorage.setItem('tol_access',S.token);sessionStorage.setItem('tol_refresh',S.refresh);S.role=x.member?.role||S.role;S.email=x.email||S.email;}
-function clearSession(){overviewSequence++;S.overviewMetrics=null;S.overviewSuggestions=null;S.overviewUpdated=null;S.overviewLoading=false;S.newsletter=null;S.newsletterError='';S.tab='overview';S.token='';S.refresh='';S.role='';S.demo=false;S.selected=null;sessionStorage.removeItem('tol_access');sessionStorage.removeItem('tol_refresh');}
+function clearSession(){S.curation=null;S.curationError='';overviewSequence++;S.overviewMetrics=null;S.overviewSuggestions=null;S.overviewUpdated=null;S.overviewLoading=false;S.newsletter=null;S.newsletterError='';S.tab='overview';S.token='';S.refresh='';S.role='';S.demo=false;S.selected=null;sessionStorage.removeItem('tol_access');sessionStorage.removeItem('tol_refresh');}
 function demoBootstrap(){const source=studioSeedReviews;return {user:{email:'Preview Mode',role:'owner',display_name:'Editor preview'},members:[],activity:[],reviews:source.map(r=>({movie_id:r.id,title:r.title,release_year:r.year,workflow:'draft',verdict:r.verdict,suggested_age:r.age,revision:1,has_live_version:false,facts_by:null,age_by:null,spiritual_by:null,updated_at:null})),issues:typeof demoIssues!=='undefined'?demoIssues:[]};}
 async function bootstrap(){
   if(S.demo){S.data=demoBootstrap();S.role='owner';S.email='Preview mode';render();return;}
@@ -264,7 +264,7 @@ async function openFilm(id){
 }
 function render(){
   let content;
-  switch(S.tab){case 'overview':content=overview();break;case 'queue':content=library(true);break;case 'library':content=library(false);break;case 'suggestions':content=readerSuggestions();break;case 'sources':content=sources();break;case 'analytics':content=analytics();break;case 'newsletter':content=newsletterView();break;case 'team':content=team();break;case 'assistant':content=assistant();break;case 'review':content=reviewEditor();break;default:content=overview();}
+  switch(S.tab){case 'overview':content=overview();break;case 'queue':content=library(true);break;case 'library':content=library(false);break;case 'suggestions':content=readerSuggestions();break;case 'sources':content=sources();break;case 'analytics':content=analytics();break;case 'curation':content=curationView();break;case 'newsletter':content=newsletterView();break;case 'team':content=team();break;case 'assistant':content=assistant();break;case 'review':content=reviewEditor();break;default:content=overview();}
   shell(content);
 }
 function loginPage(message=''){
@@ -298,13 +298,21 @@ async function handle(action,node){
   }
   if(action==='demo'){S.demo=true;S.tab='overview';S.metric=null;S.notice=null;await bootstrap();return}
   if(action==='logout'){if(!S.demo&&S.token)await post('logout',{}).catch(()=>{});clearSession();S.demo=false;loginPage();return}
+  if(action==='curation-refresh'){await loadCuration();return;}
+  if(action==='curation-save'){
+    if(S.demo||S.role!=='owner'||!S.curation)throw Error('Owner access required');
+    const settings={rotation:document.getElementById('curationRotation').value,pins:[...document.querySelectorAll('[data-curation-pin]:checked')].map(n=>n.value)};
+    if(settings.pins.length>4)throw Error('Select at most four pinned films');
+    for(const k of ['automatic','seasonal','weekly','trending'])settings[k]=document.getElementById('curation-'+k).checked;
+    await post('home_curation',{settings});await loadCuration();note('Homepage settings saved.','good');return;
+  }
   if(action==='newsletter-refresh'){await loadNewsletter();return;}
   if(action==='newsletter-csv'){exportNewsletter();return;}
   if(action==='overview-refresh'){await bootstrap();return;}
   if(action==='nav'){
     if(S.tab==='review'&&S.selected&&!S.demo){try{if(JSON.stringify(collectDraft())!==JSON.stringify(withLgbtqTheme(S.selected.row.draft))&&!confirm('You have unsaved edits. Leave this review?'))return}catch{}}
     S.tab=node.dataset.tab;S.notice=null;overviewSequence++;if(S.tab==='overview'){await bootstrap();return;}
-    if(S.tab==='analytics'&&!S.demo)S.metric=await api('metrics',{days:S.metricDays});if(S.tab==='newsletter'){await loadNewsletter();return;}if(S.tab==='suggestions'){await loadSuggestions();return;}render();return;
+    if(S.tab==='analytics'&&!S.demo)S.metric=await api('metrics',{days:S.metricDays});if(S.tab==='curation'){await loadCuration();return;}if(S.tab==='newsletter'){await loadNewsletter();return;}if(S.tab==='suggestions'){await loadSuggestions();return;}render();return;
   }
   if(action==='lgbtq-init'){
     if(S.role!=='owner'||S.demo)throw Error('Sign in as the owner to initialize ratings');
@@ -504,3 +512,20 @@ function commandCenter(){
 }
 
 setInterval(()=>{if(!document.hidden&&S.tab==='overview'&&S.token&&!S.demo&&!S.overviewLoading)void refreshOverview();},60000);
+
+async function loadCuration(){
+ S.curation=null;S.curationError='';render();
+ if(S.demo||S.role!=='owner')return;
+ const token=S.token;
+ try{const data=await api('home_curation');if(S.token===token&&S.tab==='curation')S.curation=data;}
+ catch(err){if(S.token===token&&S.tab==='curation')S.curationError=err.message;}
+ if(S.token===token&&S.tab==='curation')render();
+}
+function curationView(){
+ const top=header('Homepage curation','Manage public movie recommendations, rotation and featured pins.',smallBtn('Refresh','curation-refresh'));
+ if(S.demo||S.role!=='owner')return top+'<div class="box">Only the connected Studio owner can change homepage settings.</div>';
+ if(!S.curation)return top+'<div class="box">'+h(S.curationError||'Loading homepage settings…')+'</div>';
+ const {settings:s,eligible,trending}=S.curation;
+ const labels={automatic:'Automatic rotation',seasonal:'Seasonal recommendations',weekly:'Film of the week',trending:'Trending on TOL'};
+ return top+`<section class="box"><h2>Rotation and sections</h2><label for="curationRotation">Rotation frequency</label><select id="curationRotation"><option value="daily" ${s.rotation==='daily'?'selected':''}>Daily</option><option value="weekly" ${s.rotation==='weekly'?'selected':''}>Weekly</option></select>${Object.entries(labels).map(([k,v])=>`<p><label><input type="checkbox" id="curation-${k}" ${s[k]?'checked':''}> ${h(v)}</label></p>`).join('')}<p class="note">Only approved, published reviews are eligible. Duplicate cards are prevented across sections. Trending uses aggregate distinct browser activity over seven days.</p></section><section class="box sectiongap"><h2>Pin featured family films</h2><p class="note">Select up to four published edifying family films. Pins override rotation; ineligible films are never shown.</p><div class="table-scroll">${eligible.map(m=>`<p><label><input type="checkbox" data-curation-pin value="${h(m.id)}" ${s.pins.includes(m.id)?'checked':''}> ${h(m.title)} (${h(m.year)})</label></p>`).join('')||'<p>No eligible published films yet.</p>'}</div></section><section class="box sectiongap"><h2>Trending data</h2><p>${trending.length} films meet the aggregate readership threshold before editorial filtering.</p></section>${smallBtn('Save homepage settings','curation-save','','primary')}`;
+}
