@@ -42,3 +42,9 @@ test('editorial baseline fills missing trending slots without fabricating popula
  assert.equal(curateHome(movies,now,{trending:false}).discoveryFallback.length,0);
  assert.equal(curateHome([],now).discoveryFallback.length,0);
 });
+
+test('low engagement discovery picks rotate across dates without quality ranking',()=>{
+ const a=curateHome(movies,now),b=curateHome(movies,new Date('2026-12-05T18:00:00Z'));
+ assert.notDeepEqual(a.discoveryFallback.map(m=>m.id),b.discoveryFallback.map(m=>m.id));
+ assert.deepEqual(a.discoveryFallback,curateHome(movies,new Date('2026-12-04T23:00:00Z')).discoveryFallback);
+});
