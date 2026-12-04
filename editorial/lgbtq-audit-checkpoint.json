@@ -26837,5 +26837,127 @@
       "review_status": "source_checked_limited_scope",
       "next_action": "Pin the catalog language and cut, reconcile the 99- versus 104-minute records, and review complete captions and visuals for all Tom-Jade interactions before assigning prominence."
     }
+  ],
+  "stage4_quality_rechecks": [
+    {
+      "checked_at": "2026-12-04",
+      "movie_id": "marvel-2004-spider-man-2",
+      "result": "stage4_proposal_substantively_supported_screening_still_open",
+      "version_check": "Original 2004 theatrical release, explicitly excluding Spider-Man 2.1; BBFC records 127m12s and 128m06s cinema submissions and a later 127m20s full uncut home version.",
+      "scene_evidence_check": "The hospital attack, runaway-train rescue, May confession and passenger protection are film-specific scenes supported by the cited detailed guide and classification record.",
+      "verdict_rationale_check": "Edifying remains a proposal because costly rescue, truth-telling and reciprocal care are admired while wrongdoing has consequences.",
+      "score_check": "The four 0-5 ratings each retain a named scene and source; no unrelated baseline rating is treated as reverified.",
+      "age_guidance_check": "13+ remains separate from the spiritual verdict and is tied to sustained train peril and the hospital attack.",
+      "sources": ["https://www.bbfc.co.uk/release/spider-man-2-q29sbgvjdglvbjpwwc00ntkxnzk", "https://www.pluggedin.com/movie-reviews/spiderman2/"],
+      "remaining_screening_input": "Pin the catalog master among the theatrical and home runtimes and review complete released-cut captions and visuals before assigning any film-wide prominence score or absence finding."
+    },
+    {
+      "checked_at": "2026-12-04",
+      "movie_id": "marvel-2005-fantastic-four",
+      "result": "stage4_proposal_substantively_supported_screening_still_open",
+      "version_check": "Original 2005 theatrical feature starring Ioan Gruffudd, Jessica Alba, Chris Evans and Michael Chiklis; the 2015 reboot is outside scope.",
+      "scene_evidence_check": "Ben's bridge rescue, Alicia's welcome, Johnny's motorcycle behavior and Doom's attacks are film-specific observations supported by two detailed guides.",
+      "verdict_rationale_check": "Neutral remains a proposal because protection and acceptance are admired while reckless conduct and abuse of power are also prominent.",
+      "score_check": "The four 0-5 ratings each retain a concrete scene and source; relationship and body-humor observations are not converted into identity or harm claims.",
+      "age_guidance_check": "13+ remains separate and is tied to the sustained bridge danger and Doom's violent attacks.",
+      "sources": ["https://www.commonsensemedia.org/movie-reviews/fantastic-four", "https://www.pluggedin.com/movie-reviews/fantasticfour/"],
+      "remaining_screening_input": "Obtain an authoritative classification/runtime record for the 2005 theatrical cut and review complete captions and visuals before assigning film-wide prominence."
+    },
+    {
+      "checked_at": "2026-12-04",
+      "movie_id": "marvel-2007-spider-man-3",
+      "result": "stage4_proposal_substantively_supported_screening_still_open",
+      "version_check": "Original 2007 theatrical release, excluding the later Editor's Cut; BBFC records 138m58s cinema and 133m22s home versions.",
+      "scene_evidence_check": "The jazz-club assault, revenge pursuit, Marko forgiveness and Harry's intervention are film-specific scenes supported by the cited guide and classification record.",
+      "verdict_rationale_check": "Edifying remains a proposal because the story exposes the harm of pride and revenge and resolves toward mercy and sacrificial loyalty.",
+      "score_check": "Forgiveness, sacrifice, vengeance and pride each retain a scene-specific 0-5 justification.",
+      "age_guidance_check": "13+ remains separate and is tied to relationship violence, intense fantasy combat and frightening transformation material.",
+      "sources": ["https://www.bbfc.co.uk/release/spider-man-3-q29sbgvjdglvbjpwwc00mtu0mdu", "https://www.pluggedin.com/movie-reviews/spiderman3/"],
+      "remaining_screening_input": "Pin the catalog theatrical master and review complete captions and visuals; findings must not be extended to the Editor's Cut without separate coverage."
+    },
+    {
+      "checked_at": "2026-12-04",
+      "movie_id": "marvel-2008-the-incredible-hulk",
+      "result": "stage4_proposal_substantively_supported_screening_still_open",
+      "version_check": "Original 2008 cinema version; BBFC records 112m05s cinema and 107m35s home versions, with later extended edits outside scope.",
+      "scene_evidence_check": "Bruce's self-monitoring, Betty's protection, Blonsky's escalation and the Hulk's final restraint are film-specific scenes supported by the cited sources.",
+      "verdict_rationale_check": "Neutral remains a proposal because loyalty, restraint and mercy coexist with sustained destructive combat and pursuit of power.",
+      "score_check": "Mercy, self-control, loyalty and abuse of power each retain a scene-specific 0-5 justification.",
+      "age_guidance_check": "13+ remains separate and is tied to bloodied victims and prolonged combat using vehicles and chains.",
+      "sources": ["https://www.bbfc.co.uk/release/the-incredible-hulk-q29sbgvjdglvbjpwwc0znje4mjy", "https://www.pluggedin.com/movie-reviews/incrediblehulk/"],
+      "remaining_screening_input": "Pin the catalog cinema or home master and review complete captions and visuals before any film-wide prominence finding."
+    },
+    {
+      "checked_at": "2026-12-04",
+      "movie_id": "marvel-2010-iron-man-2",
+      "result": "stage4_proposal_substantively_supported_screening_still_open",
+      "version_check": "Original 2010 cinema version; later extended edits are outside scope and the catalog master still needs a pinned runtime.",
+      "scene_evidence_check": "Tony's intoxicated armor use, Rhodey's intervention and Vanko's revenge are film-specific scenes supported by the cited detailed guide and classification record.",
+      "verdict_rationale_check": "Neutral remains a proposal because confrontation and cooperation are constructive while pride, revenge, intoxication and sexualization remain substantial concerns.",
+      "score_check": "Friendship, pride, revenge and intoxication each retain a scene-specific 0-5 justification; sexualization is documented factually rather than treated as an identity claim.",
+      "age_guidance_check": "13+ remains separate and is tied to intoxicated weapon use, bystander risk and disturbing test footage.",
+      "sources": ["https://www.bbfc.co.uk/release/iron-man-2-q29sbgvjdglvbjpwwc00mjiynzu", "https://www.pluggedin.com/movie-reviews/ironman2/"],
+      "remaining_screening_input": "Pin the exact catalog runtime and review complete released-cut captions and visuals before assigning prominence."
+    },
+    {
+      "checked_at": "2026-12-04",
+      "movie_id": "marvel-2011-thor",
+      "result": "stage4_proposal_substantively_supported_screening_still_open",
+      "version_check": "Original 2011 cinema version; later extended edits are outside scope and the catalog master still needs a pinned 2D/3D runtime.",
+      "scene_evidence_check": "Thor's unauthorized expedition, banishment, acceptance of help and unarmed confrontation with the Destroyer are film-specific scenes supported by the cited sources.",
+      "verdict_rationale_check": "Edifying remains a proposal because the narrative corrects arrogance and culminates in self-offering, while its mythological cosmology requires context.",
+      "score_check": "Humility, sacrificial love, pride and mythological cosmology each retain a scene-specific 0-5 justification.",
+      "age_guidance_check": "13+ remains separate and is tied to sustained weapon violence and threat.",
+      "sources": ["https://www.bbfc.co.uk/release/thor-q29sbgvjdglvbjpwwc0zodi2ndq", "https://www.pluggedin.com/movie-reviews/thor/"],
+      "remaining_screening_input": "Pin the exact catalog cut and review complete captions and visuals; documented kissing and attraction do not by themselves establish film-wide prominence or harm."
+    },
+    {
+      "checked_at": "2026-12-04",
+      "movie_id": "marvel-2011-captain-america-the-first-avenger",
+      "result": "stage4_proposal_substantively_supported_screening_still_open",
+      "version_check": "Original 2011 cinema version; BBFC records 123m59s 2D/3D cinema submissions and different home runtimes.",
+      "scene_evidence_check": "The grenade test, Erskine's choice, unauthorized rescue and falsified enlistment are film-specific scenes supported by the cited sources.",
+      "verdict_rationale_check": "Edifying remains a proposal because courage, humility and loyalty are admired while wartime violence and dishonesty remain explicit concerns.",
+      "score_check": "Courage, humility, loyalty and dishonesty each retain a scene-specific 0-5 justification.",
+      "age_guidance_check": "13+ remains separate and is tied to bloody wartime violence, poisoning and body-horror imagery.",
+      "sources": ["https://www.bbfc.co.uk/release/captain-america-the-first-avenger-q29sbgvjdglvbjpwwc00mjg4nza", "https://www.pluggedin.com/movie-reviews/captainamericathefirstavenger/"],
+      "remaining_screening_input": "Pin the catalog 2D/3D and cinema/home master and review complete captions and visuals before assigning prominence."
+    },
+    {
+      "checked_at": "2026-12-04",
+      "movie_id": "marvel-2012-the-avengers",
+      "result": "stage4_proposal_substantively_supported_screening_still_open",
+      "version_check": "Original 2012 cinema version, released in the UK as Marvel Avengers Assemble; later extended edits are outside scope.",
+      "scene_evidence_check": "Loki's coercion, the team's coordinated defense and Stark's final self-risk are film-specific scenes supported by the cited guide and classification record.",
+      "verdict_rationale_check": "Edifying remains a proposal because cooperation and sacrifice oppose domination, while the destructive battle spectacle remains substantial.",
+      "score_check": "Cooperation, sacrificial love, domination and fantasy violence each retain a scene-specific 0-5 justification.",
+      "age_guidance_check": "13+ remains separate and is tied to attacks on restrained or vulnerable people and the sustained city battle.",
+      "sources": ["https://www.bbfc.co.uk/release/marvel-avengers-assemble-q29sbgvjdglvbjpwwc00mjg4ndy", "https://www.pluggedin.com/movie-reviews/avengers/"],
+      "remaining_screening_input": "Pin the catalog cinema master and review complete captions and visuals before assigning any film-wide prominence score."
+    },
+    {
+      "checked_at": "2026-12-04",
+      "movie_id": "marvel-2012-the-amazing-spider-man",
+      "result": "stage4_proposal_substantively_supported_screening_still_open",
+      "version_check": "Original 2012 theatrical feature; BBFC records materially different cinema and home runtimes that still require catalog-master reconciliation.",
+      "scene_evidence_check": "The bridge rescue, Gwen's antidote work, Peter's revenge search and Connors's self-experiment are film-specific scenes supported by the cited sources.",
+      "verdict_rationale_check": "Neutral remains a proposal because Peter grows from retaliation toward protection while reckless research and early vigilantism remain concerns.",
+      "score_check": "Protection, cooperation, vengeance and reckless research each retain a scene-specific 0-5 justification.",
+      "age_guidance_check": "13+ remains separate and is tied to child peril, gunshot injury and fatal impalement.",
+      "sources": ["https://www.bbfc.co.uk/release/the-amazing-spider-man-q29sbgvjdglvbjpwwc00nzmwmtu", "https://www.pluggedin.com/movie-reviews/amazing-spider-man/"],
+      "remaining_screening_input": "Pin the catalog cinema or home master and review complete captions and visuals before assigning prominence."
+    },
+    {
+      "checked_at": "2026-12-04",
+      "movie_id": "marvel-2015-ant-man",
+      "result": "stage4_proposal_substantively_supported_screening_still_open",
+      "version_check": "Original 2015 theatrical feature; sequels are outside scope and the catalog master still needs an authoritative runtime record.",
+      "scene_evidence_check": "Cross's experiments, Scott's second chance, responsibility toward Cassie and Quantum Realm sacrifice are film-specific scenes supported by the cited guide.",
+      "verdict_rationale_check": "Neutral remains a proposal because sacrificial fatherhood and second chances coexist with glamorized theft and limited accountability.",
+      "score_check": "Second chances, sacrificial love, family responsibility and theft each retain a scene-specific 0-5 justification; flirting and crude humor are factual age-context observations, not identity findings.",
+      "age_guidance_check": "13+ remains separate and is tied to personal threat against a child and sustained fantasy violence.",
+      "sources": ["https://www.pluggedin.com/movie-reviews/ant-man/"],
+      "remaining_screening_input": "Add an authoritative classification/runtime record, pin the catalog theatrical master and review complete captions and visuals before assigning prominence."
+    }
   ]
 }
