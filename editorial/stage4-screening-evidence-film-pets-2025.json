@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-pets-2025",
+  "title": "Pets",
+  "year": 2025,
+  "version": "2025 English-language Disney+ documentary; Disney+ and Common Sense Media list 1h19m/79 minutes.",
+  "checked_at": "2026-12-04",
+  "observation": "One participant creates a dating app for people who like cats. The documentary profiles diverse interviewees and their bonds with animals, but a guide's broad demographic reference does not supply scene-level evidence for any person's identity, relationship or advocacy; none is inferred. Human-animal affection is not classified as romantic content.",
+  "source_scope": "Disney+ establishes the exact 79-minute documentary edition. Common Sense Media supplies the dating-app observation and broad participant description. Neither source is a complete transcript or frame-by-frame relationship inventory.",
+  "sources": [
+    "https://www.disneyplus.com/browse/entity-ce077b91-08cd-46e5-a6e6-0728046282ce",
+    "https://www.commonsensemedia.org/movie-reviews/pets-0"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "A brief dating-app reference is documented. No scene-level identity or relationship finding is supported for interviewees, and remaining dialogue and imagery are unverified.",
+  "next_step": "Review complete captions and visuals for the 79-minute Disney+ edition, including interview introductions and closing updates, before assigning prominence or any identity-related finding."
+}
