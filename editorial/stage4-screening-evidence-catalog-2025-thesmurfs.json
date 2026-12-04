@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2025-thesmurfs",
+  "title": "Smurfs",
+  "year": 2025,
+  "version": "2025 English-language feature; Paramount lists 89 minutes, BBFC records a cut 91m51s UK cinema version and an 89m31s home/VOD version, while Common Sense Media lists 92 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Smurfette and No Name Smurf undertake the rescue of Papa Smurf as friends and teammates. A film-specific guide reports that Papa Smurf's brother Ken alludes to a former romance with Mama Poot. The cited sources do not establish another romantic relationship or any character identity, and the absence of other mentions is not treated as film-wide absence.",
+  "source_scope": "Paramount and BBFC establish materially different released runtimes and a UK cinema cut. Plugged In supplies the former-romance reference, while Common Sense Media describes the central friendship/teamwork. None supplies complete captions or frame-by-frame screening.",
+  "sources": [
+    "https://www.paramount.com/movies/smurfs",
+    "https://www.bbfc.co.uk/release/smurfs-q29sbgvjdglvbjpwwc0xmdi4mtqz",
+    "https://www.commonsensemedia.org/movie-reviews/smurfs",
+    "https://www.pluggedin.com/movie-reviews/smurfs-2025/"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "One brief past-romance allusion is documented. Friendship, rescue and family-like community bonds are more substantial in the available sources. Cut-specific and film-wide prominence remain unknown.",
+  "next_step": "Identify whether the catalog uses the 89m31s home version or 91m51s cut cinema version, then review complete captions and visuals for the Ken/Mama Poot reference and all other attraction or relationship material."
+}

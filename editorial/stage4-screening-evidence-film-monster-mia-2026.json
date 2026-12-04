@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-monster-mia-2026",
+  "title": "Monster Mia",
+  "year": 2026,
+  "version": "2026 English-language animated feature; BBFC records an 82m23s UK cinema submission and Common Sense Media lists 83 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Characters flirt, hug and hold hands, sometimes with heart symbols above them. The cited guide does not name the characters in those moments or establish their identities. Mia's friendships with monster classmates, and the humans-versus-monsters prejudice they confront, are central; identity or same-sex advocacy is not inferred from those themes.",
+  "source_scope": "BBFC establishes the exact UK cinema version and describes bullying, belonging and fantasy content. Common Sense Media supplies the flirting, affection and heart-symbol observations. No full playback or complete-caption review was performed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/monster-mia-q29sbgvjdglvbjpwwc0xmte2ndey",
+    "https://www.commonsensemedia.org/movie-reviews/monster-mia"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unspecified flirting and affection are documented as limited. Friendship, belonging and anti-prejudice themes are substantial, but they do not by themselves establish identity or romantic content. Film-wide prominence remains unknown.",
+  "next_step": "Review the 82m23s version or complete captions and visuals to identify the characters and context of every flirtation, hug, hand-hold and heart symbol before assigning prominence."
+}

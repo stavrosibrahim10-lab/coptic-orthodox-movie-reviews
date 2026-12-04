@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-in-your-dreams-2025",
+  "title": "In Your Dreams",
+  "year": 2025,
+  "version": "2025 English-language animated Netflix feature; BBFC records a 90m50s cinema and 91m00s VOD/streaming edition, while Common Sense Media lists 90 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Siblings Stevie and Elliot enter their dreams while coping with their parents' possible separation. The parents kiss, and a girl has a crush on a boy. A dream shows animated characters impressionistically nude with private areas obscured; a boy's buttock cleft is briefly visible. The family remains loving even while the parents' marriage is under strain.",
+  "source_scope": "BBFC establishes the cinema and Netflix streaming runtimes and describes the impressionistic nudity and parental-separation theme. Common Sense Media identifies the kiss, crush, obscured dream nudity and family context. Neither source is a complete relationship transcript.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/in-your-dreams-q29sbgvjdglvbjpwwc0xmdi5nzg4",
+    "https://www.netflix.com/title/80992977",
+    "https://www.commonsensemedia.org/movie-reviews/in-your-dreams"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "The parents' strained marriage and the siblings' response are central. The kiss, crush and comic dream nudity are brief according to the guide. Other relationship content remains unverified.",
+  "next_step": "Review the 91-minute Netflix edition or complete captions for the parents' marriage/separation dialogue, the crush, kiss and dream-nudity sequence, then search all remaining relationship references before assigning prominence."
+}
