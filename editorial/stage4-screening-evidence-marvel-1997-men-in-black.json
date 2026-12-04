@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-1997-men-in-black",
+  "title": "Men in Black",
+  "year": 1997,
+  "version": "Original 1997 Barry Sonnenfeld feature; BBFC records a 98m12s cinema submission and its page currently summarizes approximately 94 minutes, while Common Sense Media lists 113 minutes. The catalog master is unresolved.",
+  "checked_at": "2026-12-04",
+  "observation": "A detailed guide records mild innuendo and flirting. It also describes a female doctor as presented as attractive and later endangered. These are presentation and relationship-context observations; they do not establish identity, advocacy, every relevant scene or film-wide absence.",
+  "source_scope": "BBFC establishes the 1997 feature and a 98m12s classified cinema version. Common Sense Media supplies the mild innuendo, flirting and presentation observations but lists a materially longer runtime. No complete captions or full-feature visual inventory was reviewed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/men-in-black-q29sbgvjdglvbjpwwc0zmdu2oda",
+    "https://www.commonsensemedia.org/movie-reviews/men-in-black"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Mild flirting, innuendo and sexualized presentation are established, but exact scenes, cumulative duration and the 94/98/113-minute discrepancy remain unresolved.",
+  "next_step": "Pin the catalog master and reconcile the 94-, 98m12s- and 113-minute records; then review complete captions and visuals for all flirting, innuendo and relationship references before assigning prominence."
+}
