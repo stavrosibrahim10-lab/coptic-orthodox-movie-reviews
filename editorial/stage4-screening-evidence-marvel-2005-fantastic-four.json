@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2005-fantastic-four",
+  "title": "Fantastic Four",
+  "year": 2005,
+  "version": "Original 2005 Twentieth Century Fox theatrical feature, not the 2015 reboot; MPA certificate 41765 identifies the PG-13 release.",
+  "checked_at": "2026-12-04",
+  "observation": "Reed, Sue and Victor form a recurring love triangle. Characters kiss. Johnny is implied to be naked in a hot tub and invites a woman to join him; he later appears wearing only a parka. Sue undresses so she can move invisibly and reappears in bra and underwear. Innuendo includes a remark about Reed extending any body part. A man kisses a woman's cheek without consent and the moment is played lightly. These are relationship, nudity and consent-context observations; no identity or advocacy claim is inferred.",
+  "source_scope": "The MPA record distinguishes the 2005 feature and cites suggestive content. Common Sense Media supplies the detailed scene observations and says the love triangle receives substantial attention. No complete captions or full-feature viewing was available.",
+  "sources": [
+    "https://www.filmratings.com/search-results/?cn=41765",
+    "https://www.commonsensemedia.org/movie-reviews/fantastic-four"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "A recurring heterosexual love triangle plus several kissing, innuendo and partial-nudity moments are documented. Exact frequency, duration and remaining relationship imagery are unverified.",
+  "next_step": "Pin an authoritative runtime for the 2005 catalog master and review complete captions and visuals, including the love-triangle, hot-tub, invisibility and cheek-kiss scenes, before assigning prominence."
+}
