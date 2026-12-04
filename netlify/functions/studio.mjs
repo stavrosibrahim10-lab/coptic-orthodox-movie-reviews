@@ -1,3 +1,4 @@
+import {readSettings,saveSettings,trendingIds} from './_shared/home-curation.mjs';
 import {newsletterSnapshot} from './_shared/newsletter-dashboard.mjs';
 import {catalogFilmKey, marvelCatalog} from '../../public/marvel-catalog.js';
 import {environment,ApiError,reply,safeError,originAllowed,jsonBody,supabase,rows,patch,insert,authenticate,validateReview,str,sourceUrl,canEdit,canPublish,canSpiritual,requireLgbtqVerification} from './_shared/core.mjs';
@@ -217,6 +218,15 @@ export default async function handler(req){
     if(method==='POST'&&action==='logout'){
       try{await supabase('/auth/v1/logout',{admin:false,method:'POST',token:(req.headers.get('authorization')||'').replace(/^Bearer\s+/i,'')});}catch{}
       return reply({signed_out:true});
+    }
+    if(action==='home_curation'){
+      if(role!=='owner')throw new ApiError('Only the owner can manage homepage curation',403);
+      if(method==='POST')return reply({settings:await saveSettings(b.settings)});
+      const settings=await readSettings();
+      const list=await dashboardReviews();
+      const eligible=list.filter(r=>r.published?.verdict==='edifying'&&/^(all ages|7\+|10\+|13\+)$/i.test(r.published.age||'')).map(r=>({id:r.movie_id,title:r.title,year:r.release_year}));
+      const trending=await trendingIds().catch(()=>[]);
+      return reply({settings,eligible,trending});
     }
     if(action==='bootstrap'){
       let [list,issues,members,activity]=await Promise.all([
