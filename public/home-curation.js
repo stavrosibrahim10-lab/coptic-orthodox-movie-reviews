@@ -1,5 +1,5 @@
 // Shared browser/build curation. Only explicitly published, approved reviews qualify.
-export const curationDefaults=Object.freeze({rotation:'daily',seasonal:true,weekly:true,pins:[]});
+export const curationDefaults=Object.freeze({rotation:'daily',seasonal:true,weekly:true,trending:true,automatic:true,pins:[]});
 const dayMs=86400000;
 const key=m=>String(m.id);
 const dateValue=v=>{const n=Date.parse(v||'');return Number.isFinite(n)?n:0};
@@ -22,7 +22,7 @@ export function seasonFor(now=new Date()){
 const positives=m=>(m.themes||[]).filter(t=>t.type==='positive'&&Number(t.score)>0);
 const suitable=m=>m.verdict==='edifying'&&/^(all ages|7\+|10\+|13\+)$/i.test(String(m.age||''));
 export function curateHome(movies,now=new Date(),options={}){
- const cfg={...curationDefaults,...options},day=easternDay(now),week=Math.floor((day+3)/7),tick=cfg.rotation==='weekly'?week:day,season=seasonFor(now);
+ const cfg={...curationDefaults,...options},day=easternDay(now),week=Math.floor((day+3)/7),tick=cfg.automatic===false?0:cfg.rotation==='weekly'?week:day,season=seasonFor(now);
  const unique=new Map();for(const m of movies)if(eligible(m)&&m.id&&!unique.has(key(m)))unique.set(key(m),m);
  const pool=[...unique.values()],used=new Set();
  const quality=m=>{const p=positives(m);return p.length?p.reduce((s,t)=>s+Math.min(5,Number(t.score)),0)/p.length/5:0};
@@ -34,11 +34,13 @@ export function curateHome(movies,now=new Date(),options={}){
   return out;
  }
  const family=pool.filter(suitable);
- const weekly=cfg.weekly?pick(family,1,'week'+week):[];
+ const weekly=cfg.weekly?pick(family.filter(m=>!cfg.pins.includes(key(m))),1,'week'+week):[];
  const featured=pick(family,4,'day'+tick,undefined,Array.isArray(cfg.pins)?cfg.pins:[]);
  const seasonal=cfg.seasonal?pick(family.filter(m=>positives(m).some(t=>season.themes.test(t.name))),3,'season'+tick):[];
  const recent=pick(pool.filter(m=>m.verdict!=='destructive'&&(m.releaseDate?dateValue(m.releaseDate)>now.getTime()-365*dayMs&&dateValue(m.releaseDate)<=now.getTime():Number(m.year)===now.getUTCFullYear())),6,'recent'+tick,m=>score(m,'recent'+tick)+10*(m.verdict==='edifying'));
+ const trendOrder=Array.isArray(cfg.trendingIds)?cfg.trendingIds:[];
+ const trending=cfg.trending?pick(pool.filter(m=>m.verdict!=='destructive'&&trendOrder.includes(key(m))),4,'trend',m=>-trendOrder.indexOf(key(m))):[];
  const latest=pick(pool.filter(m=>dateValue(m.publishedAt)>0),4,'latest',m=>dateValue(m.publishedAt));
  const library=pick(pool,8,'library'+tick);
- return {weekly,featured,seasonal,recent,latest,library,seasonTitle:season.title};
+ return {weekly,featured,seasonal,recent,trending,latest,library,seasonTitle:season.title};
 }
