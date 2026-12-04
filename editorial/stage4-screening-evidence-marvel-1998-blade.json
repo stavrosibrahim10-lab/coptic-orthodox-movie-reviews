@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-1998-blade",
+  "title": "Blade",
+  "year": 1998,
+  "version": "Original 1998 feature; BBFC records 120m09s for the cinema submission and 115m16s for a home-entertainment submission. Common Sense Media lists 120 minutes.",
+  "checked_at": "2026-12-04",
+  "observation": "A nightclub sequence includes revelers in bras, sexualized dancing, a brief public oral-sex image, and blood raining from the ceiling. Other scenes include genital grabbing, kissing and blood licking after vampire bites, and bare-chested characters; the guide distinguishes some bare-chested material as nonsexual.",
+  "source_scope": "BBFC establishes separate cinema and home runtimes and independently records sexualized club dancing plus strong sex references, including partial sight of oral sex. Common Sense Media adds film-specific scene descriptions. Neither source is a complete caption transcript or full visual inventory.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/blade-q29sbgvjdglvbjpwwc0zmzq0mdm",
+    "https://www.commonsensemedia.org/movie-reviews/blade"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Multiple scene-level observations are corroborated, but the extent across the shorter home edition and the total prominence remain unresolved without complete review.",
+  "next_step": "Identify whether the catalog uses the 120m09s cinema or 115m16s home master, then review complete captions and visuals, especially the blood-club and vampire-intimacy sequences."
+}
