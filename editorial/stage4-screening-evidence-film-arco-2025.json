@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-arco-2025",
+  "title": "Arco",
+  "year": 2025,
+  "version": "2025 French animated feature with English-dub releases; BBFC records an 88m39s 2026 UK cinema submission, while Common Sense Media lists a 79-minute US release. The catalog cut is unresolved.",
+  "checked_at": "2026-12-04",
+  "observation": "Arco and Iris share an innocent childhood crush, hug, and exchange a quick cheek kiss. An adult asks whether Arco is a little in love with Iris and recalls once loving a girl. Arco's parents sleep side by side. A nonsexual bath scene shows young Iris's bare chest while she bathes with her infant brother. The brief relationship material is not treated as harmful by identity.",
+  "source_scope": "BBFC establishes the 88m39s UK edition and corroborates natural child nudity. Common Sense Media and Plugged In independently describe the hug, cheek kiss and crush dialogue. The 79- versus 89-minute discrepancy means the exact catalog cut and content differences are not reconciled.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/arco-q29sbgvjdglvbjpwwc0xmdm0odi1",
+    "https://www.commonsensemedia.org/movie-reviews/arco",
+    "https://www.pluggedin.com/movie-reviews/arco-2026/"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "A brief childhood crush, hug, cheek kiss and nonsexual family bath scene are documented. Edition differences, cumulative duration and remaining relationship imagery are unverified.",
+  "next_step": "Resolve the 79- versus 88m39s edition difference and review complete captions and visuals for both language tracks around the children's friendship, bath and farewell scenes before assigning prominence."
+}

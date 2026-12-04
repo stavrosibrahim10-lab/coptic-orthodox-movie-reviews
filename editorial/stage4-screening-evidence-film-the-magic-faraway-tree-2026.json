@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-the-magic-faraway-tree-2026",
+  "title": "The Magic Faraway Tree",
+  "year": 2026,
+  "version": "2026 English-language feature; BBFC records 110m01s cinema and 110m07s home submissions, and Common Sense Media lists 110 minutes.",
+  "checked_at": "2026-12-04",
+  "observation": "Married parents Polly and Tim kiss on the lips several times. A pixie practices kissing or briefly smooches a broomstick. The relationship scenes are affectionate family context and comic fantasy behavior; they are not classified as harmful by identity.",
+  "source_scope": "BBFC establishes the cinema and home submissions and corroborates the broomstick kiss. Common Sense Media describes the repeated parental kisses and practice kiss. Neither source supplies complete captions or a full visual inventory.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/the-magic-faraway-tree-q29sbgvjdglvbjpwwc0xmdmzmzyz",
+    "https://www.commonsensemedia.org/movie-reviews/the-magic-faraway-tree"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Several brief parental kisses and one comic broomstick kiss are documented; cumulative duration and any other relationship material remain unverified.",
+  "next_step": "Review the 110-minute release and complete captions for all Polly-Tim scenes, fantasy-land dialogue and background couples before assigning prominence."
+}
