@@ -20,3 +20,11 @@ test('season and sparse catalog fallbacks',()=>{
  assert.equal(curateHome([],now).featured.length,0);
  assert.equal(curateHome([{...movies[0],theologicalApproval:'pending'}],now).weekly.length,0);
 });
+
+test('pins take precedence and trending is based on supplied aggregate rankings',()=>{
+ const a=curateHome(movies,now,{pins:['m0','m1','m2','m3'],trendingIds:['m39','m38','m37','m36','m35','m34','m33']});
+ assert.deepEqual(new Set(a.featured.map(m=>m.id)),new Set(['m0','m1','m2','m3']));
+ assert.ok(a.trending.length>0);
+ assert.ok(a.trending.every(m=>['m39','m38','m37','m36','m35','m34','m33'].includes(m.id)));
+ assert.equal(curateHome(movies,now,{trending:false,trendingIds:['m39']}).trending.length,0);
+});
