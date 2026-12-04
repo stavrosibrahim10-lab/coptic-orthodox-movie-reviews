@@ -28,3 +28,17 @@ test('pins take precedence and trending is based on supplied aggregate rankings'
  assert.ok(a.trending.every(m=>['m39','m38','m37','m36','m35','m34','m33'].includes(m.id)));
  assert.equal(curateHome(movies,now,{trending:false,trendingIds:['m39']}).trending.length,0);
 });
+
+test('editorial baseline fills missing trending slots without fabricating popularity',()=>{
+ const noData=curateHome(movies,now);
+ assert.equal(noData.trending.length,0);
+ assert.equal(noData.discoveryFallback.length,4);
+ const remaining=movies.filter(m=>![...noData.weekly,...noData.featured].some(x=>x.id===m.id));
+ const mixed=curateHome(movies,now,{trendingIds:[remaining[0].id,remaining[1].id]});
+ assert.equal(mixed.trending.length,2);
+ assert.equal(mixed.discoveryFallback.length,2);
+ const ids=Object.values(mixed).filter(Array.isArray).flat().map(m=>m.id);
+ assert.equal(ids.length,new Set(ids).size);
+ assert.equal(curateHome(movies,now,{trending:false}).discoveryFallback.length,0);
+ assert.equal(curateHome([],now).discoveryFallback.length,0);
+});
