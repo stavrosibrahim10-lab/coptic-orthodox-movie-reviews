@@ -131,6 +131,7 @@ function home(){
   ${curatedSection(curated.seasonTitle,'Explore positive themes connected with the Coptic Orthodox season.',curated.seasonal,'The seasonal lens')}
   ${curatedSection('Best recent movies','Explore recent releases with approved editorial reviews.',recent,'Fresh recommendations')}
   ${curatedSection('Trending on TOL','Popular approved reviews among readers over the past seven days.',curated.trending,'Reader interest')}
+  ${curatedSection(curated.trending.length?'More films to discover':'Discover our family picks','Editorial selections from our approved review library.',curated.discoveryFallback,'Selected by The Orthodox Lens')}
   ${curatedSection('Recently published reviews','Discover the latest approved reviews.',curated.latest,'New in the library')}
   ${curatedSection('From our review library',allMovies().length+' films in the catalog. Explore age guidance, Scripture and family questions.',reviewed,'Rediscover the library')}
   ${faithPrompts()}${newsletter()}
