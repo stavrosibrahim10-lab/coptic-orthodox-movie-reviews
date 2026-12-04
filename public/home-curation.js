@@ -38,9 +38,11 @@ export function curateHome(movies,now=new Date(),options={}){
  const featured=pick(family,4,'day'+tick,undefined,Array.isArray(cfg.pins)?cfg.pins:[]);
  const trendOrder=Array.isArray(cfg.trendingIds)?cfg.trendingIds:[];
  const trending=cfg.trending?pick(pool.filter(m=>m.verdict!=='destructive'&&trendOrder.includes(key(m))),4,'trend',m=>-trendOrder.indexOf(key(m))):[];
+ // Fill unused reader-discovery slots with editorial picks, not invented popularity.
+ const discoveryFallback=cfg.trending?pick(family,Math.max(0,4-trending.length),'reader-baseline'+tick):[];
  const seasonal=cfg.seasonal?pick(family.filter(m=>positives(m).some(t=>season.themes.test(t.name))),3,'season'+tick):[];
  const recent=pick(pool.filter(m=>m.verdict!=='destructive'&&(m.releaseDate?dateValue(m.releaseDate)>now.getTime()-365*dayMs&&dateValue(m.releaseDate)<=now.getTime():Number(m.year)===now.getUTCFullYear())),6,'recent'+tick,m=>score(m,'recent'+tick)+10*(m.verdict==='edifying'));
  const latest=pick(pool.filter(m=>dateValue(m.publishedAt)>0),4,'latest',m=>dateValue(m.publishedAt));
  const library=pick(pool,8,'library'+tick);
- return {weekly,featured,seasonal,recent,trending,latest,library,seasonTitle:season.title};
+ return {weekly,featured,seasonal,recent,trending,discoveryFallback,latest,library,seasonTitle:season.title};
 }
