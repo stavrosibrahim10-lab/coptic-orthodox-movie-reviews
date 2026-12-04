@@ -1,3 +1,4 @@
+import {curateHome} from './home-curation.js';
 import {trackAudience} from "./audience.js";
 import {movieSlug,moviePath,publicSynopsis,reviewStatus,warningCategories,warningFinding,inCollection,guidanceKey,faithPrompts,newsletter,shareLinks} from './discovery.js';
 import {catalogFilmKey, marvelCatalog} from './marvel-catalog.js';
@@ -96,18 +97,9 @@ function card(r){
   </a>`;
 }
 
-function featuredRecent(){
-  return allMovies()
-    .filter(r=>Number(r.year)>=2024)
-    .sort((a,b)=>{
-      const ra=(a.verdict?1:0), rb=(b.verdict?1:0);
-      return rb-ra || Number(b.year)-Number(a.year) || a.title.localeCompare(b.title);
-    })
-    .slice(0,6);
-}
-
-function reviewedHighlights(){
-  return reviewedItems().sort((a,b)=>Number(b.year)-Number(a.year)).slice(0,8);
+function curatedSection(title,description,movies,eyebrow='Discover more'){
+ if(!movies.length)return '';
+ return `<section class="section"><div class="container"><div class="section-header"><div><div class="eyebrow">${esc(eyebrow)}</div><h2>${esc(title)}</h2><p>${esc(description)}</p></div><a href="/#browse" class="text-link">Browse movies →</a></div><div class="movie-grid">${movies.map(card).join('')}</div></div></section>`;
 }
 
 function summaryStrip(){
@@ -126,15 +118,19 @@ function howToUse(){
 }
 
 function home(){
-  const recent=featuredRecent();
-  const reviewed=reviewedHighlights();
+  const curated=curateHome(reviewedItems());
+  const recent=curated.recent;
+  const reviewed=curated.library;
   return `<section class="hero"><div class="hero-inner"><div class="eyebrow">✣ &nbsp; Faithful discernment for the whole family</div><h1>Stories shape us.<br><em>Choose them wisely.</em></h1><p class="hero-lede">The Orthodox Lens is an independent movie review site for families, written from a Coptic Orthodox Christian perspective. Each review helps parents explore a film’s content, reflect on Scripture, and start a conversation after watching.</p><div class="theme-verse"><span class="theme-verse-ref">PHILIPPIANS 4:8</span><span>${esc(scriptureQuotes["Philippians 4:8"])}</span><small><a href="${esc(scriptureUrl("Philippians 4:8"))}" target="_blank" rel="noopener noreferrer">King James Version (KJV)</a></small></div><form class="hero-search" id="heroSearch"><span class="search-ico">⌕</span><input id="heroInput" placeholder="Search movies, genres, and themes..." aria-label="Search movies" autocomplete="off"><button class="btn gold" type="submit">Explore movies →</button></form><div class="hero-note"><span class="dot"></span> Independent guidance for Christian families</div></div></section>
-  <section class="section featured-discovery"><div class="container"><div class="section-header"><div><div class="eyebrow">Start exploring</div><h2>Featured family reviews</h2><p>See suggested ages and editorial verdicts before choosing a film.</p></div><a href="/#browse" class="text-link">View all →</a></div><div class="movie-grid">${reviewedItems().filter(r=>r.verdict==='edifying').slice(0,4).map(card).join('')}</div></div></section>
+  ${curatedSection('Featured family reviews','Thoughtfully selected approved reviews, refreshed daily.',curated.featured,'Start exploring')}
+  ${curatedSection('Film of the week','An edifying selection for your family to explore together.',curated.weekly,'Weekly selection')}
   ${howToUse()}
   ${summaryStrip()}
   ${guidanceKey()}
-  <section class="section recent-section"><div class="container"><div class="section-header"><div><div class="eyebrow">Fresh recommendations</div><h2>Best recent movies</h2><p>Explore recent releases and see what families can discuss together.</p></div><a href="/#browse" class="text-link">Browse all movies →</a></div><div class="movie-grid recent-feature">${recent.map(card).join('')}</div><p class="recent-note">We display authentic published movie posters when available through our verified poster sources. If a poster is unavailable, a text cover is shown instead; no AI-generated substitute is used.</p></div></section>
-  <section class="section"><div class="container"><div class="section-header"><div><div class="eyebrow">Actively reviewed</div><h2>The Orthodox Lens review library</h2><p>${allMovies().length} films in the catalog. Explore reviews with age guidance, Scripture references, and family discussion questions.</p></div><a href="/#about/approach" class="text-link">Read our framework →</a></div><div class="movie-grid">${reviewed.map(card).join('')}</div></div></section>
+  ${curatedSection(curated.seasonTitle,'Explore positive themes connected with the Coptic Orthodox season.',curated.seasonal,'The seasonal lens')}
+  ${curatedSection('Best recent movies','Explore recent releases with approved editorial reviews.',recent,'Fresh recommendations')}
+  ${curatedSection('Recently published reviews','Discover the latest approved reviews.',curated.latest,'New in the library')}
+  ${curatedSection('From our review library',allMovies().length+' films in the catalog. Explore age guidance, Scripture and family questions.',reviewed,'Rediscover the library')}
   ${faithPrompts()}${newsletter()}
   <section class="section"><div class="container"><h2>All movie pages</h2><details><summary>Open the full alphabetical movie directory (${allMovies().length})</summary><ul class="film-directory">${[...allMovies()].sort((a,b)=>a.title.localeCompare(b.title)||a.year-b.year).map(m=>`<li><a href="${esc(moviePath(m))}">${esc(m.title)} (${esc(m.year)})</a></li>`).join('')}</ul></details></div></section>
   `;
