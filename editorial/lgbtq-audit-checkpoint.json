@@ -27598,6 +27598,182 @@
       "proposed_prominence": null,
       "review_status": "note_received_scope_review_pending",
       "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
+    },
+    {
+      "movie_id": "marvel-1978-dr-strange",
+      "path": "editorial/stage4-screening-evidence-marvel-1978-dr-strange.json",
+      "blob": "33e86106afa4b899650f5f59e7acbd22eb4b9a81",
+      "edition": "1978 Universal television film",
+      "worker_observation": "Reactor describes Strange dating Clea and Morgan attempting to seduce him while possessing Clea.",
+      "source_scope": "Retrieved public search excerpts from named film-specific sources; full pages, complete dialogue and visuals not independently reviewed. Plot summaries cannot establish exhaustive screening.",
+      "sources": [
+        "https://reactormag.com/with-great-power-comes-great-boredom-spider-man-1977-and-dr-strange-1978/",
+        "https://tv.apple.com/us/movie/dr-strange/umc.cmc.65o1axpd5rfx0uwkb898tag9b",
+        "https://www.imdb.com/title/tt0077469/parentalguide/"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact edition and review complete accessible dialogue and visuals; independently corroborate observations before canonical acceptance."
+    },
+    {
+      "movie_id": "marvel-1979-captain-america",
+      "path": "editorial/stage4-screening-evidence-marvel-1979-captain-america.json",
+      "blob": "8751558816a8903020643668d0bdbf4db6ea1268",
+      "edition": "1979 Reb Brown television film; Apple TV lists 97 minutes",
+      "worker_observation": "IMDb parental-guide excerpt contains a user assertion of no concerning content, but the category and completeness are not established; no specific relationship observation verified.",
+      "source_scope": "Retrieved public search excerpts from named film-specific sources; full pages, complete dialogue and visuals not independently reviewed. Plot summaries cannot establish exhaustive screening.",
+      "sources": [
+        "https://www.imdb.com/title/tt0078937/parentalguide/",
+        "https://tv.apple.com/us/movie/captain-america/umc.cmc.17u2yj7eca7ko35qfw5exr28u"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact edition and review complete accessible dialogue and visuals; independently corroborate observations before canonical acceptance."
+    },
+    {
+      "movie_id": "marvel-1979-captain-america-ii-death-too-soon",
+      "path": "editorial/stage4-screening-evidence-marvel-1979-captain-america-ii-death-too-soon.json",
+      "blob": "f7edd5760f7f981edd5b6c8d0b16e9224ccac9bb",
+      "edition": "1979 Reb Brown television sequel; Tubi lists 95 minutes",
+      "worker_observation": "A published review describes a romantic subplot for Steve, without detailed scene inventory in the retrieved excerpt.",
+      "source_scope": "Retrieved public search excerpts from named film-specific sources; full pages, complete dialogue and visuals not independently reviewed. Plot summaries cannot establish exhaustive screening.",
+      "sources": [
+        "https://thecraggus.com/2026/02/16/captain-america-ii-death-too-soon-1979-review/",
+        "https://www.universalpicturesathome.com/movies/captain-america-ii-death-too-soon",
+        "https://tubitv.com/movies/593340/captain-america-ii-death-too-soon"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact edition and review complete accessible dialogue and visuals; independently corroborate observations before canonical acceptance."
+    },
+    {
+      "movie_id": "marvel-1980-dracula-sovereign-of-the-damned",
+      "path": "editorial/stage4-screening-evidence-marvel-1980-dracula-sovereign-of-the-damned.json",
+      "blob": "92ac25e48f44157189081fedd599f53f713100b9",
+      "edition": "1980 Japanese animated television special; English dub has different character names",
+      "worker_observation": "Plot summaries describe Dracula abducting Domini, marrying her and having a son. Kim Newman's review identifies differences in names and dialogue adaptation between Japanese and dubbed versions.",
+      "source_scope": "Retrieved public search excerpts from named film-specific sources; full pages, complete dialogue and visuals not independently reviewed. Plot summaries cannot establish exhaustive screening.",
+      "sources": [
+        "https://www.kaize.io/anime/yami-no-teio-kyuuketsuki-dracula",
+        "https://johnnyalucard.com/2021/01/04/your-daily-dracula-yami-no-teio-kyuketsuki-dorakyura-dracula-sovereign-of-the-damned-1980/"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact edition and review complete accessible dialogue and visuals; independently corroborate observations before canonical acceptance."
+    },
+    {
+      "movie_id": "marvel-1981-the-monster-of-frankenstein",
+      "path": "editorial/stage4-screening-evidence-marvel-1981-the-monster-of-frankenstein.json",
+      "blob": "cab8fd65a4fef7fc88eb5002daa61c6128c0b3f7",
+      "edition": "1981 Japanese animated film; AniList identifies Elizabeth as supporting character",
+      "worker_observation": "A secondary plot summary identifies Victor's wife Elizabeth and their daughter Emily. No complete relationship inventory or independently confirmed scene detail available.",
+      "source_scope": "Retrieved public search excerpts from named film-specific sources; full pages, complete dialogue and visuals not independently reviewed. Plot summaries cannot establish exhaustive screening.",
+      "sources": [
+        "https://anilist.org/anime/movie/4088-monster-of-frankenstein",
+        "https://www.plotexplained.com/movie/monster-offrankenstein-1981"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact edition and review complete accessible dialogue and visuals; independently corroborate observations before canonical acceptance."
+    },
+    {
+      "movie_id": "marvel-1988-the-incredible-hulk-returns",
+      "path": "editorial/stage4-screening-evidence-marvel-1988-the-incredible-hulk-returns.json",
+      "blob": "51a2ae4f020baefced9fa286bce29f476ee6219b",
+      "edition": "1988 television film; Prime Video lists 93 minutes",
+      "worker_observation": "Reactor describes Banner's relationship with biogeneticist Maggie Shaw; IMDb plot summary describes Banner relying on thoughts of her to remain calm.",
+      "source_scope": "Retrieved public search excerpts from named film-specific sources; full pages, complete dialogue and visuals not independently reviewed. Plot summaries cannot establish exhaustive screening.",
+      "sources": [
+        "https://reactormag.com/first-draft-of-the-mcu-the-incredible-hulk-returns-the-trial-of-the-incredible-hulk-and-the-death-of-the-incredible-hulk//",
+        "https://www.imdb.com/title/tt0095368/plotsummary/",
+        "https://www.primevideo.com/region/na/detail/0MIUR6WT3X9PRX5TW0MF5Y0QK4"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact edition and review complete accessible dialogue and visuals; independently corroborate observations before canonical acceptance."
+    },
+    {
+      "movie_id": "marvel-1989-the-punisher",
+      "path": "editorial/stage4-screening-evidence-marvel-1989-the-punisher.json",
+      "blob": "bf105a23165344d0e91fedcf1d5dc5f688bd7760",
+      "edition": "1989 Dolph Lundgren feature; theatrical/home cut unresolved",
+      "worker_observation": "Film-specific plot summaries identify Castle's murdered wife and children as his motivation. IMDb parental guide exists; BBFC retrieved entry includes a short submission, not sufficient to establish feature coverage.",
+      "source_scope": "Retrieved public search excerpts from named film-specific sources; full pages, complete dialogue and visuals not independently reviewed. Plot summaries cannot establish exhaustive screening.",
+      "sources": [
+        "https://www.comicmoviedb.com/movies/the-punisher-1989/",
+        "https://www.imdb.com/title/tt0098141/parentalguide/",
+        "https://www.bbfc.co.uk/release/the-punisher-q29sbgvjdglvbjpwwc0zmtazntq"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact edition and review complete accessible dialogue and visuals; independently corroborate observations before canonical acceptance."
+    },
+    {
+      "movie_id": "marvel-1989-the-trial-of-the-incredible-hulk",
+      "path": "editorial/stage4-screening-evidence-marvel-1989-the-trial-of-the-incredible-hulk.json",
+      "blob": "a5f4d6ee537bfcd7e50ace74f7b7fcdf2d809637",
+      "edition": "1989 television film",
+      "worker_observation": "TV Guide describes Banner intervening when two men attack a woman on a subway. The retrieved description does not establish a sexual motive, and no such inference is made.",
+      "source_scope": "Retrieved public search excerpts from named film-specific sources; full pages, complete dialogue and visuals not independently reviewed. Plot summaries cannot establish exhaustive screening.",
+      "sources": [
+        "https://www.tvguide.com/movies/the-trial-of-the-incredible-hulk/2030344665/",
+        "https://www.imdb.com/title/tt0098512/parentalguide/"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact edition and review complete accessible dialogue and visuals; independently corroborate observations before canonical acceptance."
+    },
+    {
+      "movie_id": "marvel-1990-captain-america",
+      "path": "editorial/stage4-screening-evidence-marvel-1990-captain-america.json",
+      "blob": "61a0805c24a3a085a88655e259e7c29991cf5d5a",
+      "edition": "1990 Albert Pyun feature; edition unresolved",
+      "worker_observation": "IMDb plot summary and Animated Views review describe Rogers' wartime girlfriend Bernice, her later marriage, and his meeting her daughter Sharon.",
+      "source_scope": "Retrieved public search excerpts from named film-specific sources; full pages, complete dialogue and visuals not independently reviewed. Plot summaries cannot establish exhaustive screening.",
+      "sources": [
+        "https://www.imdb.com/title/tt0103923/plotsummary/",
+        "https://animatedviews.com/2011/captain-america-1990/",
+        "https://www.imdb.com/title/tt0103923/parentalguide/"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact edition and review complete accessible dialogue and visuals; independently corroborate observations before canonical acceptance."
+    },
+    {
+      "movie_id": "marvel-1990-the-death-of-the-incredible-hulk",
+      "path": "editorial/stage4-screening-evidence-marvel-1990-the-death-of-the-incredible-hulk.json",
+      "blob": "54e90e96013fef51c97965689bcd910b011af81b",
+      "edition": "1990 television film; Rotten Tomatoes lists 96 minutes",
+      "worker_observation": "Two film reviews describe a romantic relationship developing between Banner and Jasmine after he helps her.",
+      "source_scope": "Retrieved public search excerpts from named film-specific sources; full pages, complete dialogue and visuals not independently reviewed. Plot summaries cannot establish exhaustive screening.",
+      "sources": [
+        "https://www.bulletproofaction.com/2025/12/11/no-surrender-cinema-the-death-of-the-incredible-hulk-1990/",
+        "https://wevegotbackissues.com/2019/09/21/the-death-of-the-incredible-hulk/",
+        "https://www.rottentomatoes.com/m/death_of_the_incredible_hulk"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact edition and review complete accessible dialogue and visuals; independently corroborate observations before canonical acceptance."
     }
   ],
   "stage4_quality_rechecks": [
