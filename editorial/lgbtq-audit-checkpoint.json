@@ -27960,10 +27960,10 @@
         "https://www.rottentomatoes.com/m/generation-x",
         "https://letterboxd.com/akarai/film/generation-x/"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://www.imdb.com/title/tt0116401/business",
+      "independent_source_check": "Indexed IMDb lists 87 minutes and different UK video dialogue; Rotten Tomatoes lists 97 minutes. Viewer allegation not corroborated; edition ambiguity remains.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
+      "review_status": "source_checked_limited_scope",
       "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
     },
     {
@@ -27977,10 +27977,10 @@
         "https://www.rottentomatoes.com/m/nick_fury_agent_of_shield",
         "https://www.imdb.com/title/tt0119781/parentalguide/"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://www.rottentomatoes.com/m/nick_fury_agent_of_shield",
+      "independent_source_check": "Indexed synopsis and cast identify Valentina as Fury's former partner; no exhaustive scene inventory.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
+      "review_status": "source_checked_limited_scope",
       "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
     },
     {
@@ -27993,12 +27993,13 @@
       "sources": [
         "https://www.primevideo.com/detail/0OSMUVD7R2WBZ32WJBPA1NAB1L",
         "https://simkl.com/movies/75524/man-thing",
-        "https://www.imdb.com/title/tt0290747/parentalguide/"
+        "https://www.imdb.com/title/tt0290747/parentalguide/",
+        "https://www.primevideo.com/detail/0OSMUVD7R2WBZ32WJBPA1NAB1L?tr=rs"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://www.primevideo.com/detail/0OSMUVD7R2WBZ32WJBPA1NAB1L?tr=rs",
+      "independent_source_check": "Indexed distributor listing confirms 96 minutes and sexual content/nudity advisories; specific crowd-sourced scene descriptions remain unverified.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
+      "review_status": "source_checked_limited_scope",
       "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
     },
     {
@@ -28013,10 +28014,10 @@
         "https://cringemdb.com/movie/the-invincible-iron-man-2007",
         "https://www.imdb.com/title/tt0903135/parentalguide/"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://tubitv.com/movies/308315/the-invincible-iron-man",
+      "independent_source_check": "Indexed Tubi listing confirms 2007 and 84 minutes; IMDb guide excerpt lacks specific relationship detail. No absence established.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
+      "review_status": "source_checked_limited_scope",
       "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
     },
     {
@@ -28027,12 +28028,13 @@
       "worker_observation": "IMDb parental-guide listing located, but no specific relationship-content observation verified from available excerpt.",
       "source_scope": "Public web results and accessible guide sections only; observations attributed to sources, not independent viewing. Exact edition and comprehensive relationship coverage remain unverified.",
       "sources": [
-        "https://www.imdb.com/title/tt3221698/parentalguide/"
+        "https://www.imdb.com/title/tt3221698/parentalguide/",
+        "https://movies.disney.com/iron-man-and-hulk-heroes-united"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://movies.disney.com/iron-man-and-hulk-heroes-united",
+      "independent_source_check": "Indexed official Disney listing confirms December 2013 animated release; IMDb guide excerpt supplies no specific relationship observations. No absence established.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
+      "review_status": "source_checked_limited_scope",
       "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
     },
     {
@@ -28043,12 +28045,13 @@
       "worker_observation": "Common Sense Media describes Pepper and Tony flirting and kissing at the ending, and Pepper wearing a swimsuit.",
       "source_scope": "Public web results and accessible guide sections only; observations attributed to sources, not independent viewing. Exact edition and comprehensive relationship coverage remain unverified.",
       "sources": [
-        "https://www.commonsensemedia.org/movie-reviews/iron-man-rise-of-technovore"
+        "https://www.commonsensemedia.org/movie-reviews/iron-man-rise-of-technovore",
+        "https://www.imdb.com/title/tt2654124/parentalguide/"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/iron-man-rise-of-technovore",
+      "independent_source_check": "Indexed Common Sense guide and IMDb guide both describe Pepper in swimwear and a kiss with Tony. These observations do not establish complete relationship coverage.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
+      "review_status": "source_checked_limited_scope",
       "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
     },
     {
@@ -28062,10 +28065,10 @@
         "https://www.bontent.app/parent-guide/movies/avengers-confidential-black-widow-punisher-2014",
         "https://www.sonypictures.com/movies/avengersconfidentialblackwidowpunisher"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://www.sonypictures.com/movies/avengersconfidentialblackwidowpunisher",
+      "independent_source_check": "Indexed Sony synopsis confirms correct feature; Bontent indexed result provides age guidance but does not independently substantiate its detailed sexual-content claims. No absence established.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
+      "review_status": "source_checked_limited_scope",
       "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
     },
     {
@@ -28079,10 +28082,10 @@
         "https://www.commonsensemedia.org/movie-reviews/iron-man-captain-america-heroes-united",
         "https://www.imdb.com/title/tt3911200/parentalguide"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/iron-man-captain-america-heroes-united",
+      "independent_source_check": "Indexed Common Sense guide identifies 2014 animated film and labels sex/romance/nudity absent within its own category. Not an exhaustive relationship inventory.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
+      "review_status": "source_checked_limited_scope",
       "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
     },
     {
@@ -28096,10 +28099,10 @@
         "https://www.commonsensemedia.org/movie-reviews/marvel-super-heroes-adventures-frost-fight",
         "https://tv.apple.com/us/movie/marvel-super-hero-adventures-frost-fight/umc.cmc.3sindwpi4z3d6y2s4tagnr64a"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/marvel-super-heroes-adventures-frost-fight",
+      "independent_source_check": "Indexed guide labels sex/romance/nudity absent for the named special, distinct from preschool series. No exhaustive relationship inventory.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
+      "review_status": "source_checked_limited_scope",
       "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
     },
     {
@@ -28113,10 +28116,10 @@
         "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell",
         "https://www.classification.gov.au/titles/marvels-hulk-where-monsters-dwell"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell",
+      "independent_source_check": "Indexed guide confirms Halloween/Nightmare plot and Australian classification entry exists; retrieved excerpts do not confirm prior category absence claim. Keep that claim provisional.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
+      "review_status": "source_checked_limited_scope",
       "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
     }
   ],
