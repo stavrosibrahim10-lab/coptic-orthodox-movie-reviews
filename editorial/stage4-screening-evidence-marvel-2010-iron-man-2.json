@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2010-iron-man-2",
+  "title": "Iron Man 2",
+  "year": 2010,
+  "version": "Original 2010 theatrical feature; BBFC records 124m29s cinema, 125m29s IMAX and 119m24s home versions.",
+  "checked_at": "2026-12-04",
+  "observation": "Tony and Pepper share a prominent kiss. Women appear in cleavage-emphasizing or lingerie-like clothing, and Natalie is repeatedly discussed or framed as attractive. Sexual references include masturbation and Tony saying he wants Natalie. The guide characterizes several women primarily as love interests or sexualized figures; that is presentation context, not an identity claim.",
+  "source_scope": "BBFC establishes the classified cinema, IMAX and home runtimes and records moderate sex references. Common Sense Media supplies the kiss, clothing, innuendo and sexualization observations. No complete captions or full-feature visual inventory was reviewed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/iron-man-2-q29sbgvjdglvbjpwwc00mjiynzu",
+    "https://www.commonsensemedia.org/movie-reviews/iron-man-2"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "One major kiss and recurring sexualized presentation and innuendo are documented. Exact frequency, duration and cut-specific differences remain unverified.",
+  "next_step": "Pin the catalog cinema, IMAX or home master and review complete captions and visuals for all Tony-Pepper, Tony-Natalie and presentation-context scenes before assigning prominence."
+}

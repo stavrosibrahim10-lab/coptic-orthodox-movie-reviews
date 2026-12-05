@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2002-treasureplanet",
+  "title": "Treasure Planet",
+  "year": 2002,
+  "version": "Original 2002 Walt Disney animated feature, rated PG and released November 27, 2002. Common Sense Media lists 95 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Captain Amelia and Dr. Doppler exchange light banter and affection during the voyage; the ending implies that they form a family and shows their children. Jim and Silver's central bond is mentor/father-figure rather than romantic. The observations describe depicted relationships without classifying either family structure as harmful.",
+  "source_scope": "Disney confirms the original feature and release. Common Sense Media documents the subtle adult romance, implied later family and Jim/Silver father-figure relationship. IMDb's user-contributed guide independently notes the romance and babies but is secondary corroboration only.",
+  "sources": [
+    "https://movies.disney.com/treasure-planet",
+    "https://www.commonsensemedia.org/movie-reviews/treasure-planet",
+    "https://www.imdb.com/title/tt0133240/parentalguide/"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Amelia/Doppler is a recurring but secondary romantic subplot resolved in the epilogue; Jim's coming-of-age and Silver mentorship are central.",
+  "next_step": "Review the matched 95-minute feature or complete captions for Amelia/Doppler interactions and the epilogue before assigning a numerical score."
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2017-guardians-of-the-galaxy-vol-2",
+  "title": "Guardians of the Galaxy Vol. 2",
+  "year": 2017,
+  "version": "2017 Marvel feature, English-language scene and screenplay.",
+  "checked_at": "2026-12-02",
+  "observation": "Mantis touches Peter Quill and says he feels romantic love, indicating Gamora. Drax reacts to the disclosure.",
+  "source_scope": "The screenplay explicitly identifies whom Mantis means. The scene excerpt corroborates Quill’s dialogue. The finding concerns Quill’s feelings and does not establish Gamora’s response elsewhere.",
+  "prominence": "One explicit disclosure; further development requires a broader scene inventory.",
+  "sources": [
+    "https://assets.scriptslug.com/live/pdf/scripts/guardians-of-the-galaxy-vol-2-2017.pdf#page=42",
+    "https://clip.cafe/guardians-of-the-galaxy-vol-2-2017/i-told-something-didnt-feel-right/",
+    "https://www.youtube.com/watch?v=IyuMD1TIviI"
+  ],
+  "proposed_score": null,
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the later Quill–Gamora exchanges and distinguish comments about attraction from established relationships."
+}

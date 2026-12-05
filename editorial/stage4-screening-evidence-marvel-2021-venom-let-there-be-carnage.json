@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2021-venom-let-there-be-carnage",
+  "title": "Venom: Let There Be Carnage",
+  "year": 2021,
+  "version": "2021 English-language theatrical sequel",
+  "checked_at": "2026-12-01",
+  "observation": "At a costume party Venom takes the microphone and uses coming-out language about separating from Eddie. The crowd applauds.",
+  "classification": "documented_wordplay",
+  "parental_content_note": "At a costume party Venom takes the microphone and uses coming-out language about separating from Eddie. The crowd applauds.",
+  "sources": [
+    "https://www.abc.net.au/news/2021-11-25/venom-let-there-be-carnage-film-review-tom-hardy-woody-harrelson/100646252",
+    "https://www.slashfilm.com/618980/venom-let-there-be-carnage-review-a-goofy-romantic-comedy-disguised-as-a-superhero-sequel/"
+  ],
+  "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
+  "context": "The speech refers literally to leaving a host. Reviewers discuss queer subtext; the line alone does not identify a romantic partner.",
+  "proposed_score": null,
+  "score_status": "undetermined",
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check the club scene and later reconciliation for distinct literal relationship statements."
+}

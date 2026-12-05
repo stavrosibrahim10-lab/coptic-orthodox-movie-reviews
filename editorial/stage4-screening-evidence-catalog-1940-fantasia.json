@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1940-fantasia",
+  "title": "Fantasia",
+  "year": 1940,
+  "version": "1940 catalog feature; release presentation not established; exact cut not independently played",
+  "checked_at": "2026-12-02",
+  "observation": "In the Pastoral Symphony segment, cherubs play matchmakers for centaurs. The sequence presents courtship visually.",
+  "source_scope": "D23 identifies the segment and the 1940 premiere. A 1976 review describes the matchmaking in a later exhibition. Neither establishes identical shots across releases.",
+  "sources": [
+    "https://d23.com/a-to-z/fantasia-film/",
+    "https://newspaper.library.tamu.edu/lccn/sn86088544/1976-09-23/ed-1/seq-6/"
+  ],
+  "proposed_score": null,
+  "prominence": "Whole-film prominence unresolved.",
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Identify the catalog presentation and runtime, then inspect the visual pairings in that edition and the other segments. Captions alone cannot establish the pairings."
+}

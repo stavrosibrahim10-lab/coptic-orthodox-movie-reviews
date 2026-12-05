@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-elio-2025",
+  "title": "Elio",
+  "year": 2025,
+  "version": "2025 Pixar theatrical feature",
+  "checked_at": "2026-12-02",
+  "observation": "Elio befriends Glordon, who cooperates with his hostage plan. Reporting places bedroom images suggesting a crush on a boy in an earlier production version.",
+  "source_scope": "The release review documents a friendship. Reports of discarded imagery concern an earlier version; they neither establish a released scene nor rule out other material.",
+  "sources": [
+    "https://ew.com/disney-pixar-elio-ending-post-credits-scenes-explained-11756654",
+    "https://people.com/elio-had-queer-themes-cut-from-final-movie-disney-pixar-report-11764471"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "unresolved_scope",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the released bedroom shots, dialogue and ending; keep discarded production art outside the theatrical record."
+}

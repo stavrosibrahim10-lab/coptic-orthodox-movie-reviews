@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "movie_id": "bbfc-2004-shrek-2",
+  "title": "Shrek 2",
+  "year": 2004,
+  "version": "2004 English-language theatrical feature",
+  "checked_at": "2026-12-01",
+  "observation": "During the rescue, Donkey suggests a statement about wearing women’s underwear to make Pinocchio’s nose grow. The joke turns on what he is actually wearing.",
+  "classification": "clothing_gag",
+  "parental_content_note": "During the rescue, Donkey suggests a statement about wearing women’s underwear to make Pinocchio’s nose grow. The joke turns on what he is actually wearing.",
+  "sources": [
+    "https://www.washingtonpost.com/archive/lifestyle/2004/05/21/the-family-filmgoer/7d76f12a-06e9-4a3f-9a5a-1316596bc087/",
+    "https://dreamworks.fandom.com/wiki/Shrek_2/Transcripts"
+  ],
+  "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
+  "context": "A clothing joke supplies no basis for assigning a character an identity or relationship.",
+  "proposed_score": null,
+  "score_status": "undetermined",
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check the released feature for separately documented relationship references before assigning prominence."
+}

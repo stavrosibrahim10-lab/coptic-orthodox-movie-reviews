@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1977-therescuers",
+  "title": "The Rescuers",
+  "year": 1977,
+  "version": "Original 1977 Walt Disney animated feature, rated G. Disney identifies the June 22, 1977 release; Common Sense Media lists the feature at 76 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Miss Bianca selects Bernard as her partner for the mission to rescue Penny. Their bond is presented as cooperative rescue work and growing affection, while the central family concern is Penny's kidnapping and hope of adoption. The detailed guide lists no sex, romance or nudity content, but that category result does not establish film-wide absence independently.",
+  "source_scope": "Disney confirms the original feature and release. Common Sense Media describes the 76-minute feature, named characters, rescue partnership, adoption concern and its category coverage. The guide is not a transcript and no full-film playback occurred.",
+  "sources": [
+    "https://movies.disney.com/the-rescuers",
+    "https://www.commonsensemedia.org/movie-reviews/the-rescuers"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Bianca and Bernard are together through much of the rescue narrative, but the available guide does not quantify romantic framing.",
+  "next_step": "Review the matched 76-minute feature or complete captions for Bianca/Bernard dialogue and the ending; do not convert the guide's category silence into an absence finding."
+}

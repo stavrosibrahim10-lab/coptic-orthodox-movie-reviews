@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2009-hulk-vs",
+  "title": "Hulk Vs.",
+  "year": 2009,
+  "version": "2009 animated double feature, Hulk vs. Thor and Hulk vs. Wolverine",
+  "checked_at": "2026-12-05",
+  "observation": "The guide rates sexual and romantic content as absent but notes revealing superheroine costumes. Both component films need independent visual and dialogue coverage.",
+  "source_scope": "Common Sense Media editorial parental-guide relationship section directly inspected; IMDb guide located but not independently verified. Exact cut, captions and complete visuals not confirmed.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/hulk-vs",
+    "https://www.imdb.com/title/tt1325753/parentalguide/"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; no claim of film-wide presence or absence beyond described source scope.",
+  "next_step": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
+}

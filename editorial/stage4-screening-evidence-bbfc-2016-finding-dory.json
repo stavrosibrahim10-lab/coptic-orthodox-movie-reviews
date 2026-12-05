@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "bbfc-2016-finding-dory",
+  "title": "Finding Dory",
+  "year": 2016,
+  "version": "2016 feature described by linked sources; exact cut not independently played",
+  "checked_at": "2026-11-30",
+  "observation": "Two women are seen together in a park; the review reports speculation about their relationship but does not establish that they are a couple.",
+  "classification": "ambiguous_no_identity_inference",
+  "parental_content_note": "Two women are seen together in a park; the review reports speculation about their relationship but does not establish that they are a couple.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/finding-dory-2016/"
+  ],
+  "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check the scene and any explicit dialogue. Do not infer a relationship merely from two people appearing together."
+}

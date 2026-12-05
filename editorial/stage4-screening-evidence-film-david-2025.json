@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-david-2025",
+  "title": "David",
+  "year": 2025,
+  "version": "2025 English-language animated musical; Angel lists 112 minutes, Common Sense Media lists 115 minutes, and BBFC records a 109m13s 2026 UK submission. The catalog edition is not yet reconciled.",
+  "checked_at": "2026-12-03",
+  "observation": "The film follows David from shepherd boy to warrior and king, emphasizing his family, loyalty and covenantal relationships in a biblical-story context. Common Sense Media explicitly marks its sex/romance/nudity category as not present for the version reviewed. That guide-level category finding is not treated as proof of film-wide absence across the differing cuts.",
+  "source_scope": "Angel supplies the official US release synopsis and 112-minute runtime. BBFC establishes a materially shorter UK submission. Common Sense Media supplies a detailed content guide and an explicit category-level 'not present' entry, but no full playback or complete-caption review was performed here.",
+  "sources": [
+    "https://www.angel.com/press/david",
+    "https://www.bbfc.co.uk/release/david-q29sbgvjdglvbjpwwc0xmte4mze0",
+    "https://www.commonsensemedia.org/movie-reviews/david"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Family, faith and loyalty are substantial in the story. The guide reports no sex/romance/nudity in its reviewed version, but edition differences and complete relationship coverage remain unresolved.",
+  "next_step": "Identify the catalog's 109-, 112- or 115-minute edition and review its complete captions and visuals for marital, family, attraction and relationship material before making an absence or prominence determination."
+}

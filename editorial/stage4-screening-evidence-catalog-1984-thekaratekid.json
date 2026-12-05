@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1984-thekaratekid",
+  "title": "The Karate Kid",
+  "year": 1984,
+  "version": "Original 1984 English-language feature; BBFC lists 126m23s and Common Sense Media rounds to 127 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Daniel and Mr. Miyagi's mentor-friendship is central. Daniel and Ali flirt, date, embrace, kiss and make out; a separate teen forces a kiss and is pushed away and struck, clearly distinguishing unwanted conduct from mutual affection.",
+  "source_scope": "BBFC identifies the 126m23s release. Common Sense Media provides scene-level romance and consent details but is not a complete transcript. No full-film screening was performed.",
+  "sources": ["https://www.bbfc.co.uk/release/the-karate-kid-q29sbgvjdglvbjpwwc0zmza0mjg", "https://www.commonsensemedia.org/movie-reviews/the-karate-kid"],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Mentorship is central and the Daniel–Ali romance recurs; the unwanted kiss is a distinct, negatively answered incident. Exact scene counts remain unmeasured.",
+  "next_step": "Review complete captions or the 126m23s feature to enumerate relationship scenes and all identity-related dialogue before scoring."
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2007-doctor-strange-the-sorcerer-supreme",
+  "title": "Doctor Strange: The Sorcerer Supreme",
+  "year": 2007,
+  "version": "2007 animated feature, 76 minutes per Common Sense Media",
+  "checked_at": "2026-12-05",
+  "observation": "The guide rates sexual and romantic material as absent while mentioning revealing costumes worn by female fighters; this category rating does not establish exhaustive relationship coverage.",
+  "source_scope": "Common Sense Media editorial parental-guide relationship section directly inspected; IMDb guide located but not independently verified. Exact cut, captions and complete visuals not confirmed.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/doctor-strange-the-sorcerer-supreme",
+    "https://www.imdb.com/title/tt0910865/parentalguide/"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; no claim of film-wide presence or absence beyond described source scope.",
+  "next_step": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
+}

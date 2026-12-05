@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2016-x-men-apocalypse",
+  "title": "X-Men: Apocalypse",
+  "year": 2016,
+  "version": "Original 2016 feature; BBFC records 143m47s for 2D and 3D cinema, 143m53s for 2D physical media and 143m55s for 3D home media.",
+  "checked_at": "2026-12-04",
+  "observation": "The detailed guide records flirting, some fairly revealing costumes, and Mystique's natural blue form; it describes that form as technically nude but visually resembling body armor. These are presentation facts, not identity or advocacy findings.",
+  "source_scope": "BBFC establishes the listed cinema and home-edition runtimes. Common Sense Media supplies the flirting, costume and Mystique visual-description observations. Neither source is a complete caption transcript or shot-by-shot inventory.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/x-men-apocalypse-q29sbgvjdglvbjpwwc00mzq3odu",
+    "https://www.commonsensemedia.org/movie-reviews/x-men-apocalypse"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "The guide supports limited flirting and visual-presentation findings, but it does not establish film-wide absence of other relationship content or a reliable prominence level.",
+  "next_step": "Confirm whether the catalog uses the 143m47s cinema or later home master, then review complete captions and visuals, including party and interpersonal scenes."
+}

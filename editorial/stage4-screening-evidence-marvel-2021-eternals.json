@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2021-eternals",
+  "title": "Eternals",
+  "year": 2021,
+  "version": "2021 feature described by linked sources; exact cut not independently played",
+  "checked_at": "2026-11-30",
+  "observation": "Phastos and Ben are depicted raising a son; they embrace and kiss before Phastos leaves on his mission.",
+  "classification": "documented_relationship",
+  "parental_content_note": "Phastos and Ben are depicted raising a son; they embrace and kiss before Phastos leaves on his mission.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/eternals-2021/",
+    "https://imdaonline.imda.gov.sg/classification/Search/Film/RatingInfo.aspx?sRowID=AAAgZnAAAAAADrTAAC&sType=Feature",
+    "https://raisingchildren.net.au/guides/movie-reviews/eternals"
+  ],
+  "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Confirm edition and duration of the home and farewell scenes; some territorial cuts differ."
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2015-avengers-age-of-ultron",
+  "title": "Avengers: Age of Ultron",
+  "year": 2015,
+  "version": "Avengers: Age of Ultron (2015), original English-language feature; released scene accounts, exact playback copy unverified",
+  "checked_at": "2026-12-02",
+  "observation": "At the farmhouse the team meets Clint’s wife Laura and their children. Separately, Natasha kisses Bruce before pushing him over a ledge to bring out the Hulk.",
+  "source_scope": "The film review describes both scenes. The guide reports affection between spouses in several scenes. Bruce and Natasha’s exchange combines affection with an immediate tactical purpose.",
+  "prominence": "Clint’s family and the Bruce–Natasha thread appear in separate parts of the feature.",
+  "sources": [
+    "https://readthespirit.com/visual-parables/avengers-age-of-ultron-2015/?print=pdf#page=3",
+    "https://kids-in-mind.com/a/avengersageofultron.htm"
+  ],
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Review the farm conversations, later kiss and closing scenes against the 2015 theatrical cut for frequency and context."
+}

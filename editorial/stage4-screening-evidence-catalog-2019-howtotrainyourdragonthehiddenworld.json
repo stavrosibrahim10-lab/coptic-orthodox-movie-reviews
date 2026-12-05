@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2019-howtotrainyourdragonthehiddenworld",
+  "title": "How to Train Your Dragon: The Hidden World",
+  "year": 2019,
+  "version": "2019 US theatrical feature, compared with Dean DeBlois’s December 2018 final screenplay.",
+  "checked_at": "2026-12-02",
+  "observation": "After Snotlout confronts Eret, Gobber pats Eret and jokes about their physiques. At Hiccup and Astrid’s wedding the screenplay describes Gobber’s bouquet-hand flying into Eret’s hands.",
+  "source_scope": "GLAAD identifies the spoken joke as ambiguous in this installment and explains why earlier press about Gobber did not determine its coding. The screenplay supplies the pat and wedding staging; final visual timing remains unchecked.",
+  "prominence": "One corroborated remark; a separate scripted sight gag. Neither establishes a couple.",
+  "sources": [
+    "https://media.glaad.org/wp-content/uploads/2020/07/10053020/GLAAD-2020-Studio-Responsibility-Index-231.pdf#page=35",
+    "https://assets.scriptslug.com/live/pdf/scripts/how-to-train-your-dragon-the-hidden-world-2019.pdf?v=1729114927#page=50",
+    "https://assets.scriptslug.com/live/pdf/scripts/how-to-train-your-dragon-the-hidden-world-2019.pdf?v=1729114927#page=102"
+  ],
+  "proposed_score": null,
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Verify the wedding staging against the 2019 release. Keep creator comments about the 2014 sequel separate."
+}

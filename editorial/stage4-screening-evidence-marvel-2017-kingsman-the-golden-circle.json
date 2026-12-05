@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2017-kingsman-the-golden-circle",
+  "title": "Kingsman: The Golden Circle",
+  "year": 2017,
+  "version": "2017 UK home-entertainment version",
+  "checked_at": "2026-12-01",
+  "observation": "Elton offers Harry a backstage pass if he saves the world. The BBFC separately documents a homophobic insult.",
+  "classification": "documented_innuendo_and_insult",
+  "parental_content_note": "Elton offers Harry a backstage pass if he saves the world. The BBFC separately documents a homophobic insult.",
+  "sources": [
+    "https://www.imdb.com/title/tt4649466/quotes",
+    "https://www.bbfc.co.uk/release/kingsman-the-golden-circle-q29sbgvjdglvbjpwwc0zotexoty"
+  ],
+  "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
+  "context": "The pass is offered as a joke. Neither the joke nor the insult establishes a relationship between the characters.",
+  "proposed_score": null,
+  "score_status": "undetermined",
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Locate the insult, its speaker and its target in UK-release captions and check the surrounding exchange."
+}

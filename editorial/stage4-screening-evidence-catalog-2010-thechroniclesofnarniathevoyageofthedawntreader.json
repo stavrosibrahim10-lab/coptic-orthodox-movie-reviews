@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2010-thechroniclesofnarniathevoyageofthedawntreader",
+  "title": "The Chronicles of Narnia: The Voyage of the Dawn Treader",
+  "year": 2010,
+  "version": "Original 2010 English-language theatrical feature; 20th Century Studios and Apple TV list 1h53m, while Australian classification lists 112 minutes and Common Sense Media lists 115 minutes. The exact-edition discrepancy is retained.",
+  "checked_at": "2026-12-03",
+  "observation": "Lucy, Edmund, and their cousin Eustace's family relationships and cooperation are central. Common Sense Media documents one brief scene of a couple flirting and embracing; it also notes that Caspian and Edmund appear taken with a star who manifests as a woman, and that Lucy struggles with wishing she were as beautiful and attractive to the opposite sex as Susan. These are brief attraction/appearance themes, not evidence of advocacy or identity claims.",
+  "source_scope": "20th Century Studios and Apple TV identify the released 2010 feature. Common Sense Media provides scene-level relationship details, while the Australian Council on Children and the Media records no sexual references or activity of concern; neither is a complete transcript. No full-film screening was performed.",
+  "sources": [
+    "https://family.20thcenturystudios.com/movies/the-chronicles-of-narnia-the-voyage-of-the-dawn-treader",
+    "https://www.commonsensemedia.org/movie-reviews/the-chronicles-of-narnia-the-voyage-of-the-dawn-treader",
+    "https://tv.apple.com/us/movie/the-chronicles-of-narnia-the-voyage-of-the-dawn-treader/umc.cmc.5v3x5ijyeuj3255sp9o4bpmbq",
+    "https://childrenandmedia.org.au/movie-reviews/movies/the-chronicles-of-narnia-the-voyage-of-the-dawn-treader"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Sibling/cousin bonds are central; flirting, attraction, and appearance-related material is brief according to the cited guide, but exact duration and all dialogue remain unmeasured.",
+  "next_step": "Resolve the 112/113/115-minute edition listings and review complete captions or the matched full feature to enumerate all attraction and relationship dialogue."
+}

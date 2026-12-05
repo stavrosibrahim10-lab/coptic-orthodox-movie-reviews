@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2018-venom",
+  "title": "Venom",
+  "year": 2018,
+  "version": "2018 Venom English-language feature; original feature release targeted, playback edition unverified",
+  "checked_at": "2026-12-02",
+  "observation": "Anne, bonded with the symbiote, kisses Eddie during his rescue and the symbiote returns to him. When Eddie later asks Anne about the kiss she credits his symbiote companion with the idea.",
+  "source_scope": "One rescue and a later verbal callback. The transfer, Anne’s participation and the callback are distinct; the sequence does not settle any character’s orientation.",
+  "sources": [
+    "https://www.imdb.com/title/tt1270797/parentalguide/",
+    "https://www.youtube.com/watch?v=os07Kkrz2hQ",
+    "https://transcripts.foreverdreaming.org/viewtopic.php?t=37717"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the rescue image and the later conversation against the released 2018 feature; keep the sequels separate."
+}

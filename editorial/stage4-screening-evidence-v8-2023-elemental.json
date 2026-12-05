@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "movie_id": "v8-2023-elemental",
+  "title": "Elemental",
+  "year": 2023,
+  "observation": "At dinner Wade introduces Lake as his sibling and identifies Ghibli as Lake’s girlfriend. The two are guests at the family meal.",
+  "parental_content_note": "Brief same-sex relationship reference during a family dinner.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/elemental-2023/",
+    "https://8flix.com/assets/screenplays/e/tt15789038/Elemental-2023-screenplay.pdf#page=82",
+    "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=78"
+  ],
+  "checked_at": "2026-12-02",
+  "version": "2023 feature as described by cited reviews; exact cut not independently screened",
+  "source_scope": "The screenplay identifies the introduction (printed p. 81). The film-specific guide corroborates the relationship. Neither establishes a full count of appearances. GLAAD’s retrospective review of the released film independently calls the family introduction brief and identifies Ghibli as Lake’s girlfriend.",
+  "prior_ledger_score": 1,
+  "proposed_score": 1,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the released dinner sequence and later crowd/family scenes for recurrence.",
+  "full_film_screened": false,
+  "prominence": "Independent retrospective release review supports an incidental reference. Exact duration and background appearances remain unmeasured.",
+  "score_status": "source_supported_prominence_estimate_pending_independent_review"
+}

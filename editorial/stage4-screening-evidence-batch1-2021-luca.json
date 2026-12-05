@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-2021-luca",
+  "title": "Luca",
+  "year": 2021,
+  "version": "2021 feature described by linked sources; exact cut not independently played",
+  "checked_at": "2026-11-30",
+  "observation": "Some commentators interpret the sea-monster story allegorically; the cited review describes Luca and Alberto as childhood friends and quotes the director describing the story as platonic.",
+  "classification": "interpretation_not_confirmed_onscreen_relationship",
+  "parental_content_note": "Some commentators interpret the sea-monster story allegorically; the cited review describes Luca and Alberto as childhood friends and quotes the director describing the story as platonic.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/luca-2021/"
+  ],
+  "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Review the released film; distinguish audience interpretation from explicit on-screen romance and verify any other relevant scenes."
+}

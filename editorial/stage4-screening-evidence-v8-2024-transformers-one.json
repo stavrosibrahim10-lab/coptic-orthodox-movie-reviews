@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "movie_id": "v8-2024-transformers-one",
+  "title": "Transformers One",
+  "year": 2024,
+  "version": "2024 English-language animated feature; BBFC UK 2D and 3D versions are 103m54s, and Common Sense Media lists 104 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Orion Pax and D-16 begin as best friends described as close as brothers; their moral conflict turns them into Optimus Prime and Megatron, sworn enemies. Elita-1 is their capable former supervisor and teammate.",
+  "source_scope": "BBFC establishes the exact UK runtime. Common Sense Media, Apple TV and Plugged In identify the friendship-to-enmity arc and team roles. None is a complete caption inventory, and no playback was performed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/transformers-one-q29sbgvjdglvbjpwwc0xmde5odg1",
+    "https://www.commonsensemedia.org/movie-reviews/transformers-one",
+    "https://tv.apple.com/us/movie/transformers-one/umc.cmc.6bimuckp73g2dnlk9uxx9cu9x",
+    "https://www.pluggedin.com/movie-reviews/transformers-one-2024/"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "The male friendship and its breakdown are central; Elita’s relationship to them is professional and team-based in the cited sources. Other relationship content remains unverified.",
+  "next_step": "Review the 103m54s version or complete captions for all relationship language and visually framed attraction before proposing prominence."
+}

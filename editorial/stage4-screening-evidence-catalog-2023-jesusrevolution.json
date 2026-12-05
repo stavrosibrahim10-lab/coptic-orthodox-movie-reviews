@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2023-jesusrevolution",
+  "title": "Jesus Revolution",
+  "year": 2023,
+  "version": "Original 2023 English-language theatrical feature; platform and guide listings vary between 119 and 120 minutes, so the one-minute discrepancy is preserved pending edition-level verification.",
+  "checked_at": "2026-12-03",
+  "observation": "Greg Laurie and Cathe's developing romance is recurring. Detailed guides document a tender or passionate kiss, cuddling, and lying together while holding hands. Guides also note dialogue about marriage and marriages ending. Family relationships and church-community bonds are major narrative elements. The record does not infer identity or advocacy from characters' appearance, social setting, or source silence.",
+  "source_scope": "Apple TV and Google Play identify the released feature but differ by one minute. Common Sense Media, Kids-In-Mind, and the IMDb parental guide provide scene-level relationship findings; no complete-caption or full-film screening was performed.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/jesus-revolution",
+    "https://kids-in-mind.com/j/jesus-revolution-parents-guide-movie-review-rating.htm",
+    "https://www.imdb.com/title/tt10098448/parentalguide/",
+    "https://tv.apple.com/us/movie/jesus-revolution/umc.cmc.35bin4eomposk8cr6twdgth59",
+    "https://play.google.com/store/movies/details/Jesus_Revolution?id=1QxsbbKxT7M.P"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Greg and Cathe's romance is recurring and connected to the main narrative; exact scene count, duration, and all marriage references remain unmeasured.",
+  "next_step": "Resolve the 119/120-minute edition discrepancy, then review complete captions or the matched feature to inventory all romantic and marriage dialogue."
+}

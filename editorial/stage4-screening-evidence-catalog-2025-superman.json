@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2025-superman",
+  "title": "Superman",
+  "year": 2025,
+  "version": "Original 2025 English-language theatrical feature; BBFC lists the 2D/ScreenX feature at 129m14s, consistent with 129-minute platform listings.",
+  "checked_at": "2026-12-03",
+  "observation": "Clark Kent/Superman and Lois Lane are an established romantic couple. Detailed guides document flirting and several kisses, including a passionate kiss in which Clark lifts Lois onto a counter. A separate dialogue scene questions whether their relationship can work. These are on-screen relationship findings; they are not classified as harmful merely because they depict a relationship.",
+  "source_scope": "BBFC and Apple TV establish the exact 2025 feature and runtime. Common Sense Media and Kids-In-Mind describe relationship scenes, but neither source is a complete transcript and no full-film screening was performed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/superman-q29sbgvjdglvbjpwwc0xmdi2mdaz",
+    "https://www.commonsensemedia.org/movie-reviews/superman",
+    "https://kids-in-mind.com/s/superman-2025-parents-guide-movie-review-rating.htm",
+    "https://tv.apple.com/us/movie/superman/umc.cmc.21bcbvncmlxz9o7gtxlxfe771"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "The Clark–Lois relationship recurs and is materially connected to the main plot, but its exact screen time and total scene count remain unmeasured.",
+  "next_step": "Review complete captions or the 129m14s feature to enumerate every relationship/identity reference and determine prominence without extrapolating from guide silence."
+}

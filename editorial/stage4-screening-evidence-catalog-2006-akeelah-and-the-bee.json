@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2006-akeelah-and-the-bee",
+  "title": "Akeelah and the Bee",
+  "year": 2006,
+  "version": "2006 English-language theatrical feature; BBFC lists 112m47s and Common Sense Media lists 112 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Javier has a crush on Akeelah and unexpectedly kisses her chastely on the cheek; a joking reference to sexual harassment follows. Akeelah's relationships with her mother, coach, neighborhood and fellow spellers are more central.",
+  "source_scope": "BBFC confirms the exact UK feature runtime. Common Sense Media, Plugged In and Kids-In-Mind independently describe the youthful crush/kiss and broader relationship context. No complete-caption screen was performed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/akeelah-and-the-bee-q29sbgvjdglvbjpwwc0znzi4nzg",
+    "https://www.commonsensemedia.org/movie-reviews/akeelah-and-the-bee",
+    "https://www.pluggedin.com/movie-reviews/akeelahandthebee/",
+    "https://kids-in-mind.com/a/akeelahandthebee.htm"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "One brief youthful crush/kiss is corroborated; family, mentor and community bonds dominate. Total relationship-dialogue frequency remains uncounted.",
+  "next_step": "Review the 112m47s edition or captions around Javier's party and search the remaining dialogue before assigning prominence."
+}

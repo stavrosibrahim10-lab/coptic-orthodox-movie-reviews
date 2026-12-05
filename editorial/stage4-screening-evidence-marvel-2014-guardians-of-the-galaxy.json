@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2014-guardians-of-the-galaxy",
+  "title": "Guardians of the Galaxy",
+  "year": 2014,
+  "version": "Guardians of the Galaxy (2014), original English-language feature; released scene accounts, exact playback copy unverified",
+  "checked_at": "2026-12-02",
+  "observation": "Quill shares his headphones with Gamora, moves closer as music plays, and she interrupts his attempted kiss with a knife and a warning.",
+  "source_scope": "The scene account identifies an attempted kiss; the indexed character dialogue corroborates the rebuff. This describes Quill’s advance without presuming reciprocal consent.",
+  "prominence": "One documented attempted kiss.",
+  "sources": [
+    "https://abbiericeyfilm.wordpress.com/2018/01/18/critical-analysis-guardians-of-the-galaxy/",
+    "https://www.imdb.com/title/tt2015381/characters/nm0757855/"
+  ],
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Compare the Knowhere encounter with subsequent Quill–Gamora interactions in the original 2014 feature. Exclude sequel scenes."
+}

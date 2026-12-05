@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "researched-how-to-train-your-dragon-2025",
+  "title": "How to Train Your Dragon",
+  "year": 2025,
+  "version": "2025 English-language live-action feature; 125-minute release identified by the New Zealand Classification Office and Common Sense Media.",
+  "checked_at": "2026-12-03",
+  "observation": "A detailed parental guide records crushes and a kiss, plus a humorous reference to a breastplate. The central Hiccup-Stoick relationship is father and son, while Hiccup’s bond with Toothless is a non-romantic friendship.",
+  "source_scope": "The classification record and parental guide identify the 125-minute live-action remake. The indexed romance entry does not identify every participant or establish release-wide coverage.",
+  "sources": [
+    "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/how-to-train-your-dragon-2025/",
+    "https://www.commonsensemedia.org/movie-reviews/how-to-train-your-dragon-2025",
+    "https://tv.apple.com/us/movie/how-to-train-your-dragon/umc.cmc.6xnfodk272f9zoyd6y7rlu4tw"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "The documented crushes and kiss are minor beside the central family and friendship story. Exact scene count remains unknown.",
+  "next_step": "Check the 125-minute feature or captions to identify the kiss participants and review all relationship dialogue."
+}

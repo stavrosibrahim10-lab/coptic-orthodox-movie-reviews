@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2003-daredevil",
+  "title": "Daredevil",
+  "year": 2003,
+  "version": "Original 2003 theatrical feature; BBFC records a 103m04s cinema submission and a 99m16s home record explicitly labeled theatrical cut. The later director's cut is outside this evidence record.",
+  "checked_at": "2026-12-04",
+  "observation": "A non-explicit sexual encounter and brief female breast nudity occur. A rape trial includes the accused claiming that the complainant enjoyed the encounter while photographs show her beaten and bruised and she cries. The sexual-violence allegation is recorded as courtroom context, not as endorsement or consensual romance.",
+  "source_scope": "BBFC establishes the original cinema release and shorter home theatrical cut. Common Sense Media supplies the non-explicit sexual encounter, nudity and rape-trial context. No complete captions or full-feature visual review was available, and findings are not extended to the director's cut.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/daredevil-q29sbgvjdglvbjpwwc0zntk5mjm",
+    "https://www.commonsensemedia.org/movie-reviews/daredevil"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "A sexual encounter, brief nudity and a serious courtroom sexual-violence allegation are established, but exact duration, surrounding dialogue and all relationship scenes remain unverified.",
+  "next_step": "Pin the 103m04s cinema or 99m16s home theatrical master and review complete captions and visuals for the encounter, courtroom testimony and every Matt-Elektra relationship scene; assess the director's cut separately if it is the catalog edition."
+}

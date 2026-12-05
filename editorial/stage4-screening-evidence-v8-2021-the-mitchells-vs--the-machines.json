@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "v8-2021-the-mitchells-vs--the-machines",
+  "title": "The Mitchells vs. the Machines",
+  "year": 2021,
+  "version": "2021 Sony animated feature released on Netflix",
+  "checked_at": "2026-12-02",
+  "observation": "On a family video call, Katie’s mother asks whether Katie and Jade are officially together and whether Jade will visit for Thanksgiving.",
+  "source_scope": "The family’s question establishes dating context near the ending. It does not itself supply Katie’s answer or an identity label.",
+  "sources": [
+    "https://f004.backblazeb2.com/file/screenplays/posts/the-mitchells-vs-the-machines-2021/scripts/The%20Mitchells%20vs.%20the%20Machines%20-%20Release.pdf#page=152",
+    "https://clip.cafe/the-mitchells-vs-the-machines-2021/thats-katie-are-eating-enough-hows-classes/",
+    "https://www.sonypicturesanimation.com/index.php/projects/films/themitchellsvsthemachines"
+  ],
+  "prior_ledger_score": 1,
+  "proposed_score": 1,
+  "score_status": "evidence_supported_prominence_estimate_pending_independent_review",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Verify the final call and any earlier mentions or visual details in the Netflix edition before settling prominence."
+}

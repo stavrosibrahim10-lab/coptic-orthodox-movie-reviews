@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2002-thelordoftheringsthetwotowers",
+  "title": "The Lord of the Rings: The Two Towers",
+  "year": 2002,
+  "version": "Original 2002 English-language theatrical feature; BBFC lists the 2D cinema version at 179m9s. Extended editions are not treated as interchangeable.",
+  "checked_at": "2026-12-03",
+  "observation": "Arwen considers giving up immortality because of her committed relationship with Aragorn. Éowyn is attracted to Aragorn. These are separate relationship threads within a story dominated by war, fellowship and loyalty.",
+  "source_scope": "BBFC establishes the 179m9s theatrical version. Common Sense Media identifies the Aragorn-Arwen commitment and a separate attraction between two characters. No extended-edition material, complete captions or full-film playback was reviewed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/the-lord-of-the-rings-the-two-towers-q29sbgvjdglvbjpwwc0zndg0ota",
+    "https://www.commonsensemedia.org/movie-reviews/the-lord-of-the-rings-the-two-towers"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Aragorn-Arwen commitment and Éowyn's attraction are recurring secondary threads; fellowship and war remain central. Exact frequency is uncounted.",
+  "next_step": "Screen the 179m9s theatrical version or complete theatrical captions, count both relationship threads and keep extended-edition scenes separate."
+}

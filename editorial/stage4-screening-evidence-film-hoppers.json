@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-hoppers",
+  "title": "Hoppers",
+  "year": 2026,
+  "version": "2026 English-language animated feature; Disney and Common Sense Media list 105 minutes, while BBFC records a 104m26s home submission.",
+  "checked_at": "2026-12-04",
+  "observation": "A male animal misunderstands a female animal's words as a proposal and says that he is married to his job and too old for her. Birds flirt with lines such as 'What's up?' and 'Nice feathers.' BBFC also reports comic mating references and creatures flirting. A human man appears in underwear or as a shower silhouette in nonsexual context.",
+  "source_scope": "Disney and BBFC establish the released feature and runtime. BBFC, Common Sense Media and Kids-In-Mind independently describe the flirting, mating or mistaken-proposal material. No source supplies complete captions or a full visual inventory.",
+  "sources": [
+    "https://movies.disney.com/hoppers",
+    "https://www.bbfc.co.uk/release/hoppers-q29sbgvjdglvbjpwwc0xmteyndmy",
+    "https://www.commonsensemedia.org/movie-reviews/hoppers",
+    "https://kids-in-mind.com/h/hoppers-parents-guide-movie-review-rating.htm"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Brief comic proposal confusion, mating references and bird flirting are documented. Frequency, speakers across all scenes and any background relationship imagery remain unverified.",
+  "next_step": "Review complete captions and visuals for the 104m26s/105-minute release, especially animal assemblies, bird scenes and the conclusion, before assigning prominence."
+}

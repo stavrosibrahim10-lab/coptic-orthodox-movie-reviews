@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2014-x-men-days-of-future-past",
+  "title": "X-Men: Days of Future Past",
+  "year": 2014,
+  "version": "X-Men: Days of Future Past (2014), original English-language feature; released scene accounts, exact playback copy unverified",
+  "checked_at": "2026-12-02",
+  "observation": "Mystique takes President Nixon’s appearance in Washington and shoots Magneto while cameras are present.",
+  "source_scope": "Release-week reporting ties the impersonation to the assassination plot. The character uses a disguise; the event does not declare an identity or relationship. The later Rogue Cut has additional material.",
+  "prominence": "A plot-critical use of shape-shifting in the theatrical climax.",
+  "sources": [
+    "https://ew.com/article/2014/05/23/x-men-ending-future-past/",
+    "https://www.movie-censorship.com/report.php?ID=847564&Page=2"
+  ],
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Match viewing copy to the 2014 theatrical edition. Check the other disguises and spoken references there before considering the Rogue Cut separately."
+}

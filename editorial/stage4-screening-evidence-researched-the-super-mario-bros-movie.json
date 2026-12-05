@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "movie_id": "researched-the-super-mario-bros-movie",
+  "title": "The Super Mario Bros. Movie",
+  "year": 2023,
+  "version": "The Super Mario Bros. Movie (2023), English-language theatrical feature targeted. Exact playback copy unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Bowser rehearses a marriage proposal while his wizard plays Peach’s part. Later Peach agrees to the wedding under threat to the Toads.",
+  "source_scope": "The rehearsal is a gag within the larger coerced-wedding plot. Playing the prospective bride in rehearsal establishes a role, not a relationship.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/super-mario-bros-movie-2023/",
+    "https://themoviespoiler.com/movies/the-super-mario-bros-movie/"
+  ],
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check both the rehearsal and actual proposal in the 2023 animated release, recording their different participants and the threat."
+}

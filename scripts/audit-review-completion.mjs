@@ -25,7 +25,9 @@ for (const file of readdirSync(editorialDir).filter(name => /^review-drafts-.*\.
 }
 
 const screening = new Map();
+const screeningNotes = new Map();
 const stage4 = new Map();
+const stage4Content = new Map();
 function addScreening(records, scoreKey, provenance, sourceCheck) {
   for (const record of records) {
     const score = record[scoreKey];
@@ -36,10 +38,21 @@ function addScreening(records, scoreKey, provenance, sourceCheck) {
 }
 const readEditorial = name => JSON.parse(readFileSync(new URL(name, editorialDir), 'utf8'));
 const rollingArg = process.argv.find(arg => arg.startsWith('--rolling='));
-if (rollingArg) {
-  const rolling = JSON.parse(readFileSync(rollingArg.slice('--rolling='.length), 'utf8'));
+{
+  const rolling = rollingArg
+    ? JSON.parse(readFileSync(rollingArg.slice('--rolling='.length), 'utf8'))
+    : readEditorial('lgbtq-audit-checkpoint.json');
+  for (const note of rolling.screening_note_reconciliation ?? []) {
+    if (screeningNotes.has(note.movie_id)) throw new Error(`Duplicate screening note ${note.movie_id}`);
+    screeningNotes.set(note.movie_id, note);
+  }
   for (const batch of rolling.stage4_batches ?? []) {
-    for (const film of batch.films) stage4.set(film.movie_id, `batch ${batch.number}: ${film.status}`);
+    for (const film of batch.films) {
+      stage4.set(film.movie_id, `batch ${batch.number}: ${film.status}`);
+      if (film.content_categories) {
+        stage4Content.set(film.movie_id, {...stage4Content.get(film.movie_id), ...film.content_categories});
+      }
+    }
   }
   addScreening(rolling.batches.flatMap(batch => batch.films), 'proposed_score', 'rolling_proposal',
     record => record.sources?.some(sourceUrl));
@@ -81,7 +94,11 @@ for (const [id, {film, review: baseline, type}] of films) {
 
   const review = proposal?.proposal ?? baseline;
   const warnings = proposal?.proposal.contentEvidence ?? supplementalContentEvidenceById[id] ?? seedEvidence[id];
-  const categories = Object.fromEntries(keys.map(key => [key, sourceBackedCategory(warnings?.content_categories?.[key])]));
+  const categories = Object.fromEntries(keys.map(key => {
+    const baselineCategory = sourceBackedCategory(warnings?.content_categories?.[key]);
+    const auditCategory = sourceBackedCategory(stage4Content.get(id)?.[key]);
+    return [key, baselineCategory === 'open' ? auditCategory : baselineCategory];
+  }));
   const issues = [];
   if (!review) {
     issues.push('review_missing');
@@ -105,6 +122,7 @@ for (const [id, {film, review: baseline, type}] of films) {
     : sourceUrl(review?.patristic?.url) ? 'attribution_requires_exact_text_check' : 'open';
   if (Object.values(categories).includes('open')) issues.push('content_evidence_open');
   if (score === null) issues.push('on_screen_lgbtq_screening_open');
+  if (screeningNotes.get(id)?.release_reconciled !== true || score === null) issues.push('independent_screening_review_open');
   if (!hasText(review?.reflection)) issues.push('reflection_missing');
   if (!kjv) issues.push('kjv_text_missing');
   if (!review?.biblicalParallels?.length) issues.push('film_specific_biblical_parallel_missing');
@@ -115,7 +133,10 @@ for (const [id, {film, review: baseline, type}] of films) {
 }
 for (const id of proposals.keys()) if (!films.has(id)) throw new Error('Proposal has unknown id ' + id);
 
+for (const id of screeningNotes.keys()) if (!films.has(id)) throw new Error(`Unknown screening note ${id}`);
+
 const counts = {
+  linkedScreeningNotes: screeningNotes.size,
   catalog: rows.length,
   marvelAdditions: rows.filter(row => row.type === 'marvel_addition').length,
   proposedDrafts: proposals.size,
@@ -125,6 +146,7 @@ const counts = {
   allSixCategoriesSourceLinked: rows.filter(row => !Object.values(row.categories).includes('open')).length,
   missingAnyContentCategory: rows.filter(row => Object.values(row.categories).includes('open')).length,
   noLgbtqScoreInAuditedFiles: rows.filter(row => row.lgbtqScore === null).length,
+  unresolvedReleaseScreenings: rows.filter(row => row.issues.includes('independent_screening_review_open')).length,
   priorRecordedStudioScores: rows.filter(row => row.screeningSource.startsWith('prior_studio_snapshot')).length,
   filmSpecificBiblicalParallelMissing: rows.filter(row => row.issues.includes('film_specific_biblical_parallel_missing')).length,
   patristicQuoteRequiresReview: rows.filter(row => row.issues.includes('patristic_quote_requires_review')).length,
@@ -135,9 +157,9 @@ const counts = {
 if (process.argv.includes('--summary')) {
   process.stdout.write(JSON.stringify(counts, null, 2) + '\n');
 } else {
-  const columns = ['id', 'title', 'year', 'catalog_group', 'draft', 'studio_draft_validator', 'lgbtq_score', 'lgbtq_record', 'kjv_guiding_text', 'patristic', ...keys, 'open_checks', 'stage4_evidence_audit'];
+  const columns = ['id', 'title', 'year', 'catalog_group', 'draft', 'studio_draft_validator', 'lgbtq_score', 'lgbtq_record', 'kjv_guiding_text', 'patristic', ...keys, 'open_checks', 'screening_note_review', 'screening_note_proposed_prominence', 'stage4_evidence_audit'];
   const lines = rows.map(row => [row.id, row.title, row.year, row.type, row.draft,
     row.draftChecks ? 'pass' : 'open', row.lgbtqScore ?? 'unverified', row.screeningSource, row.kjv ? 'available' : 'open',
-    row.patristic, ...keys.map(key => row.categories[key]), row.issues.join(' | '), stage4.get(row.id) ?? '']);
+    row.patristic, ...keys.map(key => row.categories[key]), row.issues.join(' | '), screeningNotes.get(row.id)?.review_status ?? '', screeningNotes.get(row.id)?.proposed_prominence ?? '', stage4.get(row.id) ?? '']);
   process.stdout.write([columns, ...lines].map(line => line.join('\t')).join('\n') + '\n');
 }

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2008-next-avengers-heroes-of-tomorrow",
+  "title": "Next Avengers: Heroes of Tomorrow",
+  "year": 2008,
+  "version": "2008 animated feature",
+  "checked_at": "2026-12-05",
+  "observation": "The guide describes two young characters competing for the attention of the team's girl superhero by flirting.",
+  "source_scope": "Common Sense Media editorial parental-guide relationship section directly inspected; IMDb guide located but not independently verified. Exact cut, captions and complete visuals not confirmed.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/next-avengers-heroes-of-tomorrow",
+    "https://www.imdb.com/title/tt1259998/parentalguide/"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; no claim of film-wide presence or absence beyond described source scope.",
+  "next_step": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
+}

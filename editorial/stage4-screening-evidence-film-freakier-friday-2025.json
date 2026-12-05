@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-freakier-friday-2025",
+  "title": "Freakier Friday",
+  "year": 2025,
+  "version": "2025 feature described by linked sources; exact cut not independently played",
+  "checked_at": "2026-11-30",
+  "observation": "The reviewer reports a Pride flag being waved during a school scene. A flag does not establish the identity of a character.",
+  "classification": "documented_symbol",
+  "parental_content_note": "The reviewer reports a Pride flag being waved during a school scene. A flag does not establish the identity of a character.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/freakier-friday-2025/"
+  ],
+  "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Independently locate the school scene and establish its context and duration."
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2015-minions",
+  "title": "Minions",
+  "year": 2015,
+  "version": "Original 2015 animated theatrical feature, rated PG. Common Sense Media lists 91 minutes and a July 10, 2015 US theatrical date.",
+  "checked_at": "2026-12-03",
+  "observation": "Scarlet Overkill and her husband Herb are an established married couple. A release screenplay describes them becoming absorbed in each other and nearly kissing before Stuart laughs at them. Detailed guides also document Stuart imitating the couple's kissing, brief rear/thong gags and a Minion mistaking a fire hydrant for another Minion. These are comic or marital scenes and do not support an identity inference.",
+  "source_scope": "Common Sense Media identifies the 91-minute feature and content categories. The published release screenplay supplies scene context for Scarlet and Herb. IMDb's guide offers supplementary user-contributed descriptions. No complete film or captions were reviewed.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/minions",
+    "https://f004.backblazeb2.com/file/screenplays/posts/minions-2015/scripts/Minions%20-%20Release.pdf",
+    "https://www.imdb.com/title/tt2293640/parentalguide/"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Scarlet and Herb's marriage recurs as part of the villain plot; the documented mimicry and body-humor moments are brief. Frequency remains unmeasured.",
+  "next_step": "Review complete captions and the matched 91-minute release for all Scarlet/Herb scenes and visual-only gags before assigning prominence."
+}

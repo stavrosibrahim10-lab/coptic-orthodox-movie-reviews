@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2021-ronsgonewrong",
+  "title": "Ron's Gone Wrong",
+  "year": 2021,
+  "version": "Original 2021 English-language theatrical animated feature; BBFC lists approximately 103 minutes, while Common Sense Media and Apple TV list 106–107 minutes, indicating an edition or rounding discrepancy that remains open.",
+  "checked_at": "2026-12-03",
+  "observation": "Barney is a socially isolated 11-year-old living with his father and grandmother. His developing friendship with Ron is the central relationship, set against peer bullying and technology-mediated social relationships. BBFC states that bullying is portrayed negatively and perpetrators eventually recognize it as inappropriate. A guide labels sex/romance as not present, but that category label is not treated as proof of absence because no complete transcript or full-film screening was performed.",
+  "source_scope": "BBFC, Apple TV, Australian classification, Common Sense Media, and the IMDb parental guide identify the 2021 feature and describe friendship, family, bullying, and social-media context. The runtime listings conflict and the guides are not complete transcripts.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/rons-gone-wrong-q29sbgvjdglvbjpwwc01mze0mjy",
+    "https://www.commonsensemedia.org/movie-reviews/rons-gone-wrong",
+    "https://www.imdb.com/title/tt7504818/parentalguide/",
+    "https://tv.apple.com/us/movie/rons-gone-wrong/umc.cmc.75t5f0e7lid2rslfho07lgbrx",
+    "https://www.classification.gov.au/titles/rons-gone-wrong"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Friendship, family, and peer/social-media relationships are central. Romance and identity-related content remain unverified rather than conclusively absent.",
+  "next_step": "Match the 103/106–107-minute editions and review complete captions or the full matched feature before assigning a screening score."
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2024-kungfupanda4",
+  "title": "Kung Fu Panda 4",
+  "year": 2024,
+  "version": "2024 English-language animated feature; BBFC lists a 2D home-entertainment/VOD version at 89m45s and a ScreenX cinema version at 93m45s. The catalog cut is not yet identified.",
+  "checked_at": "2026-12-03",
+  "observation": "Po travels with Zhen in a mentor-and-companion relationship. Po's adoptive father Mr. Ping and biological father Li Shan unite in love and concern for their son. A fish calls them 'goose dads' and 'panda dads'; the detailed source explicitly says the film does not present the two fathers as a couple.",
+  "source_scope": "BBFC distinguishes the 89m45s 2D and 93m45s ScreenX versions. Plugged In describes the father-son context and quoted 'dads' line while distinguishing co-parental concern from romance. No full-film or caption inventory was completed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/kung-fu-panda-4-q29sbgvjdglvbjpwwc0xmde4mjqy",
+    "https://www.pluggedin.com/movie-reviews/kung-fu-panda-4-2024/",
+    "https://www.commonsensemedia.org/movie-reviews/kung-fu-panda-4"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Po-Zhen mentorship and Po's relationship with both fathers recur. The 'dads' exchange is brief; no identity inference is made.",
+  "next_step": "Identify the catalog cut, review complete captions for the 'dads' exchange and all relationship references, and keep ScreenX duration differences explicit."
+}

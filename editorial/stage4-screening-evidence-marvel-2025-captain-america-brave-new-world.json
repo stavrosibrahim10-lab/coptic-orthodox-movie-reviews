@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2025-captain-america-brave-new-world",
+  "title": "Captain America: Brave New World",
+  "year": 2025,
+  "version": "Original 2025 theatrical feature; BBFC records 118m23s for ScreenX and 3D cinema submissions, while Common Sense Media lists 118 minutes.",
+  "checked_at": "2026-12-04",
+  "observation": "Red Hulk appears shirtless. A conversational exchange between Ruth and Sam suggests that Ruth finds Joaquín attractive; the available guide does not establish a relationship or give complete dialogue context.",
+  "source_scope": "BBFC establishes the 118m23s theatrical submissions. Common Sense Media supplies the shirtless-appearance and attraction-exchange observations. Neither source is a complete caption transcript or full visual inventory.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/captain-america-brave-new-world-q29sbgvjdglvbjpwwc0xmdiyodmz",
+    "https://www.commonsensemedia.org/movie-reviews/captain-america-brave-new-world"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "The evidence supports a brief possible-attraction exchange and shirtless fantasy presentation, but relationship status, scene duration and overall prominence remain unverified.",
+  "next_step": "Pin the catalog master to the relevant 118m23s 2D/3D/ScreenX or home edition and review complete captions and visuals for the Ruth-Sam-Joaquín exchange and other interpersonal scenes."
+}

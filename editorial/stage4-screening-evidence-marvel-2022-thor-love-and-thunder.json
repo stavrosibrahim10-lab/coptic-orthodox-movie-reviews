@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2022-thor-love-and-thunder",
+  "title": "Thor: Love and Thunder",
+  "year": 2022,
+  "version": "2022 feature described by linked sources; exact cut not independently played",
+  "checked_at": "2026-11-30",
+  "observation": "Valkyrie recalls relationships with women and kisses a woman's hand. Korg describes his two fathers and is shown with Duane in the ending.",
+  "classification": "documented_relationship_references",
+  "parental_content_note": "Valkyrie recalls relationships with women and kisses a woman's hand. Korg describes his two fathers and is shown with Duane in the ending.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/thor-love-and-thunder/",
+    "https://childrenandmedia.org.au/movie-reviews/movies/thor-love-and-thunder",
+    "https://www.bbfc.co.uk/release/thor-love-and-thunder-q29sbgvjdglvbjpwwc0xmda0mty4"
+  ],
+  "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Confirm the referenced scenes and cut; the BBFC record identifies the 119-minute release, not all individual relationship scenes."
+}

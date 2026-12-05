@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2018-deadpool-2",
+  "title": "Deadpool 2",
+  "year": 2018,
+  "version": "US R-rated theatrical release; excludes extended and PG-13 recuts",
+  "checked_at": "2026-12-01",
+  "observation": "Negasonic introduces Yukio as her girlfriend to Wade. They also take part in the superhero action.",
+  "classification": "documented_relationship",
+  "parental_content_note": "Negasonic introduces Yukio as her girlfriend to Wade. They also take part in the superhero action.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/deadpool-2/",
+    "https://media.glaad.org/wp-content/uploads/2019/05/25203346/GLAAD-2019-Studio-Responsibility-Index-148.pdf#page=13"
+  ],
+  "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
+  "context": "A relationship between supporting characters is explicit. Their work as teammates is distinct from the time spent portraying their relationship.",
+  "proposed_score": 2,
+  "score_status": "tentative_prominence_only",
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check the R-rated cut for other references, particularly Wade’s jokes, before fixing overall prominence."
+}

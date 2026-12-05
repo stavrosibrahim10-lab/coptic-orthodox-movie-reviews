@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "review-wicked-2024",
+  "title": "Wicked",
+  "year": 2024,
+  "version": "2024 theatrical Wicked, part one; digital extras and the sequel excluded",
+  "checked_at": "2026-12-02",
+  "observation": "As Fiyero arrives, students of different genders look admiringly at him. The theatrical guide describes students looking at his backside.",
+  "source_scope": "The documented group reaction is brief. A bonus scene of Galinda meeting Pfannee was deleted from the theatrical feature. Clothing or mannerisms do not identify anyone’s orientation.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/wicked-2024/",
+    "https://ew.com/watch-ariana-grande-glinda-meet-bowen-yang-deleted-scene-wicked-exclusive-8767149"
+  ],
+  "prior_ledger_score": 1,
+  "proposed_score": 1,
+  "score_status": "tentative_prominence_for_independent_review",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check which students are visible in the arrival sequence before attributing a specific look to Pfannee."
+}

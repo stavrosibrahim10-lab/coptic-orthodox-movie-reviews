@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2008-the-incredible-hulk",
+  "title": "The Incredible Hulk",
+  "year": 2008,
+  "version": "Original 2008 theatrical feature; BBFC records 112m05s cinema and 107m35s home versions. Later extended edits are outside this record.",
+  "checked_at": "2026-12-04",
+  "observation": "Bruce and Betty kiss while partly clothed. Bruce ends the encounter because increased excitement and heart rate could trigger his transformation. The scene is relationship and transformation context; no identity inference is made.",
+  "source_scope": "BBFC establishes the cinema/home versions and explicitly records the kissing and 'can't get too excited' reference. Common Sense Media independently describes the semi-clothed kissing context. No complete captions or full-cut viewing was available.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/the-incredible-hulk-q29sbgvjdglvbjpwwc0znje4mjy",
+    "https://www.commonsensemedia.org/movie-reviews/the-incredible-hulk"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "One intimate kissing scene and its transformation-related dialogue are corroborated; film-wide frequency and background relationship content remain unknown.",
+  "next_step": "Pin the catalog cinema or home master and review complete captions and visuals, including every Bruce-Betty interaction, before assigning prominence."
+}

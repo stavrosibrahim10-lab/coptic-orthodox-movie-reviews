@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "bbfc-2014-the-lego-movie",
+  "title": "The Lego Movie",
+  "year": 2014,
+  "version": "2014 English-language animated feature; BBFC UK 2D version 100m26s and 3D version 100m27s.",
+  "checked_at": "2026-12-03",
+  "observation": "Emmet develops a crush on Wyldstyle while she is dating Batman. The relationship triangle is supporting material alongside their mission and teamwork.",
+  "source_scope": "BBFC identifies the UK runtime. Common Sense Media explicitly describes Emmet’s crush and Wyldstyle’s relationship with Batman. No full-film or caption review was performed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/the-lego-movie-q29sbgvjdglvbjpwwc0zota2mdu",
+    "https://www.commonsensemedia.org/movie-reviews/the-lego-movie",
+    "https://www.intofilm.org/films/17974"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "A recurring heterosexual crush and existing dating relationship are documented as supporting material. Exact scene count and other references remain open.",
+  "next_step": "Review the 100m26s 2D edition or the catalog’s exact release and complete captions to count the crush/dating dialogue."
+}

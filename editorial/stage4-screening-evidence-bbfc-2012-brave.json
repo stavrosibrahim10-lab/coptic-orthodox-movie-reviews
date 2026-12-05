@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "bbfc-2012-brave",
+  "title": "Brave",
+  "year": 2012,
+  "version": "2012 English-language feature, Brave; original release targeted, no independently played copy",
+  "checked_at": "2026-12-02",
+  "observation": "At the Highland Games, Merida invokes her standing as a firstborn and competes in archery for her own hand after the suitors shoot. She and her mother argue over the marriage arrangement.",
+  "source_scope": "The conflict over who chooses her future is central. Refusal of the proposed marriage alone does not identify a romantic preference.",
+  "sources": [
+    "https://www.pixar.com/brave",
+    "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=39799",
+    "https://en.wikipedia.org/wiki/Brave_%282012_film%29"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the final settlement with the clans and other character dialogue in the 2012 English feature before drawing a film-wide conclusion."
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-2004-the-incredibles",
+  "title": "The Incredibles",
+  "year": 2004,
+  "version": "2004 The Incredibles, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Helen finds Bob embracing Mirage after Mirage releases him. The screenplay also introduces Violet watching Tony at school.",
+  "source_scope": "The embrace is part of a misunderstanding within the marriage. Violet’s attraction is a separate school subplot. The material reviewed does not document an affair.",
+  "sources": [
+    "https://assets.scriptslug.com/live/pdf/scripts/the-incredibles-2004.pdf#page=96",
+    "https://reactormag.com/an-animated-superfamily-the-incredibles/",
+    "https://f004.backblazeb2.com/file/screenplays/posts/the-incredibles-2004/scripts/The%20Incredibles%20-%20Screenplay.pdf#page=23"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the release cut’s cell sequence, Violet’s final conversation with Tony and incidental dialogue throughout."
+}
