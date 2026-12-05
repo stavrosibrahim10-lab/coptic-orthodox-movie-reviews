@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-1979-captain-america",
+  "title": "Captain America",
+  "year": 1979,
+  "version": "1979 Reb Brown television film; Apple TV lists 97 minutes",
+  "checked_at": "2026-12-05",
+  "observation": "IMDb parental-guide excerpt contains a user assertion of no concerning content, but the category and completeness are not established; no specific relationship observation verified.",
+  "source_scope": "Retrieved public search excerpts from named film-specific sources; full pages, complete dialogue and visuals not independently reviewed. Plot summaries cannot establish exhaustive screening.",
+  "sources": [
+    "https://www.imdb.com/title/tt0078937/parentalguide/",
+    "https://tv.apple.com/us/movie/captain-america/umc.cmc.17u2yj7eca7ko35qfw5exr28u"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": false,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; no film-wide absence claim.",
+  "next_step": "Confirm exact edition and review complete accessible dialogue and visuals; independently corroborate observations before canonical acceptance."
+}
