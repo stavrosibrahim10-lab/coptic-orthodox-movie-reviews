@@ -27203,6 +27203,178 @@
       "proposed_prominence": null,
       "review_status": "source_checked_limited_scope",
       "next_action": "Review complete captions and visuals for the 117-minute feature, identify every sexual reference or situation, and record exact scene context before any score or prominence conclusion."
+    },
+    {
+      "movie_id": "marvel-1997-men-in-black",
+      "path": "editorial/stage4-screening-evidence-marvel-1997-men-in-black.json",
+      "blob": "69cbad2284193d374418695a0569fa5e95c94467",
+      "edition": "Original 1997 Barry Sonnenfeld feature; BBFC records a 98m12s cinema submission and its page currently summarizes approximately 94 minutes, while Common Sense Media lists 113 minutes. The catalog master is unresolved.",
+      "worker_observation": "A detailed guide records mild innuendo and flirting. It also describes a female doctor as presented as attractive and later endangered. These are presentation and relationship-context observations; they do not establish identity, advocacy, every relevant scene or film-wide absence.",
+      "source_scope": "BBFC establishes the 1997 feature and a 98m12s classified cinema version. Common Sense Media supplies the mild innuendo, flirting and presentation observations but lists a materially longer runtime. No complete captions or full-feature visual inventory was reviewed.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/men-in-black-q29sbgvjdglvbjpwwc0zmdu2oda",
+        "https://www.commonsensemedia.org/movie-reviews/men-in-black"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/men-in-black",
+      "independent_source_check": "Common Sense Media relationship section confirms mild flirtation and innuendo; representation section describes the doctor's sexualized presentation. Runtime discrepancy not independently resolved.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Pin the catalog master and reconcile the 94-, 98m12s- and 113-minute records; then review complete captions and visuals for all flirting, innuendo and relationship references before assigning prominence."
+    },
+    {
+      "movie_id": "marvel-2002-men-in-black-ii",
+      "path": "editorial/stage4-screening-evidence-marvel-2002-men-in-black-ii.json",
+      "blob": "4816dee1a2192e1f786bb9aaff0f455751fcad5e",
+      "edition": "Original 2002 theatrical feature; Australian Classification and Common Sense Media both identify an 88-minute release.",
+      "worker_observation": "Characters flirt. Women appear in lingerie-like or revealing clothing, including a lace bra-and-panty set and a diamond bralette. During a kiss, an alien character's tongue becomes snake-like. Dialogue references a past Kama Sutra encounter, an alien's genital-like facial feature and a small-world 'XXX girls' sign. The guide also describes female characters as objectified. These are factual sexual-reference, body-presentation and relationship observations, not identity or advocacy claims.",
+      "source_scope": "Australian Classification establishes the 2002 88-minute feature. Common Sense Media independently lists 88 minutes and supplies the detailed flirting, kiss, clothing, Kama Sutra, body-humor and signage observations. No complete captions or full-feature visual inventory was available.",
+      "sources": [
+        "https://www.classification.gov.au/titles/men-black-ii-3",
+        "https://www.commonsensemedia.org/movie-reviews/men-in-black-ii"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/men-in-black-ii",
+      "independent_source_check": "Guide confirms flirtation, revealing clothing, fantastical kiss, sexual jokes and signage. No comprehensive film coverage.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review complete captions and visuals for the exact 88-minute catalog release, including the Victoria's Secret, kissing, Kama Sutra and small-world scenes, before assigning prominence."
+    },
+    {
+      "movie_id": "marvel-2003-daredevil",
+      "path": "editorial/stage4-screening-evidence-marvel-2003-daredevil.json",
+      "blob": "1fd4ac9c73acd652c7c84d944698687528b6c6b0",
+      "edition": "Original 2003 theatrical feature; BBFC records a 103m04s cinema submission and a 99m16s home record explicitly labeled theatrical cut. The later director's cut is outside this evidence record.",
+      "worker_observation": "A non-explicit sexual encounter and brief female breast nudity occur. A rape trial includes the accused claiming that the complainant enjoyed the encounter while photographs show her beaten and bruised and she cries. The sexual-violence allegation is recorded as courtroom context, not as endorsement or consensual romance.",
+      "source_scope": "BBFC establishes the original cinema release and shorter home theatrical cut. Common Sense Media supplies the non-explicit sexual encounter, nudity and rape-trial context. No complete captions or full-feature visual review was available, and findings are not extended to the director's cut.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/daredevil-q29sbgvjdglvbjpwwc0zntk5mjm",
+        "https://www.commonsensemedia.org/movie-reviews/daredevil"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/daredevil",
+      "independent_source_check": "Guide confirms implied sexual encounter and brief nudity. Courtroom details and theatrical versus director cut remain separately unverified in this pass.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Pin the 103m04s cinema or 99m16s home theatrical master and review complete captions and visuals for the encounter, courtroom testimony and every Matt-Elektra relationship scene; assess the director's cut separately if it is the catalog edition."
+    },
+    {
+      "movie_id": "marvel-2003-hulk",
+      "path": "editorial/stage4-screening-evidence-marvel-2003-hulk.json",
+      "blob": "432f5c6132822888f31c0218f0fc416696977ecb",
+      "edition": "Original 2003 Ang Lee feature; BBFC records a 138m07s cinema submission and a 132m23s home version, while Common Sense Media lists 138 minutes.",
+      "worker_observation": "The detailed guide records brief non-sexual nudity. Its review also identifies Betty as in love with Bruce, establishing a heterosexual relationship context, but it does not enumerate all affection, dialogue or body-presentation scenes. No absence or prominence inference is drawn from that limited category summary.",
+      "source_scope": "BBFC establishes the original feature and materially different cinema and home runtimes. Common Sense Media supplies the 138-minute listing, brief non-sexual-nudity finding and relationship context. No complete captions or full-feature visual screening was available.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/hulk-q29sbgvjdglvbjpwwc0znjawmjg",
+        "https://www.commonsensemedia.org/movie-reviews/the-hulk"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/the-hulk",
+      "independent_source_check": "Guide confirms brief nonsexual nudity. Relationship details and edition distinctions require further verification.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Pin the 138m07s cinema or 132m23s home catalog master and review complete captions and visuals for every Bruce-Betty interaction and nudity/body-presentation scene before assigning prominence."
+    },
+    {
+      "movie_id": "marvel-2007-ghost-rider",
+      "path": "editorial/stage4-screening-evidence-marvel-2007-ghost-rider.json",
+      "blob": "99bc8f36f1292f164fc18377d142e2f7f92b7eca",
+      "edition": "Original 2007 Sony Pictures theatrical feature; Sony identifies the Nicolas Cage/Eva Mendes film and Common Sense Media lists 114 minutes. The separately distributed extended cut is outside this record until the catalog master is pinned.",
+      "worker_observation": "Johnny and his childhood sweetheart Roxy kiss several times, including one passionate kiss. Roxy's clothing repeatedly emphasizes cleavage, and Mack jokes about Johnny needing 'a woman's touch.' The guide describes Johnny and Roxy as looking out for each other. These are relationship and presentation observations, not identity or harm findings.",
+      "source_scope": "Sony Pictures establishes the exact 2007 feature and principal relationship. Common Sense Media supplies the 114-minute runtime and detailed kissing, clothing and dialogue observations. No complete captions or full-feature viewing was available, and extended-cut differences remain unreviewed.",
+      "sources": [
+        "https://www.sonypictures.com/movies/ghostrider",
+        "https://www.commonsensemedia.org/movie-reviews/ghost-rider"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/ghost-rider",
+      "independent_source_check": "Guide confirms repeated Johnny/Roxy kisses, revealing clothing and suggestive joke; extended cut not reviewed.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Confirm whether the catalog uses the 114-minute theatrical or extended cut, then review complete captions and visuals for every Johnny-Roxy interaction before assigning prominence."
+    },
+    {
+      "movie_id": "marvel-2009-x-men-origins-wolverine",
+      "path": "editorial/stage4-screening-evidence-marvel-2009-x-men-origins-wolverine.json",
+      "blob": "5aad6f1d9861ef1b79bc3163deaa4e36c12fee25",
+      "edition": "Original 2009 theatrical feature; 20th Century Studios identifies the film and Google Play lists the 107-minute release. Alternate-version material is outside this record until the catalog master is pinned.",
+      "worker_observation": "A committed couple cuddles and makes out. A soldier begins abducting a young woman for an implied sexual purpose but is interrupted. Logan's nude buttocks appear briefly in an action-scene context. The studio synopsis identifies Logan's romantic past as part of the story. These are relationship, sexual-threat and non-sexual-nudity observations; no identity inference is made.",
+      "source_scope": "20th Century Studios and Google Play establish the 2009 feature and 107-minute released version. Common Sense Media supplies the committed-couple, attempted abduction and nude-buttocks observations. No complete captions or full-feature visual inventory was reviewed.",
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x-men-origins-wolverine/",
+        "https://play.google.com/store/movies/details/X_Men_Origins_Wolverine?hl=en_US&id=uLmPIh0xfig",
+        "https://www.commonsensemedia.org/movie-reviews/x-men-origins-wolverine"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/x-men-origins-wolverine",
+      "independent_source_check": "Guide confirms affectionate couple, interrupted abduction with presumed sexual motive, and brief nonsexual nudity; motive remains qualified.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Pin the exact 107-minute catalog master, review complete captions and visuals for all Logan-Kayla scenes, the interrupted abduction and nudity, and assess any alternate cut separately before assigning prominence."
+    },
+    {
+      "movie_id": "marvel-2012-men-in-black-3",
+      "path": "editorial/stage4-screening-evidence-marvel-2012-men-in-black-3.json",
+      "blob": "495e1f1f536044473cd13bbd62816e9745269416",
+      "edition": "Original 2012 feature; BBFC records 105m41s 2D/3D cinema submissions, a 105m45s 3D home version and a 101m25s 2D home version.",
+      "worker_observation": "An alien-disguised man and a woman share an exaggerated long-tongue kiss. A male and female agent flirt. A correctional officer jokes about conjugal visits and asks whether a scantily clad visitor is 'clean.' BBFC separately records mild innuendo about aliens called 'Viagrans' and a pill. These are factual relationship and sexual-reference observations; no identity inference is made.",
+      "source_scope": "BBFC establishes the distinct 2D/3D cinema and home versions and the pill innuendo. Common Sense Media supplies the kiss, flirting, conjugal-visit and visitor-dialogue observations. Neither source is a complete caption transcript or full visual inventory.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/men-in-black-3-q29sbgvjdglvbjpwwc00mjgwmze",
+        "https://www.commonsensemedia.org/movie-reviews/men-in-black-iii"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/men-in-black-iii",
+      "independent_source_check": "Guide confirms exaggerated kiss, agent flirtation and prison-visit jokes. Classification-specific references and edition distinctions not independently rechecked.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Pin the catalog 2D/3D cinema or home master and review complete captions and visuals for the prison visit, kiss, flirting and innuendo before assigning prominence."
+    },
+    {
+      "movie_id": "marvel-2013-the-wolverine",
+      "path": "editorial/stage4-screening-evidence-marvel-2013-the-wolverine.json",
+      "blob": "39017d29bda874e5cb26411281959f75186137f6",
+      "edition": "Original classified 2013 feature; BBFC records a 120m54s 3D version. Findings do not extend to a separately distributed extended or unrated cut.",
+      "worker_observation": "Characters kiss and flirt. A couple is shown under covers after an implied sexual encounter. A man and two women appear in underwear while kissing at a private rendezvous. A revealingly dressed villain sometimes attacks men with a passionate kiss that becomes dangerous. These are relationship, sexual-situation and threat-context observations; no identity or advocacy inference is made.",
+      "source_scope": "BBFC establishes the 2013 classified feature and 120m54s 3D record. Common Sense Media supplies the detailed kissing, flirting, implied-sex, underwear and dangerous-kiss observations. No complete captions or full-feature visual inventory was reviewed.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-wolverine-q29sbgvjdglvbjpwwc00nzeymjc",
+        "https://www.commonsensemedia.org/movie-reviews/the-wolverine"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/the-wolverine",
+      "independent_source_check": "Guide confirms flirting, implied intimacy, underwear rendezvous and dangerous kiss; exact cut not verified.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Pin the catalog theatrical or extended master and review complete captions and visuals for every Logan-Mariko, rendezvous and Viper interaction before assigning prominence."
+    },
+    {
+      "movie_id": "marvel-2022-morbius",
+      "path": "editorial/stage4-screening-evidence-marvel-2022-morbius.json",
+      "blob": "282a339016c2486c8573fd96768c409ca4b78d67",
+      "edition": "Original 2022 feature; BBFC records a 104-minute ScreenX submission and a 100-minute home version, while Common Sense Media lists 104 minutes. The catalog master is unresolved.",
+      "worker_observation": "Kissing and shirtless male presentation occur. Australian Classification also records the word 'sex' in a song lyric, but the available sources do not enumerate every relationship scene or identify cut-specific differences. These observations do not establish identity, advocacy or film-wide absence.",
+      "source_scope": "BBFC establishes materially different classified versions. Common Sense Media supplies the kissing and shirtless-male observations, and Australian Classification records the brief song-lyric reference. No complete captions or full-feature visual inventory was reviewed.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/morbius-q29sbgvjdglvbjpwwc00otmzmja",
+        "https://www.classification.gov.au/titles/morbius",
+        "https://www.commonsensemedia.org/movie-reviews/morbius"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/morbius",
+      "independent_source_check": "Guide confirms kissing and shirtless men; lyric reference and edition discrepancy require separate corroboration.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Pin the catalog theatrical, ScreenX or home master and review complete captions and visuals for all Morbius-Martine interactions, body presentation and song lyrics before assigning prominence."
+    },
+    {
+      "movie_id": "marvel-2024-kraven-the-hunter",
+      "path": "editorial/stage4-screening-evidence-marvel-2024-kraven-the-hunter.json",
+      "blob": "fcabb32568419388b9e17c43c88643178e602281",
+      "edition": "Original 2024 theatrical feature; BBFC records a 126m48s cinema submission and Common Sense Media lists 127 minutes.",
+      "worker_observation": "Dialogue refers to a son born outside marriage and attributes it to his father's 'wandering eye' or promiscuity. BBFC independently records references to promiscuity and an illegitimate child. The available guide does not document a central romance, but that limited category summary is not treated as proof of film-wide absence.",
+      "source_scope": "BBFC establishes the 126m48s theatrical version and records the promiscuity and child-parentage references. Common Sense Media independently lists 127 minutes and supplies the 'wandering eye' wording. Neither source is a complete caption transcript or full visual inventory.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/kraven-the-hunter-q29sbgvjdglvbjpwwc0xmde0mdg1",
+        "https://www.commonsensemedia.org/movie-reviews/kraven-the-hunter"
+      ],
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/kraven-the-hunter",
+      "independent_source_check": "Guide confirms dialogue about a child born outside marriage and father's infidelity; no comprehensive relationship inventory.",
+      "proposed_prominence": null,
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review complete captions and visuals for the 126m48s theatrical release, including family-history, Calypso and nightclub scenes, before assigning prominence or any absence finding."
     }
   ],
   "stage4_quality_rechecks": [
