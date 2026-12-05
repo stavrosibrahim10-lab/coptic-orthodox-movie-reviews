@@ -17,8 +17,8 @@ Snapshot refreshed December 5, 2026 on `editorial/stage-4-completion` for draft 
 | Independently linked screening evidence notes | 315 |
 | Catalog titles without a separate screening evidence file | 0 |
 | Screening evidence files awaiting canonical reconciliation | 0 |
-| Evidence records awaiting initial independent source-scope review | 40 |
-| Evidence records with an initial independent source-scope review | 275 |
+| Evidence records awaiting initial independent source-scope review | 30 |
+| Evidence records with an initial independent source-scope review | 285 |
 | Records needing a film-specific biblical parallel | 214 |
 | Records needing an exact or otherwise verified Church Fathers quotation | 214 |
 | Records with a Stage 4 evidence audit proposal | 315 |
