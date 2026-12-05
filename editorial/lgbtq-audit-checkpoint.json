@@ -22880,8 +22880,17 @@
       "edition": "UK 2D cinema version classified December 2014; year follows catalog",
       "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Match the line and surrounding insults to the UK cinema edit before estimating recurrence."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Match the line and surrounding insults to the UK cinema edit before estimating recurrence.",
+      "worker_observation": "As Harry tries to leave the church, he tells a congregant he has a boyfriend as part of a deliberately provocative retort. The BBFC also records discriminatory language.",
+      "sources": [
+        "https://www.moviefone.com/movie/kingsman-the-secret-service/20044265/quotes/",
+        "https://www.bbfc.co.uk/release/kingsman-the-secret-service-q29sbgvjdglvbjpwwc0zodiymdk",
+        "https://www.imdb.com/title/tt2802144/quotes/"
+      ],
+      "checked_url": "https://www.imdb.com/title/tt2802144/quotes/",
+      "independent_source_check": "IMDb dialogue listing corroborates Harry's provocative retort mentioning a boyfriend; BBFC independently records discriminatory language. Exact cut not verified.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "marvel-2017-kingsman-the-golden-circle",
@@ -22890,8 +22899,17 @@
       "edition": "2017 UK home-entertainment version",
       "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Locate the insult, its speaker and its target in UK-release captions and check the surrounding exchange."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Locate the insult, its speaker and its target in UK-release captions and check the surrounding exchange.",
+      "worker_observation": "Elton offers Harry a backstage pass if he saves the world. The BBFC separately documents a homophobic insult.",
+      "sources": [
+        "https://www.imdb.com/title/tt4649466/quotes",
+        "https://www.bbfc.co.uk/release/kingsman-the-golden-circle-q29sbgvjdglvbjpwwc0zotexoty",
+        "https://www.the-independent.com/arts-entertainment/films/reviews/kingsman-2-the-golden-circle-the-secret-service-taron-egerton-colin-firth-elton-john-release-date-trailer-a7958776.html"
+      ],
+      "checked_url": "https://www.the-independent.com/arts-entertainment/films/reviews/kingsman-2-the-golden-circle-the-secret-service-taron-egerton-colin-firth-elton-john-release-date-trailer-a7958776.html",
+      "independent_source_check": "Independent review and IMDb quotes corroborate Elton's backstage-pass joke. The separately alleged insult was not located in the BBFC text this pass; retain as unresolved.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "marvel-2017-thor-ragnarok",
@@ -22900,8 +22918,16 @@
       "edition": "2017 theatrical feature, excluding deleted material",
       "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Check the flashback and surrounding dialogue in the theatrical cut for explicit relationship identification."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the flashback and surrounding dialogue in the theatrical cut for explicit relationship identification.",
+      "worker_observation": "In a battle flashback another woman warrior falls in front of Valkyrie. The performer described a separate shot of a woman leaving a bedroom as removed.",
+      "sources": [
+        "https://www.attitude.co.uk/culture/film-tv/thor-ragnarok-scene-confirming-valkyries-sexuality-was-cut-from-film-294220/",
+        "https://www.metroweekly.com/2017/11/marvels-thor-ragnarok-edited-characters-sexuality/"
+      ],
+      "checked_url": "https://www.metroweekly.com/2017/11/marvels-thor-ragnarok-edited-characters-sexuality/",
+      "independent_source_check": "Reporting of performer interview corroborates deleted bedroom shot and interpretation of flashback; distinguish production context from released footage.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "marvel-2018-deadpool-2",
@@ -22920,8 +22946,17 @@
       "edition": "2021 feature described by linked sources; exact cut not independently played",
       "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Confirm edition and duration of the home and farewell scenes; some territorial cuts differ."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Confirm edition and duration of the home and farewell scenes; some territorial cuts differ.",
+      "worker_observation": "Phastos and Ben are depicted raising a son; they embrace and kiss before Phastos leaves on his mission.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/eternals-2021/",
+        "https://imdaonline.imda.gov.sg/classification/Search/Film/RatingInfo.aspx?sRowID=AAAgZnAAAAAADrTAAC&sType=Feature",
+        "https://raisingchildren.net.au/guides/movie-reviews/eternals"
+      ],
+      "checked_url": "https://www.pluggedin.com/movie-reviews/eternals-2021/",
+      "independent_source_check": "Guide explicitly corroborates married Phastos and Ben raising a son and a farewell kiss. Exact edition remains open.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "marvel-2021-the-king-s-man",
@@ -22940,8 +22975,16 @@
       "edition": "2021 English-language theatrical sequel",
       "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Check the club scene and later reconciliation for distinct literal relationship statements."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the club scene and later reconciliation for distinct literal relationship statements.",
+      "worker_observation": "At a costume party Venom takes the microphone and uses coming-out language about separating from Eddie. The crowd applauds.",
+      "sources": [
+        "https://www.abc.net.au/news/2021-11-25/venom-let-there-be-carnage-film-review-tom-hardy-woody-harrelson/100646252",
+        "https://www.slashfilm.com/618980/venom-let-there-be-carnage-review-a-goofy-romantic-comedy-disguised-as-a-superhero-sequel/"
+      ],
+      "checked_url": "https://www.abc.net.au/news/2021-11-25/venom-let-there-be-carnage-film-review-tom-hardy-woody-harrelson/100646252",
+      "independent_source_check": "ABC corroborates club speech using coming-out wordplay and audience applause; reviewer interprets subtext, not literal relationship confirmation.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "marvel-2022-thor-love-and-thunder",
@@ -22950,8 +22993,17 @@
       "edition": "2022 feature described by linked sources; exact cut not independently played",
       "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Confirm the referenced scenes and cut; the BBFC record identifies the 119-minute release, not all individual relationship scenes."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Confirm the referenced scenes and cut; the BBFC record identifies the 119-minute release, not all individual relationship scenes.",
+      "worker_observation": "Valkyrie recalls relationships with women and kisses a woman's hand. Korg describes his two fathers and is shown with Duane in the ending.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/thor-love-and-thunder/",
+        "https://childrenandmedia.org.au/movie-reviews/movies/thor-love-and-thunder",
+        "https://www.bbfc.co.uk/release/thor-love-and-thunder-q29sbgvjdglvbjpwwc0xmda0mty4"
+      ],
+      "checked_url": "https://www.pluggedin.com/movie-reviews/thor-love-and-thunder/",
+      "independent_source_check": "Guide corroborates Valkyrie's relationship recollections and hand kiss, Korg's two fathers and ending with Duane.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "marvel-2024-deadpool-wolverine",
@@ -22960,8 +23012,16 @@
       "edition": "US 2024 theatrical feature",
       "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Check the party, closing group scene and TVA dialogue against the theatrical release."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the party, closing group scene and TVA dialogue against the theatrical release.",
+      "worker_observation": "Yukio and Negasonic appear near the beginning and end. GLAAD also describes a TVA employee looking appreciatively at Wade and Logan.",
+      "sources": [
+        "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=74",
+        "https://culturemixonline.com/review-deadpool-and-wolverine-starring-ryan-reynolds-hugh-jackman-emma-corrin-and-matthew-macfadyen/"
+      ],
+      "checked_url": "https://culturemixonline.com/review-deadpool-and-wolverine-starring-ryan-reynolds-hugh-jackman-emma-corrin-and-matthew-macfadyen/",
+      "independent_source_check": "Review corroborates Yukio and Negasonic attending Wade's birthday party; other appearances and TVA observation not independently confirmed this pass. GLAAD report not inspected.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "researched-zootopia-2",
@@ -22970,8 +23030,15 @@
       "edition": "2025 feature described by linked sources; exact cut not independently played",
       "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Review the sequel's actual neighbor scenes independently of the original film."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the sequel's actual neighbor scenes independently of the original film.",
+      "worker_observation": "The review notes the two antelope neighbors arguing through a shared wall and cites the earlier director confirmation of their relationship. It does not identify explicit romantic dialogue.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/zootopia-2-2025/"
+      ],
+      "checked_url": "https://www.pluggedin.com/movie-reviews/zootopia-2-2025/",
+      "independent_source_check": "Guide corroborates neighbors arguing through wall and attributes relationship confirmation to co-director; no explicit romantic dialogue reported.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "review-kpopdemonhunters-2025",
@@ -22980,8 +23047,15 @@
       "edition": "2025 feature covered by linked film review; exact cut not independently played",
       "source_scope": "published film-specific review; no independent full-film playback",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Verify exact release and context. Do not infer identity, romance or film-wide absence from the limited source."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Verify exact release and context. Do not infer identity, romance or film-wide absence from the limited source.",
+      "worker_observation": "A male presenter compliments his co-host's appearance, and two men hold onto each other while cheering. Neither description establishes a romantic relationship.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/kpop-demon-hunters-2025/"
+      ],
+      "checked_url": "https://www.pluggedin.com/movie-reviews/kpop-demon-hunters-2025/",
+      "independent_source_check": "Guide corroborates compliment between presenters and two men holding onto each other while cheering; neither establishes relationship.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "v8-2023-elemental",
@@ -23008,8 +23082,15 @@
       "edition": "2024 feature covered by linked film review; exact cut not independently played",
       "source_scope": "published film-specific review; no independent full-film playback",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Verify exact release and context. Do not infer identity, romance or film-wide absence from the limited source."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Verify exact release and context. Do not infer identity, romance or film-wide absence from the limited source.",
+      "worker_observation": "Two male dogs briefly perform a dance lift, and two men pose together at a tourist attraction. Neither described interaction establishes a romantic relationship.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/garfield-movie-2024/"
+      ],
+      "checked_url": "https://www.pluggedin.com/movie-reviews/garfield-movie-2024/",
+      "independent_source_check": "Guide corroborates brief dog dance lift and two men posing for photo; reviewer interpretation is distinct from explicit relationship identification.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "catalog-1998-mulan",
