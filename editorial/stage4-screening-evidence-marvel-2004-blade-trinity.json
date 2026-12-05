@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2004-blade-trinity",
+  "title": "Blade: Trinity",
+  "year": 2004,
+  "version": "2004 feature; theatrical versus extended edition unresolved",
+  "checked_at": "2026-12-05",
+  "observation": "Kids-In-Mind describes a man asking another man about sexual arousal associated with drinking blood. This is sexual dialogue, not by itself evidence of a romantic relationship or orientation.",
+  "source_scope": "Public classification, distributor or film-specific parental-guide search excerpts; complete source pages, captions and visuals not independently reviewed in this pass.",
+  "sources": [
+    "https://kids-in-mind.com/b/bladetrinity.htm",
+    "https://www.commonsensemedia.org/movie-reviews/blade-trinity",
+    "https://www.bbfc.co.uk/release/blade-trinity-q29sbgvjdglvbjpwwc00otg1ote"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": false,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; no film-wide absence or prominence claim.",
+  "next_step": "Read complete linked guides, confirm exact release and review complete dialogue and visuals before canonical acceptance."
+}
