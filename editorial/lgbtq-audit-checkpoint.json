@@ -27774,6 +27774,177 @@
       "proposed_prominence": null,
       "review_status": "note_received_scope_review_pending",
       "next_action": "Confirm exact edition and review complete accessible dialogue and visuals; independently corroborate observations before canonical acceptance."
+    },
+    {
+      "movie_id": "marvel-1996-generation-x",
+      "path": "editorial/stage4-screening-evidence-marvel-1996-generation-x.json",
+      "blob": "b18aec98c7c91ca273111644db47663d2413349d",
+      "edition": "1996 TV movie; IMDb lists 87 minutes, Rotten Tomatoes 97 minutes",
+      "worker_observation": "A Letterboxd viewer describes a villain threatening sexualized harm to a young character; uncorroborated. Runtime discrepancy requires edition verification.",
+      "source_scope": "Public web results and accessible guide sections only; observations attributed to sources, not independent viewing. Exact edition and comprehensive relationship coverage remain unverified.",
+      "sources": [
+        "https://www.imdb.com/title/tt0116401/business",
+        "https://www.rottentomatoes.com/m/generation-x",
+        "https://letterboxd.com/akarai/film/generation-x/"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
+    },
+    {
+      "movie_id": "marvel-1998-nick-fury-agent-of-s-h-i-e-l-d",
+      "path": "editorial/stage4-screening-evidence-marvel-1998-nick-fury-agent-of-s-h-i-e-l-d.json",
+      "blob": "c0c3683d72b0a17d9f31e197a8ae8c2a07dc359b",
+      "edition": "1998 TV movie; Rotten Tomatoes lists 96 minutes",
+      "worker_observation": "Rotten Tomatoes synopsis identifies Fury and Valentina as former romantic partners. IMDb parental guide located but no detailed relationship inventory verified.",
+      "source_scope": "Public web results and accessible guide sections only; observations attributed to sources, not independent viewing. Exact edition and comprehensive relationship coverage remain unverified.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/nick_fury_agent_of_shield",
+        "https://www.imdb.com/title/tt0119781/parentalguide/"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
+    },
+    {
+      "movie_id": "marvel-2005-man-thing",
+      "path": "editorial/stage4-screening-evidence-marvel-2005-man-thing.json",
+      "blob": "2e56c253fe99487930ca7db9fd5942a2e3189a47",
+      "edition": "2005 feature; Prime Video lists 96 minutes",
+      "worker_observation": "Prime Video flags sexual content and nudity. SIMKL user comments describe an interrupted intimate scene and later kissing; these are provisional crowd-sourced observations.",
+      "source_scope": "Public web results and accessible guide sections only; observations attributed to sources, not independent viewing. Exact edition and comprehensive relationship coverage remain unverified.",
+      "sources": [
+        "https://www.primevideo.com/detail/0OSMUVD7R2WBZ32WJBPA1NAB1L",
+        "https://simkl.com/movies/75524/man-thing",
+        "https://www.imdb.com/title/tt0290747/parentalguide/"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
+    },
+    {
+      "movie_id": "marvel-2007-the-invincible-iron-man",
+      "path": "editorial/stage4-screening-evidence-marvel-2007-the-invincible-iron-man.json",
+      "blob": "57869da8d9204bb523c566b7c8b9bcd1113b7023",
+      "edition": "2007 animated feature, 84 minutes per Tubi",
+      "worker_observation": "Distributor synopsis identifies Tony Stark's creation of powered armor. A crowd-sourced sexual-content page reports no explicit sexual scenes but has conflicting user feedback; IMDb detail page was inaccessible. No scene-level relationship finding established.",
+      "source_scope": "Distributor listing and limited crowd-sourced search excerpts only; IMDb detail unavailable. Not sufficient for a scene-level assessment.",
+      "sources": [
+        "https://tubitv.com/movies/308315/the-invincible-iron-man",
+        "https://cringemdb.com/movie/the-invincible-iron-man-2007",
+        "https://www.imdb.com/title/tt0903135/parentalguide/"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
+    },
+    {
+      "movie_id": "marvel-2013-iron-man-hulk-heroes-united",
+      "path": "editorial/stage4-screening-evidence-marvel-2013-iron-man-hulk-heroes-united.json",
+      "blob": "a854fcf342b2d2cc1ed1a566d117372c1a8b4432",
+      "edition": "2013 animated video",
+      "worker_observation": "IMDb parental-guide listing located, but no specific relationship-content observation verified from available excerpt.",
+      "source_scope": "Public web results and accessible guide sections only; observations attributed to sources, not independent viewing. Exact edition and comprehensive relationship coverage remain unverified.",
+      "sources": [
+        "https://www.imdb.com/title/tt3221698/parentalguide/"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
+    },
+    {
+      "movie_id": "marvel-2013-iron-man-rise-of-technovore",
+      "path": "editorial/stage4-screening-evidence-marvel-2013-iron-man-rise-of-technovore.json",
+      "blob": "635e77e58ee9fc4ebacefc811d0d71722b19c3b1",
+      "edition": "2013 animated direct-to-video feature",
+      "worker_observation": "Common Sense Media describes Pepper and Tony flirting and kissing at the ending, and Pepper wearing a swimsuit.",
+      "source_scope": "Public web results and accessible guide sections only; observations attributed to sources, not independent viewing. Exact edition and comprehensive relationship coverage remain unverified.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/iron-man-rise-of-technovore"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
+    },
+    {
+      "movie_id": "marvel-2014-avengers-confidential-black-widow-punisher",
+      "path": "editorial/stage4-screening-evidence-marvel-2014-avengers-confidential-black-widow-punisher.json",
+      "blob": "83032470991dccde519a50741f4a8e348aa0f6b6",
+      "edition": "2014 animated feature; Bontent lists 83 minutes",
+      "worker_observation": "Bontent public summary reports no explicit sexual material and describes Black Widow's fitted costume. Full scene guide is gated; this is not exhaustive relationship evidence.",
+      "source_scope": "Public web results and accessible guide sections only; observations attributed to sources, not independent viewing. Exact edition and comprehensive relationship coverage remain unverified.",
+      "sources": [
+        "https://www.bontent.app/parent-guide/movies/avengers-confidential-black-widow-punisher-2014",
+        "https://www.sonypictures.com/movies/avengersconfidentialblackwidowpunisher"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
+    },
+    {
+      "movie_id": "marvel-2014-iron-man-captain-america-heroes-united",
+      "path": "editorial/stage4-screening-evidence-marvel-2014-iron-man-captain-america-heroes-united.json",
+      "blob": "16b2c31918760386e90d5339c69c392e6bd09732",
+      "edition": "2014 animated video",
+      "worker_observation": "Common Sense Media labels its sexual/romantic/nudity category absent; the available excerpt provides no scene inventory or exhaustive relationship coverage.",
+      "source_scope": "Public web results and accessible guide sections only; observations attributed to sources, not independent viewing. Exact edition and comprehensive relationship coverage remain unverified.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/iron-man-captain-america-heroes-united",
+        "https://www.imdb.com/title/tt3911200/parentalguide"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
+    },
+    {
+      "movie_id": "marvel-2015-marvel-super-hero-adventures-frost-fight",
+      "path": "editorial/stage4-screening-evidence-marvel-2015-marvel-super-hero-adventures-frost-fight.json",
+      "blob": "9e784c6a512352367aa92e700a483f59893449c5",
+      "edition": "2015 animated special, not the preschool series",
+      "worker_observation": "Common Sense Media labels its sexual/romantic/nudity category absent; this is a guide-level rating only.",
+      "source_scope": "Public web results and accessible guide sections only; observations attributed to sources, not independent viewing. Exact edition and comprehensive relationship coverage remain unverified.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/marvel-super-heroes-adventures-frost-fight",
+        "https://tv.apple.com/us/movie/marvel-super-hero-adventures-frost-fight/umc.cmc.3sindwpi4z3d6y2s4tagnr64a"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
+    },
+    {
+      "movie_id": "marvel-2016-hulk-where-monsters-dwell",
+      "path": "editorial/stage4-screening-evidence-marvel-2016-hulk-where-monsters-dwell.json",
+      "blob": "c8b83f6f8e1f95b363fc5a08e55a3bb85156877e",
+      "edition": "2016 animated feature",
+      "worker_observation": "Common Sense Media labels its sexual/romantic/nudity category absent. Australian classification record located; no full scene inventory verified.",
+      "source_scope": "Public web results and accessible guide sections only; observations attributed to sources, not independent viewing. Exact edition and comprehensive relationship coverage remain unverified.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell",
+        "https://www.classification.gov.au/titles/marvels-hulk-where-monsters-dwell"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
     }
   ],
   "stage4_quality_rechecks": [
