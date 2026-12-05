@@ -22626,8 +22626,15 @@
       "edition": "2016 feature described by linked sources; exact cut not independently played",
       "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Check the neighbors' actual on-screen scenes and separately verify the director attribution; do not equate external commentary with depicted romance."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the neighbors' actual on-screen scenes and separately verify the director attribution; do not equate external commentary with depicted romance.",
+      "worker_observation": "Judy's neighbors Bucky and Pronk are described by a director as a couple; the cited review reports no dialogue establishing a romantic relationship.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/zootopia/"
+      ],
+      "checked_url": "https://www.pluggedin.com/movie-reviews/zootopia/",
+      "independent_source_check": "Review attributes the neighbors' relationship to the co-director and distinguishes that attribution from dialogue in the movie. Original director statement not independently reopened.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "batch1-2021-luca",
@@ -22636,8 +22643,15 @@
       "edition": "2021 feature described by linked sources; exact cut not independently played",
       "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Review the released film; distinguish audience interpretation from explicit on-screen romance and verify any other relevant scenes."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Review the released film; distinguish audience interpretation from explicit on-screen romance and verify any other relevant scenes.",
+      "worker_observation": "Some commentators interpret the sea-monster story allegorically; the cited review describes Luca and Alberto as childhood friends and quotes the director describing the story as platonic.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/luca-2021/"
+      ],
+      "checked_url": "https://www.pluggedin.com/movie-reviews/luca-2021/",
+      "independent_source_check": "Review quotes director describing platonic friendships and distinguishes audience readings from the story. Common Sense Media rates sexual/romantic content absent within its scope.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "bbfc-2004-shrek-2",
@@ -22646,8 +22660,17 @@
       "edition": "2004 English-language theatrical feature",
       "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Check the released feature for separately documented relationship references before assigning prominence."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the released feature for separately documented relationship references before assigning prominence.",
+      "worker_observation": "During the rescue, Donkey suggests a statement about wearing women’s underwear to make Pinocchio’s nose grow. The joke turns on what he is actually wearing.",
+      "sources": [
+        "https://www.washingtonpost.com/archive/lifestyle/2004/05/21/the-family-filmgoer/7d76f12a-06e9-4a3f-9a5a-1316596bc087/",
+        "https://dreamworks.fandom.com/wiki/Shrek_2/Transcripts",
+        "https://kids-in-mind.com/s/shrek2.htm"
+      ],
+      "checked_url": "https://kids-in-mind.com/s/shrek2.htm",
+      "independent_source_check": "Parental guide and Common Sense Media corroborate the underwear gag; indexed transcript confirms rescue dialogue. No identity inference. Original transcript URL inaccessible.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "bbfc-2016-finding-dory",
@@ -22656,8 +22679,15 @@
       "edition": "2016 feature described by linked sources; exact cut not independently played",
       "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Check the scene and any explicit dialogue. Do not infer a relationship merely from two people appearing together."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the scene and any explicit dialogue. Do not infer a relationship merely from two people appearing together.",
+      "worker_observation": "Two women are seen together in a park; the review reports speculation about their relationship but does not establish that they are a couple.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/finding-dory-2016/"
+      ],
+      "checked_url": "https://www.pluggedin.com/movie-reviews/finding-dory-2016/",
+      "independent_source_check": "Review describes two women walking together and quotes co-director leaving relationship unspecified.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "bbfc-2017-the-lego-batman-movie",
@@ -22666,8 +22696,16 @@
       "edition": "2017 feature described by linked sources; exact cut not independently played",
       "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Check the actual dialogue and comedic framing; do not infer identity or romance from the rivalry alone."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check the actual dialogue and comedic framing; do not infer identity or romance from the rivalry alone.",
+      "worker_observation": "The Joker expresses hurt about Batman's view of their rivalry. The parental guide discusses their relationship in the context of a hero and villain; this is not evidence of a romantic couple.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/the-lego-batman-movie",
+        "https://www.pluggedin.com/movie-reviews/lego-batman-movie/"
+      ],
+      "checked_url": "https://www.pluggedin.com/movie-reviews/lego-batman-movie/",
+      "independent_source_check": "Indexed review confirms Joker's hurt over greatest-enemy status and describes breakup-language parody; transcript excerpts corroborate rivalry dialogue, not a confirmed romance.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "bbfc-2023-the-little-mermaid",
@@ -22676,8 +22714,15 @@
       "edition": "2023 feature covered by linked film review; exact cut not independently played",
       "source_scope": "published film-specific review; no independent full-film playback",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Verify exact release and context. Do not infer identity, romance or film-wide absence from the limited source."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Verify exact release and context. Do not infer identity, romance or film-wide absence from the limited source.",
+      "worker_observation": "The reviewer explicitly reports not noticing LGBTQ content in the film. This is a single reviewer's scoped observation, not independently verified film-wide absence.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/little-mermaid-2023/"
+      ],
+      "checked_url": "https://www.pluggedin.com/movie-reviews/little-mermaid-2023/",
+      "independent_source_check": "Reviewer explicitly reports no observed LGBT content; Common Sense Media describes Ariel/Eric flirting and final kiss. Neither provides exhaustive coverage.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "catalog-2019-toystory4",
@@ -22686,8 +22731,15 @@
       "edition": "US 2019 theatrical feature",
       "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Check both school sequences for introductions or other unambiguous identification."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Check both school sequences for introductions or other unambiguous identification.",
+      "worker_observation": "At kindergarten two women accompany a girl at drop-off. At pick-up they hug her. They are background figures in Bonnie’s school sequence.",
+      "sources": [
+        "https://www.advocate.com/film/2019/7/09/one-million-moms-boycotts-toy-story-4-over-lesbian-scene"
+      ],
+      "checked_url": "https://www.advocate.com/film/2019/7/09/one-million-moms-boycotts-toy-story-4-over-lesbian-scene",
+      "independent_source_check": "Article describes two women dropping off and collecting a girl and hugging her; relationship identification is attributed to a campaign group, not established by quoted dialogue.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "catalog-2020-onward",
@@ -22776,8 +22828,15 @@
       "edition": "2025 feature described by linked sources; exact cut not independently played",
       "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Independently locate the school scene and establish its context and duration."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Independently locate the school scene and establish its context and duration.",
+      "worker_observation": "The reviewer reports a Pride flag being waved during a school scene. A flag does not establish the identity of a character.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/freakier-friday-2025/"
+      ],
+      "checked_url": "https://www.pluggedin.com/movie-reviews/freakier-friday-2025/",
+      "independent_source_check": "Guide explicitly reports Pride flag waved at high school; exact duration and visual context not independently viewed.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "film-inside-out-2",
@@ -22786,8 +22845,16 @@
       "edition": "US 2024 theatrical release",
       "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Verify the US release with captions and visual review before proposing a film-wide zero."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Verify the US release with captions and visual review before proposing a film-wide zero.",
+      "worker_observation": "GLAAD’s theatrical survey reports that Riley’s sexuality is never established or explored in the released sequel. It distinguishes audience readings and reports of creative discussions from the finished film.",
+      "sources": [
+        "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=74",
+        "https://www.theguardian.com/film/article/2024/jun/17/inside-out-2-joy-v-anxiety-puberty-and-the-big-secret-discuss-with-spoilers"
+      ],
+      "checked_url": "https://www.theguardian.com/film/article/2024/jun/17/inside-out-2-joy-v-anxiety-puberty-and-the-big-secret-discuss-with-spoilers",
+      "independent_source_check": "Guardian reviewer reports no established attraction by Riley; Common Sense Media notes imaginary crush monument and Disgust's attraction to a game character. Original GLAAD report not independently checked in this pass; its specific attribution remains pending.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "film-sing-2-2021",
@@ -22796,8 +22863,15 @@
       "edition": "2021 feature covered by linked film review; exact cut not independently played",
       "source_scope": "published film-specific review; no independent full-film playback",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Verify exact release and context. Do not infer identity, romance or film-wide absence from the limited source."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Verify exact release and context. Do not infer identity, romance or film-wide absence from the limited source.",
+      "worker_observation": "A character expresses admiration for Crystal. The review explicitly leaves the nature of that admiration ambiguous; no romantic relationship is established by the description.",
+      "sources": [
+        "https://www.pluggedin.com/movie-reviews/sing-2-2021/"
+      ],
+      "checked_url": "https://www.pluggedin.com/movie-reviews/sing-2-2021/",
+      "independent_source_check": "Guide confirms assistant expresses love for Crystal but explicitly leaves nature of admiration ambiguous.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "marvel-2014-kingsman-the-secret-service",
