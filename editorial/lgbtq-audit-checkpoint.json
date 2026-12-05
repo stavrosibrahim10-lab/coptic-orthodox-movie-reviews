@@ -27387,11 +27387,12 @@
         "https://www.bbfc.co.uk/release/pangolin-kulus-journey-q29sbgvjdglvbjpwwc0xmdi5nza1",
         "https://www.commonsensemedia.org/movie-reviews/pangolin-kulus-journey"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/pangolin-kulus-journey",
+      "independent_source_check": "Guide explicitly marks its sex, romance and nudity category not present. This is a scoped guide rating, not exhaustive film coverage.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Read complete linked guides, confirm exact release and review complete dialogue and visuals before canonical acceptance."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Read complete linked guides, confirm exact release and review complete dialogue and visuals before canonical acceptance.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "film-a-tooth-fairy-tale-2025",
@@ -27404,11 +27405,12 @@
         "https://www.bbfc.co.uk/release/a-tooth-fairy-tale-q29sbgvjdglvbjpwwc0xmdmxodq3",
         "https://www.commonsensemedia.org/movie-reviews/a-tooth-fairy-tale"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/a-tooth-fairy-tale",
+      "independent_source_check": "Guide describes Gemma and Van flirting, holding hands, hugging and an off-screen kiss, plus another character expressing attraction to muscular partners.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Read complete linked guides, confirm exact release and review complete dialogue and visuals before canonical acceptance."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Read complete linked guides, confirm exact release and review complete dialogue and visuals before canonical acceptance.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "film-grow-2025",
@@ -27422,11 +27424,12 @@
         "https://www.pluggedin.com/movie-reviews/grow-2025/",
         "https://www.commonsensemedia.org/movie-reviews/grow"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://www.pluggedin.com/movie-reviews/grow-2025/",
+      "independent_source_check": "Reviewer describes Gregory and Kevin exchanging expressions of love by phone and interprets a possible relationship, while noting a running joke about their pumpkin. Relationship status remains interpretive; exact dialogue and visuals require review.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Read complete linked guides, confirm exact release and review complete dialogue and visuals before canonical acceptance."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Read complete linked guides, confirm exact release and review complete dialogue and visuals before canonical acceptance.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "catalog-2022-thechosenseasonthreefinale",
@@ -27439,11 +27442,12 @@
         "https://www.classification.gov.au/titles/chosen-season-three-finale-event",
         "https://watch.thechosen.tv/seasons/season-3"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://www.classification.gov.au/titles/chosen-season-three-finale-event",
+      "independent_source_check": "Australian Classification confirms the event combines episodes seven and eight and describes a marital crisis between Simon and Eden. No inference beyond the classification description.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "marvel-1986-howard-the-duck",
@@ -27456,11 +27460,12 @@
         "https://www.commonsensemedia.org/movie-reviews/howard-the-duck",
         "https://www.universalpicturesathome.com/movies/howard-the-duck"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/howard-the-duck",
+      "independent_source_check": "Guide confirms the sex, romance and nudity category is present at its middle rating; specific encounter details were not visible in the retrieved excerpt and remain pending corroboration.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Read complete linked guides, confirm exact release and review complete dialogue and visuals before canonical acceptance."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Read complete linked guides, confirm exact release and review complete dialogue and visuals before canonical acceptance.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "marvel-2004-blade-trinity",
@@ -27472,13 +27477,15 @@
       "sources": [
         "https://kids-in-mind.com/b/bladetrinity.htm",
         "https://www.commonsensemedia.org/movie-reviews/blade-trinity",
-        "https://www.bbfc.co.uk/release/blade-trinity-q29sbgvjdglvbjpwwc00otg1ote"
+        "https://www.bbfc.co.uk/release/blade-trinity-q29sbgvjdglvbjpwwc00otg1ote",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=40308"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://kids-in-mind.com/b/bladetrinity.htm",
+      "independent_source_check": "Search-indexed guide excerpt and transcript excerpt corroborate a question about sexual arousal from drinking blood. Direct guide page inaccessible; transcript edition unconfirmed. Additional transcript source https://transcripts.foreverdreaming.org/viewtopic.php?t=40308 . This is dialogue, not proof of a relationship.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Read complete linked guides, confirm exact release and review complete dialogue and visuals before canonical acceptance."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Read complete linked guides, confirm exact release and review complete dialogue and visuals before canonical acceptance.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "marvel-2006-ultimate-avengers",
@@ -27491,11 +27498,12 @@
         "https://www.commonsensemedia.org/movie-reviews/ultimate-avengers-the-movie",
         "https://www.imdb.com/title/tt0491703/parentalguide/"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/ultimate-avengers-the-movie",
+      "independent_source_check": "Guide confirms Natalia and Tony flirting, brief marital jealousy and Captain America carrying a picture of a woman he loves.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "marvel-2006-ultimate-avengers-2-rise-of-the-panther",
@@ -27508,11 +27516,12 @@
         "https://www.commonsensemedia.org/movie-reviews/ultimate-avengers-2-rise-of-the-panther",
         "https://www.imdb.com/title/tt0803093/parentalguide/"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/ultimate-avengers-2-rise-of-the-panther",
+      "independent_source_check": "Guide confirms romantic crushes, marital argument, revealing outfits and an ending kiss.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "marvel-2007-doctor-strange-the-sorcerer-supreme",
@@ -27525,11 +27534,12 @@
         "https://www.commonsensemedia.org/movie-reviews/doctor-strange-the-sorcerer-supreme",
         "https://www.imdb.com/title/tt0910865/parentalguide/"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/doctor-strange-the-sorcerer-supreme",
+      "independent_source_check": "Guide assigns its relationship/nudity category no presence while describing female fighters in revealing tops. Rating is limited to guide scope.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "marvel-2008-next-avengers-heroes-of-tomorrow",
@@ -27542,11 +27552,12 @@
         "https://www.commonsensemedia.org/movie-reviews/next-avengers-heroes-of-tomorrow",
         "https://www.imdb.com/title/tt1259998/parentalguide/"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/next-avengers-heroes-of-tomorrow",
+      "independent_source_check": "Guide confirms two characters flirt competitively with the girl superhero.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "marvel-2009-hulk-vs",
@@ -27559,11 +27570,12 @@
         "https://www.commonsensemedia.org/movie-reviews/hulk-vs",
         "https://www.imdb.com/title/tt1325753/parentalguide/"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/hulk-vs",
+      "independent_source_check": "Guide marks its relationship/nudity category not present but describes revealing superheroine costumes; both films remain to be screened.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "marvel-2010-planet-hulk",
@@ -27576,11 +27588,12 @@
         "https://www.commonsensemedia.org/movie-reviews/planet-hulk",
         "https://www.imdb.com/title/tt1483025/parentalguide/"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/planet-hulk",
+      "independent_source_check": "Guide confirms Hulk and Caiera nearly kiss and describes revealing costumes on characters of both sexes.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "marvel-2011-thor-tales-of-asgard",
@@ -27593,11 +27606,12 @@
         "https://www.commonsensemedia.org/movie-reviews/thor-tales-of-asgard",
         "https://www.imdb.com/title/tt1667903/parentalguide/"
       ],
-      "checked_url": null,
-      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "checked_url": "https://www.commonsensemedia.org/movie-reviews/thor-tales-of-asgard",
+      "independent_source_check": "Guide confirms repeated flirting by a Warriors Three member and a female warrior leader's suggestive comment about men.",
       "proposed_prominence": null,
-      "review_status": "note_received_scope_review_pending",
-      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
+      "review_status": "source_checked_limited_scope",
+      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance.",
+      "source_checked_at": "2026-12-05"
     },
     {
       "movie_id": "marvel-1978-dr-strange",
