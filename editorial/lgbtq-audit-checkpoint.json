@@ -27375,6 +27375,229 @@
       "proposed_prominence": null,
       "review_status": "source_checked_limited_scope",
       "next_action": "Review complete captions and visuals for the 126m48s theatrical release, including family-history, Calypso and nightclub scenes, before assigning prominence or any absence finding."
+    },
+    {
+      "movie_id": "film-pangolin-kulu-s-journey-2025",
+      "path": "editorial/stage4-screening-evidence-film-pangolin-kulu-s-journey-2025.json",
+      "blob": "b77d03b54ed6d51c84abb69b842428fcedd7c052",
+      "edition": "2025 documentary; BBFC 89m55s",
+      "worker_observation": "The parental guide describes a conservation documentary about a human caregiver and pangolin. Available descriptions do not establish complete relationship-content coverage.",
+      "source_scope": "Public classification, distributor or film-specific parental-guide search excerpts; complete source pages, captions and visuals not independently reviewed in this pass.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/pangolin-kulus-journey-q29sbgvjdglvbjpwwc0xmdi5nza1",
+        "https://www.commonsensemedia.org/movie-reviews/pangolin-kulus-journey"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Read complete linked guides, confirm exact release and review complete dialogue and visuals before canonical acceptance."
+    },
+    {
+      "movie_id": "film-a-tooth-fairy-tale-2025",
+      "path": "editorial/stage4-screening-evidence-film-a-tooth-fairy-tale-2025.json",
+      "blob": "d976e27656f7f40098cfc61f15c597afb2d1036f",
+      "edition": "2025 animated feature; BBFC lists 88m38s and 88m25s",
+      "worker_observation": "Common Sense Media describes a romance bridging rival communities. The available summary does not establish all relationship portrayals or differences between cuts.",
+      "source_scope": "Public classification, distributor or film-specific parental-guide search excerpts; complete source pages, captions and visuals not independently reviewed in this pass.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/a-tooth-fairy-tale-q29sbgvjdglvbjpwwc0xmdmxodq3",
+        "https://www.commonsensemedia.org/movie-reviews/a-tooth-fairy-tale"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Read complete linked guides, confirm exact release and review complete dialogue and visuals before canonical acceptance."
+    },
+    {
+      "movie_id": "film-grow-2025",
+      "path": "editorial/stage4-screening-evidence-film-grow-2025.json",
+      "blob": "be7caff2f0a391ad4ff2bbdbe582c92830af922a",
+      "edition": "2025 John McPhail feature; BBFC 107m08s; Common Sense lists 147m, discrepancy unresolved",
+      "worker_observation": "Plugged In describes a possible romantic connection between Gregory and his male assistant Kevin; the reviewer frames this as a suggestion rather than an explicit confirmation. Verify dialogue and visual context before characterizing the relationship.",
+      "source_scope": "Public classification, distributor or film-specific parental-guide search excerpts; complete source pages, captions and visuals not independently reviewed in this pass.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/grow-q29sbgvjdglvbjpwwc0xmdmxnza1",
+        "https://www.pluggedin.com/movie-reviews/grow-2025/",
+        "https://www.commonsensemedia.org/movie-reviews/grow"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Read complete linked guides, confirm exact release and review complete dialogue and visuals before canonical acceptance."
+    },
+    {
+      "movie_id": "catalog-2022-thechosenseasonthreefinale",
+      "path": "editorial/stage4-screening-evidence-catalog-2022-thechosenseasonthreefinale.json",
+      "blob": "73444a063e09031d42ff8a1caef71f6bbbce3d4f",
+      "edition": "2023 cinema event, final two episodes of season 3",
+      "worker_observation": "Australian Classification identifies marital difficulties between Simon and Eden; series-wide parental guide is not episode-specific.",
+      "source_scope": "Public web results and accessible guide sections only; observations attributed to sources, not independent viewing. Exact edition and comprehensive relationship coverage remain unverified.",
+      "sources": [
+        "https://www.classification.gov.au/titles/chosen-season-three-finale-event",
+        "https://watch.thechosen.tv/seasons/season-3"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
+    },
+    {
+      "movie_id": "marvel-1986-howard-the-duck",
+      "path": "editorial/stage4-screening-evidence-marvel-1986-howard-the-duck.json",
+      "blob": "7d4c0f5c3c5cc48070c8eaad289ad0fb8ada0951",
+      "edition": "1986 feature; Common Sense lists 111 minutes; cut not confirmed",
+      "worker_observation": "Common Sense describes sexual innuendo and a near-sexual encounter between Beverly and Howard, a fictional anthropomorphic duck. This does not establish sexual orientation or film-wide relationship coverage.",
+      "source_scope": "Public classification, distributor or film-specific parental-guide search excerpts; complete source pages, captions and visuals not independently reviewed in this pass.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/howard-the-duck",
+        "https://www.universalpicturesathome.com/movies/howard-the-duck"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Read complete linked guides, confirm exact release and review complete dialogue and visuals before canonical acceptance."
+    },
+    {
+      "movie_id": "marvel-2004-blade-trinity",
+      "path": "editorial/stage4-screening-evidence-marvel-2004-blade-trinity.json",
+      "blob": "9adb6ad27484d771f4a67619c7d9614c66988347",
+      "edition": "2004 feature; theatrical versus extended edition unresolved",
+      "worker_observation": "Kids-In-Mind describes a man asking another man about sexual arousal associated with drinking blood. This is sexual dialogue, not by itself evidence of a romantic relationship or orientation.",
+      "source_scope": "Public classification, distributor or film-specific parental-guide search excerpts; complete source pages, captions and visuals not independently reviewed in this pass.",
+      "sources": [
+        "https://kids-in-mind.com/b/bladetrinity.htm",
+        "https://www.commonsensemedia.org/movie-reviews/blade-trinity",
+        "https://www.bbfc.co.uk/release/blade-trinity-q29sbgvjdglvbjpwwc00otg1ote"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Read complete linked guides, confirm exact release and review complete dialogue and visuals before canonical acceptance."
+    },
+    {
+      "movie_id": "marvel-2006-ultimate-avengers",
+      "path": "editorial/stage4-screening-evidence-marvel-2006-ultimate-avengers.json",
+      "blob": "ad662d0090ba45f8291122b5958c9320f8e5db64",
+      "edition": "2006 direct-to-DVD animated feature",
+      "worker_observation": "Natalia flirts to obtain cooperation; Tony flirts with women; a married pair shows jealousy and Captain America carries a picture of his sweetheart.",
+      "source_scope": "Common Sense Media editorial parental-guide relationship section directly inspected; IMDb guide located but not independently verified. Exact cut, captions and complete visuals not confirmed.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/ultimate-avengers-the-movie",
+        "https://www.imdb.com/title/tt0491703/parentalguide/"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
+    },
+    {
+      "movie_id": "marvel-2006-ultimate-avengers-2-rise-of-the-panther",
+      "path": "editorial/stage4-screening-evidence-marvel-2006-ultimate-avengers-2-rise-of-the-panther.json",
+      "blob": "b3be91f5e14cbbfe6919d218a61866017cd56411",
+      "edition": "2006 animated sequel, 72 minutes per Common Sense Media",
+      "worker_observation": "The guide describes romantic crushes, an argument between spouses, revealing clothing and a kiss near the ending.",
+      "source_scope": "Common Sense Media editorial parental-guide relationship section directly inspected; IMDb guide located but not independently verified. Exact cut, captions and complete visuals not confirmed.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/ultimate-avengers-2-rise-of-the-panther",
+        "https://www.imdb.com/title/tt0803093/parentalguide/"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
+    },
+    {
+      "movie_id": "marvel-2007-doctor-strange-the-sorcerer-supreme",
+      "path": "editorial/stage4-screening-evidence-marvel-2007-doctor-strange-the-sorcerer-supreme.json",
+      "blob": "b11993b5114f452cc161c91fa19068cf78d693e5",
+      "edition": "2007 animated feature, 76 minutes per Common Sense Media",
+      "worker_observation": "The guide rates sexual and romantic material as absent while mentioning revealing costumes worn by female fighters; this category rating does not establish exhaustive relationship coverage.",
+      "source_scope": "Common Sense Media editorial parental-guide relationship section directly inspected; IMDb guide located but not independently verified. Exact cut, captions and complete visuals not confirmed.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/doctor-strange-the-sorcerer-supreme",
+        "https://www.imdb.com/title/tt0910865/parentalguide/"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
+    },
+    {
+      "movie_id": "marvel-2008-next-avengers-heroes-of-tomorrow",
+      "path": "editorial/stage4-screening-evidence-marvel-2008-next-avengers-heroes-of-tomorrow.json",
+      "blob": "a1a7e218621aa25c4f7323b8a7c52ca5ee7961e9",
+      "edition": "2008 animated feature",
+      "worker_observation": "The guide describes two young characters competing for the attention of the team's girl superhero by flirting.",
+      "source_scope": "Common Sense Media editorial parental-guide relationship section directly inspected; IMDb guide located but not independently verified. Exact cut, captions and complete visuals not confirmed.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/next-avengers-heroes-of-tomorrow",
+        "https://www.imdb.com/title/tt1259998/parentalguide/"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
+    },
+    {
+      "movie_id": "marvel-2009-hulk-vs",
+      "path": "editorial/stage4-screening-evidence-marvel-2009-hulk-vs.json",
+      "blob": "4f34f53b159a2190209dd3c929948159d2ea3ae0",
+      "edition": "2009 animated double feature, Hulk vs. Thor and Hulk vs. Wolverine",
+      "worker_observation": "The guide rates sexual and romantic content as absent but notes revealing superheroine costumes. Both component films need independent visual and dialogue coverage.",
+      "source_scope": "Common Sense Media editorial parental-guide relationship section directly inspected; IMDb guide located but not independently verified. Exact cut, captions and complete visuals not confirmed.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/hulk-vs",
+        "https://www.imdb.com/title/tt1325753/parentalguide/"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
+    },
+    {
+      "movie_id": "marvel-2010-planet-hulk",
+      "path": "editorial/stage4-screening-evidence-marvel-2010-planet-hulk.json",
+      "blob": "e332a4104cfb861d902649078fd5fbdc0371164a",
+      "edition": "2010 animated feature, 81 minutes per Common Sense Media",
+      "worker_observation": "Hulk and Caiera nearly kiss; the guide also describes revealing clothing on male and female characters.",
+      "source_scope": "Common Sense Media editorial parental-guide relationship section directly inspected; IMDb guide located but not independently verified. Exact cut, captions and complete visuals not confirmed.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/planet-hulk",
+        "https://www.imdb.com/title/tt1483025/parentalguide/"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
+    },
+    {
+      "movie_id": "marvel-2011-thor-tales-of-asgard",
+      "path": "editorial/stage4-screening-evidence-marvel-2011-thor-tales-of-asgard.json",
+      "blob": "cd15bc6dcc4f11419161b30e833de61fe8e66768",
+      "edition": "2011 animated feature, 77 minutes per Rotten Tomatoes",
+      "worker_observation": "A member of the Warriors Three repeatedly flirts with women; a female warrior leader makes a sexual innuendo about men. Neither establishes another character's orientation.",
+      "source_scope": "Common Sense Media editorial parental-guide relationship section directly inspected; IMDb guide located but not independently verified. Exact cut, captions and complete visuals not confirmed.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/thor-tales-of-asgard",
+        "https://www.imdb.com/title/tt1667903/parentalguide/"
+      ],
+      "checked_url": null,
+      "independent_source_check": "Repository evidence record, catalog ID, source list and coverage limitations checked. External source pages not independently reopened in this reconciliation pass; worker observations remain provisional.",
+      "proposed_prominence": null,
+      "review_status": "note_received_scope_review_pending",
+      "next_action": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
     }
   ],
   "stage4_quality_rechecks": [
