@@ -14,15 +14,17 @@ Snapshot refreshed December 5, 2026 on `editorial/stage-4-completion` for draft 
 | Records with one or more open content categories | 27 |
 | Entries without a numeric LGBTQ score in audited files | 290 |
 | Entries with unresolved release screening | 315 |
-| Independently linked screening evidence notes | 282 |
+| Independently linked screening evidence notes | 295 |
 | Catalog titles without a separate screening evidence file | 0 |
-| Screening evidence files awaiting canonical reconciliation | 33 |
+| Screening evidence files awaiting canonical reconciliation | 20 |
 | Records needing a film-specific biblical parallel | 214 |
 | Records needing an exact or otherwise verified Church Fathers quotation | 214 |
 | Records with a Stage 4 evidence audit proposal | 315 |
 | Records passing every repository checklist item | 0 |
 
 [Film-by-film results](review-completion.tsv) · [Marvel draft batch 1](review-drafts-marvel-batch-01.json) · [Marvel draft batch 2](review-drafts-marvel-batch-02.json) · [Marvel draft batch 3](review-drafts-marvel-batch-03.json) · [Marvel draft batch 4](review-drafts-marvel-batch-04.json) · [Marvel draft batch 5](review-drafts-marvel-batch-05.json) · [Marvel draft batch 6](review-drafts-marvel-batch-06.json) · [Marvel draft batch 7](review-drafts-marvel-batch-07.json) · [Marvel draft batch 8](review-drafts-marvel-batch-08.json) · [Marvel draft batch 9](review-drafts-marvel-batch-09.json) · [Marvel draft batch 10](review-drafts-marvel-batch-10.json) · [Marvel draft batch 11](review-drafts-marvel-batch-11.json) · [Marvel draft batch 12](review-drafts-marvel-batch-12.json)
+
+Canonical reconciliation counts linked evidence records, including notes awaiting independent source-scope review; it does not certify external-source verification.
 
 The Studio draft validator checks required fields and rubric constraints. The content columns show whether the repository links an observation or an explicitly scoped absence in the six categories. They do not certify that reviewers watched every scene. All 315 release-screening entries remain unresolved; linked notes are limited-scope evidence unless exact full-release coverage is separately established.
 
