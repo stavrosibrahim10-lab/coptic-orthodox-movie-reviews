@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-1981-the-monster-of-frankenstein",
+  "title": "The Monster of Frankenstein",
+  "year": 1981,
+  "version": "1981 Japanese animated film; AniList identifies Elizabeth as supporting character",
+  "checked_at": "2026-12-05",
+  "observation": "A secondary plot summary identifies Victor's wife Elizabeth and their daughter Emily. No complete relationship inventory or independently confirmed scene detail available.",
+  "source_scope": "Retrieved public search excerpts from named film-specific sources; full pages, complete dialogue and visuals not independently reviewed. Plot summaries cannot establish exhaustive screening.",
+  "sources": [
+    "https://anilist.org/anime/movie/4088-monster-of-frankenstein",
+    "https://www.plotexplained.com/movie/monster-offrankenstein-1981"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": false,
+    "detailed_film_specific_guide": false,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; no film-wide absence claim.",
+  "next_step": "Confirm exact edition and review complete accessible dialogue and visuals; independently corroborate observations before canonical acceptance."
+}
