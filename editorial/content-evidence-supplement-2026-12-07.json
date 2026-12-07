@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-07",
+  "baseline": "472de210067faeef7e37db22017fd08e596bc048",
+  "status": "supplemental_evidence_pending_ledger_integration",
+  "records": [
+    {
+      "movie_id": "marvel-2006-ultimate-avengers-2-rise-of-the-panther",
+      "category": "language",
+      "finding": "Common Sense Media marks language not present in its 72-minute guide; SIMKL reproduces a user report of a mild swear word. Conflicting source scope prevents an absence finding.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/ultimate-avengers-2-rise-of-the-panther",
+        "https://simkl.com/movies/70184/ultimate-avengers-2"
+      ],
+      "status": "conflict_open"
+    },
+    {
+      "movie_id": "marvel-2013-iron-man-hulk-heroes-united",
+      "category": "language",
+      "finding": "US PG rating reason explicitly includes brief mild language. Australian DVD classification identifies 86 minutes, while US streaming listings give 71 minutes. Do not assume equivalent masters.",
+      "sources": [
+        "https://www.the-numbers.com/movie/Iron-Man-and-Hulk-Heroes-United",
+        "https://www.classification.gov.au/titles/iron-man-hulk-heroes-united",
+        "https://www.primevideo.com/detail/0I1GISGQOJWTO14B9TNKW74JZK/"
+      ],
+      "status": "specific_finding_supported_version_open"
+    },
+    {
+      "movie_id": "marvel-2007-the-invincible-iron-man",
+      "category": "language",
+      "finding": "CheckFlicks describes a frustrated character swearing around minute 42; exact wording and master remain unconfirmed. IMDb guide could not be opened.",
+      "sources": [
+        "https://checkflicks.com/film/the-invincible-iron-man-parents-guide-age-rating/",
+        "https://www.classification.gov.au/titles/invincible-iron-man-2"
+      ],
+      "status": "provisional_finding"
+    },
+    {
+      "movie_id": "marvel-2007-the-invincible-iron-man",
+      "category": "substance_use",
+      "finding": "CheckFlicks reports no observed alcohol or drug moments within its guide; not proof of film-wide absence.",
+      "sources": [
+        "https://checkflicks.com/film/the-invincible-iron-man-parents-guide-age-rating/"
+      ],
+      "status": "scoped_absence_only"
+    },
+    {
+      "movie_id": "marvel-1989-the-punisher",
+      "category": "substance_use",
+      "finding": "Indexed IMDb guide for the 1989 film reports patrons drinking in bar scenes. Full guide and exact released cut remain to be verified; do not substitute the 2004 film guide.",
+      "sources": [
+        "https://www.imdb.com/title/tt0098141/parentalguide/"
+      ],
+      "status": "provisional_finding"
+    }
+  ],
+  "screening_score_policy": "No new numerical scores or independent full-film clearance; these sources cannot establish complete released-cut coverage. No identity-based harm inference."
+}
