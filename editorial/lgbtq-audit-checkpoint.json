@@ -23743,6 +23743,109 @@
           "scope_limit": "External source only; no final release screening or independent playback claimed."
         }
       ]
+    },
+    {
+      "number": 61,
+      "date": "2026-12-07",
+      "status": "targeted_content_evidence_gap_resolution",
+      "films": [
+        {
+          "movie_id": "marvel-2014-avengers-confidential-black-widow-punisher",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "substance_use": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Black Widow lists drug trafficking among the organization's criminal activities; Bontent also reports passing substance references or instances. No actual consumption established."
+              ],
+              "evidence": [
+                {
+                  "provider": "movietranscript.blogspot.com",
+                  "url": "https://movietranscript.blogspot.com/2015/11/2014-avengers-confidential-black-widow.html",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_transcript_or_guide"
+                },
+                {
+                  "provider": "www.bontent.app",
+                  "url": "https://www.bontent.app/parent-guide/movies/avengers-confidential-black-widow-punisher-2014",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_transcript_or_guide"
+                }
+              ],
+              "absence_verified": false
+            },
+            "spiritual_material": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "The ending uses the biblical-derived idiom 'no rest for the wicked'; the organization name Leviathan and ordinary profanity are also documented. These are references, not evidence of worship or occult practice."
+              ],
+              "evidence": [
+                {
+                  "provider": "transcripts.foreverdreaming.org",
+                  "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=37613",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_transcript_or_guide"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "Dialogue-level findings only; no full-film absence, harmful spiritual theme, or release clearance inferred."
+        },
+        {
+          "movie_id": "marvel-2014-iron-man-captain-america-heroes-united",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "spiritual_material": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Taskmaster's arrival is anticipated with the idiom 'speak of the devil'; this is figurative dialogue, not a supernatural event or occult practice."
+              ],
+              "evidence": [
+                {
+                  "provider": "transcripts.foreverdreaming.org",
+                  "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=144747",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_transcript_or_guide"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "Dialogue-level findings only; no full-film absence, harmful spiritual theme, or release clearance inferred."
+        },
+        {
+          "movie_id": "marvel-2018-marvel-rising-secret-warriors",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "spiritual_material": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "A character asks whether Kamala is psychic; she responds that she is Inhuman and describes the fictional Terrigen Wave. The reference is to psychic powers in superhero fiction, not a religious or occult practice."
+              ],
+              "evidence": [
+                {
+                  "provider": "transcripts.foreverdreaming.org",
+                  "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=144750",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_transcript_or_guide"
+                },
+                {
+                  "provider": "subtitlecat.com",
+                  "url": "https://subtitlecat.com/subs/32/Marvel.Rising.Secret.Warriors.2018.HDRip.XviD.AC3-EVO-HI.html",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_transcript_or_guide"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "Dialogue-level findings only; no full-film absence, harmful spiritual theme, or release clearance inferred."
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
