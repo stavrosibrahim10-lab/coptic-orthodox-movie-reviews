@@ -10,8 +10,8 @@ Snapshot refreshed December 7, 2026 on `editorial/stage-4-completion` for draft 
 | New Marvel review drafts attached to this audit | 113 |
 | Catalog titles still missing a review record | 0 |
 | Records passing the Studio draft validator | 315 |
-| Records with a source-linked entry in each of six content categories | 288 |
-| Records with one or more open content categories | 27 |
+| Records with a source-linked entry in each of six content categories | 297 |
+| Records with one or more open content categories | 18 |
 | Entries without a numeric LGBTQ score in audited files | 290 |
 | Entries with unresolved release screening | 315 |
 | Independently linked screening evidence notes | 315 |
