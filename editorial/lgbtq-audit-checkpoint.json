@@ -22616,6 +22616,325 @@
           }
         }
       ]
+    },
+    {
+      "number": 55,
+      "date": "2026-12-07",
+      "status": "targeted_content_evidence_gap_resolution",
+      "films": [
+        {
+          "movie_id": "catalog-2020-hamilton",
+          "title": "Hamilton",
+          "year": 2020,
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "spiritual_material": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Washington invokes Micah's vine and fig tree image; Hamilton prays outside a church after a family loss."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.pluggedin.com",
+                  "url": "https://www.pluggedin.com/movie-reviews/hamilton-2020/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/hamilton-2020/"
+          ],
+          "scope_limit": "External film-specific guides only; no full-film playback or final screening clearance."
+        },
+        {
+          "movie_id": "marvel-2010-kick-ass",
+          "title": "Kick-Ass",
+          "year": 2010,
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "spiritual_material": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "A fantasy sequence includes a teacher wearing a cross; imagery rather than religious practice."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.movieguide.org",
+                  "url": "https://www.movieguide.org/reviews/movies/kick-ass.html",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "sources": [
+            "https://www.movieguide.org/reviews/movies/kick-ass.html"
+          ],
+          "scope_limit": "External film-specific guides only; no full-film playback or final screening clearance."
+        },
+        {
+          "movie_id": "marvel-2013-iron-man-3",
+          "title": "Iron Man 3",
+          "year": 2013,
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "spiritual_material": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Crosses appear at a memorial; Harley recounts a local legend about victims going to heaven and the bomber to hell, which Tony questions."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.pluggedin.com",
+                  "url": "https://www.pluggedin.com/movie-reviews/iron-man-3/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/iron-man-3/"
+          ],
+          "scope_limit": "External film-specific guides only; no full-film playback or final screening clearance."
+        },
+        {
+          "movie_id": "marvel-2019-captain-marvel",
+          "title": "Captain Marvel",
+          "year": 2019,
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "spiritual_material": {
+              "status": "source_reports_not_present",
+              "findings": [
+                "The dedicated spiritual section notes an angel-like visual resemblance but reports no further spiritual material; guide-limited."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.pluggedin.com",
+                  "url": "https://www.pluggedin.com/movie-reviews/captain-marvel-2019/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/captain-marvel-2019/"
+          ],
+          "scope_limit": "External film-specific guides only; no full-film playback or final screening clearance."
+        },
+        {
+          "movie_id": "marvel-2018-deadpool-2",
+          "title": "Deadpool 2",
+          "year": 2018,
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "spiritual_material": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Deadpool irreverently compares himself with Jesus and God and claims divine appointment."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.pluggedin.com",
+                  "url": "https://www.pluggedin.com/movie-reviews/deadpool-2/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/deadpool-2/"
+          ],
+          "scope_limit": "External film-specific guides only; no full-film playback or final screening clearance."
+        },
+        {
+          "movie_id": "marvel-2024-deadpool-wolverine",
+          "title": "Deadpool & Wolverine",
+          "year": 2024,
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "spiritual_material": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Deadpool uses a Jesus reference about himself and makes a sarcastic resurrection reference after surviving danger."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.pluggedin.com",
+                  "url": "https://www.pluggedin.com/movie-reviews/deadpool-and-wolverine-2024/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/deadpool-and-wolverine-2024/"
+          ],
+          "scope_limit": "External film-specific guides only; no full-film playback or final screening clearance."
+        },
+        {
+          "movie_id": "marvel-2017-spider-man-homecoming",
+          "title": "Spider-Man: Homecoming",
+          "year": 2017,
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "substance_use": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Adult characters consume alcohol according to the classification record."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.bbfc.co.uk",
+                  "url": "https://www.bbfc.co.uk/release/spider-man-homecoming-q29sbgvjdglvbjpwwc00odq4mdi",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "sources": [
+            "https://www.bbfc.co.uk/release/spider-man-homecoming-q29sbgvjdglvbjpwwc00odq4mdi"
+          ],
+          "scope_limit": "External film-specific guides only; no full-film playback or final screening clearance."
+        },
+        {
+          "movie_id": "marvel-2009-hulk-vs",
+          "title": "Hulk Vs.",
+          "year": 2009,
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "sexual_content": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "The guide describes female characters wearing revealing costumes; its categorical rating is otherwise marked not present."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.commonsensemedia.org",
+                  "url": "https://www.commonsensemedia.org/movie-reviews/hulk-vs",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide"
+                }
+              ],
+              "absence_verified": false
+            },
+            "language": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "The guide describes mild swearing and an interrupted crude expression despite its categorical rating of none."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.commonsensemedia.org",
+                  "url": "https://www.commonsensemedia.org/movie-reviews/hulk-vs",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide"
+                }
+              ],
+              "absence_verified": false
+            },
+            "substance_use": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Wolverine and a warrior associated with Thor are depicted drinking heavily."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.commonsensemedia.org",
+                  "url": "https://www.commonsensemedia.org/movie-reviews/hulk-vs",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/hulk-vs"
+          ],
+          "scope_limit": "External film-specific guides only; no full-film playback or final screening clearance."
+        },
+        {
+          "movie_id": "marvel-2016-hulk-where-monsters-dwell",
+          "title": "Hulk: Where Monsters Dwell",
+          "year": 2016,
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "sexual_content": {
+              "status": "source_reports_not_present",
+              "findings": [
+                "The guide explicitly marks sex, romance and nudity not present within its own coverage."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.commonsensemedia.org",
+                  "url": "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide"
+                }
+              ],
+              "absence_verified": false
+            },
+            "language": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "A group of children verbally pressures a boy to approach a haunted-looking house."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.commonsensemedia.org",
+                  "url": "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide"
+                }
+              ],
+              "absence_verified": false
+            },
+            "substance_use": {
+              "status": "source_reports_not_present",
+              "findings": [
+                "The guide explicitly marks drinking, drugs and smoking not present within its own coverage."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.commonsensemedia.org",
+                  "url": "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "sources": [
+            "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell"
+          ],
+          "scope_limit": "External film-specific guides only; no full-film playback or final screening clearance."
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
