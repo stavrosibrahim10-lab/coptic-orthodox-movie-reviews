@@ -23318,6 +23318,97 @@
           "scope_limit": "External source scope only; exact master and full-film clearance remain separate."
         }
       ]
+    },
+    {
+      "number": 58,
+      "date": "2026-12-07",
+      "status": "targeted_content_evidence_gap_resolution",
+      "films": [
+        {
+          "movie_id": "marvel-2007-the-invincible-iron-man",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "language": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "CheckFlicks describes a character swearing in frustration at approximately minute 42; wording and exact master not independently confirmed."
+              ],
+              "evidence": [
+                {
+                  "provider": "checkflicks.com",
+                  "url": "https://checkflicks.com/film/the-invincible-iron-man-parents-guide-age-rating/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            },
+            "substance_use": {
+              "status": "source_reports_not_present",
+              "findings": [
+                "CheckFlicks reports no alcohol or drug moments within its guide; tobacco and complete visual coverage are not independently established."
+              ],
+              "evidence": [
+                {
+                  "provider": "checkflicks.com",
+                  "url": "https://checkflicks.com/film/the-invincible-iron-man-parents-guide-age-rating/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "Guide or subtitle scope only; no full-film clearance."
+        },
+        {
+          "movie_id": "marvel-1980-dracula-sovereign-of-the-damned",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "language": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Anime database advisory identifies profanity; exact words and dub not confirmed."
+              ],
+              "evidence": [
+                {
+                  "provider": "seasonalanime.com",
+                  "url": "https://seasonalanime.com/anime/dracula-sovereign-of-the-damned",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "Guide or subtitle scope only; no full-film clearance."
+        },
+        {
+          "movie_id": "marvel-1979-captain-america-ii-death-too-soon",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "spiritual_material": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Subtitle transcription contains a conventional exclamation invoking God; no ritual or religious message inferred."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.subtitlecat.com",
+                  "url": "https://www.subtitlecat.com/subs/1638/captain_america_ii_-_death_too_soon_1979.html",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "Guide or subtitle scope only; no full-film clearance."
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
