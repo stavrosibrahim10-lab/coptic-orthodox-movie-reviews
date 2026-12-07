@@ -23614,6 +23614,135 @@
           "scope_limit": "External source observations only; exact cut and full-film screening remain separate."
         }
       ]
+    },
+    {
+      "number": 60,
+      "date": "2026-12-07",
+      "status": "targeted_content_evidence_gap_resolution",
+      "films": [
+        {
+          "movie_id": "marvel-1979-captain-america",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "sexual_content": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Film-specific independent review reports a kiss between Steve and Day; no explicit sexual material inferred."
+              ],
+              "evidence": [
+                {
+                  "provider": "marcallie.com",
+                  "url": "https://marcallie.com/2016/05/11/movie-review-captain-america-1979-tv-movie/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_scene_synopsis"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "External source only; no final release screening or independent playback claimed."
+        },
+        {
+          "movie_id": "marvel-1980-dracula-sovereign-of-the-damned",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "substance_use": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Fan-maintained scene synopsis describes a man pouring wine while Layla declines; independently viewed edition not confirmed."
+              ],
+              "evidence": [
+                {
+                  "provider": "marvelanimated.fandom.com",
+                  "url": "https://marvelanimated.fandom.com/wiki/Dracula:_Sovereign_of_the_Damned_(Video)",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_scene_synopsis"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "External source only; no final release screening or independent playback claimed."
+        },
+        {
+          "movie_id": "marvel-1981-the-monster-of-frankenstein",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "sexual_content": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Fan-maintained scene synopsis describes a wedding guest urging the groom to kiss the bride; no explicit sexuality inferred."
+              ],
+              "evidence": [
+                {
+                  "provider": "marvelanimated.fandom.com",
+                  "url": "https://marvelanimated.fandom.com/wiki/The_Monster_of_Frankenstein_(Video)",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_scene_synopsis"
+                }
+              ],
+              "absence_verified": false
+            },
+            "substance_use": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Fan-maintained scene synopsis describes a character drinking beer; exact dub and visual confirmation remain open."
+              ],
+              "evidence": [
+                {
+                  "provider": "marvelanimated.fandom.com",
+                  "url": "https://marvelanimated.fandom.com/wiki/The_Monster_of_Frankenstein_(Video)",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_scene_synopsis"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "External source only; no final release screening or independent playback claimed."
+        },
+        {
+          "movie_id": "marvel-2013-iron-man-hulk-heroes-united",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "sexual_content": {
+              "status": "source_reports_not_present",
+              "findings": [
+                "CheckFlicks explicitly reports no sex or romance moments noted, with referenced rather than human-verified coverage; no full-film absence or nudity clearance inferred."
+              ],
+              "evidence": [
+                {
+                  "provider": "checkflicks.com",
+                  "url": "https://checkflicks.com/film/iron-man-hulk-heroes-united-parents-guide-age-rating/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_scene_synopsis"
+                }
+              ],
+              "absence_verified": false
+            },
+            "substance_use": {
+              "status": "source_reports_not_present",
+              "findings": [
+                "CheckFlicks explicitly reports no alcohol or drug moments noted, with referenced coverage; tobacco and complete visual coverage not established."
+              ],
+              "evidence": [
+                {
+                  "provider": "checkflicks.com",
+                  "url": "https://checkflicks.com/film/iron-man-hulk-heroes-united-parents-guide-age-rating/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_scene_synopsis"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "External source only; no final release screening or independent playback claimed."
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
