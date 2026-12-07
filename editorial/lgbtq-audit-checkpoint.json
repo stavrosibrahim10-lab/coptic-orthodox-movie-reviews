@@ -23143,6 +23143,181 @@
           "scope_limit": "Source-limited findings; no full-film clearance or numerical screening determination."
         }
       ]
+    },
+    {
+      "number": 57,
+      "date": "2026-12-07",
+      "status": "targeted_content_evidence_gap_resolution",
+      "films": [
+        {
+          "movie_id": "marvel-1978-dr-strange",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "language": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "English subtitle transcription includes mild profanity in hospital dialogue."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.subtitlecat.com",
+                  "url": "https://www.subtitlecat.com/subs/1088/Dr.%20Strange%20%281978%29.eng.html",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                },
+                {
+                  "provider": "www.subtitlecat.com",
+                  "url": "https://www.subtitlecat.com/subs/145/Dr.%20Strange%20%281978%29.html",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "External source scope only; exact master and full-film clearance remain separate."
+        },
+        {
+          "movie_id": "marvel-1980-dracula-sovereign-of-the-damned",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "sexual_content": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Film-specific reviews describe Dracula courting a woman and their subsequent family relationship; sexual references are reported in the review. Explicitness and exact dub remain unverified."
+              ],
+              "evidence": [
+                {
+                  "provider": "comicsalliance.com",
+                  "url": "https://comicsalliance.com/dracula-sovereign-damned-anime/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                },
+                {
+                  "provider": "meathookcinema.com",
+                  "url": "https://meathookcinema.com/2024/11/03/review-dracula-sovereign-of-the-damned-1980/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "External source scope only; exact master and full-film clearance remain separate."
+        },
+        {
+          "movie_id": "marvel-1990-captain-america",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "spiritual_material": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "A character offers a blessing invoking God; religious language is documented, not a religious ritual."
+              ],
+              "evidence": [
+                {
+                  "provider": "clip.cafe",
+                  "url": "https://clip.cafe/captain-america-1990/everybody-stay-down-s2/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                },
+                {
+                  "provider": "transcripts.foreverdreaming.org",
+                  "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=41682",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "External source scope only; exact master and full-film clearance remain separate."
+        },
+        {
+          "movie_id": "marvel-1990-the-death-of-the-incredible-hulk",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "spiritual_material": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Dialogue includes blessings invoking God; no broader religious practice inferred."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.springfieldspringfield.co.uk",
+                  "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-death-of-the-incredible-hulk",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                },
+                {
+                  "provider": "www.imdb.com",
+                  "url": "https://www.imdb.com/title/tt0099387/quotes/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "External source scope only; exact master and full-film clearance remain separate."
+        },
+        {
+          "movie_id": "marvel-1989-the-trial-of-the-incredible-hulk",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "spiritual_material": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Dialogue includes a conventional exclamation invoking God; no religious practice inferred."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.transcripts.foreverdreaming.org",
+                  "url": "https://www.transcripts.foreverdreaming.org/viewtopic.php?p=182465",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                },
+                {
+                  "provider": "www.subtitlecat.com",
+                  "url": "https://www.subtitlecat.com/subs/1158/The.Trial.Of.The.Incredible.Hulk.1989.html",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "External source scope only; exact master and full-film clearance remain separate."
+        },
+        {
+          "movie_id": "marvel-1979-captain-america-ii-death-too-soon",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "substance_use": {
+              "status": "source_reports_not_present",
+              "findings": [
+                "SIMKL crowd-sourced guide reports no alcohol, drugs or smoking within its own coverage; chemical weapon plot is not recreational substance use. Low-confidence guide only."
+              ],
+              "evidence": [
+                {
+                  "provider": "simkl.com",
+                  "url": "https://simkl.com/movies/292212/captain-america-ii-death-too-soon/reviews/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "External source scope only; exact master and full-film clearance remain separate."
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
