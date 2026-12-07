@@ -22935,6 +22935,214 @@
           "scope_limit": "External film-specific guides only; no full-film playback or final screening clearance."
         }
       ]
+    },
+    {
+      "number": 56,
+      "date": "2026-12-07",
+      "status": "targeted_content_evidence_gap_resolution",
+      "films": [
+        {
+          "movie_id": "marvel-1989-the-punisher",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "substance_use": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Bar patrons are reported drinking; a transcript also includes an offer of a drink."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.imdb.com",
+                  "url": "https://www.imdb.com/title/tt0098141/parentalguide/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                },
+                {
+                  "provider": "transcripts.foreverdreaming.org",
+                  "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=68413",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "Source-limited findings; no full-film clearance or numerical screening determination."
+        },
+        {
+          "movie_id": "marvel-1989-the-trial-of-the-incredible-hulk",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "substance_use": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Prime Video lists alcohol use for the 95-minute 1989 feature; a crowd-sourced guide differs. Scope is distributor advisory, not a scene inventory."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.primevideo.com",
+                  "url": "https://www.primevideo.com/detail/0J9GB079D5QA6GGILW61ZQQFBP",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "Source-limited findings; no full-film clearance or numerical screening determination."
+        },
+        {
+          "movie_id": "marvel-1996-generation-x",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "violence": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "The contemporary television violence report describes recurring cartoonish combat in the 1996 pilot."
+              ],
+              "evidence": [
+                {
+                  "provider": "doczz.net",
+                  "url": "https://doczz.net/doc/2874246/1995-96---center-for-the-digital-future",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "Source-limited findings; no full-film clearance or numerical screening determination."
+        },
+        {
+          "movie_id": "marvel-1998-nick-fury-agent-of-s-h-i-e-l-d",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "substance_use": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Film transcript includes a direction to extinguish a cigar; this supports a tobacco reference."
+              ],
+              "evidence": [
+                {
+                  "provider": "transcripts.foreverdreaming.org",
+                  "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=144739",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                },
+                {
+                  "provider": "www.subtitlecat.com",
+                  "url": "https://www.subtitlecat.com/subs/270/Nick%20Fury%20Agent%20of%20Shield%201998.eng.html",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "Source-limited findings; no full-film clearance or numerical screening determination."
+        },
+        {
+          "movie_id": "marvel-2013-iron-man-hulk-heroes-united",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "language": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "US PG rating reason includes brief mild language; master differences remain open."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.imdb.com",
+                  "url": "https://www.imdb.com/title/tt3221698/parentalguide/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "Source-limited findings; no full-film clearance or numerical screening determination."
+        },
+        {
+          "movie_id": "marvel-2026-spider-man-brand-new-day",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "sexual_content": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "The guide describes kissing and a spa encounter involving partial undress and suggestive dialogue."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.pluggedin.com",
+                  "url": "https://www.pluggedin.com/movie-reviews/spider-man-brand-new-day-2026/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                },
+                {
+                  "provider": "www.commonsensemedia.org",
+                  "url": "https://www.commonsensemedia.org/movie-reviews/spider-man-brand-new-day",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            },
+            "language": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Classification and parental guides document profanity, including religious exclamations."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.bbfc.co.uk",
+                  "url": "https://www.bbfc.co.uk/release/spider-man-brand-new-day-q29sbgvjdglvbjpwwc0xmtezmty0",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            },
+            "spiritual_material": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "A character jokes about supernatural explanations for mind control; a well-wisher requests prayer for the hospitalized hero."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.pluggedin.com",
+                  "url": "https://www.pluggedin.com/movie-reviews/spider-man-brand-new-day-2026/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            },
+            "substance_use": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Alberta classification documents infrequent recreational alcohol use."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.alberta.ca",
+                  "url": "https://www.alberta.ca/search-movie-ratings.aspx?fid=33168",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "Source-limited findings; no full-film clearance or numerical screening determination."
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
