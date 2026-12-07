@@ -23846,6 +23846,69 @@
           "scope_limit": "Dialogue-level findings only; no full-film absence, harmful spiritual theme, or release clearance inferred."
         }
       ]
+    },
+    {
+      "number": 62,
+      "date": "2026-12-07",
+      "status": "targeted_content_evidence_gap_resolution",
+      "films": [
+        {
+          "movie_id": "marvel-1979-captain-america",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "language": {
+              "status": "source_reports_not_present",
+              "findings": [
+                "IMDb's crowd-sourced parental guide explicitly rates profanity None (5 of 8 votes); not a full-film clearance."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.imdb.com",
+                  "url": "https://www.imdb.com/title/tt0078937/parentalguide/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide"
+                }
+              ],
+              "absence_verified": false
+            },
+            "spiritual_material": {
+              "status": "open",
+              "findings": [
+                "Searches of the Forever Dreaming transcript for God, soul, heaven, pray, devil, church, faith, miracle, spirit and religion returned no matches; Subtitle Cat searches for God and Jesus also returned no matches. Keyword searches do not establish comprehensive dialogue or visual absence. Apple identifies the 97-minute English-captioned release; Tubi lists 98 minutes. Direct viewing or explicit category guide remains needed."
+              ],
+              "evidence": [
+                {
+                  "provider": "transcripts.foreverdreaming.org",
+                  "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=144735",
+                  "checked_at": "2026-12-07",
+                  "scope": "keyword_search_or_edition_listing"
+                },
+                {
+                  "provider": "www.subtitlecat.com",
+                  "url": "https://www.subtitlecat.com/subs/842/Captain.America.1979.720p.WEBRip.x264.AAC-%5BYTS.MX%5D-eng.html",
+                  "checked_at": "2026-12-07",
+                  "scope": "keyword_search_or_edition_listing"
+                },
+                {
+                  "provider": "tv.apple.com",
+                  "url": "https://tv.apple.com/us/movie/captain-america/umc.cmc.17u2yj7eca7ko35qfw5exr28u",
+                  "checked_at": "2026-12-07",
+                  "scope": "keyword_search_or_edition_listing"
+                },
+                {
+                  "provider": "tubitv.com",
+                  "url": "https://tubitv.com/movies/596591/captain-america",
+                  "checked_at": "2026-12-07",
+                  "scope": "keyword_search_or_edition_listing"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "No direct viewing or final screening clearance."
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
