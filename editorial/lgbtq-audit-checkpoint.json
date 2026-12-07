@@ -23409,6 +23409,211 @@
           "scope_limit": "Guide or subtitle scope only; no full-film clearance."
         }
       ]
+    },
+    {
+      "number": 59,
+      "date": "2026-12-07",
+      "status": "targeted_content_evidence_gap_resolution",
+      "films": [
+        {
+          "movie_id": "marvel-1979-captain-america",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "substance_use": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Apple distributor synopsis explicitly describes administration of a fictional super steroid to save Steve's life; medical/fantasy enhancement, not recreational drug use."
+              ],
+              "evidence": [
+                {
+                  "provider": "tv.apple.com",
+                  "url": "https://tv.apple.com/us/movie/captain-america/umc.cmc.17u2yj7eca7ko35qfw5exr28u",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "External source observations only; exact cut and full-film screening remain separate."
+        },
+        {
+          "movie_id": "marvel-1979-captain-america-ii-death-too-soon",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "sexual_content": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Film-specific review describes a romantic subplot for Steve; no explicit sexual activity inferred."
+              ],
+              "evidence": [
+                {
+                  "provider": "thecraggus.com",
+                  "url": "https://thecraggus.com/2026/02/16/captain-america-ii-death-too-soon-1979-review/",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "External source observations only; exact cut and full-film screening remain separate."
+        },
+        {
+          "movie_id": "marvel-1981-the-monster-of-frankenstein",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "language": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Anime database advisory explicitly identifies profanity; exact words and dub not verified."
+              ],
+              "evidence": [
+                {
+                  "provider": "seasonalanime.com",
+                  "url": "https://seasonalanime.com/anime/the-monster-of-frankenstein",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "External source observations only; exact cut and full-film screening remain separate."
+        },
+        {
+          "movie_id": "marvel-1996-generation-x",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "language": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Unofficial English transcription includes repeated mild profanity, including in discussion of mutant registration; exact master not pinned."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.subtitlecat.com",
+                  "url": "https://www.subtitlecat.com/subs/1114/Pokolenie%20X%20-%20Generation%20X%20%281996%29.html",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            },
+            "substance_use": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Transcription around 62 minutes has Emma reprimanding students for getting drunk on beer in town."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.subtitlecat.com",
+                  "url": "https://www.subtitlecat.com/subs/1114/Pokolenie%20X%20-%20Generation%20X%20%281996%29.html",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            },
+            "sexual_content": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Transcription around 24 minutes includes a suggestive comment about another person's buttocks; no nudity inferred."
+              ],
+              "evidence": [
+                {
+                  "provider": "www.subtitlecat.com",
+                  "url": "https://www.subtitlecat.com/subs/1114/Pokolenie%20X%20-%20Generation%20X%20%281996%29.html",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "External source observations only; exact cut and full-film screening remain separate."
+        },
+        {
+          "movie_id": "marvel-1998-nick-fury-agent-of-s-h-i-e-l-d",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "sexual_content": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Transcript documents Viper's kiss used to poison Fury, suggestive flirting and dialogue about past infidelity."
+              ],
+              "evidence": [
+                {
+                  "provider": "transcripts.foreverdreaming.org",
+                  "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=144739",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            },
+            "language": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Transcript documents repeated mild and moderate profanity."
+              ],
+              "evidence": [
+                {
+                  "provider": "transcripts.foreverdreaming.org",
+                  "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=144739",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            },
+            "spiritual_material": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "Subtitle transcription includes an expression thanking God; no religious practice inferred."
+              ],
+              "evidence": [
+                {
+                  "provider": "subtitlecat.com",
+                  "url": "https://subtitlecat.com/subs/270/Nick%20Fury%20Agent%20of%20Shield%201998.eng.html",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "External source observations only; exact cut and full-film screening remain separate."
+        },
+        {
+          "movie_id": "marvel-2006-ultimate-avengers-2-rise-of-the-panther",
+          "status": "source_linked_stage4_draft",
+          "studio_status": "repository_proposal_only",
+          "content_categories": {
+            "language": {
+              "status": "specific_findings_verified",
+              "findings": [
+                "SIMKL user report identifies one mild swear word despite Common Sense Media reporting language not present. Record the positive report as attributed, with conflict and exact master unverified."
+              ],
+              "evidence": [
+                {
+                  "provider": "simkl.com",
+                  "url": "https://simkl.com/movies/70184/ultimate-avengers-2",
+                  "checked_at": "2026-12-07",
+                  "scope": "external_guide_or_transcript"
+                }
+              ],
+              "absence_verified": false
+            }
+          },
+          "scope_limit": "External source observations only; exact cut and full-film screening remain separate."
+        }
+      ]
     }
   ],
   "screening_note_reconciliation": [
