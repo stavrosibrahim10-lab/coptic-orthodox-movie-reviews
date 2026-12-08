@@ -170,6 +170,109 @@
           "status": "proposal_saved"
         }
       ]
+    },
+    {
+      "number": 3,
+      "date": "2026-12-08",
+      "stage4_batch": "provisional prominence research",
+      "films": [
+        {
+          "movie_id": "marvel-2014-kingsman-the-secret-service",
+          "title": "Kingsman: The Secret Service",
+          "year": 2014,
+          "proposed_score": 1,
+          "observation": "Harry makes a provocative remark claiming a boyfriend in one church exchange. The line is a joke/retort and does not establish his actual relationship.",
+          "rationale": "Brief verbal reference; no confirmed relationship.",
+          "sources": [
+            "https://www.imdb.com/title/tt2802144/quotes/",
+            "https://www.moviefone.com/movie/kingsman-the-secret-service/20044265/quotes/"
+          ],
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2018-deadpool-2",
+          "title": "Deadpool 2",
+          "year": 2018,
+          "proposed_score": 2,
+          "observation": "Negasonic Teenage Warhead introduces Yukio as her girlfriend; the pair appear as supporting characters. Their relationship is not the central storyline.",
+          "rationale": "Minor supporting relationship; R-rated theatrical release, not alternate recuts.",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/deadpool-2/",
+            "https://www.commonsensemedia.org/movie-reviews/deadpool-2"
+          ],
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2021-eternals",
+          "title": "Eternals",
+          "year": 2021,
+          "proposed_score": 2,
+          "observation": "Phastos and Ben are married, raise a son, and share a goodbye kiss before Phastos rejoins the team.",
+          "rationale": "Supporting family relationship, distinct from the central cosmic conflict. Applies to the uncut theatrical feature; territorial edits differ.",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/eternals-2021/",
+            "https://www.commonsensemedia.org/movie-reviews/eternals"
+          ],
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2022-thor-love-and-thunder",
+          "title": "Thor: Love and Thunder",
+          "year": 2022,
+          "proposed_score": 2,
+          "observation": "Valkyrie recalls past relationships and Korg describes his two fathers, with a later scene involving Duane.",
+          "rationale": "Several brief supporting references; not the central storyline.",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/thor-love-and-thunder/",
+            "https://www.commonsensemedia.org/movie-reviews/thor-love-and-thunder"
+          ],
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2021-the-king-s-man",
+          "title": "The King's Man",
+          "year": 2021,
+          "proposed_score": 2,
+          "observation": "The Australian classification describes sexual overtures toward a young man and a sexualized gesture used to humiliate an opponent.",
+          "rationale": "Occasional sexual references and conduct; record coercive or humiliating context separately, do not infer orientation.",
+          "sources": [
+            "https://www.classification.gov.au/titles/kings-man-0",
+            "https://www.commonsensemedia.org/movie-reviews/the-kings-man"
+          ],
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2021-venom-let-there-be-carnage",
+          "title": "Venom: Let There Be Carnage",
+          "year": 2021,
+          "proposed_score": 1,
+          "observation": "At a costume party Venom uses coming-out wordplay about separating from Eddie. The literal context is an alien symbiote, not a confirmed romantic relationship.",
+          "rationale": "Brief explicit wordplay, not proof of sexual orientation or relationship.",
+          "sources": [
+            "https://www.abc.net.au/news/2021-11-25/venom-let-there-be-carnage-film-review-tom-hardy-woody-harrelson/100646252",
+            "https://www.gamespot.com/reviews/venom-let-there-be-carnage-review-less-fun-the-second-time-around/1900-6417751/"
+          ],
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
