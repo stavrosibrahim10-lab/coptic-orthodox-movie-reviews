@@ -400,15 +400,16 @@
           "absence_verified": false
         },
         "language": {
-          "status": "unverified",
-          "findings": [],
-          "next_step": "The viewer guide rates language without identifying a scene. Check the original DVD English audio and captions.",
+          "status": "specific_findings_verified",
+          "findings": [
+            "A scene guide reports a character swearing in frustration around minute 42; exact wording and edition runtime are not independently established."
+          ],
           "evidence": [
             {
-              "provider": "IMDb parental guide (viewer observations)",
-              "url": "https://www.imdb.com/title/tt0903135/parentalguide/",
-              "checked_at": "2026-11-27",
-              "scope": "external_guide"
+              "provider": "CheckFlicks",
+              "url": "https://checkflicks.com/film/the-invincible-iron-man-parents-guide-age-rating/",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
             }
           ],
           "absence_verified": false
