@@ -82,11 +82,19 @@
     "contentEvidence": {
       "content_categories": {
         "sexual_content": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
-          "absence_verified": false,
-          "next_step": "Check personal conversations and physical contact in the pilot. The viewer poll supplies no scene descriptions."
+          "status": "specific_findings_verified",
+          "findings": [
+            "A retrospective of the original 1979 television film describes a single kiss between Steve and Dr. Wendy Day."
+          ],
+          "evidence": [
+            {
+              "provider": "Marc Allie film review",
+              "url": "https://marcallie.com/2016/05/11/movie-review-captain-america-1979-tv-movie/",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
         },
         "language": {
           "status": "unverified",
@@ -96,11 +104,19 @@
           "next_step": "Check the original English dialogue. Viewer votes alone do not establish language coverage."
         },
         "substance_use": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
-          "absence_verified": false,
-          "next_step": "The FLAG injection is a fictional medical intervention. Check separately for recreational substances."
+          "status": "specific_findings_verified",
+          "findings": [
+            "The fictional FLAG performance-enhancing steroid is tested by injection and used to save Steve; this is a science-fiction medical intervention, not recreational drug use. Other substance use remains unassessed."
+          ],
+          "evidence": [
+            {
+              "provider": "Apple TV distributor synopsis",
+              "url": "https://tv.apple.com/us/movie/captain-america/umc.cmc.17u2yj7eca7ko35qfw5exr28u",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
         },
         "spiritual_material": {
           "status": "unverified",
@@ -290,11 +306,19 @@
           "next_step": "Check both parts against English captions before assigning a language finding."
         },
         "substance_use": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
-          "absence_verified": false,
-          "next_step": "The fictional aging substance and antidote explain the peril. Check separately for alcohol, tobacco and other recreational use."
+          "status": "specific_findings_verified",
+          "findings": [
+            "An intoxicated man holding a liquor bottle reacts to the costumed Captain America; source is a viewer-reported scene, not an independently screened master."
+          ],
+          "evidence": [
+            {
+              "provider": "IMDb film-specific trivia",
+              "url": "https://www.imdb.com/title/tt0078938/",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
         },
         "spiritual_material": {
           "status": "unverified",
