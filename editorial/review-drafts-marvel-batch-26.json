@@ -437,10 +437,18 @@
           "absence_verified": false
         },
         "substance_use": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
-          "next_step": "Check the original cut for recreational substances. A viewer category vote does not document a scene.",
+          "status": "specific_findings_verified",
+          "findings": [
+            "The streaming advisory identifies alcohol use in the 95-minute 1989 feature; scene details are not supplied."
+          ],
+          "evidence": [
+            {
+              "provider": "Prime Video",
+              "url": "https://www.primevideo.com/detail/0J9GB079D5QA6GGILW61ZQQFBP",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
           "absence_verified": false
         },
         "moral_themes": {
