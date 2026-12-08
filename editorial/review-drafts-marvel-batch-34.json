@@ -184,11 +184,19 @@
           "absence_verified": false
         },
         "substance_use": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
-          "absence_verified": false,
-          "next_step": "Screen the exact English cut for this category."
+          "status": "specific_findings_verified",
+          "findings": [
+            "A scene-by-scene retrospective describes a sequence connecting alcohol and drug use to Satan worship. The account is satirical and does not establish frequency or exact substances."
+          ],
+          "evidence": [
+            {
+              "provider": "ComicsAlliance film retrospective",
+              "url": "https://comicsalliance.com/dracula-sovereign-damned-anime/",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
         },
         "moral_themes": {
           "status": "specific_findings_verified",
