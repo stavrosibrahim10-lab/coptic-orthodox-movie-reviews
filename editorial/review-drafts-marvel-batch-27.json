@@ -268,11 +268,19 @@
     "contentEvidence": {
       "content_categories": {
         "sexual_content": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
-          "absence_verified": false,
-          "next_step": "Check interactions with Helen and incidental scenes across both CBS parts; the viewer poll gives no concrete scenes."
+          "status": "specific_findings_verified",
+          "findings": [
+            "A film-specific retrospective describes a romantic subplot for Steve Rogers; physical intimacy and its extent are not established."
+          ],
+          "evidence": [
+            {
+              "provider": "What The Craggus Saw",
+              "url": "https://thecraggus.com/2026/02/16/captain-america-ii-death-too-soon-1979-review/",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
         },
         "language": {
           "status": "unverified",
