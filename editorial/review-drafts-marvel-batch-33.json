@@ -116,11 +116,19 @@
           "next_step": "Screen the specified release for language; do not infer absence from source silence."
         },
         "violence": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
-          "absence_verified": false,
-          "next_step": "Screen the specified release for violence; do not infer absence from source silence."
+          "status": "specific_findings_verified",
+          "findings": [
+            "A contemporary television violence study describes recurring comic-book combat, generally without graphic injury detail."
+          ],
+          "evidence": [
+            {
+              "provider": "UCLA television violence study (text mirror)",
+              "url": "https://doczz.net/doc/2874246/1995-96---center-for-the-digital-future",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
         },
         "spiritual_material": {
           "status": "specific_findings_verified",
@@ -1939,18 +1947,34 @@
     "contentEvidence": {
       "content_categories": {
         "sexual_content": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
-          "absence_verified": false,
-          "next_step": "Screen the specified release for sex and romance; do not infer absence from source silence."
+          "status": "specific_findings_verified",
+          "findings": [
+            "The original 144m 49s cinema version contains brief kisses and occasional suggestive dialogue."
+          ],
+          "evidence": [
+            {
+              "provider": "BBFC",
+              "url": "https://www.bbfc.co.uk/release/spider-man-brand-new-day-q29sbgvjdglvbjpwwc0xmtezmty0",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
         },
         "language": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
-          "absence_verified": false,
-          "next_step": "Screen the specified release for language; do not infer absence from source silence."
+          "status": "specific_findings_verified",
+          "findings": [
+            "The cinema classification identifies an interrupted strong expletive, other profanity and religious exclamations."
+          ],
+          "evidence": [
+            {
+              "provider": "BBFC",
+              "url": "https://www.bbfc.co.uk/release/spider-man-brand-new-day-q29sbgvjdglvbjpwwc0xmtezmty0",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
         },
         "violence": {
           "status": "specific_findings_verified",
@@ -1968,18 +1992,34 @@
           "absence_verified": false
         },
         "spiritual_material": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
-          "absence_verified": false,
-          "next_step": "Screen the specified release for spiritual material; do not infer absence from source silence."
+          "status": "specific_findings_verified",
+          "findings": [
+            "The film depicts fictional psychic abilities including telepathy and control of other bodies; this is a fantasy mechanism, not a finding of religious practice."
+          ],
+          "evidence": [
+            {
+              "provider": "Children and Media Australia",
+              "url": "https://childrenandmedia.org.au/movie-reviews/movies/spider-man-brand-new-day",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
         },
         "substance_use": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
-          "absence_verified": false,
-          "next_step": "Screen the specified release for substance use; do not infer absence from source silence."
+          "status": "specific_findings_verified",
+          "findings": [
+            "Party attendees consume alcoholic beverages."
+          ],
+          "evidence": [
+            {
+              "provider": "BBFC",
+              "url": "https://www.bbfc.co.uk/release/spider-man-brand-new-day-q29sbgvjdglvbjpwwc0xmtezmty0",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
         },
         "moral_themes": {
           "status": "specific_findings_verified",
