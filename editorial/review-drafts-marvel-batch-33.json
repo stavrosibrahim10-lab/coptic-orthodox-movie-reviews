@@ -102,18 +102,34 @@
     "contentEvidence": {
       "content_categories": {
         "sexual_content": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
-          "absence_verified": false,
-          "next_step": "Screen the specified release for sex and romance; do not infer absence from source silence."
+          "status": "specific_findings_verified",
+          "findings": [
+            "Dialogue describes a kiss and a later account of involuntary X-ray vision through clothing; the transcript does not establish what is visually depicted."
+          ],
+          "evidence": [
+            {
+              "provider": "87-minute transcript mirror",
+              "url": "https://www.subtitlecat.com/subs/612/Pokolenie%20X%20-%20Generation%20X%20%281996%29%20Napisy%20PL%2087min.html",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
         },
         "language": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
-          "absence_verified": false,
-          "next_step": "Screen the specified release for language; do not infer absence from source silence."
+          "status": "specific_findings_verified",
+          "findings": [
+            "The transcript records repeated derogatory insults about the students' disabilities and abilities; the automated captions obscure some other words."
+          ],
+          "evidence": [
+            {
+              "provider": "87-minute transcript mirror",
+              "url": "https://www.subtitlecat.com/subs/612/Pokolenie%20X%20-%20Generation%20X%20%281996%29%20Napisy%20PL%2087min.html",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
         },
         "violence": {
           "status": "specific_findings_verified",
@@ -146,11 +162,19 @@
           "absence_verified": false
         },
         "substance_use": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
-          "absence_verified": false,
-          "next_step": "Screen the specified release for substance use; do not infer absence from source silence."
+          "status": "specific_findings_verified",
+          "findings": [
+            "An adult reprimands the students for drinking beer in town. This is a dialogue-supported report, not a verified visual observation."
+          ],
+          "evidence": [
+            {
+              "provider": "87-minute transcript mirror",
+              "url": "https://www.subtitlecat.com/subs/612/Pokolenie%20X%20-%20Generation%20X%20%281996%29%20Napisy%20PL%2087min.html",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
         },
         "moral_themes": {
           "status": "specific_findings_verified",
