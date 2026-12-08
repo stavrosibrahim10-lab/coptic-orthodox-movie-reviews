@@ -379,11 +379,19 @@
           "absence_verified": false
         },
         "spiritual_material": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
-          "absence_verified": false,
-          "next_step": "Check the Italian home and castle sequences for religious imagery and distinguish any such imagery from the scientific origin plot."
+          "status": "specific_findings_verified",
+          "findings": [
+            "Dialogue transcript includes a blessing addressed to Steve after the laboratory attack and another before his mission. Transcript version and wording are not independently matched to the master."
+          ],
+          "evidence": [
+            {
+              "provider": "StockQ film transcript",
+              "url": "https://www.stockq.org/moviescript/C/captain-america.php",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
         },
         "substance_use": {
           "status": "specific_findings_verified",
