@@ -399,11 +399,19 @@
           "next_step": "Check the English release for ritual or religious dialogue; the plot synopsis establishes mind control through technology."
         },
         "substance_use": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
-          "absence_verified": false,
-          "next_step": "Check the Hong Kong meeting with Ren and the auction for identifiable alcohol or drug use. The serum is fictional technology."
+          "status": "specific_findings_verified",
+          "findings": [
+            "Elihas describes testing a fictional strength-enhancing serum on himself and using it to produce enhanced soldiers. This is a fictional biomedical substance, not evidence of recreational use."
+          ],
+          "evidence": [
+            {
+              "provider": "Forever Dreaming English dialogue transcript",
+              "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=37613",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
         },
         "moral_themes": {
           "status": "specific_findings_verified",
