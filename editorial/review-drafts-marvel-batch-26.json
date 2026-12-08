@@ -662,10 +662,18 @@
           "absence_verified": false
         },
         "spiritual_material": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
-          "next_step": "Check the final conversation for spiritual claims. David’s death and his friends’ grief alone cannot establish a teaching about the afterlife.",
+          "status": "specific_findings_verified",
+          "findings": [
+            "The dialogue transcript records blessings invoking God just before David begins the laboratory procedure; these are brief expressions of faith, not occult activity."
+          ],
+          "evidence": [
+            {
+              "provider": "Springfield Springfield film transcript",
+              "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-death-of-the-incredible-hulk",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
           "absence_verified": false
         },
         "substance_use": {
