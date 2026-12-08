@@ -158,11 +158,19 @@
           "absence_verified": false
         },
         "substance_use": {
-          "status": "unverified",
-          "evidence": [],
-          "findings": [],
-          "absence_verified": false,
-          "next_step": "Check the R-rated cut’s club and police scenes for identifiable drinking, smoking or drug use."
+          "status": "specific_findings_verified",
+          "findings": [
+            "The film-specific viewer guide describes patrons consuming alcohol in bar scenes and a bottle of liquor offered as a bribe."
+          ],
+          "evidence": [
+            {
+              "provider": "IMDb parental guide",
+              "url": "https://www.imdb.com/title/tt0098141/parentalguide/",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
         },
         "moral_themes": {
           "status": "specific_findings_verified",
