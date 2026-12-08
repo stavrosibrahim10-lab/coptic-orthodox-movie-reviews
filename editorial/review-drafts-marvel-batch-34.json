@@ -132,11 +132,19 @@
     "contentEvidence": {
       "content_categories": {
         "sexual_content": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
-          "absence_verified": false,
-          "next_step": "Screen the exact English cut for this category."
+          "status": "specific_findings_verified",
+          "findings": [
+            "Dracula takes away a bride intended for Lucifer and subsequently has a wife and child. The English-dub review establishes the relationship narrative, not the extent of sexual imagery."
+          ],
+          "evidence": [
+            {
+              "provider": "Grimoire of Horror",
+              "url": "https://www.grimoireofhorror.com/the-yurei/dracula-sovereign-of-the-damned-1980-anime-review/",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
         },
         "language": {
           "status": "unverified",
@@ -359,11 +367,19 @@
     "contentEvidence": {
       "content_categories": {
         "sexual_content": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
-          "absence_verified": false,
-          "next_step": "Screen the exact English cut for this category."
+          "status": "specific_findings_verified",
+          "findings": [
+            "The English-dub retrospective identifies the young heroine's boyfriend and his death. This establishes romantic context but does not establish any physical intimacy or nudity."
+          ],
+          "evidence": [
+            {
+              "provider": "EOFFTV Review",
+              "url": "https://eofftvreview.wordpress.com/2017/03/26/kyofu-densetsu-kaiki-furankenshutain-1981/",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
         },
         "language": {
           "status": "unverified",
