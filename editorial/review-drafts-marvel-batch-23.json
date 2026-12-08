@@ -142,31 +142,31 @@
     "contentEvidence": {
       "content_categories": {
         "sexual_content": {
-          "status": "unverified",
-          "findings": [],
-          "next_step": "Review the full disc for romantic or sexual material. The action-focused disc review does not assess this category.",
+          "status": "source_reports_not_present",
+          "findings": [
+            "The 71-minute guide explicitly reports no sex or romance moments noted; this is a guide-scoped report, not independent full-cut clearance."
+          ],
           "evidence": [
             {
-              "provider": "DVD Talk disc review",
-              "url": "https://www.dvdtalk.com/reviews/review/62148",
-              "checked_at": "2026-11-27",
-              "scope": "external_guide"
+              "provider": "CheckFlicks",
+              "url": "https://checkflicks.com/film/iron-man-hulk-heroes-united-parents-guide-age-rating/",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
             }
           ],
           "absence_verified": false
         },
         "language": {
-          "status": "unverified",
+          "status": "specific_findings_verified",
           "findings": [
-            "The US rating advisory identifies brief mild language without identifying the words."
+            "The US PG classification cites brief mild language; the 71-minute guide also describes insults exchanged by the heroes."
           ],
-          "next_step": "Check the original English audio and identify the line in context.",
           "evidence": [
             {
-              "provider": "US classification advisory",
-              "url": "https://www.imdb.com/title/tt3221698/parentalguide/",
-              "checked_at": "2026-11-27",
-              "scope": "external_guide"
+              "provider": "CheckFlicks and US rating reason",
+              "url": "https://checkflicks.com/film/iron-man-hulk-heroes-united-parents-guide-age-rating/",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
             }
           ],
           "absence_verified": false
@@ -202,15 +202,16 @@
           "absence_verified": false
         },
         "substance_use": {
-          "status": "unverified",
-          "findings": [],
-          "next_step": "Screen the disc for alcohol, tobacco and drug use. The available review focuses on combat.",
+          "status": "source_reports_not_present",
+          "findings": [
+            "The 71-minute guide reports no alcohol or drug moments noted; smoking and other editions are not independently cleared."
+          ],
           "evidence": [
             {
-              "provider": "DVD Talk disc review",
-              "url": "https://www.dvdtalk.com/reviews/review/62148",
-              "checked_at": "2026-11-27",
-              "scope": "external_guide"
+              "provider": "CheckFlicks",
+              "url": "https://checkflicks.com/film/iron-man-hulk-heroes-united-parents-guide-age-rating/",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
             }
           ],
           "absence_verified": false
