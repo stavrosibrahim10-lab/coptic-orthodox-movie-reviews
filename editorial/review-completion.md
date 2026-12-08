@@ -1,6 +1,6 @@
 # Review completion audit
 
-Snapshot refreshed December 7, 2026 on `editorial/stage-4-completion` for draft PR #25.
+Snapshot refreshed December 8, 2026 on `editorial/stage-4-completion` for draft PR #25.
 
 | Check | Films |
 | --- | ---: |
@@ -10,8 +10,8 @@ Snapshot refreshed December 7, 2026 on `editorial/stage-4-completion` for draft 
 | New Marvel review drafts attached to this audit | 113 |
 | Catalog titles still missing a review record | 0 |
 | Records passing the Studio draft validator | 315 |
-| Records with a source-linked entry in each of six content categories | 297 |
-| Records with one or more open content categories | 18 |
+| Records with a source-linked entry in each of six content categories | 306 |
+| Records with one or more open content categories | 9 |
 | Entries without a numeric LGBTQ score in audited files | 290 |
 | Entries with unresolved release screening | 315 |
 | Independently linked screening evidence notes | 315 |
@@ -47,3 +47,21 @@ The connected public `/api/reviews` endpoint returned HTTP 200 and zero Studio-p
 ## Reproduce
 
 Run `node scripts/audit-review-completion.mjs --summary` from a checkout of this branch. To include the rolling branch’s checkpoint in the count, pass `--rolling=/path/to/lgbtq-audit-checkpoint.json`. Omit `--summary` to generate the TSV. Each subsequent draft batch belongs in `editorial/review-drafts-*.json` so the same audit includes it and rejects duplicate film proposals.
+
+## December 8 content-evidence research handoff
+
+Owner instructed that research should move on when the remaining categories cannot reasonably be resolved with available sources. The saved TSV records 306/315 titles with a source-linked entry in all six categories, leaving 9 titles and 11 open category cells. This is a research deferral, not verification, approval, release clearance, or a change to the existing release gates. The ledger was reconciled from saved draft entries; the full audit script and integration tests have not been executed in this pass.
+
+| Title | Deferred category | Reason / next evidence needed |
+| --- | --- | --- |
+| Captain America (1979) | Language; spiritual material | [IMDb guide](https://www.imdb.com/title/tt0078937/parentalguide/) inaccessible beyond index; [transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=144735) does not establish comprehensive language or visual religious content. Check exact broadcast master. |
+| Captain America II: Death Too Soon (1979) | Spiritual material | [Transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=144736) and [subtitle mirror](https://www.subtitlecat.com/subs/1638/captain_america_ii_-_death_too_soon_1979.html) do not establish substantive religious content or complete visual coverage; a casual exclamation is not sufficient. |
+| Dracula: Sovereign of the Damned (1980) | Language | [English-dub retrospective](https://www.grimoireofhorror.com/the-yurei/dracula-sovereign-of-the-damned-1980-anime-review/) and generic anime classification do not establish exact dub dialogue. Obtain original Harmony Gold dub. |
+| The Monster of Frankenstein (1981) | Language; substance use | [Blu-ray review](https://www.thedigitalbits.com//reviews/item/frankenstein-legend-of-terror-blu-ray-review) confirms the recent edition excludes the Harmony Gold dub. Obtain the exact English VHS edition or separately label and screen the Japanese edition. |
+| The Trial of the Incredible Hulk (1989) | Spiritual material | [Dialogue transcript](https://www.transcripts.foreverdreaming.org/viewtopic.php?t=68448) contains a casual religious exclamation, insufficient for substantive spiritual-content assessment or absence. |
+| Ultimate Avengers II (2006) | Language | [Common Sense Media](https://www.commonsensemedia.org/movie-reviews/ultimate-avengers-2-rise-of-the-panther) reports no language; [SIMKL](https://simkl.com/movies/70184/ultimate-avengers-2) reproduces a conflicting viewer report; [transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=37611) does not corroborate the disputed word. Verify exact edition audio. |
+| Avengers Confidential: Black Widow & Punisher (2014) | Spiritual material | [Transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=37613) supports technological mind control, not spiritual practice. Screen exact master for visual material. |
+| Iron Man & Captain America: Heroes United (2014) | Spiritual material | [Transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=144747) does not support a substantive spiritual finding or comprehensive visual absence. |
+| Marvel Rising: Secret Warriors (2018) | Spiritual material | [Transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=144750) attributes powers to fictional genetics; do not infer occult content from superpowers or religious identity. Verify exact feature for other spiritual material. |
+
+Prioritize other outstanding Stage 4 work rather than repeating the same searches. Revisit these entries if edition-specific evidence becomes available. Keep the draft PR and all release gates intact.
