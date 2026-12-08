@@ -12,7 +12,7 @@ Snapshot refreshed December 8, 2026 on `editorial/stage-4-completion` for draft 
 | Records passing the Studio draft validator | 315 |
 | Records with a source-linked entry in each of six content categories | 306 |
 | Records with one or more open content categories | 9 |
-| Entries without a numeric LGBTQ score in audited files | 290 |
+| Entries without a numeric LGBTQ score in audited files | 284 |
 | Entries with unresolved release screening | 315 |
 | Independently linked screening evidence notes | 315 |
 | Catalog titles without a separate screening evidence file | 0 |
@@ -65,3 +65,5 @@ Owner instructed that research should move on when the remaining categories cann
 | Marvel Rising: Secret Warriors (2018) | Spiritual material | [Transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=144750) attributes powers to fictional genetics; do not infer occult content from superpowers or religious identity. Verify exact feature for other spiritual material. |
 
 Prioritize other outstanding Stage 4 work rather than repeating the same searches. Revisit these entries if edition-specific evidence becomes available. Keep the draft PR and all release gates intact.
+
+December 8: six source-supported provisional descriptive prominence scores were recorded in the rolling checkpoint and reconciled into the TSV. These are not final full-film screening, an overall moral verdict, or independent release clearance. Full audit and integration tests have not been rerun.
