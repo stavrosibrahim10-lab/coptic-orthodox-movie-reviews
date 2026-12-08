@@ -109,11 +109,19 @@
           "next_step": "Check the pilot’s encounters between Morgan and Strange for the extent of sexual suggestion."
         },
         "language": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
-          "absence_verified": false,
-          "next_step": "Check original dialogue. The parental guide supplies votes without representative lines."
+          "status": "specific_findings_verified",
+          "findings": [
+            "A scene guide for the 93-minute pilot reports a mild swear word spoken by an older hospital patient; exact wording not confirmed."
+          ],
+          "evidence": [
+            {
+              "provider": "CheckFlicks",
+              "url": "https://checkflicks.com/film/dr-strange-parents-guide-age-rating/",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
         },
         "violence": {
           "status": "specific_findings_verified",
