@@ -445,15 +445,16 @@
           "absence_verified": false
         },
         "substance_use": {
-          "status": "unverified",
-          "findings": [],
-          "next_step": "The viewer guide rates substance use without identifying a scene. Check the original DVD for visible use and context.",
+          "status": "source_reports_not_present",
+          "findings": [
+            "The guide explicitly reports no alcohol or drug moments noted, with dialogue-referenced rather than picture-verified timings."
+          ],
           "evidence": [
             {
-              "provider": "IMDb parental guide (viewer observations)",
-              "url": "https://www.imdb.com/title/tt0903135/parentalguide/",
-              "checked_at": "2026-11-27",
-              "scope": "external_guide"
+              "provider": "CheckFlicks",
+              "url": "https://checkflicks.com/film/the-invincible-iron-man-parents-guide-age-rating/",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
             }
           ],
           "absence_verified": false
