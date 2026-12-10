@@ -536,6 +536,114 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 7,
+      "date": "2026-12-10",
+      "stage4_batch": "accelerated non-Marvel provisional prominence research, second pass",
+      "films": [
+        {
+          "movie_id": "catalog-1985-thegoonies",
+          "title": "The Goonies",
+          "year": 1985,
+          "edition": "1985 English-language US theatrical feature; later re-releases excluded",
+          "proposed_score": 1,
+          "observation": "In the dark Kissing Tunnel, Andy calls for Brand, mistakes Mikey for him and kisses Mikey. The following conversation reveals the mistake when she asks about braces.",
+          "rationale": "One brief mistaken-identity kiss is part of Andy’s courtship with Brand. It does not establish a same-sex relationship or Mikey’s identity.",
+          "source_scope": "The screenplay and released-film transcript independently corroborate the tunnel kiss and braces exchange. BBFC records multiple later editions, which are outside this US theatrical target.",
+          "sources": [
+            "https://f004.backblazeb2.com/file/screenplays/posts/the-goonies-1985/scripts/The%20Goonies%20-%20Screenplay.pdf#page=102",
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=goonies-the",
+            "https://www.bbfc.co.uk/release/the-goonies-q29sbgvjdglvbjpwwc0zmza4mzc"
+          ],
+          "remaining_uncertainty": "Check the tunnel sequence against the intended US theatrical master and inventory any other relevant dialogue; do not extend this finding to later re-releases.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2000-theemperorsnewgroove",
+          "title": "The Emperor’s New Groove",
+          "year": 2000,
+          "edition": "2000 English-language animated theatrical feature; 86-minute home master excluded",
+          "proposed_score": 1,
+          "observation": "After Pacha rescues the unconscious llama-form Kuzco with rescue breaths, Kuzco calls the contact a kiss. Pacha repeatedly explains that it was not a kiss.",
+          "rationale": "One brief comic exchange mislabels medical rescue breaths as a kiss. The scene is not romantic and establishes no identity or relationship.",
+          "source_scope": "A released-film transcript documents the complete rescue exchange. BBFC distinguishes the shorter 2000 cinema submission from later physical-media and streaming versions.",
+          "sources": [
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=emperors-new-groove-the",
+            "https://www.bbfc.co.uk/release/the-emperors-new-groove-q29sbgvjdglvbjpwwc0zmty5mzc"
+          ],
+          "remaining_uncertainty": "Check the rescue against the catalog master and review remaining dialogue; assess the later 86-minute home edition separately if it becomes the target.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "bbfc-2004-shrek-2",
+          "title": "Shrek 2",
+          "year": 2004,
+          "edition": "2004 English-language 96m51s 2D feature",
+          "proposed_score": 1,
+          "observation": "During the rescue, Donkey suggests that Pinocchio claim he is wearing women’s underwear so his nose will grow. His denials make the nose grow, and Gingy identifies the garment as a thong before Pinocchio calls it briefs.",
+          "rationale": "One brief underwear-and-gender-role joke assists the rescue. Clothing is not treated as identity evidence, and no orientation or relationship is inferred.",
+          "source_scope": "Two released-film transcripts corroborate the exchange. BBFC identifies the 2004 96m51s 2D feature; other franchise installments are excluded.",
+          "sources": [
+            "https://dreamworks.fandom.com/wiki/Shrek_2/Transcripts",
+            "https://universalstudios.fandom.com/wiki/Shrek_2/Transcript",
+            "https://www.bbfc.co.uk/release/shrek-2-q29sbgvjdglvbjpwwc0zndc3odc"
+          ],
+          "remaining_uncertainty": "Check the rescue visually against the 96m51s feature and inventory any other relevant dialogue; do not infer identity from the clothing joke.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2019-howtotrainyourdragonthehiddenworld",
+          "title": "How to Train Your Dragon: The Hidden World",
+          "year": 2019,
+          "edition": "2019 English-language 2D theatrical feature; final screenplay compared with released dialogue",
+          "proposed_score": 1,
+          "observation": "Gobber tells Eret that Eret has the body of a Norse god and that he has the same problem. At Hiccup and Astrid’s wedding, Gobber throws the bouquet and Eret catches it.",
+          "rationale": "One brief ambiguous compliment and a separate bouquet sight gag involve minor supporting characters. GLAAD did not treat the line as establishing Gobber’s orientation, and this assessment likewise makes no identity or relationship inference.",
+          "source_scope": "GLAAD’s theatrical survey documents the released line and its ambiguity. The final screenplay and released transcript corroborate the compliment and wedding staging. BBFC pins the 2019 feature while listing multiple submissions.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2020/07/10053020/GLAAD-2020-Studio-Responsibility-Index-231.pdf#page=35",
+            "https://assets.scriptslug.com/live/pdf/scripts/how-to-train-your-dragon-the-hidden-world-2019.pdf?v=1729114927#page=50",
+            "https://assets.scriptslug.com/live/pdf/scripts/how-to-train-your-dragon-the-hidden-world-2019.pdf?v=1729114927#page=102",
+            "https://www.bbfc.co.uk/release/how-to-train-your-dragon-the-hidden-world-q29sbgvjdglvbjpwwc00odk2oty"
+          ],
+          "remaining_uncertainty": "Check the compliment and bouquet catch against the intended theatrical master; keep creator comments about the prior sequel outside this feature’s on-screen evidence.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "batch1-1995-toy-story",
+          "title": "Toy Story",
+          "year": 1995,
+          "edition": "1995 English-language US theatrical feature, approximately 81 minutes; 2009 3D re-release excluded",
+          "proposed_score": 1,
+          "observation": "Hannah seats Buzz at a pretend tea party, dresses him in an apron and hat, and calls him Mrs. Nesbit. After Hannah leaves, Buzz repeats the assigned name while distressed about discovering that he is a toy.",
+          "rationale": "One brief child-directed pretend-play sequence assigns Buzz a female role. The role and clothing do not establish gender identity or orientation.",
+          "source_scope": "The November 1995 screenplay records the complete tea-party exchange. Disney and AFI identify the original US release, while BBFC lists an approximately 81-minute feature and other short submissions.",
+          "sources": [
+            "https://www.sellingyourscreenplay.com/wp-content/uploads/screenplay/scripts/Toy-Story.pdf#page=82",
+            "https://movies.disney.com/toy-story",
+            "https://catalog.afi.com/Film/55210-Toy-Story",
+            "https://www.bbfc.co.uk/release/toy-story-q29sbgvjdglvbjpwwc0zndq0mjc"
+          ],
+          "remaining_uncertainty": "Check the tea party in the original theatrical master and inventory any other relevant dialogue; assess the 2009 3D re-release separately if needed.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [

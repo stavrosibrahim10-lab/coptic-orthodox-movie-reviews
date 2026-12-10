@@ -2,6 +2,16 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; all 315 now have a Stage 4 evidence audit. Release screening and owner acceptance remain open. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 10 non-Marvel numerical reconciliation, second pass
+
+Five additional non-Marvel baseline records received source-supported provisional descriptive prominence assessments of 1/5: *The Goonies* (1985), *Toy Story* (1995), *The Emperor’s New Groove* (2000), *Shrek 2* (2004), and *How to Train Your Dragon: The Hidden World* (2019). The saved evidence covers a mistaken-identity kiss, a child-assigned pretend-play role, rescue breaths mislabeled as a kiss, one underwear-and-gender-role joke, and an ambiguous compliment plus bouquet sight gag.
+
+Each number describes a brief reference rather than a character identity. The checkpoint does not infer orientation from mistaken identity, clothing, medical assistance, a compliment or a sight gag; it does not treat identity as harmful or change any overall moral verdict. Exact edition scope, source URLs, remaining checks and the distinction between released content and external commentary are explicit. All five remain `release_reconciled: false`, and final independent clearance remains separate.
+
+Numerical coverage moves from 44/315 to 49/315, leaving 266 open. All 315 independent release-screening entries remain unresolved. This run supplies five supported assessments, leaving a 45-assessment shortfall against the worker’s 50-per-day target. Completing the remaining numerical queue by the end of December 11 would require about 133 supported assessments per day across December 10–11, before independent clearance.
+
+Validation: the generator reproduced the 315-row ledger identically; all IDs are unique; the five changed rows read back as 1/5 `rolling_proposal` entries; and the checkpoint has no duplicate numerical IDs. The available suite remains at 27/30. The unchanged failures are Studio registration returning 119 instead of 1, the legacy library fixture returning 202 instead of 201, and the interpretation-display position assertion. No open field is represented as complete.
+
 ## December 10 Marvel numerical reconciliation, second pass
 
 Three additional Marvel records received source-supported provisional descriptive prominence assessments of 1/5: *Blade: Trinity* (2004), *Ant-Man and the Wasp: Quantumania* (2023), and *The Marvels* (2023). *Blade: Trinity* contains two brief released-dialogue references, one in a hostile psychiatric interview and one expressly identified as a joke. The two 2023 films each contain one sub-one-minute appearance of an established character. The checkpoint separates what is visible or spoken in each feature from identity established in prior franchise material.
