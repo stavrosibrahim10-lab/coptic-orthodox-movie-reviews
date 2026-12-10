@@ -2,6 +2,10 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; all 315 now have a Stage 4 evidence audit. Release screening and owner acceptance remain open. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 10 fifth direct theatrical survey batch
+
+December 10 fifth direct batch: Monsters University, The Amazing Spider-Man 2, X-Men: Days of Future Past, The Amazing Spider-Man, Men in Black 3 received provisional descriptive representation assessments supported by systematic 2012–2014 released-film surveys and title-specific evidence. Coverage 114 → 119/315, leaving 196 open. All 315 final independent release-screening entries remain unresolved. No moral verdict changes; no full-film absence certification. Reconciled affected TSV rows directly; generator and full tests not executed here.
+
 ## December 10 fourth direct family-feature batch
 
 December 10 fourth direct batch: Spider-Man: Into the Spider-Verse, The Grinch, Smallfoot, The LEGO Movie 2: The Second Part, Abominable, The Peanuts Movie, Minions received provisional descriptive representation assessments supported by the systematic 2015, 2018 and 2019 released-family-film surveys and existing title-specific evidence. Coverage 107 → 114/315, leaving 201 open. All 315 final independent release-screening entries remain unresolved. Ralph Breaks the Internet and Shaun the Sheep Movie were deferred for specific contextual scene review rather than assuming their survey tally resolves incidental content. No moral verdict changes. TSV affected rows reconciled directly; full generator and test suite not run in this environment.

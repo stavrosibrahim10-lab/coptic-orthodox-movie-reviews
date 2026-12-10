@@ -2108,6 +2108,117 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 18,
+      "date": "2026-12-10",
+      "stage4_batch": "Direct historical 2012–2014 theatrical survey reconciliation",
+      "films": [
+        {
+          "movie_id": "bbfc-2013-monsters-university",
+          "title": "Monsters University",
+          "year": 2013,
+          "edition": "2013 catalog feature; linked feature-specific materials; exact cut not independently played",
+          "proposed_score": 0,
+          "observation": "The 2014 Studio Responsibility Index reported no identifiable LGBT characters in its 2013 animated/family feature sample; the Pixar theatrical feature belongs to the covered Disney slate. Existing title-specific note: Don embraces Ms. Squibbles and tells Scott that he is marrying Scott’s mother. His confusing explanation also calls Scott his fraternity brother.",
+          "rationale": "Provisional zero for confirmed character representation within the systematic theatrical survey, not absence inferred from a general guide. The number does not establish that every incidental reference is absent and does not signify a moral verdict.",
+          "source_scope": "Published systematic US theatrical survey plus title-specific existing evidence; no exact-master playback or complete caption review.",
+          "sources": [
+            "https://www.prideindex.com/glaad-2014-studio-responsibility-index/",
+            "https://www.lgbtqnation.com/2014/07/glaad-film-industry-report-card-reveals-lack-of-lgbt-visibility/",
+            "https://noamkroll.com/wp-content/uploads/2013/11/monsters-university-screenplay.pdf#page=148"
+          ],
+          "remaining_uncertainty": "Reconcile exact master, complete captions and visuals before final independent clearance; keep any incidental identity-related jokes, ambiguous dialogue or references separate from confirmed character identity.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2014-the-amazing-spider-man-2",
+          "title": "The Amazing Spider-Man 2",
+          "year": 2014,
+          "edition": "The Amazing Spider-Man 2 (2014), original English-language feature; released scene accounts, exact playback copy unverified",
+          "proposed_score": 0,
+          "observation": "The 2015 Studio Responsibility Index identifies The Interview as the only film with counted LGBT characters among 18 Sony Columbia releases in 2014. Existing title-specific note: Peter kisses Gwen onstage at graduation. A later bridge scene also features an embrace and kiss.",
+          "rationale": "Provisional zero for confirmed character representation within the systematic theatrical survey, not absence inferred from a general guide. The number does not establish that every incidental reference is absent and does not signify a moral verdict.",
+          "source_scope": "Published systematic US theatrical survey plus title-specific existing evidence; no exact-master playback or complete caption review.",
+          "sources": [
+            "https://doczz.net/doc/2657836/the-full-publication",
+            "https://glaad.org/sri/2015/",
+            "https://kids-in-mind.com/a/amazingspiderman2.htm",
+            "https://spiderman.fandom.com/wiki/The_Amazing_Spider-Man_2_%282014_film%29"
+          ],
+          "remaining_uncertainty": "Reconcile exact master, complete captions and visuals before final independent clearance; keep any incidental identity-related jokes, ambiguous dialogue or references separate from confirmed character identity.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2014-x-men-days-of-future-past",
+          "title": "X-Men: Days of Future Past",
+          "year": 2014,
+          "edition": "X-Men: Days of Future Past (2014), original English-language feature; released scene accounts, exact playback copy unverified",
+          "proposed_score": 0,
+          "observation": "The 2015 Studio Responsibility Index describes the three inclusive Fox films in its 2014 sample as Exodus: Gods and Kings, How to Train Your Dragon 2, and Night at the Museum: Secret of the Tomb. Do not treat Mystique's fantasy disguises or the film's allegories as identity claims. Existing title-specific note: Mystique takes President Nixon’s appearance in Washington and shoots Magneto while cameras are present.",
+          "rationale": "Provisional zero for confirmed character representation within the systematic theatrical survey, not absence inferred from a general guide. The number does not establish that every incidental reference is absent and does not signify a moral verdict.",
+          "source_scope": "Published systematic US theatrical survey plus title-specific existing evidence; no exact-master playback or complete caption review.",
+          "sources": [
+            "https://doczz.net/doc/2657836/the-full-publication",
+            "https://glaad.org/sri/2015/",
+            "https://ew.com/article/2014/05/23/x-men-ending-future-past/",
+            "https://www.movie-censorship.com/report.php?ID=847564&Page=2"
+          ],
+          "remaining_uncertainty": "Reconcile exact master, complete captions and visuals before final independent clearance; keep any incidental identity-related jokes, ambiguous dialogue or references separate from confirmed character identity.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2012-the-amazing-spider-man",
+          "title": "The Amazing Spider-Man",
+          "year": 2012,
+          "edition": "Original 2012 theatrical feature; BBFC records 136m07s cinema, 136m13s 3D home and 130m39s 2D home versions.",
+          "proposed_score": 0,
+          "observation": "The 2013 Studio Responsibility Index names all four Sony Columbia 2012 films with identifiable LGBT characters: Skyfall, Think Like a Man, 21 Jump Street and That's My Boy. This theatrical film is not among the four; this finding addresses character representation, not a complete inventory of dialogue. Existing title-specific note: Peter and Gwen flirt and share several romantic kisses. Familial love and their developing romance are recurring story elements. These relationships are recorded consistently as context and are not classified as harmful by identity.",
+          "rationale": "Provisional zero for confirmed character representation within the systematic theatrical survey, not absence inferred from a general guide. The number does not establish that every incidental reference is absent and does not signify a moral verdict.",
+          "source_scope": "Published systematic US theatrical survey plus title-specific existing evidence; no exact-master playback or complete caption review.",
+          "sources": [
+            "https://www.scribd.com/document/212117847/glaad-2013-sri",
+            "https://www.prideindex.com/glaad-introduces-studio-responsibility-index-report-on-lgbt-images-in-films-released-by-big-six-studios/",
+            "https://www.bbfc.co.uk/release/the-amazing-spider-man-q29sbgvjdglvbjpwwc00nzmwmtu",
+            "https://www.commonsensemedia.org/movie-reviews/the-amazing-spider-man"
+          ],
+          "remaining_uncertainty": "Reconcile exact master, complete captions and visuals before final independent clearance; keep any incidental identity-related jokes, ambiguous dialogue or references separate from confirmed character identity.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2012-men-in-black-3",
+          "title": "Men in Black 3",
+          "year": 2012,
+          "edition": "Original 2012 feature; BBFC records 105m41s 2D/3D cinema submissions, a 105m45s 3D home version and a 101m25s 2D home version.",
+          "proposed_score": 0,
+          "observation": "The 2013 Studio Responsibility Index names all four Sony Columbia 2012 films with identifiable LGBT characters: Skyfall, Think Like a Man, 21 Jump Street and That's My Boy. This theatrical film is not among the four; this finding addresses character representation, not a complete inventory of dialogue. Existing title-specific note: An alien-disguised man and a woman share an exaggerated long-tongue kiss. A male and female agent flirt. A correctional officer jokes about conjugal visits and asks whether a scantily clad visitor is 'clean.' BBFC separately records mild innuendo about aliens called 'Viagrans' and a pill. These are factual relationship and sexual-reference observations; no identity inference is made.",
+          "rationale": "Provisional zero for confirmed character representation within the systematic theatrical survey, not absence inferred from a general guide. The number does not establish that every incidental reference is absent and does not signify a moral verdict.",
+          "source_scope": "Published systematic US theatrical survey plus title-specific existing evidence; no exact-master playback or complete caption review.",
+          "sources": [
+            "https://www.scribd.com/document/212117847/glaad-2013-sri",
+            "https://www.prideindex.com/glaad-introduces-studio-responsibility-index-report-on-lgbt-images-in-films-released-by-big-six-studios/",
+            "https://www.bbfc.co.uk/release/men-in-black-3-q29sbgvjdglvbjpwwc00mjgwmze",
+            "https://www.commonsensemedia.org/movie-reviews/men-in-black-iii"
+          ],
+          "remaining_uncertainty": "Reconcile exact master, complete captions and visuals before final independent clearance; keep any incidental identity-related jokes, ambiguous dialogue or references separate from confirmed character identity.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
