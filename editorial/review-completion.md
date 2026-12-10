@@ -12,7 +12,7 @@ Snapshot refreshed December 10, 2026 on `editorial/stage-4-completion` for draft
 | Records passing the Studio draft validator | 315 |
 | Records with a source-linked entry in each of six content categories | 314 |
 | Records with one or more open content categories | 1 |
-| Entries without a numeric LGBTQ score in audited files | 281 |
+| Entries without a numeric LGBTQ score in audited files | 274 |
 | Entries with unresolved release screening | 315 |
 | Independently linked screening evidence notes | 315 |
 | Catalog titles without a separate screening evidence file | 0 |
@@ -75,3 +75,11 @@ Three newly eligible Marvel records received source-supported provisional descri
 The generated ledger now records 34/315 numerical assessments, leaving 281 open. All three additions remain repository proposals and `release_reconciled: false`; all 315 final independent release-screening entries therefore remain unresolved. No absence score was inferred from source silence. Nine other Marvel candidates examined in this run already had numbers in validated proposals and were not duplicated. *Marvel Rising: Secret Warriors* remained unscored because its direct clip was inaccessible during the independent check.
 
 The generator reports 315 catalog records, zero missing review records, zero draft-validation failures, 315 linked screening notes and 315 Stage 4 evidence audits. It currently resolves source-linked entries in all six general-content categories for 314 records and leaves one record open. The earlier December 8 nine-record/eleven-cell deferral below is retained as the historical owner handoff and is not represented as new evidence. Repository validation results for this batch are recorded in the Stage 4 report.
+
+## December 10 non-Marvel provisional prominence batch
+
+Seven previously unscored baseline titles now have source-supported provisional descriptive prominence assessments of 1/5: *Home Alone 2: Lost in New York* (1992), *A Bug’s Life* (1998), *Zootopia* (2016), *Turning Red* (2022), *Harold and the Purple Crayon* (2024), *Freakier Friday* (2025), and *Zootopia 2* (2025). Six are new batch-5 entries. *Zootopia 2* upgrades its earlier context-only batch-1 entry in place, preserving its original ID rather than duplicating it.
+
+The checkpoint records the exact edition target, factual observation, source URLs, scope, 1/5 rationale and remaining uncertainty for each title. Brief jokes, background symbols, a party dance and minor background-couple appearances are described without inferring identity where the scene does not establish it. Every entry remains `release_reconciled: false`; these are repository proposals, not full-film screening or final clearance.
+
+The generated ledger moves from 34/315 recorded and 281 open to 41/315 recorded and 274 open. All 315 final independent release-screening entries remain unresolved. Background-parent speculation, deleted material, metaphor-only readings, guide silence and ambiguous relationships were not scored. The Friday recovery target remains at severe evidence risk: 274 supported assessments plus independent release reconciliation remain before owner review can satisfy the release gate.

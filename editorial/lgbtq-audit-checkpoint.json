@@ -139,14 +139,20 @@
           "movie_id": "researched-zootopia-2",
           "title": "Zootopia 2",
           "year": 2025,
-          "observation": "Bucky and Pronk can be heard arguing through Judy’s wall. Plugged In reports the co-director’s confirmation that they are a couple and says the sequel’s dialogue does not signal the relationship. The filmmaker confirmation supplies character context. Numeric rating remains open for explicit onscreen depiction in this cut.",
+          "observation": "The review notes the two antelope neighbors arguing through a shared wall and cites the earlier director confirmation of their relationship. It does not identify explicit romantic dialogue.",
           "sources": [
-            "https://www.pluggedin.com/movie-reviews/zootopia-2-2025/"
+            "https://www.pluggedin.com/movie-reviews/zootopia-2-2025/",
+            "https://www.parents.com/zootoptia-2-hits-an-unexpectedly-human-note-11854811"
           ],
-          "proposed_score": null,
-          "verdict_effect": "No verdict recommendation from scoped evidence",
-          "studio_status": "not_saved_no_authenticated_access",
-          "status": "context_proposal"
+          "proposed_score": 1,
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "edition": "2025 feature described by linked sources; exact cut not independently played",
+          "rationale": "The previously confirmed married neighbors are heard briefly arguing through a shared wall; no romantic dialogue or developed relationship subplot appears in the cited scene account.",
+          "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
+          "remaining_uncertainty": "Review the sequel's actual neighbor scenes independently of the original film.",
+          "release_reconciled": false
         }
       ]
     },
@@ -331,6 +337,133 @@
             "https://culturemixonline.com/review-deadpool-and-wolverine-starring-ryan-reynolds-hugh-jackman-emma-corrin-and-matthew-macfadyen/"
           ],
           "remaining_uncertainty": "Check the party, closing group scene and TVA dialogue against the theatrical release.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "date": "2026-12-10",
+      "stage4_batch": "accelerated non-Marvel provisional prominence research",
+      "films": [
+        {
+          "movie_id": "film-a-bugs-life-1998",
+          "title": "A Bug's Life",
+          "year": 1998,
+          "edition": "1998 Pixar animated feature",
+          "proposed_score": 1,
+          "observation": "Flies at the circus mistake Francis for a female ladybug. He challenges their assumption. Slim later teases him by referring to the flies as boyfriends.",
+          "rationale": "Two brief jokes concern Francis being mistaken for female and being teased about “boyfriends”; the dialogue does not establish a relationship or orientation.",
+          "source_scope": "A spoken joke invokes boyfriends. Pixar identifies Francis as male. The taunt does not establish that he dates the flies.",
+          "sources": [
+            "https://www.pixar.com/a-bugs-life",
+            "https://www.imdb.com/title/tt0120623/quotes/",
+            "https://transcripts.foreverdreaming.org/viewtopic.php?t=41856",
+            "https://www.screenwritersnetwork.org/wp-content/uploads/2021/08/A-Bugs-Life-1998.pdf#page=19"
+          ],
+          "remaining_uncertainty": "Check the two circus interactions in context and whether the boyfriend joke recurs elsewhere.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1992-homealone2lostinnewyork",
+          "title": "Home Alone 2: Lost in New York",
+          "year": 1992,
+          "edition": "1992 Home Alone 2: Lost in New York, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+          "proposed_score": 1,
+          "observation": "Kevin plays a gangster film when hotel staff enter his suite. The recorded speaker lists alleged kissing partners, including Cliff. The staff react because a colleague has that name.",
+          "rationale": "One brief rearranged gangster-film exchange alleges that the male concierge kissed the gangster’s brother and several named men; it is a comic accusation, not a depicted relationship.",
+          "source_scope": "A brief joke about misdirected dialogue. The allegation on the television and the reaction in the hotel are separate events. Neither documents a kiss between hotel employees.",
+          "sources": [
+            "https://www.imdb.com/title/tt0104431/quotes/?item=qt0411571",
+            "https://www.imdb.com/title/tt0104431/quotes/?item=qt4580767",
+            "https://homealone.fandom.com/wiki/Home_Alone_2%3A_Lost_in_New_York/Transcript",
+            "https://clip.cafe/home-alone-2-lost-in-new-york-1992/you-here-last-night-too-wasnt-you/"
+          ],
+          "remaining_uncertainty": "Compare the uncut gangster-film sequence with Kevin’s rearranged playback and check other dialogue in the 1992 feature.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "batch1-2022-turning-red",
+          "title": "Turning Red",
+          "year": 2022,
+          "edition": "2022 Turning Red English-language feature; Disney+ release targeted, playback edition unverified",
+          "proposed_score": 1,
+          "observation": "At a party Priya dances with another girl while friends cheer. A Pixar cinematographer described the moment as representation in a comment made outside the film.",
+          "rationale": "One brief party interaction shows Priya dancing with another girl while friends cheer; the creator comment is kept separate from what the released scene itself establishes.",
+          "source_scope": "One described visual interaction in the Disney+ feature. The dance is documented; the creator comment is separate from spoken character identification.",
+          "sources": [
+            "https://www.thepinknews.com/2022/03/21/turning-red-priya-queer-lgbt/?a=nc",
+            "https://www.brianareviews.com/2022/07/turning-red-review-18.html",
+            "https://www.imdb.com/title/tt8097030/parentalguide/"
+          ],
+          "remaining_uncertainty": "Check the party sequence, reaction shots and any later appearances before estimating film-wide prominence.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "film-freakier-friday-2025",
+          "title": "Freakier Friday",
+          "year": 2025,
+          "edition": "2025 feature described by linked sources; exact cut not independently played",
+          "proposed_score": 1,
+          "observation": "The reviewer reports a Pride flag being waved during a school scene. A flag does not establish the identity of a character.",
+          "rationale": "A Pride flag is prominently waved during one high-school food-fight scene; the symbol does not establish any character’s identity.",
+          "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/freakier-friday-2025/",
+            "https://justlovemovies.com/2025/10/20/freakier-friday-digital-movie-review/"
+          ],
+          "remaining_uncertainty": "Independently locate the school scene and establish its context and duration.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2024-haroldandthepurplecrayon",
+          "title": "Harold and the Purple Crayon",
+          "year": 2024,
+          "edition": "2024 English-language live-action/animated theatrical feature; BBFC lists the 2D cinema version at 90m14s. Common Sense Media lists 92 minutes.",
+          "proposed_score": 1,
+          "observation": "Gary has an obsessive, unhealthy crush on the widowed Terry. Other characters make suggestive comments that mistakenly frame innocent, childlike Harold as romantically interested in Terry. A pride flag appears very briefly on an apartment balcony in the background; its presence is recorded without treating identity as harm or inferring advocacy.",
+          "rationale": "A Pride flag appears momentarily on a background apartment balcony in the 2024 feature; no character identity or advocacy is inferred.",
+          "source_scope": "BBFC establishes the 90m14s 2D cinema version and notes innuendo. Plugged In details Gary's crush, the Harold-Terry misunderstanding and the brief background flag. Common Sense Media corroborates the dating misunderstanding. No complete-caption or full-film pass was completed.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/harold-and-the-purple-crayon-q29sbgvjdglvbjpwwc0xmdiwmjy4",
+            "https://www.pluggedin.com/movie-reviews/harold-and-the-purple-crayon-2024/",
+            "https://www.commonsensemedia.org/movie-reviews/harold-and-the-purple-crayon"
+          ],
+          "remaining_uncertainty": "Screen the 90m14s 2D release or complete captions, timestamp the flag, and count the Gary/Terry and mistaken Harold/Terry relationship references.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "batch1-2016-zootopia",
+          "title": "Zootopia",
+          "year": 2016,
+          "edition": "2016 feature described by linked sources; exact cut not independently played",
+          "proposed_score": 1,
+          "observation": "Judy's neighbors Bucky and Pronk are described by a director as a couple; the cited review reports no dialogue establishing a romantic relationship.",
+          "rationale": "Bucky and Pronk are minor background neighbors whose shared hyphenated surname appears in the credits and whose marriage was confirmed by the co-director; the film gives them no romantic dialogue.",
+          "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/zootopia/",
+            "https://media.glaad.org/wp-content/uploads/2018/03/10080707/2017_SRI-9f7.pdf#page=26"
+          ],
+          "remaining_uncertainty": "Check the neighbors' actual on-screen scenes and separately verify the director attribution; do not equate external commentary with depicted romance.",
           "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
           "studio_status": "repository_proposal_only",
           "status": "provisional_source_supported",

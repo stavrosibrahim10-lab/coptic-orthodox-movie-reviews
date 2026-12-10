@@ -2,6 +2,16 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; all 315 now have a Stage 4 evidence audit. Release screening and owner acceptance remain open. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 10 non-Marvel numerical reconciliation
+
+Seven unscored baseline titles received source-supported provisional descriptive prominence assessments of 1/5: *Home Alone 2: Lost in New York* (1992), *A Bug’s Life* (1998), *Zootopia* (2016), *Turning Red* (2022), *Harold and the Purple Crayon* (2024), *Freakier Friday* (2025), and *Zootopia 2* (2025). Six are recorded in numerical batch 5. The earlier null-score *Zootopia 2* context entry was completed in place so the checkpoint retains one record for that title.
+
+The scores cover only brief, documented material: comic dialogue, a party dance, background Pride flags and minor background-couple appearances. The checkpoint separates on-screen facts from creator or reviewer context, preserves exact-edition limits and records what released-cut evidence is still needed. It does not infer identity from a gesture or symbol, treat identity as harmful, change an overall moral verdict, claim absence from silence or represent these proposals as final clearance.
+
+Numerical coverage moves from 34/315 to 41/315, leaving 274 open. All seven remain `release_reconciled: false`, and all 315 independent release-screening entries remain unresolved. The accelerated Friday target is therefore at severe risk: even at the combined 100-per-day goal, the remaining numerical queue and independent clearance cannot be completed by December 11 without substantially more exact-version evidence.
+
+Validation: the generator produced the 315-row ledger identically twice; all 315 IDs are unique; all seven changed rows read back as 1/5 `rolling_proposal` entries; and *Zootopia 2* occurs once in the numerical batches. The available test suite remains at 27/30. The unchanged failures are Studio registration returning 119 instead of 1, the legacy library fixture returning 202 instead of 201, and the interpretation-display position assertion. These later workflow failures are not represented as Stage 4 passes, and the release gate remains closed.
+
 ## December 10 accelerated provisional prominence reconciliation
 
 Three previously unscored Marvel records now have source-supported provisional descriptive prominence assessments: *Elektra* (2005) is 1/5 for one brief kiss presented as an attack; *Deadpool* (2016) is 2/5 for occasional throwaway references documented across the theatrical feature; and *Deadpool & Wolverine* (2024) is 2/5 for a minor supporting couple appearing near the beginning and end. The checkpoint preserves exact-edition scope, source URLs, factual observations, rationale and the remaining released-cut check for each record.
