@@ -1109,6 +1109,118 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 13,
+      "date": "2026-12-10",
+      "stage4_batch": "accelerated non-Marvel provisional prominence research, fifth pass",
+      "films": [
+        {
+          "movie_id": "batch1-2017-coco",
+          "title": "Coco",
+          "year": 2017,
+          "edition": "2017 US theatrical animated feature, Disney reference runtime 1h46m; UK 3D cinema reference 104m57s and 2D home reference 99m54s",
+          "proposed_score": 0,
+          "observation": "GLAAD's film-specific released-feature review identifies Frida Kahlo's skeletal appearance and Héctor's disguise as Kahlo. It expressly finds that nothing in the film's fictional rendering confirms Kahlo's bisexual identity on screen and therefore does not count the character. Existing scene evidence separately documents Héctor and Miguel singing to Coco in family-memory contexts.",
+          "rationale": "Zero follows an express review of the finished feature rather than silence. A real person's off-screen biography is not assigned to the fictional rendering when the film does not establish it, and family affection is not converted into identity evidence.",
+          "source_scope": "GLAAD reviewed the 2017 theatrical feature for characters and general LGBTQ content and supplies a film-specific Coco finding. Disney pins the US feature at 1h46m; BBFC identifies materially different UK cinema and home measurements.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2018/05/10053055/2018-GLAAD-Studio-Responsibility-Index-11f.pdf#page=7",
+            "https://media.glaad.org/wp-content/uploads/2018/05/10053055/2018-GLAAD-Studio-Responsibility-Index-11f.pdf#page=31",
+            "https://movies.disney.com/coco",
+            "https://www.bbfc.co.uk/release/coco-q29sbgvjdglvbjpwwc00mzq4ode"
+          ],
+          "remaining_uncertainty": "Pin the catalog master and compare complete captions and visuals across the 1h46m US reference, 104m57s UK cinema and 99m54s UK home versions before final clearance.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2017-cars3",
+          "title": "Cars 3",
+          "year": 2017,
+          "edition": "Original 2017 US English-language theatrical animated feature; Disney+ and Google Play reference approximately 102 minutes",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic review of all eight eligible 2017 Disney theatrical releases identifies Beauty and the Beast as the studio's sole LGBTQ-inclusive film; Cars 3 is not the counted title. Existing film-specific sources describe Lightning and Cruz's trainer-trainee relationship, Lightning's mentorship memories of Doc Hudson, and Lightning's established relationship with Sally without identifying additional identity-related content.",
+          "rationale": "Zero is supported by a systematic review of the released Disney slate, not by silence in a family guide. Mentorship, friendship and established couple context are recorded consistently without assigning another identity.",
+          "source_scope": "GLAAD's methodology reviewed every eligible 2017 major-studio theatrical release for characters and general LGBTQ content and records one inclusive Disney film. Disney identifies the June 16, 2017 release; Disney+ and Google Play identify the approximately 102-minute feature.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2018/05/10053055/2018-GLAAD-Studio-Responsibility-Index-11f.pdf#page=7",
+            "https://media.glaad.org/wp-content/uploads/2018/05/10053055/2018-GLAAD-Studio-Responsibility-Index-11f.pdf#page=30",
+            "https://movies.disney.com/cars-3",
+            "https://www.disneyplus.com/browse/entity-610e18a4-d8d8-43b5-8051-672655e715f3",
+            "https://play.google.com/store/movies/details/Cars_3?gl=US&hl=en&id=m1x24PXWaak.P"
+          ],
+          "remaining_uncertainty": "Pin the exact catalog runtime and compare complete captions and visuals before final independent clearance, including secondary relationship references and localized dialogue.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "bbfc-2018-incredibles-2",
+          "title": "Incredibles 2",
+          "year": 2018,
+          "edition": "2018 US theatrical animated feature, Disney reference runtime 1h58m; UK 2D home feature reference 112m41s and cinema package with Bao 125m20s",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic review of Disney and its official imprints found zero LGBTQ-inclusive films among the studio's ten 2018 theatrical releases. Existing film-specific evidence identifies Voyd as an admirer of Elastigirl and Violet's dinner encounter with Tony; neither superhero admiration nor Violet's separate romance establishes LGBTQ identity or a same-sex relationship.",
+          "rationale": "Zero rests on affirmative released-slate coverage rather than guide silence. Admiration, fandom and friendship are not converted into attraction or identity.",
+          "source_scope": "GLAAD reviewed the eligible 2018 Disney slate, including Pixar, for characters and general LGBTQ content and found zero inclusive films. Disney identifies a 1h58m US feature; BBFC distinguishes the 112m41s home feature from the 125m20s cinema package that includes Bao.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2019/05/10053053/GLAAD-2019-Studio-Responsibility-Index-148.pdf#page=7",
+            "https://media.glaad.org/wp-content/uploads/2019/05/10053053/GLAAD-2019-Studio-Responsibility-Index-148.pdf#page=33",
+            "https://movies.disney.com/incredibles-2",
+            "https://www.bbfc.co.uk/release/incredibles-2-q29sbgvjdglvbjpwwc0zotq4nzq"
+          ],
+          "remaining_uncertainty": "Pin the catalog to the US feature or 112m41s UK home master and do not treat the 125m20s cinema package as a feature runtime; compare complete captions and visuals before final clearance.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "batch1-2019-frozen-ii",
+          "title": "Frozen II",
+          "year": 2019,
+          "edition": "2019 US theatrical animated feature, Disney reference runtime 1h44m",
+          "proposed_score": 0,
+          "observation": "GLAAD's film-specific review distinguishes fan readings of Elsa from the released feature, states that the story has not made that interpretation canon, and finds Oaken's brief return insufficient to confirm him as gay. Existing evidence records Elsa and Honeymaren discussing the fifth spirit and Elsa's place in the forest without a romantic declaration.",
+          "rationale": "Zero follows an express released-film review and preserves the difference between on-screen facts and audience interpretation. Themes of difference, a campfire conversation and an invitation to remain in the forest do not establish attraction, identity or a relationship.",
+          "source_scope": "GLAAD reviewed the finished 2019 feature and addresses the specific readings and characters. Disney pins the US feature to 1h44m and November 2019; final caption and localized-version comparison remains separate.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2020/07/10053020/GLAAD-2020-Studio-Responsibility-Index-231.pdf#page=7",
+            "https://media.glaad.org/wp-content/uploads/2020/07/10053020/GLAAD-2020-Studio-Responsibility-Index-231.pdf#page=39",
+            "https://movies.disney.com/frozen-2"
+          ],
+          "remaining_uncertainty": "Compare complete captions and visuals from the 1h44m US master before final independent clearance, including the campfire, closing forest scene and localized dialogue.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2019-toystory4",
+          "title": "Toy Story 4",
+          "year": 2019,
+          "edition": "2019 US theatrical animated feature, Disney reference runtime 1h40m; UK 3D cinema reference 99m58s and 2D home reference 95m54s",
+          "proposed_score": 1,
+          "observation": "GLAAD's film-specific released-feature review identifies two women with their arms around each other before hugging their child goodbye during the kindergarten sequence. The women are background figures and the moment is brief; the film supplies no extended dialogue or storyline for the family.",
+          "rationale": "One reflects a brief background family interaction with minimal narrative prominence. The score describes what is visible without treating the relationship or identity as harmful and without inflating the scene into a subplot.",
+          "source_scope": "GLAAD reviewed the 2019 theatrical feature and describes the school scene. Disney pins the US feature at 1h40m; BBFC distinguishes the 99m58s 3D cinema and 95m54s 2D home versions.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2020/07/10053020/GLAAD-2020-Studio-Responsibility-Index-231.pdf#page=7",
+            "https://media.glaad.org/wp-content/uploads/2020/07/10053020/GLAAD-2020-Studio-Responsibility-Index-231.pdf#page=40",
+            "https://movies.disney.com/toy-story-4",
+            "https://www.bbfc.co.uk/release/toy-story-4-q29sbgvjdglvbjpwwc00mdiwntu"
+          ],
+          "remaining_uncertainty": "Compare both kindergarten shots and complete captions across the US, 99m58s UK cinema and 95m54s UK home masters before final clearance; the adults' precise relationship label remains unstated in the cited scene.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [

@@ -2,6 +2,18 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; all 315 now have a Stage 4 evidence audit. Release screening and owner acceptance remain open. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 10 non-Marvel numerical reconciliation, fifth pass
+
+Five genuinely open non-Marvel records received provisional descriptive prominence scores. *Coco*, *Cars 3*, *Incredibles 2* and *Frozen II* are 0/5 based on GLAAD's systematic or film-specific review of the released features, not silence in a limited guide. *Toy Story 4* is 1/5 for two women briefly shown with their arms around each other before hugging their child goodbye during the kindergarten sequence; the scene is background material without an extended storyline.
+
+The checkpoint distinguishes on-screen facts from biography, audience interpretation and inference. *Coco* does not transfer Frida Kahlo's off-screen biography to a fictional rendering the cited released-film review found unconfirmed. *Frozen II* does not convert fan readings, a campfire conversation or an invitation to remain in the forest into an identity or relationship. *Incredibles 2* does not convert Voyd's admiration of Elastigirl into attraction. *Toy Story 4* records the visible family scene without treating the relationship or identity as harmful or changing the overall moral verdict.
+
+Official Disney and BBFC records preserve edition limits. The records distinguish US reference runtimes from UK cinema and home measurements for *Coco*, *Incredibles 2* and *Toy Story 4*; *Incredibles 2* also separates the standalone feature from a cinema package containing *Bao*. Exact-master comparison, complete captions and released-cut visuals remain open for final independent clearance. All five remain `release_reconciled: false`.
+
+Numerical coverage moves from 70/315 to 75/315, leaving 240 open. All 315 final independent release-screening entries remain unresolved. This run adds 5 supported assessments, 45 short of this worker's 50-per-day target. Completing 240 additional numerical assessments plus final independent reconciliation by the end of December 11 is not achievable at the current evidence-supported rate; the December 12 owner-review target remains at severe evidence risk.
+
+Validation: the generator produced the 315-row ledger identically twice; all IDs are unique; the five changed rows read back as four 0/5 and one 1/5 `rolling_proposal` entries; and the checkpoint contains no duplicate numerical IDs. The available suite remains at 27/30. The unchanged failures are Studio registration returning 119 instead of 1, the legacy library fixture returning 202 instead of 201, and the interpretation-display position assertion. No open field is represented as complete.
+
 ## December 10 Marvel numerical reconciliation, fifth pass
 
 Four genuinely open Marvel records received provisional descriptive prominence scores of 0/5: *Ant-Man and the Wasp*, *Avengers: Infinity War*, *Captain Marvel* and *Dark Phoenix*. GLAAD's systematic 2018 major-studio survey includes Marvel Studios under Disney's official imprints and reports zero inclusive films among Disney's ten releases. Its systematic 2019 survey identifies Disney's four counted inclusive releases and discusses *Avengers: Endgame* as the counted inclusion among that year's three MCU releases; *Captain Marvel* and *Dark Phoenix* are not among the four.
