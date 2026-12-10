@@ -12,7 +12,7 @@ Snapshot refreshed December 10, 2026 on `editorial/stage-4-completion` for draft
 | Records passing the Studio draft validator | 315 |
 | Records with a source-linked entry in each of six content categories | 314 |
 | Records with one or more open content categories | 1 |
-| Entries without a numeric LGBTQ score in audited files | 240 |
+| Entries without a numeric LGBTQ score in audited files | 229 |
 | Entries with unresolved release screening | 315 |
 | Independently linked screening evidence notes | 315 |
 | Catalog titles without a separate screening evidence file | 0 |
@@ -59,6 +59,8 @@ Batch 9 adds four Stage 5 proposals and checks Scripture quotations, patristic q
 ## Live evidence
 
 The connected public `/api/reviews` endpoint returned HTTP 200 and zero Studio-published reviews. Legacy reviews can still display from the bundled public catalog. Current private Studio drafts and approval flags require an authorized Studio session or owner export. The 54 proposals are stored in this branch and have no live-save or sign-off claim.
+
+December 10 direct batch: Inside Out, The Good Dinosaur, Ant-Man, Avengers: Age of Ultron, Moana, Finding Dory, Captain America: Civil War, Doctor Strange, Big Hero 6, Captain America: The Winter Soldier, Guardians of the Galaxy received provisional 0/5 descriptive representation assessments based on systematic released-slate studies and existing title-specific evidence. Coverage is 86/315, 229 open. Final independent clearance remains unresolved for all 315. No final moral verdict was changed; no absence was inferred from a limited parental guide. This pass reconciled the affected TSV rows directly according to the generator logic; the generator and test suite were not executed in this environment.
 
 ## Reproduce
 

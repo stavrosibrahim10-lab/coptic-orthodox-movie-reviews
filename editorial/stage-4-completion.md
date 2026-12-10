@@ -2,6 +2,10 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; all 315 now have a Stage 4 evidence audit. Release screening and owner acceptance remain open. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 10 direct accelerated Disney survey batch
+
+December 10 direct batch: Inside Out, The Good Dinosaur, Ant-Man, Avengers: Age of Ultron, Moana, Finding Dory, Captain America: Civil War, Doctor Strange, Big Hero 6, Captain America: The Winter Soldier, Guardians of the Galaxy received provisional 0/5 descriptive representation assessments based on systematic released-slate studies and existing title-specific evidence. Coverage is 86/315, 229 open. Final independent clearance remains unresolved for all 315. No final moral verdict was changed; no absence was inferred from a limited parental guide. This pass reconciled the affected TSV rows directly according to the generator logic; the generator and test suite were not executed in this environment.
+
 ## December 10 non-Marvel numerical reconciliation, fifth pass
 
 Five genuinely open non-Marvel records received provisional descriptive prominence scores. *Coco*, *Cars 3*, *Incredibles 2* and *Frozen II* are 0/5 based on GLAAD's systematic or film-specific review of the released features, not silence in a limited guide. *Toy Story 4* is 1/5 for two women briefly shown with their arms around each other before hugging their child goodbye during the kindergarten sequence; the scene is background material without an extended storyline.

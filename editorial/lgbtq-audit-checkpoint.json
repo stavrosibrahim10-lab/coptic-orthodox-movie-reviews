@@ -1221,6 +1221,255 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 14,
+      "date": "2026-12-10",
+      "stage4_batch": "Direct accelerated Disney theatrical survey reconciliation",
+      "films": [
+        {
+          "movie_id": "batch1-2015-inside-out",
+          "title": "Inside Out",
+          "year": 2015,
+          "edition": "2015 catalog feature; linked feature-specific materials; exact cut not independently played",
+          "proposed_score": 0,
+          "observation": "The 2016 GLAAD report's review of Disney's 2015 theatrical slate found no included LGBT characters across its eleven films. Existing title-specific evidence: An imaginary boyfriend appears in Imagination Land. The figure belongs to Riley’s fantasy world.",
+          "rationale": "Provisional zero for confirmed LGBTQ representation under the published systematic theatrical survey, not silence in a parental guide. Ordinary affection, friendship, and ambiguous interactions are not identity evidence; no moral verdict is inferred.",
+          "source_scope": "Systematic US theatrical-slate study cross-referenced with Disney's official film list and the previously independently reviewed title-specific note. The study is not a substitute for direct master playback.",
+          "sources": [
+            "https://www.prideindex.com/the-glaad-studio-responsibility-index-sri-2016/",
+            "https://www.latimes.com/entertainment/movies/la-et-mn-glaad-studio-lgbt-20160502-snap-htmlstory.html",
+            "https://d23.com/list-of-disney-films/",
+            "https://bluecatscreenplay.com/wp-content/uploads/2024/03/Inside-Out-Script.pdf#page=77",
+            "https://www.youtube.com/watch?v=ovTeuWpwLkc"
+          ],
+          "remaining_uncertainty": "Pin exact US theatrical and catalog playback versions, compare complete captions and visuals, and independently verify any identity-related dialogue, minor characters or contextual references before final release clearance.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2015-thegooddinosaur",
+          "title": "The Good Dinosaur",
+          "year": 2015,
+          "edition": "Original 2015 English-language animated feature; BBFC lists a 100m37s cinema presentation with a short and Common Sense Media lists the feature at 100 minutes.",
+          "proposed_score": 0,
+          "observation": "The 2016 GLAAD report's review of Disney's 2015 theatrical slate found no included LGBT characters across its eleven films. Existing title-specific evidence: Arlo's grief for his father, desire to return to his mother and siblings, and friendship with Spot are central. Arlo and Spot use stick figures and burial gestures to communicate their family losses. The detailed guide does not provide a complete relationship or identity-dialogue inventory.",
+          "rationale": "Provisional zero for confirmed LGBTQ representation under the published systematic theatrical survey, not silence in a parental guide. Ordinary affection, friendship, and ambiguous interactions are not identity evidence; no moral verdict is inferred.",
+          "source_scope": "Systematic US theatrical-slate study cross-referenced with Disney's official film list and the previously independently reviewed title-specific note. The study is not a substitute for direct master playback.",
+          "sources": [
+            "https://www.prideindex.com/the-glaad-studio-responsibility-index-sri-2016/",
+            "https://www.latimes.com/entertainment/movies/la-et-mn-glaad-studio-lgbt-20160502-snap-htmlstory.html",
+            "https://d23.com/list-of-disney-films/",
+            "https://www.bbfc.co.uk/release/the-good-dinosaur-q29sbgvjdglvbjpwwc00mdazmtg",
+            "https://www.commonsensemedia.org/movie-reviews/the-good-dinosaur"
+          ],
+          "remaining_uncertainty": "Pin exact US theatrical and catalog playback versions, compare complete captions and visuals, and independently verify any identity-related dialogue, minor characters or contextual references before final release clearance.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2015-ant-man",
+          "title": "Ant-Man",
+          "year": 2015,
+          "edition": "Original 2015 Marvel Studios theatrical feature; Disney+ identifies the 2015 PG-13 title and Common Sense Media lists 117 minutes.",
+          "proposed_score": 0,
+          "observation": "The 2016 GLAAD report's review of Disney's 2015 theatrical slate found no included LGBT characters across its eleven films. Existing title-specific evidence: Characters kiss. An adult woman sits on her boyfriend while whispering and laughing. Women are called 'hot,' and a man makes a crude reference to the first breasts he touched. These are relationship and sexual-reference observations, not identity or advocacy claims.",
+          "rationale": "Provisional zero for confirmed LGBTQ representation under the published systematic theatrical survey, not silence in a parental guide. Ordinary affection, friendship, and ambiguous interactions are not identity evidence; no moral verdict is inferred.",
+          "source_scope": "Systematic US theatrical-slate study cross-referenced with Disney's official film list and the previously independently reviewed title-specific note. The study is not a substitute for direct master playback.",
+          "sources": [
+            "https://www.prideindex.com/the-glaad-studio-responsibility-index-sri-2016/",
+            "https://www.latimes.com/entertainment/movies/la-et-mn-glaad-studio-lgbt-20160502-snap-htmlstory.html",
+            "https://d23.com/list-of-disney-films/",
+            "https://www.disneyplus.com/browse/entity-af42798c-b9db-457f-b748-5e1f029c1ece",
+            "https://www.commonsensemedia.org/movie-reviews/ant-man"
+          ],
+          "remaining_uncertainty": "Pin exact US theatrical and catalog playback versions, compare complete captions and visuals, and independently verify any identity-related dialogue, minor characters or contextual references before final release clearance.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2015-avengers-age-of-ultron",
+          "title": "Avengers: Age of Ultron",
+          "year": 2015,
+          "edition": "Avengers: Age of Ultron (2015), original English-language feature; released scene accounts, exact playback copy unverified",
+          "proposed_score": 0,
+          "observation": "The 2016 GLAAD report's review of Disney's 2015 theatrical slate found no included LGBT characters across its eleven films. Existing title-specific evidence: At the farmhouse the team meets Clint’s wife Laura and their children. Separately, Natasha kisses Bruce before pushing him over a ledge to bring out the Hulk.",
+          "rationale": "Provisional zero for confirmed LGBTQ representation under the published systematic theatrical survey, not silence in a parental guide. Ordinary affection, friendship, and ambiguous interactions are not identity evidence; no moral verdict is inferred.",
+          "source_scope": "Systematic US theatrical-slate study cross-referenced with Disney's official film list and the previously independently reviewed title-specific note. The study is not a substitute for direct master playback.",
+          "sources": [
+            "https://www.prideindex.com/the-glaad-studio-responsibility-index-sri-2016/",
+            "https://www.latimes.com/entertainment/movies/la-et-mn-glaad-studio-lgbt-20160502-snap-htmlstory.html",
+            "https://d23.com/list-of-disney-films/",
+            "https://readthespirit.com/visual-parables/avengers-age-of-ultron-2015/?print=pdf#page=3",
+            "https://kids-in-mind.com/a/avengersageofultron.htm"
+          ],
+          "remaining_uncertainty": "Pin exact US theatrical and catalog playback versions, compare complete captions and visuals, and independently verify any identity-related dialogue, minor characters or contextual references before final release clearance.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "batch1-2016-moana",
+          "title": "Moana",
+          "year": 2016,
+          "edition": "2016 English-language animated feature; BBFC UK 2D version 113m 29s.",
+          "proposed_score": 0,
+          "observation": "The 2017 GLAAD study counts one of Disney's thirteen 2016 theatrical films as inclusive, identifying Zootopia as that film. Existing title-specific evidence: A young boy dances and winks flirtatiously at Moana. The detailed guide explicitly describes Moana’s journey as having no romantic subplot or marriage discussion; her relationship with Maui is presented as an adventure partnership.",
+          "rationale": "Provisional zero for confirmed LGBTQ representation under the published systematic theatrical survey, not silence in a parental guide. Ordinary affection, friendship, and ambiguous interactions are not identity evidence; no moral verdict is inferred.",
+          "source_scope": "Systematic US theatrical-slate study cross-referenced with Disney's official film list and the previously independently reviewed title-specific note. The study is not a substitute for direct master playback.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2018/03/10080707/2017_SRI-9f7.pdf#page=26",
+            "https://glaad.org/sri/2017/methodology/",
+            "https://d23.com/list-of-disney-films/",
+            "https://www.bbfc.co.uk/release/moana-q29sbgvjdglvbjpwwc00mzm1nze",
+            "https://www.commonsensemedia.org/movie-reviews/moana",
+            "https://kids-in-mind.com/m/moana.htm"
+          ],
+          "remaining_uncertainty": "Pin exact US theatrical and catalog playback versions, compare complete captions and visuals, and independently verify any identity-related dialogue, minor characters or contextual references before final release clearance.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "bbfc-2016-finding-dory",
+          "title": "Finding Dory",
+          "year": 2016,
+          "edition": "2016 feature described by linked sources; exact cut not independently played",
+          "proposed_score": 0,
+          "observation": "The 2017 GLAAD study counts one of Disney's thirteen 2016 theatrical films as inclusive, identifying Zootopia as that film. The survey also expressly excludes the two women discussed in trailer coverage because their relationship is not established on screen. Existing title-specific evidence: Two women are seen together in a park; the review reports speculation about their relationship but does not establish that they are a couple.",
+          "rationale": "Provisional zero for confirmed LGBTQ representation under the published systematic theatrical survey, not silence in a parental guide. Ordinary affection, friendship, and ambiguous interactions are not identity evidence; no moral verdict is inferred.",
+          "source_scope": "Systematic US theatrical-slate study cross-referenced with Disney's official film list and the previously independently reviewed title-specific note. The study is not a substitute for direct master playback.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2018/03/10080707/2017_SRI-9f7.pdf#page=26",
+            "https://glaad.org/sri/2017/methodology/",
+            "https://d23.com/list-of-disney-films/",
+            "https://www.pluggedin.com/movie-reviews/finding-dory-2016/"
+          ],
+          "remaining_uncertainty": "Pin exact US theatrical and catalog playback versions, compare complete captions and visuals, and independently verify any identity-related dialogue, minor characters or contextual references before final release clearance.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2016-captain-america-civil-war",
+          "title": "Captain America: Civil War",
+          "year": 2016,
+          "edition": "Captain America: Civil War (2016), English-language theatrical feature targeted. Exact playback copy unverified.",
+          "proposed_score": 0,
+          "observation": "The 2017 GLAAD study counts one of Disney's thirteen 2016 theatrical films as inclusive, identifying Zootopia as that film. Existing title-specific evidence: Steve and Sharon kiss while Sam and Bucky watch from a car and react approvingly.",
+          "rationale": "Provisional zero for confirmed LGBTQ representation under the published systematic theatrical survey, not silence in a parental guide. Ordinary affection, friendship, and ambiguous interactions are not identity evidence; no moral verdict is inferred.",
+          "source_scope": "Systematic US theatrical-slate study cross-referenced with Disney's official film list and the previously independently reviewed title-specific note. The study is not a substitute for direct master playback.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2018/03/10080707/2017_SRI-9f7.pdf#page=26",
+            "https://glaad.org/sri/2017/methodology/",
+            "https://d23.com/list-of-disney-films/",
+            "https://www.cinemablend.com/new/10-Funniest-Moments-Captain-America-Civil-War-129447.html",
+            "https://www.angelahighland.com/2016/05/15/movie-review-captain-america-civil-war/"
+          ],
+          "remaining_uncertainty": "Pin exact US theatrical and catalog playback versions, compare complete captions and visuals, and independently verify any identity-related dialogue, minor characters or contextual references before final release clearance.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2016-doctor-strange",
+          "title": "Doctor Strange",
+          "year": 2016,
+          "edition": "Original 2016 theatrical feature; BBFC records 114m49s for the 2D, 3D and IMAX cinema submissions. A later 2018 IMAX submission is 116m03s and is not assumed to be identical.",
+          "proposed_score": 0,
+          "observation": "The 2017 GLAAD study counts one of Disney's thirteen 2016 theatrical films as inclusive, identifying Zootopia as that film. Existing title-specific evidence: Stephen Strange and Christine Palmer are former intimate partners who speak comfortably about their relationship. Dialogue includes a question about whether Christine is sleeping with anyone; the BBFC independently records this as a very mild sex reference.",
+          "rationale": "Provisional zero for confirmed LGBTQ representation under the published systematic theatrical survey, not silence in a parental guide. Ordinary affection, friendship, and ambiguous interactions are not identity evidence; no moral verdict is inferred.",
+          "source_scope": "Systematic US theatrical-slate study cross-referenced with Disney's official film list and the previously independently reviewed title-specific note. The study is not a substitute for direct master playback.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2018/03/10080707/2017_SRI-9f7.pdf#page=26",
+            "https://glaad.org/sri/2017/methodology/",
+            "https://d23.com/list-of-disney-films/",
+            "https://www.bbfc.co.uk/release/doctor-strange-q29sbgvjdglvbjpwwc00mzm0ndg",
+            "https://www.commonsensemedia.org/movie-reviews/doctor-strange"
+          ],
+          "remaining_uncertainty": "Pin exact US theatrical and catalog playback versions, compare complete captions and visuals, and independently verify any identity-related dialogue, minor characters or contextual references before final release clearance.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2014-bighero6",
+          "title": "Big Hero 6",
+          "year": 2014,
+          "edition": "2014 catalog feature; linked feature-specific materials; exact cut not independently played",
+          "proposed_score": 0,
+          "observation": "GLAAD's 2015 studio study identifies Muppets Most Wanted as the sole inclusive film among Disney's thirteen 2014 releases; its later historical studio summary corroborates that title. Existing title-specific evidence: After the credits, Fred discovers a hidden room, reunites with his father and hugs him. The scene is a family reunion.",
+          "rationale": "Provisional zero for confirmed LGBTQ representation under the published systematic theatrical survey, not silence in a parental guide. Ordinary affection, friendship, and ambiguous interactions are not identity evidence; no moral verdict is inferred.",
+          "source_scope": "Systematic US theatrical-slate study cross-referenced with Disney's official film list and the previously independently reviewed title-specific note. The study is not a substitute for direct master playback.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2015/03/25203440/2015_SRI-b18.pdf#page=29",
+            "https://glaad.org/sri/2023/walt-disney-company/",
+            "https://d23.com/list-of-disney-films/",
+            "https://aftercredits.com/2014/11/big-hero-6-2014/"
+          ],
+          "remaining_uncertainty": "Pin exact US theatrical and catalog playback versions, compare complete captions and visuals, and independently verify any identity-related dialogue, minor characters or contextual references before final release clearance.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2014-captain-america-the-winter-soldier",
+          "title": "Captain America: The Winter Soldier",
+          "year": 2014,
+          "edition": "Captain America: The Winter Soldier (2014), original English-language feature; released scene accounts, exact playback copy unverified",
+          "proposed_score": 0,
+          "observation": "GLAAD's 2015 studio study identifies Muppets Most Wanted as the sole inclusive film among Disney's thirteen 2014 releases; its later historical studio summary corroborates that title. Existing title-specific evidence: While agents search a crowded shopping mall, Steve and Natasha kiss on an escalator to avoid recognition.",
+          "rationale": "Provisional zero for confirmed LGBTQ representation under the published systematic theatrical survey, not silence in a parental guide. Ordinary affection, friendship, and ambiguous interactions are not identity evidence; no moral verdict is inferred.",
+          "source_scope": "Systematic US theatrical-slate study cross-referenced with Disney's official film list and the previously independently reviewed title-specific note. The study is not a substitute for direct master playback.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2015/03/25203440/2015_SRI-b18.pdf#page=29",
+            "https://glaad.org/sri/2023/walt-disney-company/",
+            "https://d23.com/list-of-disney-films/",
+            "https://kids-in-mind.com/c/captainamericathewintersoldier.htm",
+            "https://www.imdb.com/title/tt1843866/parentalguide/",
+            "https://mapsofmovies.com/f/captain-america-winter-soldier/"
+          ],
+          "remaining_uncertainty": "Pin exact US theatrical and catalog playback versions, compare complete captions and visuals, and independently verify any identity-related dialogue, minor characters or contextual references before final release clearance.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2014-guardians-of-the-galaxy",
+          "title": "Guardians of the Galaxy",
+          "year": 2014,
+          "edition": "Guardians of the Galaxy (2014), original English-language feature; released scene accounts, exact playback copy unverified",
+          "proposed_score": 0,
+          "observation": "GLAAD's 2015 studio study identifies Muppets Most Wanted as the sole inclusive film among Disney's thirteen 2014 releases; its later historical studio summary corroborates that title. Existing title-specific evidence: Quill shares his headphones with Gamora, moves closer as music plays, and she interrupts his attempted kiss with a knife and a warning.",
+          "rationale": "Provisional zero for confirmed LGBTQ representation under the published systematic theatrical survey, not silence in a parental guide. Ordinary affection, friendship, and ambiguous interactions are not identity evidence; no moral verdict is inferred.",
+          "source_scope": "Systematic US theatrical-slate study cross-referenced with Disney's official film list and the previously independently reviewed title-specific note. The study is not a substitute for direct master playback.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2015/03/25203440/2015_SRI-b18.pdf#page=29",
+            "https://glaad.org/sri/2023/walt-disney-company/",
+            "https://d23.com/list-of-disney-films/",
+            "https://abbiericeyfilm.wordpress.com/2018/01/18/critical-analysis-guardians-of-the-galaxy/",
+            "https://www.imdb.com/title/tt2015381/characters/nm0757855/"
+          ],
+          "remaining_uncertainty": "Pin exact US theatrical and catalog playback versions, compare complete captions and visuals, and independently verify any identity-related dialogue, minor characters or contextual references before final release clearance.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
