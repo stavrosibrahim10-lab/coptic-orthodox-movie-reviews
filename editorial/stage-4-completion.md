@@ -2,6 +2,10 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; all 315 now have a Stage 4 evidence audit. Release screening and owner acceptance remain open. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 10 second direct accelerated survey batch
+
+December 10 second direct batch: Brave, Thor: The Dark World, X-Men: Apocalypse, Hidden Figures, Logan, Ferdinand, The Star, The Emoji Movie, Spider-Man: Homecoming received provisional 0/5 descriptive representation assessments from systematic released-slate evidence and existing title-specific notes. Coverage 86 → 95/315, leaving 220 open; all 315 final release-screening entries remain unresolved. No moral verdict changes or final clearance. TSV rows reconciled directly; generator and test suite not run in this environment.
+
 ## December 10 direct accelerated Disney survey batch
 
 December 10 direct batch: Inside Out, The Good Dinosaur, Ant-Man, Avengers: Age of Ultron, Moana, Finding Dory, Captain America: Civil War, Doctor Strange, Big Hero 6, Captain America: The Winter Soldier, Guardians of the Galaxy received provisional 0/5 descriptive representation assessments based on systematic released-slate studies and existing title-specific evidence. Coverage is 86/315, 229 open. Final independent clearance remains unresolved for all 315. No final moral verdict was changed; no absence was inferred from a limited parental guide. This pass reconciled the affected TSV rows directly according to the generator logic; the generator and test suite were not executed in this environment.

@@ -1470,6 +1470,215 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 15,
+      "date": "2026-12-10",
+      "stage4_batch": "Direct accelerated Disney Fox Sony theatrical survey reconciliation",
+      "films": [
+        {
+          "movie_id": "bbfc-2012-brave",
+          "title": "Brave",
+          "year": 2012,
+          "edition": "2012 English-language feature, Brave; original release targeted, no independently played copy",
+          "proposed_score": 0,
+          "observation": "GLAAD's inaugural study identified The Avengers as the sole Disney 2012 release included in its representation count. Merida declining marriage does not establish an orientation. Existing title-specific note: At the Highland Games, Merida invokes her standing as a firstborn and competes in archery for her own hand after the suitors shoot. She and her mother argue over the marriage arrangement.",
+          "rationale": "Provisional 0 for confirmed representation in the published systematic theatrical survey, not absence inferred from silence. Preserve ambiguous or contextual scenes without assigning identity or moral harm.",
+          "source_scope": "Published systematic studio theatrical analysis and existing title-specific evidence; exact catalog master has not been played back or independently reconciled.",
+          "sources": [
+            "https://www.aceshowbiz.com/news/view/00063371.html",
+            "https://www.prideindex.com/glaad-introduces-studio-responsibility-index-report-on-lgbt-images-in-films-released-by-big-six-studios/",
+            "https://d23.com/list-of-disney-films/",
+            "https://www.pixar.com/brave",
+            "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=39799",
+            "https://en.wikipedia.org/wiki/Brave_%282012_film%29"
+          ],
+          "remaining_uncertainty": "Confirm US theatrical master and catalog edition, complete captions and visuals, including minor characters and dialogue, before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2013-thor-the-dark-world",
+          "title": "Thor: The Dark World",
+          "year": 2013,
+          "edition": "2013 theatrical feature; home-video alternate performance excluded.",
+          "proposed_score": 0,
+          "observation": "GLAAD's 2014 report identifies Delivery Man and Iron Man 3 as the two inclusive Disney 2013 theatrical releases; Thor's temporary magical disguise is not evidence of an identity. Existing title-specific note: Loki uses an illusion to give Thor Sif’s appearance and teases his brother about it. Loki also appears as Captain America.",
+          "rationale": "Provisional 0 for confirmed representation in the published systematic theatrical survey, not absence inferred from silence. Preserve ambiguous or contextual scenes without assigning identity or moral harm.",
+          "source_scope": "Published systematic studio theatrical analysis and existing title-specific evidence; exact catalog master has not been played back or independently reconciled.",
+          "sources": [
+            "https://www.advocate.com/politics/media/2014/07/22/glaad-issues-failing-grades-two-major-movie-studios",
+            "https://d23.com/list-of-disney-films/",
+            "https://www.imdb.com/title/tt1981115/quotes/",
+            "https://www.darkhorizons.com/actors-talk-thor-cameo-scarlet-witch/",
+            "https://comicbook.com/comicbook/news/loki-as-captain-america-in-thor-the-dark-world-bonus-features/"
+          ],
+          "remaining_uncertainty": "Confirm US theatrical master and catalog edition, complete captions and visuals, including minor characters and dialogue, before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2016-x-men-apocalypse",
+          "title": "X-Men: Apocalypse",
+          "year": 2016,
+          "edition": "Original 2016 feature; BBFC records 143m47s for 2D and 3D cinema, 143m53s for 2D physical media and 143m55s for 3D home media.",
+          "proposed_score": 0,
+          "observation": "The 2017 GLAAD survey of Fox's sixteen 2016 theatrical releases counted Deadpool, Independence Day: Resurgence and Mike and Dave Need Wedding Dates as its three inclusive films. Existing title-specific note: The detailed guide records flirting, some fairly revealing costumes, and Mystique's natural blue form; it describes that form as technically nude but visually resembling body armor. These are presentation facts, not identity or advocacy findings.",
+          "rationale": "Provisional 0 for confirmed representation in the published systematic theatrical survey, not absence inferred from silence. Preserve ambiguous or contextual scenes without assigning identity or moral harm.",
+          "source_scope": "Published systematic studio theatrical analysis and existing title-specific evidence; exact catalog master has not been played back or independently reconciled.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2018/03/10080707/2017_SRI-9f7.pdf#page=10",
+            "https://media.glaad.org/wp-content/uploads/2018/03/10080707/2017_SRI-9f7.pdf#page=11",
+            "https://en.wikipedia.org/wiki/List_of_20th_Century_Fox_films_(2000%E2%80%932020)",
+            "https://www.bbfc.co.uk/release/x-men-apocalypse-q29sbgvjdglvbjpwwc00mzq3odu",
+            "https://www.commonsensemedia.org/movie-reviews/x-men-apocalypse"
+          ],
+          "remaining_uncertainty": "Confirm US theatrical master and catalog edition, complete captions and visuals, including minor characters and dialogue, before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2016-hiddenfigures",
+          "title": "Hidden Figures",
+          "year": 2016,
+          "edition": "2016 English-language theatrical feature; BBFC lists 126m37s, Common Sense Media 126 minutes and Apple TV 2h7m.",
+          "proposed_score": 0,
+          "observation": "The 2017 GLAAD survey of Fox's sixteen 2016 theatrical releases counted Deadpool, Independence Day: Resurgence and Mike and Dave Need Wedding Dates as its three inclusive films. Existing title-specific note: Jim Johnson courts Katherine and tells her it is time he kissed her before they kiss; the relationship proceeds toward marriage. The film also centers the women's family, friendship and professional relationships. A lunch conversation contains mild suggestive dialogue about a man.",
+          "rationale": "Provisional 0 for confirmed representation in the published systematic theatrical survey, not absence inferred from silence. Preserve ambiguous or contextual scenes without assigning identity or moral harm.",
+          "source_scope": "Published systematic studio theatrical analysis and existing title-specific evidence; exact catalog master has not been played back or independently reconciled.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2018/03/10080707/2017_SRI-9f7.pdf#page=10",
+            "https://media.glaad.org/wp-content/uploads/2018/03/10080707/2017_SRI-9f7.pdf#page=11",
+            "https://en.wikipedia.org/wiki/List_of_20th_Century_Fox_films_(2000%E2%80%932020)",
+            "https://www.bbfc.co.uk/release/hidden-figures-q29sbgvjdglvbjpwwc00mze2mje",
+            "https://www.commonsensemedia.org/movie-reviews/hidden-figures",
+            "https://kids-in-mind.com/h/hiddenfigures.htm",
+            "https://tv.apple.com/us/movie/hidden-figures/umc.cmc.4io2m0zk1cs9g1olb2hduzu6z"
+          ],
+          "remaining_uncertainty": "Confirm US theatrical master and catalog edition, complete captions and visuals, including minor characters and dialogue, before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2017-logan",
+          "title": "Logan",
+          "year": 2017,
+          "edition": "Logan (2017), original English-language feature; released scene accounts, exact playback copy unverified",
+          "proposed_score": 0,
+          "observation": "The systematic 2018 report reviewed Fox's fourteen 2017 theatrical titles and identifies Alien: Covenant and Kingsman: The Golden Circle as its two inclusive releases. Existing title-specific note: A passenger briefly exposes her breasts to a driver. In the farewell scene Laura calls the dying Logan her father.",
+          "rationale": "Provisional 0 for confirmed representation in the published systematic theatrical survey, not absence inferred from silence. Preserve ambiguous or contextual scenes without assigning identity or moral harm.",
+          "source_scope": "Published systematic studio theatrical analysis and existing title-specific evidence; exact catalog master has not been played back or independently reconciled.",
+          "sources": [
+            "https://www.readkong.com/page/studio-responsibility-index-9863139",
+            "https://www.sec.gov/Archives/edgar/data/1308161/000095012318004511/fox-10q_20180331.htm",
+            "https://www.bbfc.co.uk/release/logan-q29sbgvjdglvbjpwwc0zotuynzy",
+            "https://www.imdb.com/title/tt3315342/parentalguide/nudity",
+            "https://comicbook.com/marvel/news/logan-ending/"
+          ],
+          "remaining_uncertainty": "Confirm US theatrical master and catalog edition, complete captions and visuals, including minor characters and dialogue, before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2017-ferdinand",
+          "title": "Ferdinand",
+          "year": 2017,
+          "edition": "2017 Blue Sky animated feature, English dialogue.",
+          "proposed_score": 0,
+          "observation": "The systematic 2018 report reviewed Fox's fourteen 2017 theatrical titles and identifies Alien: Covenant and Kingsman: The Golden Circle as its two inclusive releases. Existing title-specific note: Nina hugs Lupe, and the goat asks if the feeling is love. The family guide describes Nina as the child who helps raise Ferdinand.",
+          "rationale": "Provisional 0 for confirmed representation in the published systematic theatrical survey, not absence inferred from silence. Preserve ambiguous or contextual scenes without assigning identity or moral harm.",
+          "source_scope": "Published systematic studio theatrical analysis and existing title-specific evidence; exact catalog master has not been played back or independently reconciled.",
+          "sources": [
+            "https://www.readkong.com/page/studio-responsibility-index-9863139",
+            "https://www.sec.gov/Archives/edgar/data/1308161/000095012318004511/fox-10q_20180331.htm",
+            "https://www.imdb.com/title/tt3411444/characters/nm0571952",
+            "https://clip.cafe/ferdinand-2017/is-love/",
+            "https://kids-in-mind.com/f/ferdinand.htm"
+          ],
+          "remaining_uncertainty": "Confirm US theatrical master and catalog edition, complete captions and visuals, including minor characters and dialogue, before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "batch1-2017-the-star",
+          "title": "The Star",
+          "year": 2017,
+          "edition": "2017 English-language animated feature; BBFC UK 2D version 85m58s and Common Sense Media listing 86 minutes.",
+          "proposed_score": 0,
+          "observation": "The 2018 GLAAD review of Sony's twenty-five theatrical releases counted Rough Night as the only inclusive release. Existing title-specific note: Mary and Joseph's betrothal and pregnancy are central family context; comic animal relationships are secondary. The guides do not provide complete dialogue coverage.",
+          "rationale": "Provisional 0 for confirmed representation in the published systematic theatrical survey, not absence inferred from silence. Preserve ambiguous or contextual scenes without assigning identity or moral harm.",
+          "source_scope": "Published systematic studio theatrical analysis and existing title-specific evidence; exact catalog master has not been played back or independently reconciled.",
+          "sources": [
+            "https://www.readkong.com/page/studio-responsibility-index-9863139",
+            "https://www.prnewswire.com/news-releases/sony-pictures-animation-unveils-varied-upcoming-slate-300392965.html",
+            "https://www.sony.com/en/SonyInfo/IR/library/presen/er/17q1_supplement.pdf",
+            "https://www.bbfc.co.uk/release/the-star-q29sbgvjdglvbjpwwc0zotcyode",
+            "https://www.commonsensemedia.org/movie-reviews/the-star",
+            "https://kids-in-mind.com/s/star.htm"
+          ],
+          "remaining_uncertainty": "Confirm US theatrical master and catalog edition, complete captions and visuals, including minor characters and dialogue, before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2017-the-emoji-movie",
+          "title": "The Emoji Movie",
+          "year": 2017,
+          "edition": "The Emoji Movie (2017), English-language theatrical feature targeted. Exact playback copy unverified.",
+          "proposed_score": 0,
+          "observation": "The 2018 GLAAD review of Sony's twenty-five theatrical releases counted Rough Night as the only inclusive release. Existing title-specific note: Gene’s parents Mary and Mel speak about their passion and love for one another and kiss.",
+          "rationale": "Provisional 0 for confirmed representation in the published systematic theatrical survey, not absence inferred from silence. Preserve ambiguous or contextual scenes without assigning identity or moral harm.",
+          "source_scope": "Published systematic studio theatrical analysis and existing title-specific evidence; exact catalog master has not been played back or independently reconciled.",
+          "sources": [
+            "https://www.readkong.com/page/studio-responsibility-index-9863139",
+            "https://www.prnewswire.com/news-releases/sony-pictures-animation-unveils-varied-upcoming-slate-300392965.html",
+            "https://www.sony.com/en/SonyInfo/IR/library/presen/er/17q1_supplement.pdf",
+            "https://childrenandmedia.org.au/movie-reviews/movies/emoji-movie-the",
+            "https://www.imdb.com/title/tt4877122/parentalguide/"
+          ],
+          "remaining_uncertainty": "Confirm US theatrical master and catalog edition, complete captions and visuals, including minor characters and dialogue, before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2017-spider-man-homecoming",
+          "title": "Spider-Man: Homecoming",
+          "year": 2017,
+          "edition": "Spider-Man: Homecoming (2017), original English-language feature; released scene accounts, exact playback copy unverified",
+          "proposed_score": 0,
+          "observation": "The 2018 GLAAD review of Sony's twenty-five theatrical releases counted Rough Night as the only inclusive release. GLAAD explicitly discusses the school game, noting the boy asks about Spider-Man but never expresses attraction himself; it does not count his character. Existing title-specific note: During a game naming Avengers as hypothetical partners, Seymour asks the group about Spider-Man. He does not state his own choice in the exchange documented by GLAAD.",
+          "rationale": "Provisional 0 for confirmed representation in the published systematic theatrical survey, not absence inferred from silence. Preserve ambiguous or contextual scenes without assigning identity or moral harm.",
+          "source_scope": "Published systematic studio theatrical analysis and existing title-specific evidence; exact catalog master has not been played back or independently reconciled.",
+          "sources": [
+            "https://www.readkong.com/page/studio-responsibility-index-9863139",
+            "https://www.prnewswire.com/news-releases/sony-pictures-animation-unveils-varied-upcoming-slate-300392965.html",
+            "https://www.sony.com/en/SonyInfo/IR/library/presen/er/17q1_supplement.pdf",
+            "https://media.glaad.org/wp-content/uploads/2018/05/25203349/2018-GLAAD-Studio-Responsibility-Index-11f.pdf#page=22",
+            "https://www.thewrap.com/spider-man-homecoming-lgbt-character-jj-totah/"
+          ],
+          "remaining_uncertainty": "Confirm US theatrical master and catalog edition, complete captions and visuals, including minor characters and dialogue, before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
