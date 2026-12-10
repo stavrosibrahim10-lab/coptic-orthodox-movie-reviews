@@ -819,6 +819,205 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 11,
+      "date": "2026-12-10",
+      "stage4_batch": "accelerated non-Marvel provisional prominence research, fourth pass",
+      "films": [
+        {
+          "movie_id": "researched-moana-2",
+          "title": "Moana 2",
+          "year": 2024,
+          "edition": "2024 US theatrical animated feature; UK 2D cinema reference runtime 99m36s",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2024 release survey identifies Thelma the Unicorn and No Time to Spy: A Loud House Movie as the only two LGBTQ-inclusive family films among the 26 reviewed. Moana 2 is not one of them. Common Sense Media separately states that the film contains no LGBTQ representation, while the screenplay frames Moni's drawing of himself with Maui as heroic fan fiction.",
+          "rationale": "Zero is supported by a systematic all-eligible-film survey and an express film-specific guide statement, not by silence. Moni's admiration and drawing do not establish attraction, identity or a relationship.",
+          "source_scope": "GLAAD reviewed each eligible 2024 major-distributor US release for on-screen identity, relationships and attraction and names the only two inclusive family films. BBFC pins the UK 2D cinema version at 99m36s; the 99m32s home version is distinct.",
+          "sources": [
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=16",
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=91",
+            "https://www.commonsensemedia.org/movie-reviews/moana-2",
+            "https://www.bbfc.co.uk/release/moana-2-q29sbgvjdglvbjpwwc0xmdixnje2"
+          ],
+          "remaining_uncertainty": "Compare complete US-release captions and visuals before final clearance, and confirm that the 99m36s UK cinema master contains no localized variation; assess the shorter home master separately.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2024-mufasathelionking",
+          "title": "Mufasa: The Lion King",
+          "year": 2024,
+          "edition": "2024 US theatrical family feature; UK standard 2D cinema reference runtime 117m56s",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2024 survey names the only two LGBTQ-inclusive family films, and Mufasa is not one of them. Film-specific guides distinguish Mufasa and Taka's brotherhood from their separate courtship interest in Sarabi.",
+          "rationale": "Zero follows an affirmative survey of the eligible release rather than guide silence. Brotherhood, performer identity and friendship are not converted into romance or identity.",
+          "source_scope": "GLAAD reviewed each eligible 2024 major-distributor US feature and names the only two inclusive family titles. BBFC lists standard UK 2D cinema submissions at 117m56s and 119m18s; Disney's US page lists 1h58m.",
+          "sources": [
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=16",
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=91",
+            "https://www.commonsensemedia.org/movie-reviews/mufasa-the-lion-king",
+            "https://movies.disney.com/mufasa-the-lion-king",
+            "https://www.bbfc.co.uk/release/mufasa-the-lion-king-q29sbgvjdglvbjpwwc0xmdixmdaz"
+          ],
+          "remaining_uncertainty": "Compare complete US-release captions and visuals before final clearance and resolve the two UK cinema runtimes before transferring the number to either UK master.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "v8-2024-transformers-one",
+          "title": "Transformers One",
+          "year": 2024,
+          "edition": "2024 US theatrical animated feature; UK 2D reference runtime 103m54s",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2024 survey identifies only two LGBTQ-inclusive family films, neither of which is Transformers One. The film-specific guides characterize the central bond as friendship followed by betrayal and do not establish a romantic relationship or identity.",
+          "rationale": "Zero is based on the systematic released-slate finding. Friendship and betrayal are described as such without converting close companionship into romance.",
+          "source_scope": "GLAAD reviewed each eligible major-distributor US feature for on-screen identity, relationships and attraction. BBFC and Apple pin the approximately 104-minute feature; final independent clearance remains separate.",
+          "sources": [
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=16",
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=91",
+            "https://www.bbfc.co.uk/release/transformers-one-q29sbgvjdglvbjpwwc0xmde5odg1",
+            "https://tv.apple.com/us/movie/transformers-one/umc.cmc.6bimuckp73g2dnlk9uxx9cu9x"
+          ],
+          "remaining_uncertainty": "Compare complete US-release captions and visuals before final clearance and confirm the catalog master against the 103m54s UK record.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "v8-2024-the-garfield-movie",
+          "title": "The Garfield Movie",
+          "year": 2024,
+          "edition": "2024 US theatrical animated feature; UK 2D cinema reference runtime 100m50s",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2024 survey names the only two LGBTQ-inclusive family films, and The Garfield Movie is not one of them. A film-specific guide describes a brief dog dance lift and two men posing for a tourist photograph; neither interaction establishes attraction, identity or a relationship.",
+          "rationale": "Zero is supported by the released-slate review and preserves the difference between observable interactions and identity. The number is not inferred from the guide's silence.",
+          "source_scope": "GLAAD reviewed every eligible 2024 major-distributor US feature. BBFC pins the UK 2D cinema master at 100m50s and separately lists a 96m45s home version.",
+          "sources": [
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=16",
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=91",
+            "https://www.pluggedin.com/movie-reviews/garfield-movie-2024/",
+            "https://www.bbfc.co.uk/release/the-garfield-movie-q29sbgvjdglvbjpwwc0xmdiwmzmz"
+          ],
+          "remaining_uncertainty": "Compare complete US-release captions and visuals before final clearance; confirm correspondence with the 100m50s UK cinema master and assess the shorter home version separately.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2024-despicableme4",
+          "title": "Despicable Me 4",
+          "year": 2024,
+          "edition": "2024 US theatrical animated feature; UK 2D cinema reference runtime 94m14s",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2024 survey names the only two LGBTQ-inclusive family films, and Despicable Me 4 is not one of them. Film-specific sources describe Gru and Lucy's marriage and Maxime and Valentina's partnership; no identity is inferred beyond those sourced relationships.",
+          "rationale": "Zero is supported by the systematic released-slate finding, not by silence in the relationship guides. The same evidentiary standard is applied to all depicted couples.",
+          "source_scope": "GLAAD reviewed each eligible 2024 major-distributor US release. BBFC pins the UK 2D cinema master at 94m14s; Common Sense Media and the studio page document the film's family and couple context.",
+          "sources": [
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=16",
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=91",
+            "https://www.bbfc.co.uk/release/despicable-me-4-q29sbgvjdglvbjpwwc0xmde4odi0",
+            "https://www.commonsensemedia.org/movie-reviews/despicable-me-4",
+            "https://www.illumination.com/movie/despicable-me-4/"
+          ],
+          "remaining_uncertainty": "Compare complete US-release captions and visuals before final clearance and verify that the 94m14s UK cinema master is content-identical.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2024-kungfupanda4",
+          "title": "Kung Fu Panda 4",
+          "year": 2024,
+          "edition": "2024 US theatrical animated feature; UK ScreenX cinema reference runtime 93m45s",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2024 survey names the only two LGBTQ-inclusive family films, and Kung Fu Panda 4 is not one of them. A detailed guide explicitly distinguishes Po's adoptive and biological fathers' shared concern for their son from a romantic relationship, despite a fish calling them 'goose dads' and 'panda dads.'",
+          "rationale": "Zero is supported by the systematic released-slate finding and direct context for the potentially ambiguous 'dads' exchange. Co-parental concern is not converted into romance or identity.",
+          "source_scope": "GLAAD reviewed each eligible 2024 major-distributor US release. BBFC distinguishes a 93m45s ScreenX cinema version from an 89m45s home/VOD version; Plugged In supplies the dialogue context.",
+          "sources": [
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=16",
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=91",
+            "https://www.bbfc.co.uk/release/kung-fu-panda-4-q29sbgvjdglvbjpwwc0xmde4mjqy",
+            "https://www.pluggedin.com/movie-reviews/kung-fu-panda-4-2024/"
+          ],
+          "remaining_uncertainty": "Pin the catalog master, compare complete US-release captions and visuals before final clearance, and do not transfer the number between the 93m45s cinema and 89m45s home versions without comparison.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2024-if",
+          "title": "IF",
+          "year": 2024,
+          "edition": "2024 US theatrical family feature; UK 2D reference runtime 103m59s",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2024 survey identifies the only two LGBTQ-inclusive family films, and IF is not one of them. Film-specific guides identify the central relationships as Bea's family bonds and the imaginary friends' connections with the children who created them.",
+          "rationale": "Zero rests on the systematic released-slate finding rather than silence in the family guides. Friendship, grief and family reconnection are not treated as identity evidence.",
+          "source_scope": "GLAAD reviewed each eligible 2024 major-distributor US feature. BBFC, Apple and Australian classification records identify the approximately 104-minute original feature.",
+          "sources": [
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=16",
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=91",
+            "https://www.bbfc.co.uk/release/if-q29sbgvjdglvbjpwwc0xmde4mzqx",
+            "https://tv.apple.com/us/movie/if/umc.cmc.1xsck9wsk9kb4dt26q1s1fpxv"
+          ],
+          "remaining_uncertainty": "Compare complete US-release captions and visuals before final clearance and verify correspondence with the 103m59s UK master.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2024-wallaceandgromitvengeancemostfowl",
+          "title": "Wallace & Gromit: Vengeance Most Fowl",
+          "year": 2024,
+          "edition": "2024 Netflix/BBC English-language stop-motion feature; UK 2D cinema reference runtime 78m51s",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2024 survey names the only two LGBTQ-inclusive family films, and Vengeance Most Fowl is not one of them. A film-specific guide mentions an interrupted attempted kiss without identifying an LGBTQ relationship; the central Wallace-Gromit bond remains an owner-and-dog partnership.",
+          "rationale": "Zero is supported by the systematic feature review, not by assuming the participants in the interrupted kiss. No identity is inferred from an unnamed affectionate interaction or close companionship.",
+          "source_scope": "GLAAD reviewed eligible Netflix US releases for on-screen identity, relationships and attraction. BBFC pins the UK 2D cinema version at 78m51s; Netflix supplies release context.",
+          "sources": [
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=16",
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=91",
+            "https://www.bbfc.co.uk/release/wallace-gromit-vengeance-most-fowl-q29sbgvjdglvbjpwwc0xmdi1mzq3",
+            "https://www.commonsensemedia.org/movie-reviews/wallace-gromit-vengeance-most-fowl",
+            "https://www.netflix.com/tudum/articles/wallace-and-gromit-vengeance-most-fowl-release-date-plot-news"
+          ],
+          "remaining_uncertainty": "Compare the complete Netflix US master and 78m51s UK cinema version before final clearance, including the interrupted kiss and any localized dialogue.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "review-orionandthedark-2024",
+          "title": "Orion and the Dark",
+          "year": 2024,
+          "edition": "2024 Netflix US English-language animated feature; UK 2D streaming reference runtime 92m46s",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2024 survey names Thelma the Unicorn as Netflix's only LGBTQ-inclusive family film in the tracked genre alongside Paramount's No Time to Spy; Orion and the Dark is not included. A detailed guide records childhood crushes and adult affection without identifying an LGBTQ relationship.",
+          "rationale": "Zero is supported by the systematic Netflix slate review. Unspecified crushes and affection are not assigned identities, and the number is not inferred from guide silence.",
+          "source_scope": "GLAAD reviewed eligible Netflix US features and names the only two inclusive family films across the tracked distributors. BBFC pins the Netflix UK streaming version at 92m46s.",
+          "sources": [
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=16",
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=91",
+            "https://www.bbfc.co.uk/release/orion-and-the-dark-q29sbgvjdglvbjpwwc0xmde5mtu5",
+            "https://www.commonsensemedia.org/movie-reviews/orion-and-the-dark"
+          ],
+          "remaining_uncertainty": "Compare complete Netflix US captions and visuals with the 92m46s UK streaming master before final clearance and identify each crush or affectionate interaction in context.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [

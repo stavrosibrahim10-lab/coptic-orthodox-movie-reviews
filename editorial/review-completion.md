@@ -12,7 +12,7 @@ Snapshot refreshed December 10, 2026 on `editorial/stage-4-completion` for draft
 | Records passing the Studio draft validator | 315 |
 | Records with a source-linked entry in each of six content categories | 314 |
 | Records with one or more open content categories | 1 |
-| Entries without a numeric LGBTQ score in audited files | 261 |
+| Entries without a numeric LGBTQ score in audited files | 249 |
 | Entries with unresolved release screening | 315 |
 | Independently linked screening evidence notes | 315 |
 | Catalog titles without a separate screening evidence file | 0 |
@@ -35,6 +35,8 @@ The numeric-score column distinguishes the new draft, the prior Studio snapshots
 December 10 third Marvel pass: *Argylle* is 1/5 for one brief, undeveloped implication; *Kingsman: The Golden Circle* is 2/5 for Elton John's repeated, plot-useful but secondary appearance as himself; and *Thor: Ragnarok* is 0/5 because GLAAD's released-film review expressly found no in-film identity or love-interest references, excluding deleted material. Coverage is 54/315 recorded and 261 open; all 315 final release-screening entries remain unresolved.
 
 December 10 fourth Marvel pass: *Guardians of the Galaxy Vol. 2*, *Black Panther* and *Spider-Man: Far From Home* are provisionally 0/5 based on affirmative systematic released-film findings rather than source silence. Exact standard UK 2D theatrical editions, alternate runtimes and remaining full-caption/visual checks are recorded in the checkpoint. Coverage is 57/315 recorded and 258 open; all 315 final release-screening entries remain unresolved.
+
+December 10 fourth non-Marvel pass: *Moana 2*, *Mufasa: The Lion King*, *Transformers One*, *The Garfield Movie*, *Despicable Me 4*, *Kung Fu Panda 4*, *IF*, *Wallace & Gromit: Vengeance Most Fowl*, and *Orion and the Dark* are provisionally 0/5. GLAAD's systematic 2024 survey identifies the only two inclusive family films by name; the nine records retain exact-edition references and unresolved US/UK master comparisons. Coverage is 66/315 recorded and 249 open; all 315 final release-screening entries remain unresolved.
 
 December 10 third non-Marvel pass: *Inside Out 2* now has a provisional score of 0/5 from GLAAD's explicit finished-release finding rather than source silence, and *Sonic the Hedgehog 3* has 1/5 for one brief “all possible genders” remark without assigning Robotnik an identity. Coverage is 51/315 recorded and 264 open; all 315 final release-screening entries remain unresolved.
 

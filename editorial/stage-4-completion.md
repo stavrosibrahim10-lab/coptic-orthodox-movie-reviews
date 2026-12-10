@@ -2,6 +2,16 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; all 315 now have a Stage 4 evidence audit. Release screening and owner acceptance remain open. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 10 non-Marvel numerical reconciliation, fourth pass
+
+Nine genuinely open 2024 family-film records received provisional descriptive prominence scores of 0/5: *Moana 2*, *Mufasa: The Lion King*, *Transformers One*, *The Garfield Movie*, *Despicable Me 4*, *Kung Fu Panda 4*, *IF*, *Wallace & Gromit: Vengeance Most Fowl*, and *Orion and the Dark*. GLAAD's systematic 2024 survey reviewed every eligible major-distributor feature for on-screen identity, relationships and attraction, and identifies *Thelma the Unicorn* and *No Time to Spy: A Loud House Movie* as the only two LGBTQ-inclusive family films among the 26 reviewed. None of the nine catalog titles is one of those two.
+
+Each record also preserves its film-specific classification, guide or studio evidence. Ambiguous material—including Moni's fan drawing, Mufasa and Taka's brotherhood, a dog dance lift, the Kung Fu Panda fathers' shared concern for Po, an interrupted kiss and unspecified crushes—remains factual context and is not converted into identity. The zeroes do not classify identity as harmful or change an overall moral verdict.
+
+Numerical coverage moves from 57/315 to 66/315, leaving 249 open. All nine remain `release_reconciled: false`; complete-caption/visual comparison and localized-version checks remain required for final independent clearance. All 315 final release-screening entries remain unresolved. This run adds 9 supported assessments, 41 short of the worker's 50-per-day target, so the December 11 completion and December 12 owner-review targets remain at severe evidence risk.
+
+Validation: the generator produced the 315-row ledger identically twice; all IDs are unique; the nine changed rows read back as 0/5 `rolling_proposal` entries; and the checkpoint contains no duplicate numerical IDs. The available suite remains at 27/30. The unchanged failures are Studio registration returning 119 instead of 1, the legacy library fixture returning 202 instead of 201, and the interpretation-display position assertion. No open field is represented as complete.
+
 ## December 10 Marvel numerical reconciliation, fourth pass
 
 Three genuinely open Marvel records received provisional descriptive prominence scores of 0/5. GLAAD's systematic released-film review expressly found no discernible LGBTQ content in *Guardians of the Galaxy Vol. 2*. Its systematic 2018 survey includes *Black Panther* among Disney's ten releases and found no LGBTQ representation in any of them; film-specific reporting independently confirms that the previewed Ayo-Okoye exchange was removed. Its film-specific *Spider-Man: Far From Home* entry evaluates the public casting claims, finds neither student's identity established on screen and counts no character in the feature as LGBTQ.
