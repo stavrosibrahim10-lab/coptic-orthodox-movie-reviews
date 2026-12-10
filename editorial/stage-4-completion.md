@@ -2,6 +2,16 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; all 315 now have a Stage 4 evidence audit. Release screening and owner acceptance remain open. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 10 Marvel numerical reconciliation, second pass
+
+Three additional Marvel records received source-supported provisional descriptive prominence assessments of 1/5: *Blade: Trinity* (2004), *Ant-Man and the Wasp: Quantumania* (2023), and *The Marvels* (2023). *Blade: Trinity* contains two brief released-dialogue references, one in a hostile psychiatric interview and one expressly identified as a joke. The two 2023 films each contain one sub-one-minute appearance of an established character. The checkpoint separates what is visible or spoken in each feature from identity established in prior franchise material.
+
+These numbers describe narrative prominence only. They do not classify identity as harmful, do not establish a relationship from a cheek kiss, do not infer an orientation from a joke, and do not change an overall moral verdict. The *The Marvels* deleted VOD scene and the *Blade: Trinity* unrated edition are outside the stated editions. All three remain `release_reconciled: false`; final independent screening clearance remains separate.
+
+Numerical coverage moves from 41/315 to 44/315, leaving 271 open. All 315 independent release-screening entries remain unresolved. The Friday target remains at severe risk: the open numerical queue requires about 136 supported assessments per day over December 10–11, before independent clearance, and most remaining Marvel records need exact-cut playback or complete captions rather than another limited-source search.
+
+Validation: the generator produced the same 315-row ledger twice; all IDs are unique; the three changed rows read back as 1/5 `rolling_proposal` entries; and the checkpoint parses with no duplicate numerical IDs. The available suite remains at 27/30. The unchanged failures are Studio registration returning 119 instead of 1, the legacy library fixture returning 202 instead of 201, and the interpretation-display position assertion. No open item is represented as complete.
+
 ## December 10 non-Marvel numerical reconciliation
 
 Seven unscored baseline titles received source-supported provisional descriptive prominence assessments of 1/5: *Home Alone 2: Lost in New York* (1992), *A Bug’s Life* (1998), *Zootopia* (2016), *Turning Red* (2022), *Harold and the Purple Crayon* (2024), *Freakier Friday* (2025), and *Zootopia 2* (2025). Six are recorded in numerical batch 5. The earlier null-score *Zootopia 2* context entry was completed in place so the checkpoint retains one record for that title.

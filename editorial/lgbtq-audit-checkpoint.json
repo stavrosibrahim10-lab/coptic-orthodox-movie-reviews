@@ -470,6 +470,72 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 6,
+      "date": "2026-12-10",
+      "stage4_batch": "accelerated Marvel provisional prominence research, second pass",
+      "films": [
+        {
+          "movie_id": "marvel-2004-blade-trinity",
+          "title": "Blade: Trinity",
+          "year": 2004,
+          "edition": "2004 R-rated US theatrical feature; unrated home edition excluded",
+          "proposed_score": 1,
+          "observation": "During a police-station psychiatric interview, Vance asks Blade whether drinking blood is sexually arousing and describes vampirism in terms of physical intimacy and exchanged fluids. Later, when Blade asks how the Nightstalkers finance their operation, Hannibal King jokes that he dates older men and immediately says that he is joking.",
+          "rationale": "Two brief dialogue references occur in separate scenes. Neither establishes a same-sex relationship or a character’s orientation: one is a hostile psychiatric interpretation of vampirism and the other is explicitly retracted as a joke.",
+          "source_scope": "A screenplay copy and multiple released-film transcript records corroborate the police interview; released-film transcripts corroborate King’s brief joke. No film-wide absence claim is made, and the unrated home edition was not assessed.",
+          "sources": [
+            "https://thescriptsavant.com/movies/Blade_Trinity.pdf#page=43",
+            "https://movietranscript.blogspot.com/2015/11/2004-blade-trinity-english-transcripts.html",
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=blade-trinity",
+            "https://www.stockq.org/moviescript/B/blade-trinity.php"
+          ],
+          "remaining_uncertainty": "Check both exchanges and the rest of the theatrical cut against an authorized playback copy; assess the unrated home edition separately if it becomes the catalog target.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2023-ant-man-and-the-wasp-quantumania",
+          "title": "Ant-Man and the Wasp: Quantumania",
+          "year": 2023,
+          "edition": "2023 US theatrical feature, including the Loki end-credit tag",
+          "proposed_score": 1,
+          "observation": "Loki appears with Mobius in the end-credit sequence while they watch Victor Timely. The film does not disclose Loki’s orientation; GLAAD links the character’s inclusion to the prior Loki television series and reports that the appearance is under one minute.",
+          "rationale": "One established character appears in a single sub-one-minute end tag. The number describes that brief franchise-context appearance and does not infer identity from the scene itself.",
+          "source_scope": "GLAAD’s film-slate review supplies the under-one-minute measure and explicitly identifies the prior-series basis. The existing film-specific evidence note identifies the theatrical end tag. Regional variants and other visual details remain unchecked.",
+          "sources": [
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=18",
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=79"
+          ],
+          "remaining_uncertainty": "Check the US theatrical end tag and regional variants directly; do not treat the absence of an in-film disclosure as proof of film-wide absence.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2023-the-marvels",
+          "title": "The Marvels",
+          "year": 2023,
+          "edition": "2023 US theatrical feature; deleted VOD scene excluded",
+          "proposed_score": 1,
+          "observation": "Valkyrie arrives by Bifrost to relocate Skrull refugees, speaks briefly with Carol, kisses Carol on the cheek and leaves with the refugees. GLAAD reports that Valkyrie’s total screen time is under one minute and notes that her bisexuality was confirmed in Thor: Love and Thunder rather than introduced here.",
+          "rationale": "One established character appears for under one minute in a single aid-and-farewell scene. The cheek kiss is recorded factually without asserting that Carol and Valkyrie are in a relationship.",
+          "source_scope": "GLAAD’s film-slate review supplies the screen-time measure and franchise context. A film-specific scene account corroborates the released theatrical interaction. A separately reported VOD deleted scene is excluded.",
+          "sources": [
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=79",
+            "https://comicbook.com/movies/news/the-marvels-deleted-scene-valkryie-ms-marvel/"
+          ],
+          "remaining_uncertainty": "Check the theatrical farewell directly for exact duration and visual context; assess the deleted VOD scene separately and do not infer a relationship from the cheek kiss.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
