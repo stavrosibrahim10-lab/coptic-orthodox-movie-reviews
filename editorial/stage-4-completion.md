@@ -2,6 +2,16 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; all 315 now have a Stage 4 evidence audit. Release screening and owner acceptance remain open. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 10 accelerated provisional prominence reconciliation
+
+Three previously unscored Marvel records now have source-supported provisional descriptive prominence assessments: *Elektra* (2005) is 1/5 for one brief kiss presented as an attack; *Deadpool* (2016) is 2/5 for occasional throwaway references documented across the theatrical feature; and *Deadpool & Wolverine* (2024) is 2/5 for a minor supporting couple appearing near the beginning and end. The checkpoint preserves exact-edition scope, source URLs, factual observations, rationale and the remaining released-cut check for each record.
+
+These assessments describe presence and narrative prominence. They do not classify identity or a same-sex relationship as harmful, do not change any overall moral verdict, do not claim a full screening and do not constitute independent release clearance. All three remain `release_reconciled: false`. The numerical ledger moves from 31/315 recorded and 284 open to 34/315 recorded and 281 open; all 315 independent release-screening entries remain unresolved.
+
+Nine other evidence-supported Marvel observations examined in the same pass already had numeric values in validated proposals, so they were not added again. *Marvel Rising: Secret Warriors* remains blocked because the direct scene clip was inaccessible during the independent source check; the exact 81-minute broadcast or complete captions are still needed to confirm the flashback and any further references. Ambiguous records, production-only context and source silence remain unscored.
+
+Validation: the generator produced the 315-row ledger identically twice; all 315 IDs are unique; the three changed rows read back with their proposed scores and `rolling_proposal` provenance; and JSON parsing succeeded. The available test suite passes 27/30. The unchanged failures are Studio registration returning 119 instead of 1, the legacy library fixture returning 202 instead of 201, and the interpretation-display position assertion. These failures are later workflow checks, not represented as Stage 4 passes. The release gate remains closed.
+
 ## December 4 screening reconciliation, 262 records
 
 Ten newly saved screening records were independently source-checked and reconciled for *Spider-Man 2* (2004), *Fantastic Four* (2005), *Spider-Man 3* (2007), *The Incredible Hulk* (2008), *Iron Man 2* (2010), *Thor* (2011), *Captain America: The First Avenger* (2011), *The Avengers* (2012), *The Amazing Spider-Man* (2012), and *Ant-Man* (2015). The checkpoint pins each evidence file and blob, preserves its factual scene observations, states the independently checked source scope, and records the exact next action.

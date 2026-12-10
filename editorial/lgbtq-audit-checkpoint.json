@@ -273,6 +273,70 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 4,
+      "date": "2026-12-10",
+      "stage4_batch": "accelerated provisional prominence research",
+      "films": [
+        {
+          "movie_id": "marvel-2005-elektra",
+          "title": "Elektra",
+          "year": 2005,
+          "edition": "2005 US PG-13 theatrical feature; director’s cut outside this assessment",
+          "proposed_score": 1,
+          "observation": "Typhoid kisses Elektra on the lips. Elektra visibly weakens and ages as the kiss drains her life.",
+          "rationale": "One brief same-sex kiss is presented as a supernatural attack, not mutual attraction or a relationship; the attack context is recorded separately from identity.",
+          "source_scope": "The contact functions as an attack. The guide’s sexual interpretation does not establish mutual attraction or a relationship.",
+          "sources": [
+            "https://www.pluggedin.com/movie-reviews/elektra/",
+            "https://www.bbfc.co.uk/release/elektra-q29sbgvjdglvbjpwwc00mdu0ote"
+          ],
+          "remaining_uncertainty": "Check the attack and its lead-in on the theatrical cut before classifying the gesture.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2016-deadpool",
+          "title": "Deadpool",
+          "year": 2016,
+          "edition": "2016 R-rated theatrical feature",
+          "proposed_score": 2,
+          "observation": "Addressing the audience, Wade makes a sexual joke about what he did to get his own movie. GLAAD describes references to men across the film as throwaway jokes.",
+          "rationale": "Occasional throwaway references across the 2016 theatrical feature; the number remains provisional because film-wide spacing still needs released-cut confirmation.",
+          "source_scope": "A scene transcript supports the individual gag; a film-specific representation study supports occasional references. The director’s comments about identity are production context.",
+          "sources": [
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=deadpool",
+            "https://media.glaad.org/wp-content/uploads/2018/03/20070717/2017_SRI-9f7.pdf#page=11"
+          ],
+          "remaining_uncertainty": "Confirm the other references and their spacing in the original theatrical cut; exclude the sequels.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2024-deadpool-wolverine",
+          "title": "Deadpool & Wolverine",
+          "year": 2024,
+          "edition": "US 2024 theatrical feature",
+          "proposed_score": 2,
+          "observation": "Yukio and Negasonic appear near the beginning and end. GLAAD also describes a TVA employee looking appreciatively at Wade and Logan.",
+          "rationale": "A minor supporting couple appears near the beginning and ending; a separate brief look by a TVA employee does not establish that character’s identity.",
+          "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
+          "sources": [
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=74",
+            "https://culturemixonline.com/review-deadpool-and-wolverine-starring-ryan-reynolds-hugh-jackman-emma-corrin-and-matthew-macfadyen/"
+          ],
+          "remaining_uncertainty": "Check the party, closing group scene and TVA dialogue against the theatrical release.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [

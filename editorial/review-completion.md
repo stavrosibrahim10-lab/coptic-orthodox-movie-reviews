@@ -1,6 +1,6 @@
 # Review completion audit
 
-Snapshot refreshed December 8, 2026 on `editorial/stage-4-completion` for draft PR #25.
+Snapshot refreshed December 10, 2026 on `editorial/stage-4-completion` for draft PR #25.
 
 | Check | Films |
 | --- | ---: |
@@ -10,9 +10,9 @@ Snapshot refreshed December 8, 2026 on `editorial/stage-4-completion` for draft 
 | New Marvel review drafts attached to this audit | 113 |
 | Catalog titles still missing a review record | 0 |
 | Records passing the Studio draft validator | 315 |
-| Records with a source-linked entry in each of six content categories | 306 |
-| Records with one or more open content categories | 9 |
-| Entries without a numeric LGBTQ score in audited files | 284 |
+| Records with a source-linked entry in each of six content categories | 314 |
+| Records with one or more open content categories | 1 |
+| Entries without a numeric LGBTQ score in audited files | 281 |
 | Entries with unresolved release screening | 315 |
 | Independently linked screening evidence notes | 315 |
 | Catalog titles without a separate screening evidence file | 0 |
@@ -66,4 +66,12 @@ Owner instructed that research should move on when the remaining categories cann
 
 Prioritize other outstanding Stage 4 work rather than repeating the same searches. Revisit these entries if edition-specific evidence becomes available. Keep the draft PR and all release gates intact.
 
-December 8: six source-supported provisional descriptive prominence scores were recorded in the rolling checkpoint and reconciled into the TSV. These are not final full-film screening, an overall moral verdict, or independent release clearance. Full audit and integration tests have not been rerun.
+December 8: six source-supported provisional descriptive prominence scores were recorded in the rolling checkpoint and reconciled into the TSV. These are not final full-film screening, an overall moral verdict, or independent release clearance.
+
+## December 10 provisional prominence batch
+
+Three newly eligible Marvel records received source-supported provisional descriptive prominence assessments: *Elektra* (2005), *Deadpool* (2016), and *Deadpool & Wolverine* (2024). Each record identifies the release edition, factual scene or dialogue, source scope, remaining uncertainty and the 0–5 rubric rationale. The checkpoint explicitly records that the number describes prominence only and does not make identity harmful or change the overall moral verdict.
+
+The generated ledger now records 34/315 numerical assessments, leaving 281 open. All three additions remain repository proposals and `release_reconciled: false`; all 315 final independent release-screening entries therefore remain unresolved. No absence score was inferred from source silence. Nine other Marvel candidates examined in this run already had numbers in validated proposals and were not duplicated. *Marvel Rising: Secret Warriors* remained unscored because its direct clip was inaccessible during the independent check.
+
+The generator reports 315 catalog records, zero missing review records, zero draft-validation failures, 315 linked screening notes and 315 Stage 4 evidence audits. It currently resolves source-linked entries in all six general-content categories for 314 records and leaves one record open. The earlier December 8 nine-record/eleven-cell deferral below is retained as the historical owner handoff and is not represented as new evidence. Repository validation results for this batch are recorded in the Stage 4 report.
