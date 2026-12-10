@@ -2,6 +2,16 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; all 315 now have a Stage 4 evidence audit. Release screening and owner acceptance remain open. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 10 Marvel numerical reconciliation, fifth pass
+
+Four genuinely open Marvel records received provisional descriptive prominence scores of 0/5: *Ant-Man and the Wasp*, *Avengers: Infinity War*, *Captain Marvel* and *Dark Phoenix*. GLAAD's systematic 2018 major-studio survey includes Marvel Studios under Disney's official imprints and reports zero inclusive films among Disney's ten releases. Its systematic 2019 survey identifies Disney's four counted inclusive releases and discusses *Avengers: Endgame* as the counted inclusion among that year's three MCU releases; *Captain Marvel* and *Dark Phoenix* are not among the four.
+
+The checkpoint preserves the existing film-specific scene context instead of treating affection, friendship, body appraisal, performer identity or fan interpretation as proof of identity. Official Disney and BBFC records pin the target releases and expose remaining edition differences: *Infinity War* has 149m09s cinema and 143m03s home references; *Captain Marvel* has a 118m32s UK home reference; and *Dark Phoenix* has 113m45s cinema and 109m11s home references. Each number describes prominence only, does not classify identity as harmful, does not alter an overall moral verdict and remains `release_reconciled: false`.
+
+Numerical coverage moves from 66/315 to 70/315, leaving 245 open. All 315 final independent release-screening entries remain unresolved. This run adds 4 supported assessments, 46 short of the worker's 50-per-day target. Completing 245 additional numerical assessments plus independent release reconciliation by the end of December 11 is not achievable at the current evidence-supported rate; the December 12 owner-review target remains at severe evidence risk.
+
+Validation: the generator produced the 315-row ledger identically twice; all IDs are unique; the four changed rows read back as 0/5 `rolling_proposal` entries; and the checkpoint contains no duplicate numerical IDs. The available suite remains at 27/30. The unchanged failures are Studio registration returning 119 instead of 1, the legacy library fixture returning 202 instead of 201, and the interpretation-display position assertion. No open field is represented as complete.
+
 ## December 10 non-Marvel numerical reconciliation, fourth pass
 
 Nine genuinely open 2024 family-film records received provisional descriptive prominence scores of 0/5: *Moana 2*, *Mufasa: The Lion King*, *Transformers One*, *The Garfield Movie*, *Despicable Me 4*, *Kung Fu Panda 4*, *IF*, *Wallace & Gromit: Vengeance Most Fowl*, and *Orion and the Dark*. GLAAD's systematic 2024 survey reviewed every eligible major-distributor feature for on-screen identity, relationships and attraction, and identifies *Thelma the Unicorn* and *No Time to Spy: A Loud House Movie* as the only two LGBTQ-inclusive family films among the 26 reviewed. None of the nine catalog titles is one of those two.

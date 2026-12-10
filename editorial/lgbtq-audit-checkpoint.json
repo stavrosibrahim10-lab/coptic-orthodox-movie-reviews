@@ -1018,6 +1018,97 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 12,
+      "date": "2026-12-10",
+      "stage4_batch": "accelerated Marvel provisional prominence research, fifth pass",
+      "films": [
+        {
+          "movie_id": "marvel-2018-ant-man-and-the-wasp",
+          "title": "Ant-Man and the Wasp",
+          "year": 2018,
+          "edition": "2018 US theatrical feature, 118 minutes; original English-language release",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2018 survey reviewed Walt Disney Studios and its official imprints, including Marvel Studios, and found zero LGBTQ-inclusive films among Disney's ten theatrical releases. A separate film-specific report states that Ant-Man and the Wasp contains no gay character. Existing scene notes document Janet speaking through Scott and Luis's exaggerated montage of Scott and Hope kissing; neither scene establishes LGBTQ identity, attraction or a relationship.",
+          "rationale": "Zero is supported by an affirmative systematic released-slate finding plus film-specific corroboration, not by guide silence. Body-sharing dialogue, a pet name and a man and woman's kiss are described factually without assigning identity beyond the released-film evidence.",
+          "source_scope": "GLAAD's 2019 Studio Responsibility Index analyzed 2018 major-studio theatrical releases and reports Disney at 10 total and zero inclusive; its methodology includes Marvel Studios among Disney's imprints. Disney's official page pins the US release to July 6, 2018 and 1h58m. The film-specific corroboration addresses the released feature but is not a complete caption transcript.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2019/05/10053053/GLAAD-2019-Studio-Responsibility-Index-148.pdf#page=7",
+            "https://media.glaad.org/wp-content/uploads/2019/05/10053053/GLAAD-2019-Studio-Responsibility-Index-148.pdf#page=33",
+            "https://movies.disney.com/ant-man-and-the-wasp",
+            "https://theplaylist.net/kevin-feige-lgbtq-characters-marvel-20180625/"
+          ],
+          "remaining_uncertainty": "Compare complete captions and visuals from the 118-minute US master before final independent clearance, including the Janet-through-Scott exchange, Luis montage and localized versions.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2018-avengers-infinity-war",
+          "title": "Avengers: Infinity War",
+          "year": 2018,
+          "edition": "2018 US theatrical feature; UK standard 2D cinema reference runtime 149m09s and home reference runtime 143m03s",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2018 survey reviewed Disney's ten theatrical releases, including Marvel Studios releases, and found zero LGBTQ-inclusive films. Existing scene evidence records Guardians commenting on Thor's physique and Gamora touching his arm while Quill objects; the exchange does not establish an LGBTQ identity, attraction or relationship for any speaker.",
+          "rationale": "Zero follows an affirmative survey of the released Disney slate rather than silence in a limited guide. Admiration, jealousy and physical appraisal are not converted into identity evidence.",
+          "source_scope": "GLAAD's 2019 report analyzed 2018 major-studio theatrical films and includes Marvel Studios under Disney's official imprints. BBFC distinguishes the 149m09s UK standard cinema version from the 143m03s home/VOD master, so the number is provisional pending a catalog-master match.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2019/05/10053053/GLAAD-2019-Studio-Responsibility-Index-148.pdf#page=7",
+            "https://media.glaad.org/wp-content/uploads/2019/05/10053053/GLAAD-2019-Studio-Responsibility-Index-148.pdf#page=33",
+            "https://www.bbfc.co.uk/release/avengers-infinity-war-q29sbgvjdglvbjpwwc00mde2mjq",
+            "https://www.pluggedin.com/movie-reviews/avengers-infinity-war/"
+          ],
+          "remaining_uncertainty": "Pin the catalog to the 149m09s cinema or 143m03s home master, then compare complete captions and visuals before final independent clearance, including the Guardians' shipboard exchange.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2019-captain-marvel",
+          "title": "Captain Marvel",
+          "year": 2019,
+          "edition": "2019 US theatrical feature; UK 2D home reference runtime 118m32s",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2019 survey identifies Disney's four LGBTQ-inclusive releases and discusses Avengers: Endgame as the only one of the three 2019 MCU features with counted inclusion. Captain Marvel is not among the four. Existing film-specific evidence describes Carol and Maria's shared history as pilots and family friendship; closeness and fan interpretation do not establish a romantic relationship or identity in the released feature.",
+          "rationale": "Zero is supported by the systematic released-slate accounting, not by source silence. Friendship, shared caregiving history and family memories are not converted into romance or identity.",
+          "source_scope": "GLAAD's 2020 Studio Responsibility Index analyzed 2019 major-studio theatrical releases, records four inclusive Disney films, and separately describes all three 2019 MCU releases while identifying Endgame's counted scene. BBFC pins the UK 2D home master at 118m32s; the US theatrical master still needs direct comparison.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2020/07/10053020/GLAAD-2020-Studio-Responsibility-Index-231.pdf#page=7",
+            "https://media.glaad.org/wp-content/uploads/2020/07/10053020/GLAAD-2020-Studio-Responsibility-Index-231.pdf#page=38",
+            "https://www.bbfc.co.uk/release/captain-marvel-q29sbgvjdglvbjpwwc00mdm1ndq",
+            "https://editorial.rottentomatoes.com/article/captain-marvel-set-visit-interview-lashana-lynch/"
+          ],
+          "remaining_uncertainty": "Compare complete US theatrical captions and visuals with the 118m32s UK home master before final clearance, including all Rambeau-home dialogue and any localized variation.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2019-dark-phoenix",
+          "title": "Dark Phoenix",
+          "year": 2019,
+          "edition": "Original 2019 theatrical feature; UK standard cinema reference runtime 113m45s and 2D home reference runtime 109m11s",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2019 major-studio survey identifies Disney's four counted inclusive releases after the 20th Century acquisition; Dark Phoenix is not among them. The film-specific guide describes Jean and Scott and Raven and Hank as established couples with flirting, kissing and hugging. Those relationships are recorded consistently, without inferring any additional identity from friendship or performer context.",
+          "rationale": "Zero is supported by the affirmative released-slate review rather than a classification guide's silence. The number describes LGBTQ narrative prominence only and does not treat any depicted relationship or identity as harmful.",
+          "source_scope": "GLAAD's 2020 report analyzes 2019 major-studio theatrical releases and includes the acquired 20th Century label within Disney's slate accounting. BBFC distinguishes the 113m45s cinema and 109m11s home versions; Common Sense Media supplies film-specific couple context but is not a complete transcript.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2020/07/10053020/GLAAD-2020-Studio-Responsibility-Index-231.pdf#page=7",
+            "https://media.glaad.org/wp-content/uploads/2020/07/10053020/GLAAD-2020-Studio-Responsibility-Index-231.pdf#page=38",
+            "https://www.bbfc.co.uk/release/x-men-dark-phoenix-q29sbgvjdglvbjpwwc00odq4nde",
+            "https://www.commonsensemedia.org/movie-reviews/dark-phoenix"
+          ],
+          "remaining_uncertainty": "Pin the catalog to the 113m45s cinema or 109m11s home master and compare complete captions and visuals before final clearance; do not transfer the finding between editions without comparison.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
