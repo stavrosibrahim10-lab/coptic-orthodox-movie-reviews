@@ -2,6 +2,16 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; all 315 now have a Stage 4 evidence audit. Release screening and owner acceptance remain open. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 10 Marvel numerical reconciliation, fourth pass
+
+Three genuinely open Marvel records received provisional descriptive prominence scores of 0/5. GLAAD's systematic released-film review expressly found no discernible LGBTQ content in *Guardians of the Galaxy Vol. 2*. Its systematic 2018 survey includes *Black Panther* among Disney's ten releases and found no LGBTQ representation in any of them; film-specific reporting independently confirms that the previewed Ayo-Okoye exchange was removed. Its film-specific *Spider-Man: Far From Home* entry evaluates the public casting claims, finds neither student's identity established on screen and counts no character in the feature as LGBTQ.
+
+Each record is pinned to a standard UK 2D theatrical edition and distinguishes other runtimes. These zeroes rely on affirmative systematic findings, not guide silence. They do not assign identity, classify identity as harmful, change any overall moral verdict or constitute final independent clearance. All three remain `release_reconciled: false`.
+
+Numerical coverage moves from 54/315 to 57/315, leaving 258 open. All 315 final independent release-screening entries remain unresolved. This run adds 3 supported assessments, 47 short of the worker's 50-per-day target. The December 11 completion target and December 12 owner-review target are therefore at severe evidence risk.
+
+Validation: the generator produced the 315-row ledger identically twice; all IDs are unique; the three changed rows read back as 0/5 `rolling_proposal` entries; and the checkpoint contains no duplicate numerical IDs. The available suite remains at 27/30. The unchanged failures are Studio registration returning 119 instead of 1, the legacy library fixture returning 202 instead of 201, and the interpretation-display position assertion. No open field is represented as complete.
+
 ## December 10 Marvel numerical reconciliation, third pass
 
 Three genuinely open Marvel records received source-supported provisional descriptive prominence assessments. *Argylle* (2024) is 1/5 for one brief implication about Elly and Saba's forgotten past, with no identity assigned. *Kingsman: The Golden Circle* (2017) is 2/5 because Elton John appears as himself in repeated, plot-useful but secondary scenes. *Thor: Ragnarok* (2017) is 0/5 because GLAAD's systematic released-film review expressly reports no in-film references to Valkyrie or Korg's identities or love interests; source-comic identities, performer interpretation and deleted bedroom material are excluded.

@@ -753,6 +753,72 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 10,
+      "date": "2026-12-10",
+      "stage4_batch": "accelerated Marvel provisional prominence research, fourth pass",
+      "films": [
+        {
+          "movie_id": "marvel-2017-guardians-of-the-galaxy-vol-2",
+          "title": "Guardians of the Galaxy Vol. 2",
+          "year": 2017,
+          "edition": "2017 UK standard 2D theatrical feature; BBFC runtime 135m34s",
+          "proposed_score": 0,
+          "observation": "GLAAD's film-specific review of the released feature expressly reports no discernible LGBTQ content. The existing checkpoint observation that Mantis identifies Peter Quill's romantic feelings for Gamora describes a different-sex attraction and supplies no contrary identity or relationship finding.",
+          "rationale": "Zero is supported by an explicit released-film finding from a systematic studio survey, not by silence in a limited guide. The number describes only the targeted prominence category and does not assign identity or moral harm.",
+          "source_scope": "GLAAD reviewed the 2017 theatrical slate for on-screen LGBTQ content and gives an express film-specific finding. BBFC pins the standard UK 2D cinema version at 135m34s and separately lists a 136m42s IMAX version and a 130m08s home version.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2018/05/10053055/2018-GLAAD-Studio-Responsibility-Index-11f.pdf#page=31",
+            "https://www.bbfc.co.uk/release/guardians-of-the-galaxy-vol-2-q29sbgvjdglvbjpwwc0zodc4nte"
+          ],
+          "remaining_uncertainty": "Independently compare complete captions and visual material for the 135m34s standard UK theatrical master before final clearance; assess the IMAX and home versions separately.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2018-black-panther",
+          "title": "Black Panther",
+          "year": 2018,
+          "edition": "2018 UK standard 2D theatrical feature; BBFC runtime 134m22s",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2018 studio survey includes Black Panther among Disney's ten releases and reports that none of those ten films contained LGBTQ representation. Separate reporting confirms that the flirtatious Ayo-Okoye material described from preview footage was removed from the released feature.",
+          "rationale": "Zero rests on a systematic released-slate finding that expressly includes the named film, corroborated by reporting on the removed preview material. It is not inferred from a parental guide's silence and does not extend to the later sequel.",
+          "source_scope": "GLAAD researched the major-studio 2018 theatrical slate and found zero LGBTQ-inclusive Disney releases, including Black Panther. Film-specific reporting addresses the cut Ayo-Okoye exchange. BBFC pins the standard UK 2D cinema version at 134m22s; the 128m55s home version is distinct.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2019/05/10053053/GLAAD-2019-Studio-Responsibility-Index-148.pdf#page=9",
+            "https://www.natcom.org/publications-library/queer-erasure-black-panther/",
+            "https://www.digitalspy.com/movies/a849873/marvel-black-panther-cut-lgbtq-moment-ayo-okoye-danai-gurira-florence-kasumba/",
+            "https://www.bbfc.co.uk/release/black-panther-q29sbgvjdglvbjpwwc00mdi4mde"
+          ],
+          "remaining_uncertainty": "Independently compare complete captions and visual material for the 134m22s standard UK theatrical master before final clearance; do not transfer this finding to Wakanda Forever or the shorter home version.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2019-spider-man-far-from-home",
+          "title": "Spider-Man: Far From Home",
+          "year": 2019,
+          "edition": "2019 UK standard 2D theatrical feature; BBFC runtime 129m15s",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic review of the released film reports no indication that either Zach or the student played by Tyler Luke Cunningham is transgender and does not count either role or any other character in the feature as LGBTQ.",
+          "rationale": "Zero is supported by a film-specific entry within a survey that researched every eligible feature for on-screen LGBTQ inclusion. Performer identity and casting commentary are not assigned to characters when the released film does not establish them.",
+          "source_scope": "GLAAD's 2020 methodology covers each eligible 2019 feature and character screen time; its Far From Home entry directly evaluates the two public casting claims. BBFC pins the standard UK 2D theatrical version at 129m15s and separately lists a 124m01s home version.",
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2020/07/10053020/GLAAD-2020-Studio-Responsibility-Index-231.pdf#page=25",
+            "https://www.bbfc.co.uk/release/spider-man-far-from-home-q29sbgvjdglvbjpwwc00mdm0nte"
+          ],
+          "remaining_uncertainty": "Independently compare complete captions and visual material for the 129m15s standard UK theatrical master before final clearance; assess the shorter home and later extended editions separately.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or a change to overall verdict.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
