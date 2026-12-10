@@ -1945,6 +1945,169 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 17,
+      "date": "2026-12-10",
+      "stage4_batch": "Direct 2015, 2018 and 2019 family-feature survey reconciliation",
+      "films": [
+        {
+          "movie_id": "review-spidermanintothespiderverse-2018",
+          "title": "Spider-Man: Into the Spider-Verse",
+          "year": 2018,
+          "edition": "Spider-Man: Into the Spider-Verse (2018), English-language theatrical feature targeted. Exact playback copy unverified.",
+          "proposed_score": 0,
+          "observation": "GLAAD's 2019 study found no identifiable LGBTQ characters among the 18 animated/family releases it examined from the seven major distributors in 2018. This original US family feature falls in that distribution and genre scope. Existing film-specific evidence: The screenplay has Aaron coach Miles on a shoulder-touch greeting. At the farewell Miles asks Gwen about being friends.",
+          "rationale": "Provisional zero for confirmed representation in the systematic study's scope. Preserve any contextual interactions without inferring identity, romantic intent or moral harm. This is not a certification of absence of every joke or reference.",
+          "source_scope": "Published systematic review of US theatrical distribution and the previously reconciled film-specific evidence note; full visual and caption screening remains separate.",
+          "sources": [
+            "https://www.out.com/film/2019/5/23/there-wasnt-single-trans-character-major-studio-film-last-year",
+            "https://www.prideindex.com/2019-glaad-studio-responsibility-index/",
+            "https://www.oscars.org/news/25-animated-features-submitted-2018-oscar-race",
+            "https://origin-flash.sonypictures.com/ist/awards_screenplays/SV_screenplay.pdf",
+            "https://bluecatscreenplay.com/wp-content/uploads/2024/03/Spider-Man-Into-the-Spider-Verse-Script.pdf#page=16",
+            "https://f004.backblazeb2.com/file/screenplays/posts/spider-man-into-the-spider-verse-2018/scripts/Spider-Man%20Into%20The%20Spider-Verse%20-%20Release.pdf#page=118"
+          ],
+          "remaining_uncertainty": "Match catalog playback master to the studied US theatrical feature and check complete captions and visuals, including incidental dialogue or jokes, before final independent release clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2018-thegrinch",
+          "title": "The Grinch",
+          "year": 2018,
+          "edition": "2018 English-language animated feature; BBFC records a cut 89m 55s UK 3D cinema submission, an 85m 57s 3D home version and a cut 82m 23s 2D physical-media version. The catalog cut is not yet reconciled.",
+          "proposed_score": 0,
+          "observation": "GLAAD's 2019 study found no identifiable LGBTQ characters among the 18 animated/family releases it examined from the seven major distributors in 2018. This original US family feature falls in that distribution and genre scope. Existing film-specific evidence: Cindy-Lou and her hard-working single mother Donna have a close parent-child relationship. Cindy-Lou's concern for her mother and kindness toward the isolated Grinch contribute to the film's family and community themes.",
+          "rationale": "Provisional zero for confirmed representation in the systematic study's scope. Preserve any contextual interactions without inferring identity, romantic intent or moral harm. This is not a certification of absence of every joke or reference.",
+          "source_scope": "Published systematic review of US theatrical distribution and the previously reconciled film-specific evidence note; full visual and caption screening remains separate.",
+          "sources": [
+            "https://www.out.com/film/2019/5/23/there-wasnt-single-trans-character-major-studio-film-last-year",
+            "https://www.prideindex.com/2019-glaad-studio-responsibility-index/",
+            "https://www.oscars.org/news/25-animated-features-submitted-2018-oscar-race",
+            "https://www.bbfc.co.uk/release/the-grinch-q29sbgvjdglvbjpwwc00odgymtq",
+            "https://www.commonsensemedia.org/movie-reviews/dr-seuss-the-grinch"
+          ],
+          "remaining_uncertainty": "Match catalog playback master to the studied US theatrical feature and check complete captions and visuals, including incidental dialogue or jokes, before final independent release clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2018-smallfoot",
+          "title": "Smallfoot",
+          "year": 2018,
+          "edition": "Original 2018 animated theatrical feature, rated PG. Common Sense Media lists 96 minutes and a September 28, 2018 US theatrical date.",
+          "proposed_score": 0,
+          "observation": "GLAAD's 2019 study found no identifiable LGBTQ characters among the 18 animated/family releases it examined from the seven major distributors in 2018. This original US family feature falls in that distribution and genre scope. Existing film-specific evidence: Migo and Meechee exchange admiring looks and light flirting, culminating in hand-holding that the guide interprets as their friendship becoming romantic. The transcript confirms their trust, reconciliation and affectionate dialogue but does not itself label the hand-holding. Percy and Brenda's relationship is presented as friendship and moral accountability in the cited material.",
+          "rationale": "Provisional zero for confirmed representation in the systematic study's scope. Preserve any contextual interactions without inferring identity, romantic intent or moral harm. This is not a certification of absence of every joke or reference.",
+          "source_scope": "Published systematic review of US theatrical distribution and the previously reconciled film-specific evidence note; full visual and caption screening remains separate.",
+          "sources": [
+            "https://www.out.com/film/2019/5/23/there-wasnt-single-trans-character-major-studio-film-last-year",
+            "https://www.prideindex.com/2019-glaad-studio-responsibility-index/",
+            "https://www.oscars.org/news/25-animated-features-submitted-2018-oscar-race",
+            "https://www.commonsensemedia.org/movie-reviews/smallfoot",
+            "https://transcripts.foreverdreaming.org/viewtopic.php?t=57968"
+          ],
+          "remaining_uncertainty": "Match catalog playback master to the studied US theatrical feature and check complete captions and visuals, including incidental dialogue or jokes, before final independent release clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2019-thelegomovie2thesecondpart",
+          "title": "The LEGO Movie 2: The Second Part",
+          "year": 2019,
+          "edition": "2019 The LEGO Movie 2: The Second Part English-language feature; original feature release targeted, playback edition unverified",
+          "proposed_score": 0,
+          "observation": "The 2020 survey identified Wonder Park and Toy Story 4 as the only two inclusive animated/family releases in its 2019 major-studio sample. This film's US release falls under Warner Bros. or Universal respectively, and is in the family genre. Existing film-specific evidence: Queen Watevra seeks marriage with Batman as a means of uniting their worlds. Emmet and Rex intervene in the wedding plot.",
+          "rationale": "Provisional zero for confirmed representation in the systematic study's scope. Preserve any contextual interactions without inferring identity, romantic intent or moral harm. This is not a certification of absence of every joke or reference.",
+          "source_scope": "Published systematic review of US theatrical distribution and the previously reconciled film-specific evidence note; full visual and caption screening remains separate.",
+          "sources": [
+            "https://glaad.org/sri/2020/overview/",
+            "https://www.upi.com/Entertainment_News/Movies/2020/07/16/GLAAD-finds-2019-films-more-LGBTQ-inclusive-less-diverse/1331594935607/",
+            "https://www.equities.com/impact-investing/glaad-s-studio-responsibility-index-sees-decreased-racial-diversity-and-zero-transgender-characters/",
+            "https://comicbook.com/dc/news/why-batman-gets-married-in-the-lego-movie-2/",
+            "https://www.visualhollywood.com/the-lego-movie-2-the-second-part-2019-production-notes"
+          ],
+          "remaining_uncertainty": "Match catalog playback master to the studied US theatrical feature and check complete captions and visuals, including incidental dialogue or jokes, before final independent release clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2019-abominable",
+          "title": "Abominable",
+          "year": 2019,
+          "edition": "2019 English-language animated feature; Australian Classification records the original 2D/3D public-exhibition version at 97 minutes, and Universal lists US home runtimes of 97m 4s and 97m 10s.",
+          "proposed_score": 0,
+          "observation": "The 2020 survey identified Wonder Park and Toy Story 4 as the only two inclusive animated/family releases in its 2019 major-studio sample. This film's US release falls under Warner Bros. or Universal respectively, and is in the family genre. Existing film-specific evidence: Yi has withdrawn from her mother and grandmother since her father's death. Her journey with Jin and Peng helps restore friendship and family connection. A guide reports references to Jin's many girlfriends, girls flirting with him, and lingering looks between Yi and Jin; it does not establish a settled relationship.",
+          "rationale": "Provisional zero for confirmed representation in the systematic study's scope. Preserve any contextual interactions without inferring identity, romantic intent or moral harm. This is not a certification of absence of every joke or reference.",
+          "source_scope": "Published systematic review of US theatrical distribution and the previously reconciled film-specific evidence note; full visual and caption screening remains separate.",
+          "sources": [
+            "https://glaad.org/sri/2020/overview/",
+            "https://www.upi.com/Entertainment_News/Movies/2020/07/16/GLAAD-finds-2019-films-more-LGBTQ-inclusive-less-diverse/1331594935607/",
+            "https://www.equities.com/impact-investing/glaad-s-studio-responsibility-index-sees-decreased-racial-diversity-and-zero-transgender-characters/",
+            "https://www.classification.gov.au/titles/abominable",
+            "https://www.universalpicturesathome.com/press-release/abominable-press-release",
+            "https://www.commonsensemedia.org/movie-reviews/abominable"
+          ],
+          "remaining_uncertainty": "Match catalog playback master to the studied US theatrical feature and check complete captions and visuals, including incidental dialogue or jokes, before final independent release clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2015-thepeanutsmovie",
+          "title": "The Peanuts Movie",
+          "year": 2015,
+          "edition": "2015 The Peanuts Movie, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+          "proposed_score": 0,
+          "observation": "GLAAD's 2016 study of 2015 major-studio releases identifies a single inclusive family film among fifteen: the Lionsgate release Un Gallo con Muchos Huevos. The studied slate includes the Fox and Universal theatrical releases, respectively. Existing film-specific evidence: Charlie Brown wants the Little Red-Haired Girl to notice him. She chooses him as a pen pal. In Snoopy’s imagined adventure the Flying Ace tries to rescue Fifi.",
+          "rationale": "Provisional zero for confirmed representation in the systematic study's scope. Preserve any contextual interactions without inferring identity, romantic intent or moral harm. This is not a certification of absence of every joke or reference.",
+          "source_scope": "Published systematic review of US theatrical distribution and the previously reconciled film-specific evidence note; full visual and caption screening remains separate.",
+          "sources": [
+            "https://doczz.net/doc/2657837/studio-responsibility-index",
+            "https://www.prideindex.com/the-glaad-studio-responsibility-index-sri-2016/",
+            "https://en.wikipedia.org/wiki/The_Peanuts_Movie",
+            "https://thescriptsavant.com/movies/Peanuts.pdf#page=103",
+            "https://www.commonsensemedia.org/movie-reviews/the-peanuts-movie"
+          ],
+          "remaining_uncertainty": "Match catalog playback master to the studied US theatrical feature and check complete captions and visuals, including incidental dialogue or jokes, before final independent release clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2015-minions",
+          "title": "Minions",
+          "year": 2015,
+          "edition": "Original 2015 animated theatrical feature, rated PG. Common Sense Media lists 91 minutes and a July 10, 2015 US theatrical date.",
+          "proposed_score": 0,
+          "observation": "GLAAD's 2016 study of 2015 major-studio releases identifies a single inclusive family film among fifteen: the Lionsgate release Un Gallo con Muchos Huevos. The studied slate includes the Fox and Universal theatrical releases, respectively. Existing film-specific evidence: Scarlet Overkill and her husband Herb are an established married couple. A release screenplay describes them becoming absorbed in each other and nearly kissing before Stuart laughs at them. Detailed guides also document Stuart imitating the couple's kissing, brief rear/thong gags and a Minion mistaking a fire hydrant for another Minion. These are comic or marital scenes and do not support an identity inference.",
+          "rationale": "Provisional zero for confirmed representation in the systematic study's scope. Preserve any contextual interactions without inferring identity, romantic intent or moral harm. This is not a certification of absence of every joke or reference.",
+          "source_scope": "Published systematic review of US theatrical distribution and the previously reconciled film-specific evidence note; full visual and caption screening remains separate.",
+          "sources": [
+            "https://doczz.net/doc/2657837/studio-responsibility-index",
+            "https://www.prideindex.com/the-glaad-studio-responsibility-index-sri-2016/",
+            "https://www.commonsensemedia.org/movie-reviews/minions",
+            "https://f004.backblazeb2.com/file/screenplays/posts/minions-2015/scripts/Minions%20-%20Release.pdf",
+            "https://www.imdb.com/title/tt2293640/parentalguide/"
+          ],
+          "remaining_uncertainty": "Match catalog playback master to the studied US theatrical feature and check complete captions and visuals, including incidental dialogue or jokes, before final independent release clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [

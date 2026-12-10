@@ -12,7 +12,7 @@ Snapshot refreshed December 10, 2026 on `editorial/stage-4-completion` for draft
 | Records passing the Studio draft validator | 315 |
 | Records with a source-linked entry in each of six content categories | 314 |
 | Records with one or more open content categories | 1 |
-| Entries without a numeric LGBTQ score in audited files | 208 |
+| Entries without a numeric LGBTQ score in audited files | 201 |
 | Entries with unresolved release screening | 315 |
 | Independently linked screening evidence notes | 315 |
 | Catalog titles without a separate screening evidence file | 0 |
@@ -65,6 +65,8 @@ December 10 direct batch: Inside Out, The Good Dinosaur, Ant-Man, Avengers: Age 
 December 10 second direct batch: Brave, Thor: The Dark World, X-Men: Apocalypse, Hidden Figures, Logan, Ferdinand, The Star, The Emoji Movie, Spider-Man: Homecoming received provisional 0/5 descriptive representation assessments from systematic released-slate evidence and existing title-specific notes. Coverage 86 → 95/315, leaving 220 open; all 315 final release-screening entries remain unresolved. No moral verdict changes or final clearance. TSV rows reconciled directly; generator and test suite not run in this environment.
 
 December 10 third direct batch: The Super Mario Bros. Movie, Wonka, Migration, The Magician's Elephant, The Little Mermaid, Wish, Trolls Band Together, Chicken Run: Dawn of the Nugget, Leo, Peter Pan & Wendy, Luca, Elio received provisional descriptive assessments based on the published 2023 family-feature survey or explicit released-film storyline evidence and existing title-specific notes. Coverage 95 → 107/315, leaving 208 open. All 315 independent release-screening entries remain unresolved. Contextual and ambiguous scenes are retained without identity inference. These numbers are scoped representation proposals, not moral verdicts or complete caption/visual clearance. Reconciled affected TSV rows directly; generator and full suite not executed in this environment.
+
+December 10 fourth direct batch: Spider-Man: Into the Spider-Verse, The Grinch, Smallfoot, The LEGO Movie 2: The Second Part, Abominable, The Peanuts Movie, Minions received provisional descriptive representation assessments supported by the systematic 2015, 2018 and 2019 released-family-film surveys and existing title-specific evidence. Coverage 107 → 114/315, leaving 201 open. All 315 final independent release-screening entries remain unresolved. Ralph Breaks the Internet and Shaun the Sheep Movie were deferred for specific contextual scene review rather than assuming their survey tally resolves incidental content. No moral verdict changes. TSV affected rows reconciled directly; full generator and test suite not run in this environment.
 
 ## Reproduce
 

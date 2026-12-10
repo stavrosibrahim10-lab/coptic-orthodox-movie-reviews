@@ -2,6 +2,10 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; all 315 now have a Stage 4 evidence audit. Release screening and owner acceptance remain open. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 10 fourth direct family-feature batch
+
+December 10 fourth direct batch: Spider-Man: Into the Spider-Verse, The Grinch, Smallfoot, The LEGO Movie 2: The Second Part, Abominable, The Peanuts Movie, Minions received provisional descriptive representation assessments supported by the systematic 2015, 2018 and 2019 released-family-film surveys and existing title-specific evidence. Coverage 107 → 114/315, leaving 201 open. All 315 final independent release-screening entries remain unresolved. Ralph Breaks the Internet and Shaun the Sheep Movie were deferred for specific contextual scene review rather than assuming their survey tally resolves incidental content. No moral verdict changes. TSV affected rows reconciled directly; full generator and test suite not run in this environment.
+
 ## December 10 third direct family-feature batch
 
 December 10 third direct batch: The Super Mario Bros. Movie, Wonka, Migration, The Magician's Elephant, The Little Mermaid, Wish, Trolls Band Together, Chicken Run: Dawn of the Nugget, Leo, Peter Pan & Wendy, Luca, Elio received provisional descriptive assessments based on the published 2023 family-feature survey or explicit released-film storyline evidence and existing title-specific notes. Coverage 95 → 107/315, leaving 208 open. All 315 independent release-screening entries remain unresolved. Contextual and ambiguous scenes are retained without identity inference. These numbers are scoped representation proposals, not moral verdicts or complete caption/visual clearance. Reconciled affected TSV rows directly; generator and full suite not executed in this environment.
