@@ -2,6 +2,16 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; all 315 now have a Stage 4 evidence audit. Release screening and owner acceptance remain open. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 10 non-Marvel numerical reconciliation, third pass
+
+Two genuinely unscored non-Marvel records received source-supported provisional descriptive prominence assessments. *Inside Out 2* (2024) is 0/5 because GLAAD's film-specific review expressly states that the released feature contains no LGBTQ content; this zero relies on an authoritative review of the finished release rather than silence in a limited guide. *Sonic the Hedgehog 3* (2024) is 1/5 for Robotnik's single “all possible genders” remark. The checkpoint records the line without inferring an orientation that the film does not establish.
+
+The completed 315 proposal audits, earlier evidence reconciliation and prior numerical snapshots were not repeated. Eight apparent candidates were rejected before saving because the generator showed that their numbers already existed in prior Studio snapshots. Ambiguous companionship, performer identity, fan readings and guide silence remained unscored. Neither number treats identity as harmful or changes an overall moral verdict, and both remain `release_reconciled: false`.
+
+Numerical coverage moves from 49/315 to 51/315, leaving 264 open. All 315 independent release-screening entries remain unresolved. This run adds 2 supported assessments, 48 short of the worker's 50-per-day target. Completing the numerical queue by the end of December 11 would require 264 additional evidence-supported assessments before final independent clearance, which is not achievable at the current evidence-supported rate.
+
+Validation: the generator produced the 315-row ledger identically twice; all IDs are unique; the two changed rows read back as 0/5 and 1/5 `rolling_proposal` entries; and the checkpoint has no duplicate numerical IDs. The available suite remains at 27/30. The unchanged failures are Studio registration returning 119 instead of 1, the legacy library fixture returning 202 instead of 201, and the interpretation-display position assertion. No open field is represented as complete.
+
 ## December 10 non-Marvel numerical reconciliation, second pass
 
 Five additional non-Marvel baseline records received source-supported provisional descriptive prominence assessments of 1/5: *The Goonies* (1985), *Toy Story* (1995), *The Emperor’s New Groove* (2000), *Shrek 2* (2004), and *How to Train Your Dragon: The Hidden World* (2019). The saved evidence covers a mistaken-identity kiss, a child-assigned pretend-play role, rescue breaths mislabeled as a kiss, one underwear-and-gender-role joke, and an ambiguous compliment plus bouquet sight gag.
