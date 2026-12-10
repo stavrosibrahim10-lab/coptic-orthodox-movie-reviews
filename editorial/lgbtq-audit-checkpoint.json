@@ -1679,6 +1679,272 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 16,
+      "date": "2026-12-10",
+      "stage4_batch": "Direct 2023 family-feature survey and released Pixar storyline evidence",
+      "films": [
+        {
+          "movie_id": "researched-the-super-mario-bros-movie",
+          "title": "The Super Mario Bros. Movie",
+          "year": 2023,
+          "edition": "The Super Mario Bros. Movie (2023), English-language theatrical feature targeted. Exact playback copy unverified.",
+          "proposed_score": 0,
+          "observation": "The 2024 GLAAD study identifies all four of its 2023 family films with counted LGBTQ characters: Nimona, Monster High 2, Ruby Gillman: Teenage Kraken and Elemental. This film was distributed by a covered studio in the US in 2023 and is not among those four. Proposal rehearsal is role-play, not a confirmed romantic relationship; preserve that contextual gag. Existing title-specific note: Bowser rehearses a marriage proposal while his wizard plays Peach’s part. Later Peach agrees to the wedding under threat to the Toads.",
+          "rationale": "Source-backed provisional descriptive score for confirmed representation in the reviewed scope. Do not infer identity from role-play, friendship, casting, metaphors or ambiguous interactions, and do not treat identity as harm.",
+          "source_scope": "Systematic major-distributor US 2023 family-feature survey, with film-specific source notes. Zero describes confirmed character representation in this scope; the survey does not quantify all jokes or incidental dialogue.",
+          "sources": [
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=8",
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=17",
+            "https://www.pluggedin.com/movie-reviews/super-mario-bros-movie-2023/",
+            "https://themoviespoiler.com/movies/the-super-mario-bros-movie/"
+          ],
+          "remaining_uncertainty": "Pin the exact catalog edition and compare the complete captions and visuals, including contextual or incidental dialogue, before independent release reconciliation.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "v8-2023-wonka",
+          "title": "Wonka",
+          "year": 2023,
+          "edition": "2023 English-language feature; Common Sense Media and BFI list 116 minutes.",
+          "proposed_score": 0,
+          "observation": "The 2024 GLAAD study identifies all four of its 2023 family films with counted LGBTQ characters: Nimona, Monster High 2, Ruby Gillman: Teenage Kraken and Elemental. This film was distributed by a covered studio in the US in 2023 and is not among those four.  Existing title-specific note: Supporting adult characters kiss in a couple of scenes. Two antagonistic adults flirt; the man wiggles his clothed butt and exposes part of his thigh in an attempt to attract the woman. Willy and Noodle are not presented as a romantic pair in the cited guides.",
+          "rationale": "Source-backed provisional descriptive score for confirmed representation in the reviewed scope. Do not infer identity from role-play, friendship, casting, metaphors or ambiguous interactions, and do not treat identity as harm.",
+          "source_scope": "Systematic major-distributor US 2023 family-feature survey, with film-specific source notes. Zero describes confirmed character representation in this scope; the survey does not quantify all jokes or incidental dialogue.",
+          "sources": [
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=8",
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=17",
+            "https://www.commonsensemedia.org/movie-reviews/wonka",
+            "https://kids-in-mind.com/w/wonka-parents-guide-movie-review-rating.htm",
+            "https://childrenandmedia.org.au/movie-reviews/movies/wonka",
+            "https://bfidatadigipres.github.io/families/2024/03/31/wonka/"
+          ],
+          "remaining_uncertainty": "Pin the exact catalog edition and compare the complete captions and visuals, including contextual or incidental dialogue, before independent release reconciliation.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "v8-2023-migration",
+          "title": "Migration",
+          "year": 2023,
+          "edition": "2023 English-language animated feature; Common Sense Media lists 83 minutes, while Peacock and BBFC list 91 minutes. The catalog edition is unresolved.",
+          "proposed_score": 0,
+          "observation": "The 2024 GLAAD study identifies all four of its 2023 family films with counted LGBTQ characters: Nimona, Monster High 2, Ruby Gillman: Teenage Kraken and Elemental. This film was distributed by a covered studio in the US in 2023 and is not among those four.  Existing title-specific note: The story centers a married duck couple and their children; the guides do not provide a complete relationship-dialogue inventory.",
+          "rationale": "Source-backed provisional descriptive score for confirmed representation in the reviewed scope. Do not infer identity from role-play, friendship, casting, metaphors or ambiguous interactions, and do not treat identity as harm.",
+          "source_scope": "Systematic major-distributor US 2023 family-feature survey, with film-specific source notes. Zero describes confirmed character representation in this scope; the survey does not quantify all jokes or incidental dialogue.",
+          "sources": [
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=8",
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=17",
+            "https://www.commonsensemedia.org/movie-reviews/migration",
+            "https://www.bbfc.co.uk/release/migration-q29sbgvjdglvbjpwwc0xmde0ota3",
+            "https://www.peacocktv.com/stream-movies/migration",
+            "https://www.intofilm.org/films/20232"
+          ],
+          "remaining_uncertainty": "Pin the exact catalog edition and compare the complete captions and visuals, including contextual or incidental dialogue, before independent release reconciliation.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "v8-2023-the-magician-s-elephant",
+          "title": "The Magician's Elephant",
+          "year": 2023,
+          "edition": "2023 English-language animated feature; BBFC records a 99m 36s UK 2D cinema version and 99m 37s VOD/streaming version, while Common Sense Media lists 103 minutes. The catalog cut is not yet reconciled.",
+          "proposed_score": 0,
+          "observation": "The 2024 GLAAD study identifies all four of its 2023 family films with counted LGBTQ characters: Nimona, Monster High 2, Ruby Gillman: Teenage Kraken and Elemental. This film was distributed by a covered studio in the US in 2023 and is not among those four.  Existing title-specific note: Peter searches for his sister Adele after both children were separated during war. Leo and his wife are a married couple who discuss being unable to have children and want to give Peter a home. Peter ultimately prioritizes returning the elephant to her own family.",
+          "rationale": "Source-backed provisional descriptive score for confirmed representation in the reviewed scope. Do not infer identity from role-play, friendship, casting, metaphors or ambiguous interactions, and do not treat identity as harm.",
+          "source_scope": "Systematic major-distributor US 2023 family-feature survey, with film-specific source notes. Zero describes confirmed character representation in this scope; the survey does not quantify all jokes or incidental dialogue.",
+          "sources": [
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=8",
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=17",
+            "https://www.bbfc.co.uk/release/the-magicians-elephant-q29sbgvjdglvbjpwwc0xmdexmjc2",
+            "https://www.commonsensemedia.org/movie-reviews/the-magicians-elephant"
+          ],
+          "remaining_uncertainty": "Pin the exact catalog edition and compare the complete captions and visuals, including contextual or incidental dialogue, before independent release reconciliation.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "bbfc-2023-the-little-mermaid",
+          "title": "The Little Mermaid",
+          "year": 2023,
+          "edition": "2023 feature covered by linked film review; exact cut not independently played",
+          "proposed_score": 0,
+          "observation": "The 2024 GLAAD study identifies all four of its 2023 family films with counted LGBTQ characters: Nimona, Monster High 2, Ruby Gillman: Teenage Kraken and Elemental. This film was distributed by a covered studio in the US in 2023 and is not among those four. A film-specific reviewer expressly reports no observed LGBT content, corroborating the survey for this scope. Existing title-specific note: The reviewer explicitly reports not noticing LGBTQ content in the film. This is a single reviewer's scoped observation, not independently verified film-wide absence.",
+          "rationale": "Source-backed provisional descriptive score for confirmed representation in the reviewed scope. Do not infer identity from role-play, friendship, casting, metaphors or ambiguous interactions, and do not treat identity as harm.",
+          "source_scope": "Systematic major-distributor US 2023 family-feature survey, with film-specific source notes. Zero describes confirmed character representation in this scope; the survey does not quantify all jokes or incidental dialogue.",
+          "sources": [
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=8",
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=17",
+            "https://www.pluggedin.com/movie-reviews/little-mermaid-2023/"
+          ],
+          "remaining_uncertainty": "Pin the exact catalog edition and compare the complete captions and visuals, including contextual or incidental dialogue, before independent release reconciliation.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2023-wish",
+          "title": "Wish",
+          "year": 2023,
+          "edition": "Wish (2023), English-language theatrical feature targeted. Exact playback copy unverified.",
+          "proposed_score": 0,
+          "observation": "The 2024 GLAAD study identifies all four of its 2023 family films with counted LGBTQ characters: Nimona, Monster High 2, Ruby Gillman: Teenage Kraken and Elemental. This film was distributed by a covered studio in the US in 2023 and is not among those four.  Existing title-specific note: A woman makes a kissing gesture toward a statue of the king. Disney identifies Queen Amaya as Magnifico’s wife.",
+          "rationale": "Source-backed provisional descriptive score for confirmed representation in the reviewed scope. Do not infer identity from role-play, friendship, casting, metaphors or ambiguous interactions, and do not treat identity as harm.",
+          "source_scope": "Systematic major-distributor US 2023 family-feature survey, with film-specific source notes. Zero describes confirmed character representation in this scope; the survey does not quantify all jokes or incidental dialogue.",
+          "sources": [
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=8",
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=17",
+            "https://kids-in-mind.com/w/wish-parents-guide-movie-review-rating.htm",
+            "https://www.imdb.com/title/tt11304740/parentalguide/",
+            "https://lumiere-a.akamaihd.net/v1/documents/1121_wish_production_notes_updated_final_11-20-23_8157ebfd.pdf#page=13"
+          ],
+          "remaining_uncertainty": "Pin the exact catalog edition and compare the complete captions and visuals, including contextual or incidental dialogue, before independent release reconciliation.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2023-trollsbandtogether",
+          "title": "Trolls Band Together",
+          "year": 2023,
+          "edition": "2023 Trolls Band Together English-language feature; original feature release targeted, playback edition unverified",
+          "proposed_score": 0,
+          "observation": "The 2024 GLAAD study identifies all four of its 2023 family films with counted LGBTQ characters: Nimona, Monster High 2, Ruby Gillman: Teenage Kraken and Elemental. This film was distributed by a covered studio in the US in 2023 and is not among those four.  Existing title-specific note: Bridget and King Gristle celebrate their marriage. When restrained, Bridget makes a honeymoon double entendre. Poppy and Branch are a couple; Floyd is Branch’s brother.",
+          "rationale": "Source-backed provisional descriptive score for confirmed representation in the reviewed scope. Do not infer identity from role-play, friendship, casting, metaphors or ambiguous interactions, and do not treat identity as harm.",
+          "source_scope": "Systematic major-distributor US 2023 family-feature survey, with film-specific source notes. Zero describes confirmed character representation in this scope; the survey does not quantify all jokes or incidental dialogue.",
+          "sources": [
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=8",
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=17",
+            "https://childrenandmedia.org.au/movie-reviews/movies/trolls-band-together",
+            "https://www.dreamworks.com/movies/trolls-band-together"
+          ],
+          "remaining_uncertainty": "Pin the exact catalog edition and compare the complete captions and visuals, including contextual or incidental dialogue, before independent release reconciliation.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2023-chickenrundawnofthenugget",
+          "title": "Chicken Run: Dawn of the Nugget",
+          "year": 2023,
+          "edition": "2023 English-language stop-motion feature; BBFC lists the 2D cinema and later VOD/streaming versions at 97m31s. Common Sense Media lists 101 minutes.",
+          "proposed_score": 0,
+          "observation": "The 2024 GLAAD study identifies all four of its 2023 family films with counted LGBTQ characters: Nimona, Monster High 2, Ruby Gillman: Teenage Kraken and Elemental. This film was distributed by a covered studio in the US in 2023 and is not among those four.  Existing title-specific note: Ginger and Rocky are an established couple raising their daughter Molly. The central relationship conflict is mother-daughter: Ginger tries to protect Molly, while Molly seeks independence and must learn when to listen. A guide's romance-category result is not treated as a complete release-wide absence finding.",
+          "rationale": "Source-backed provisional descriptive score for confirmed representation in the reviewed scope. Do not infer identity from role-play, friendship, casting, metaphors or ambiguous interactions, and do not treat identity as harm.",
+          "source_scope": "Systematic major-distributor US 2023 family-feature survey, with film-specific source notes. Zero describes confirmed character representation in this scope; the survey does not quantify all jokes or incidental dialogue.",
+          "sources": [
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=8",
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=17",
+            "https://www.bbfc.co.uk/release/chicken-run-dawn-of-the-nugget-q29sbgvjdglvbjpwwc0xmde1mzg5",
+            "https://www.commonsensemedia.org/movie-reviews/chicken-run-dawn-of-the-nugget"
+          ],
+          "remaining_uncertainty": "Pin the exact catalog edition and compare the complete captions and visuals, including contextual or incidental dialogue, before independent release reconciliation.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2023-leo",
+          "title": "Leo",
+          "year": 2023,
+          "edition": "2023 English-language Netflix animated feature; BBFC lists a 101m49s version while Common Sense Media lists 106 minutes. The catalog cut has not been reconciled.",
+          "proposed_score": 0,
+          "observation": "The 2024 GLAAD study identifies all four of its 2023 family films with counted LGBTQ characters: Nimona, Monster High 2, Ruby Gillman: Teenage Kraken and Elemental. This film was distributed by a covered studio in the US in 2023 and is not among those four. The two men at a school meeting are not established as a couple; retain the ambiguous scene without inference. Existing title-specific note: Ms. Malkin has a crush on the school gym teacher. Two men appear together at a parent-teacher meeting; the detailed guide says they could be friends or a couple, so this record makes no relationship or identity inference. Other sexual/relationship material consists of reproduction questions, mating jokes and Leo's display toward a female lizard.",
+          "rationale": "Source-backed provisional descriptive score for confirmed representation in the reviewed scope. Do not infer identity from role-play, friendship, casting, metaphors or ambiguous interactions, and do not treat identity as harm.",
+          "source_scope": "Systematic major-distributor US 2023 family-feature survey, with film-specific source notes. Zero describes confirmed character representation in this scope; the survey does not quantify all jokes or incidental dialogue.",
+          "sources": [
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=8",
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=17",
+            "https://www.bbfc.co.uk/release/leo-q29sbgvjdglvbjpwwc0xmde1otu3",
+            "https://www.pluggedin.com/movie-reviews/leo-2023/",
+            "https://www.commonsensemedia.org/movie-reviews/leo",
+            "https://kids-in-mind.com/l/leo-parents-guide-movie-review-rating.htm"
+          ],
+          "remaining_uncertainty": "Pin the exact catalog edition and compare the complete captions and visuals, including contextual or incidental dialogue, before independent release reconciliation.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2023-peterpanandwendy",
+          "title": "Peter Pan & Wendy",
+          "year": 2023,
+          "edition": "2023 Peter Pan & Wendy, original US English streaming release targeted. Playback edition unverified.",
+          "proposed_score": 0,
+          "observation": "The 2024 GLAAD study identifies all four of its 2023 family films with counted LGBTQ characters: Nimona, Monster High 2, Ruby Gillman: Teenage Kraken and Elemental. This film was distributed by a covered studio in the US in 2023 and is not among those four. Girls belonging to the Lost Boys does not establish an identity or relationship. Existing title-specific note: Wendy meets a group called the Lost Boys that includes girls. Trailer dialogue has Wendy question the name; a review of the released film confirms the group’s composition.",
+          "rationale": "Source-backed provisional descriptive score for confirmed representation in the reviewed scope. Do not infer identity from role-play, friendship, casting, metaphors or ambiguous interactions, and do not treat identity as harm.",
+          "source_scope": "Systematic major-distributor US 2023 family-feature survey, with film-specific source notes. Zero describes confirmed character representation in this scope; the survey does not quantify all jokes or incidental dialogue.",
+          "sources": [
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=8",
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=17",
+            "https://www.newyorker.com/goings-on-about-town/movies/peter-pan-and-wendy",
+            "https://abc17news.com/entertainment/cnn-entertainment/2023/02/28/peter-pan-wendy-trailer-sparks-disney-nostalgia-with-live-action-update-of-animated-classic/"
+          ],
+          "remaining_uncertainty": "Pin the exact catalog edition and compare the complete captions and visuals, including contextual or incidental dialogue, before independent release reconciliation.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "batch1-2021-luca",
+          "title": "Luca",
+          "year": 2021,
+          "edition": "2021 feature described by linked sources; exact cut not independently played",
+          "proposed_score": 0,
+          "observation": "Director Enrico Casarosa describes the released story as a pre-romance friendship; he distinguishes audience allegorical readings and development discussions from the narrative shown. The director's comments do not invalidate viewers' interpretations. Existing title-specific note: Some commentators interpret the sea-monster story allegorically; the cited review describes Luca and Alberto as childhood friends and quotes the director describing the story as platonic.",
+          "rationale": "Source-backed provisional descriptive score for confirmed representation in the reviewed scope. Do not infer identity from role-play, friendship, casting, metaphors or ambiguous interactions, and do not treat identity as harm.",
+          "source_scope": "Director interviews specifically discussing the released 2021 film's central relationship, corroborated by film-specific guide. Zero applies to confirmed romantic representation, not the absence of all interpretive themes.",
+          "sources": [
+            "https://www.thewrap.com/luca-enrico-casarosa-is-luca-gay/",
+            "https://www.etonline.com/luca-director-reacts-to-call-me-by-your-name-comparisons-exclusive-164778",
+            "https://www.pluggedin.com/movie-reviews/luca-2021/"
+          ],
+          "remaining_uncertainty": "Pin the exact catalog edition and compare the complete captions and visuals, including contextual or incidental dialogue, before independent release reconciliation.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "film-elio-2025",
+          "title": "Elio",
+          "year": 2025,
+          "edition": "2025 Pixar theatrical feature",
+          "proposed_score": 0,
+          "observation": "Pixar chief creative officer confirms that a planned storyline suggesting the protagonist's sexuality was removed from the released film. Reporting distinguishes the earlier crush/future-family sequence from the June 2025 theatrical release; existing evidence describes Elio and Glordon as friends. Existing title-specific note: Elio befriends Glordon, who cooperates with his hostage plan. Reporting places bedroom images suggesting a crush on a boy in an earlier production version.",
+          "rationale": "Source-backed provisional descriptive score for confirmed representation in the reviewed scope. Do not infer identity from role-play, friendship, casting, metaphors or ambiguous interactions, and do not treat identity as harm.",
+          "source_scope": "Explicit production reporting about removal of the storyline, director/studio confirmation, and release-specific sources. Provisional zero applies to the reported storyline, not a direct whole-feature screening.",
+          "sources": [
+            "https://ew.com/pixar-cut-lgbtq-storyline-from-elio-because-studio-making-movie-not-therapy-peter-docter-says-11921674",
+            "https://www.latimes.com/delos/story/2025-07-03/pixar-elio-adrian-molina-pete-docter-lgbtq-latinx",
+            "https://movies.disney.com/elio",
+            "https://www.disneyplus.com/browse/entity-367ee1b6-1a50-413a-96f6-655175166f38",
+            "https://ew.com/disney-pixar-elio-ending-post-credits-scenes-explained-11756654",
+            "https://people.com/elio-had-queer-themes-cut-from-final-movie-disney-pixar-report-11764471"
+          ],
+          "remaining_uncertainty": "Pin the exact catalog edition and compare the complete captions and visuals, including contextual or incidental dialogue, before independent release reconciliation.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [

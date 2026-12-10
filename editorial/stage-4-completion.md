@@ -2,6 +2,10 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; all 315 now have a Stage 4 evidence audit. Release screening and owner acceptance remain open. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 10 third direct family-feature batch
+
+December 10 third direct batch: The Super Mario Bros. Movie, Wonka, Migration, The Magician's Elephant, The Little Mermaid, Wish, Trolls Band Together, Chicken Run: Dawn of the Nugget, Leo, Peter Pan & Wendy, Luca, Elio received provisional descriptive assessments based on the published 2023 family-feature survey or explicit released-film storyline evidence and existing title-specific notes. Coverage 95 → 107/315, leaving 208 open. All 315 independent release-screening entries remain unresolved. Contextual and ambiguous scenes are retained without identity inference. These numbers are scoped representation proposals, not moral verdicts or complete caption/visual clearance. Reconciled affected TSV rows directly; generator and full suite not executed in this environment.
+
 ## December 10 second direct accelerated survey batch
 
 December 10 second direct batch: Brave, Thor: The Dark World, X-Men: Apocalypse, Hidden Figures, Logan, Ferdinand, The Star, The Emoji Movie, Spider-Man: Homecoming received provisional 0/5 descriptive representation assessments from systematic released-slate evidence and existing title-specific notes. Coverage 86 → 95/315, leaving 220 open; all 315 final release-screening entries remain unresolved. No moral verdict changes or final clearance. TSV rows reconciled directly; generator and test suite not run in this environment.
