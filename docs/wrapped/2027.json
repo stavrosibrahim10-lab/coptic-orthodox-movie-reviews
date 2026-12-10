@@ -1,0 +1,260 @@
+{
+  "edition": 2027,
+  "period_start": "2026-12-02T05:00:00.000Z",
+  "as_of": "2026-12-09",
+  "merged_pull_requests": [
+    {
+      "number": 49,
+      "title": "Add temporary 2026 Wrapped navigation and shareable retrospective",
+      "merged_at": "2026-12-03T03:23:48Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/49",
+      "merge_commit": "aff8eb4bdc301d28c58ddb0e2bfa2346b7e5921e"
+    },
+    {
+      "number": 50,
+      "title": "Track annual Wrapped views in Editorial Studio analytics",
+      "merged_at": "2026-12-03T03:29:12Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/50",
+      "merge_commit": "1cce1ea9397749cf4771cb5619af6f520d4dcfae"
+    },
+    {
+      "number": 51,
+      "title": "Automate annual Wrapped evidence and December 2 draft preparation",
+      "merged_at": "2026-12-03T03:31:58Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/51",
+      "merge_commit": "6bfe1b4f8791b18ced9bbd6439c30224be8a5ce8"
+    },
+    {
+      "number": 52,
+      "title": "Fix missing Wrapped analytics in production branch",
+      "merged_at": "2026-12-03T03:44:08Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/52",
+      "merge_commit": "d5cf0545d2e21d2032ec991c9f1423a0990cc85e"
+    },
+    {
+      "number": 53,
+      "title": "Restore KJV Scripture and preserve exact Catena Church Fathers quotations",
+      "merged_at": "2026-12-03T13:33:16Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/53",
+      "merge_commit": "138232f770b5dbc1ec872f74fbacc7f0021c5d08"
+    },
+    {
+      "number": 54,
+      "title": "Dynamic homepage curation — approved reviews and seasonal rotation",
+      "merged_at": "2026-12-04T20:18:55Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/54",
+      "merge_commit": "66035f9d1f72c65b136d4e9b313f205136c31390"
+    }
+  ],
+  "commits": [
+    {
+      "sha": "66035f9d1f72c65b136d4e9b313f205136c31390",
+      "date": "2026-12-04T20:18:54Z",
+      "title": "Merge pull request #54 from stavrosibrahim10-lab/feature/dynamic-homepage-curation",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/66035f9d1f72c65b136d4e9b313f205136c31390"
+    },
+    {
+      "sha": "d4b79860f7b581c41b6a8f8d1ab9731131b9bee1",
+      "date": "2026-12-04T20:16:15Z",
+      "title": "Test daily randomized fallback rotation",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/d4b79860f7b581c41b6a8f8d1ab9731131b9bee1"
+    },
+    {
+      "sha": "030e3574ca65b699f80cb9c7b0e0e5738d916a39",
+      "date": "2026-12-04T20:16:13Z",
+      "title": "Randomize low-engagement discovery picks by rotation date",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/030e3574ca65b699f80cb9c7b0e0e5738d916a39"
+    },
+    {
+      "sha": "0b0b731d1178c421a212c1eb4238663cc5ad0879",
+      "date": "2026-12-04T20:11:02Z",
+      "title": "Add honest homepage recommendations baseline: tests/home-curation.test.mjs",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/0b0b731d1178c421a212c1eb4238663cc5ad0879"
+    },
+    {
+      "sha": "5e21a2b13a9b588bbd146b4d533973d286d25cd3",
+      "date": "2026-12-04T20:11:00Z",
+      "title": "Add honest homepage recommendations baseline: public/app.js",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/5e21a2b13a9b588bbd146b4d533973d286d25cd3"
+    },
+    {
+      "sha": "0ffc176275791608af9d9e1d1245383936c8fccd",
+      "date": "2026-12-04T20:10:58Z",
+      "title": "Add honest homepage recommendations baseline: public/home-curation.js",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/0ffc176275791608af9d9e1d1245383936c8fccd"
+    },
+    {
+      "sha": "d02ea9492b8d8045f98e718df62648381b6500e0",
+      "date": "2026-12-04T20:04:14Z",
+      "title": "Cover manual pins and analytics ranking in regression tests",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/d02ea9492b8d8045f98e718df62648381b6500e0"
+    },
+    {
+      "sha": "08ac75f05b96a40727a4a1e7cfbd4f86e4963337",
+      "date": "2026-12-04T20:04:11Z",
+      "title": "Reserve trending selections before secondary sections and stabilize weekly ranking",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/08ac75f05b96a40727a4a1e7cfbd4f86e4963337"
+    },
+    {
+      "sha": "bf4e23e6367c2cfe644e486675701f8b5bc7172a",
+      "date": "2026-12-04T20:03:46Z",
+      "title": "Add authenticated Homepage Curation Studio dashboard and pin controls",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/bf4e23e6367c2cfe644e486675701f8b5bc7172a"
+    },
+    {
+      "sha": "67094122e5c42c74365a0fba65e58841f9bc0d9b",
+      "date": "2026-12-04T20:03:30Z",
+      "title": "Wire homepage curation: scripts/build-public.mjs",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/67094122e5c42c74365a0fba65e58841f9bc0d9b"
+    },
+    {
+      "sha": "c0da779c6e7774a226015c1a09bf8734cafb24de",
+      "date": "2026-12-04T20:03:28Z",
+      "title": "Wire homepage curation: public/app.js",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/c0da779c6e7774a226015c1a09bf8734cafb24de"
+    },
+    {
+      "sha": "cd7eb4ffefbf0c55525f1bcdca4dc98442afe0b6",
+      "date": "2026-12-04T20:03:25Z",
+      "title": "Wire homepage curation: netlify/functions/studio.mjs",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/cd7eb4ffefbf0c55525f1bcdca4dc98442afe0b6"
+    },
+    {
+      "sha": "f4e05bea375ac535ae06d769f05bf15496b9cec7",
+      "date": "2026-12-04T20:03:22Z",
+      "title": "Wire homepage curation: netlify/functions/reviews.mjs",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/f4e05bea375ac535ae06d769f05bf15496b9cec7"
+    },
+    {
+      "sha": "9854e6e4e9b963cf8d46d0f3913010a30fe59230",
+      "date": "2026-12-04T20:03:19Z",
+      "title": "Wire homepage curation: public/home-curation.js",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/9854e6e4e9b963cf8d46d0f3913010a30fe59230"
+    },
+    {
+      "sha": "243c57b801bec0f64284990d6c97edc6986f1e4a",
+      "date": "2026-12-04T20:03:05Z",
+      "title": "Implement shared settings validation and aggregate trending access",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/243c57b801bec0f64284990d6c97edc6986f1e4a"
+    },
+    {
+      "sha": "3e5a637d65c5fa0b3d638e5a5d35ff985024d330",
+      "date": "2026-12-04T20:03:03Z",
+      "title": "Add private curation settings and aggregate trending migration",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/3e5a637d65c5fa0b3d638e5a5d35ff985024d330"
+    },
+    {
+      "sha": "698dece724d39fa0d43db7247feb39bb84af5a3a",
+      "date": "2026-12-04T20:01:38Z",
+      "title": "Test homepage rotation, editorial eligibility and seasonal selection",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/698dece724d39fa0d43db7247feb39bb84af5a3a"
+    },
+    {
+      "sha": "43167f54ef0155b763e55405929d3cc8c28aea56",
+      "date": "2026-12-04T20:01:28Z",
+      "title": "Render curated homepage sections with existing movie cards",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/43167f54ef0155b763e55405929d3cc8c28aea56"
+    },
+    {
+      "sha": "2bc1189b58e02761450c6ac7ae65b45abd01caeb",
+      "date": "2026-12-04T20:01:15Z",
+      "title": "Add deterministic approved-review homepage curation",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/2bc1189b58e02761450c6ac7ae65b45abd01caeb"
+    },
+    {
+      "sha": "138232f770b5dbc1ec872f74fbacc7f0021c5d08",
+      "date": "2026-12-03T13:33:15Z",
+      "title": "Merge pull request #53 from stavrosibrahim10-lab/fix/restore-kjv-preserve-catena",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/138232f770b5dbc1ec872f74fbacc7f0021c5d08"
+    },
+    {
+      "sha": "b77c1cb49499b1a6010b021306b1246d9cb88103",
+      "date": "2026-12-03T13:31:09Z",
+      "title": "Restore KJV quotations while preserving Catena patristic citations",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/b77c1cb49499b1a6010b021306b1246d9cb88103"
+    },
+    {
+      "sha": "d5cf0545d2e21d2032ec991c9f1423a0990cc85e",
+      "date": "2026-12-03T03:44:07Z",
+      "title": "Merge pull request #52 from stavrosibrahim10-lab/fix/wrapped-analytics-main",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/d5cf0545d2e21d2032ec991c9f1423a0990cc85e"
+    },
+    {
+      "sha": "aafa96bbd45ee017b3d05cb466c30ff6230892df",
+      "date": "2026-12-03T03:43:30Z",
+      "title": "Restore regression tests for Wrapped page labels",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/aafa96bbd45ee017b3d05cb466c30ff6230892df"
+    },
+    {
+      "sha": "a47e1a3b07e9ba2c4ab575ec7911e22d03f02a31",
+      "date": "2026-12-03T03:43:23Z",
+      "title": "Restore Wrapped analytics on main: public/studio/studio.js",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/a47e1a3b07e9ba2c4ab575ec7911e22d03f02a31"
+    },
+    {
+      "sha": "f11778e4ab3f4763bc559faee54eb08af7f3c1cd",
+      "date": "2026-12-03T03:43:21Z",
+      "title": "Restore Wrapped analytics on main: public/wrapped/2026/index.html",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/f11778e4ab3f4763bc559faee54eb08af7f3c1cd"
+    },
+    {
+      "sha": "3c93e09fef1f9292c5ce0f53862ab6207fe8162c",
+      "date": "2026-12-03T03:43:19Z",
+      "title": "Restore Wrapped analytics on main: netlify/functions/events.mjs",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/3c93e09fef1f9292c5ce0f53862ab6207fe8162c"
+    },
+    {
+      "sha": "6bfe1b4f8791b18ced9bbd6439c30224be8a5ce8",
+      "date": "2026-12-03T03:31:58Z",
+      "title": "Merge pull request #51 from stavrosibrahim10-lab/feature/annual-wrapped-workflow",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/6bfe1b4f8791b18ced9bbd6439c30224be8a5ce8"
+    },
+    {
+      "sha": "4d4018c91f23746c05a7875b1af4f0d27d3597f3",
+      "date": "2026-12-03T03:31:27Z",
+      "title": "Document annual Wrapped review and publication process",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/4d4018c91f23746c05a7875b1af4f0d27d3597f3"
+    },
+    {
+      "sha": "612d59f17e838596bcd8a88b8141c55e92173bf8",
+      "date": "2026-12-03T03:31:14Z",
+      "title": "Schedule weekly Wrapped tracking and December 2 drafts",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/612d59f17e838596bcd8a88b8141c55e92173bf8"
+    },
+    {
+      "sha": "86c48141493585b5946a5ad506129c2936fa49b1",
+      "date": "2026-12-03T03:31:01Z",
+      "title": "Collect source-backed annual Wrapped evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/86c48141493585b5946a5ad506129c2936fa49b1"
+    },
+    {
+      "sha": "aff8eb4bdc301d28c58ddb0e2bfa2346b7e5921e",
+      "date": "2026-12-03T03:23:48Z",
+      "title": "Merge pull request #49 from stavrosibrahim10-lab/feature/wrapped-2026",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/aff8eb4bdc301d28c58ddb0e2bfa2346b7e5921e"
+    },
+    {
+      "sha": "7c528ca998b66f4b76ebace0784cbbbb179061ad",
+      "date": "2026-12-03T03:23:13Z",
+      "title": "Add temporary Wrapped navigation to public/app.js",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/7c528ca998b66f4b76ebace0784cbbbb179061ad"
+    },
+    {
+      "sha": "29bd641bbe343c54317d49dbf693061412284583",
+      "date": "2026-12-03T03:23:11Z",
+      "title": "Add temporary Wrapped navigation to public/index.html",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/29bd641bbe343c54317d49dbf693061412284583"
+    },
+    {
+      "sha": "46738696b1b05614cab568c7c5cf399622cce577",
+      "date": "2026-12-03T03:22:58Z",
+      "title": "Add branded interactive 2026 Wrapped retrospective",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/46738696b1b05614cab568c7c5cf399622cce577"
+    }
+  ],
+  "limitations": [
+    "Merged is not equivalent to deployed.",
+    "Catalog, approval and audience totals require separately verified snapshots.",
+    "Historical design is preserved in commit references; screenshots require capture."
+  ]
+}
