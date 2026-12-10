@@ -2,6 +2,16 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; all 315 now have a Stage 4 evidence audit. Release screening and owner acceptance remain open. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 10 Marvel numerical reconciliation, third pass
+
+Three genuinely open Marvel records received source-supported provisional descriptive prominence assessments. *Argylle* (2024) is 1/5 for one brief implication about Elly and Saba's forgotten past, with no identity assigned. *Kingsman: The Golden Circle* (2017) is 2/5 because Elton John appears as himself in repeated, plot-useful but secondary scenes. *Thor: Ragnarok* (2017) is 0/5 because GLAAD's systematic released-film review expressly reports no in-film references to Valkyrie or Korg's identities or love interests; source-comic identities, performer interpretation and deleted bedroom material are excluded.
+
+Each record is pinned to an exact UK edition and distinguishes the theatrical or home master from alternate runtimes. The numbers describe narrative prominence only, do not classify identity as harmful, do not change any overall moral verdict and remain `release_reconciled: false`. The zero is based on an express released-feature finding rather than guide silence.
+
+Numerical coverage moves from 51/315 to 54/315, leaving 261 open. All 315 final independent release-screening entries remain unresolved. This run adds 3 supported assessments, 47 short of the worker's 50-per-day target. Completing 261 further numerical assessments by the end of December 11, before final independent clearance, is not achievable at the current evidence-supported rate.
+
+Validation: the generator produced the 315-row ledger identically twice; all IDs are unique; the three changed rows read back as 1/5, 2/5 and 0/5 `rolling_proposal` entries; and the checkpoint contains no duplicate numerical IDs. The available suite remains at 27/30. The unchanged failures are Studio registration returning 119 instead of 1, the legacy library fixture returning 202 instead of 201, and the interpretation-display position assertion. No open field is represented as complete.
+
 ## December 10 non-Marvel numerical reconciliation, third pass
 
 Two genuinely unscored non-Marvel records received source-supported provisional descriptive prominence assessments. *Inside Out 2* (2024) is 0/5 because GLAAD's film-specific review expressly states that the released feature contains no LGBTQ content; this zero relies on an authoritative review of the finished release rather than silence in a limited guide. *Sonic the Hedgehog 3* (2024) is 1/5 for Robotnik's single “all possible genders” remark. The checkpoint records the line without inferring an orientation that the film does not establish.

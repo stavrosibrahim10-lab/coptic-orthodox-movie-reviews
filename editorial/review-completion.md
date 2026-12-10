@@ -12,7 +12,7 @@ Snapshot refreshed December 10, 2026 on `editorial/stage-4-completion` for draft
 | Records passing the Studio draft validator | 315 |
 | Records with a source-linked entry in each of six content categories | 314 |
 | Records with one or more open content categories | 1 |
-| Entries without a numeric LGBTQ score in audited files | 264 |
+| Entries without a numeric LGBTQ score in audited files | 261 |
 | Entries with unresolved release screening | 315 |
 | Independently linked screening evidence notes | 315 |
 | Catalog titles without a separate screening evidence file | 0 |
@@ -31,6 +31,8 @@ Canonical reconciliation counts linked evidence records. All 315 have an initial
 The Studio draft validator checks required fields and rubric constraints. The content columns show whether the repository links an observation or an explicitly scoped absence in the six categories. They do not certify that reviewers watched every scene. All 315 release-screening entries remain unresolved; linked notes are limited-scope evidence unless exact full-release coverage is separately established.
 
 The numeric-score column distinguishes the new draft, the prior Studio snapshots in PRs [#13](https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/13) and [#14](https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/14), and the [rolling audit](https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/blob/editorial/lgbtq-audit-rolling/editorial/lgbtq-audit-checkpoint.json). Open scores stay open. Earlier Studio saves were recorded by those audits and did not constitute editorial approval.
+
+December 10 third Marvel pass: *Argylle* is 1/5 for one brief, undeveloped implication; *Kingsman: The Golden Circle* is 2/5 for Elton John's repeated, plot-useful but secondary appearance as himself; and *Thor: Ragnarok* is 0/5 because GLAAD's released-film review expressly found no in-film identity or love-interest references, excluding deleted material. Coverage is 54/315 recorded and 261 open; all 315 final release-screening entries remain unresolved.
 
 December 10 third non-Marvel pass: *Inside Out 2* now has a provisional score of 0/5 from GLAAD's explicit finished-release finding rather than source silence, and *Sonic the Hedgehog 3* has 1/5 for one brief “all possible genders” remark without assigning Robotnik an identity. Coverage is 51/315 recorded and 264 open; all 315 final release-screening entries remain unresolved.
 
