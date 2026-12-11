@@ -14,3 +14,26 @@ test('public signup explicitly says no current mailing, and database is private'
 
 import {renderInterestReceipt,interestFeatures} from '../netlify/functions/_shared/interest-receipt.mjs';
 test('branded receipt introduces five future features in both email formats and does not promise launch',()=>{const {htmlContent,textContent}=renderInterestReceipt();assert.equal(interestFeatures.length,5);for(const [name] of interestFeatures){assert.ok(htmlContent.includes(name));assert.ok(textContent.includes(name));}for(const s of ['THE ORTHODOX LENS','WATCH WITH DISCERNMENT','Stories shape us.','The newsletter has not launched yet','https://theorthodoxlens.org/#browse']){assert.ok(htmlContent.includes(s));assert.ok(textContent.includes(s));}assert.match(htmlContent,/bgcolor="#101d1f"/);assert.match(htmlContent,/#cda86b/);assert.doesNotMatch(htmlContent,/\{\{\s*unsubscribe\s*\}\}/);assert.doesNotMatch(htmlContent,/<script|<form/i);});
+
+
+test('interest popup has a 15-second delay, 3-day dismissal, and preserves a longer submission cooldown',async()=>{
+ const source=await readFile(new URL('../public/newsletter-popup.js',import.meta.url),'utf8');
+ const vm=await import('node:vm');
+ const handlers={},formHandlers={},windowHandlers={};
+ let deadline=0,delay,scheduled,opens=0;
+ const now=Date.UTC(2026,11,11),day=86400000;
+ const button={};
+ const form={addEventListener:(k,v)=>formHandlers[k]=v,querySelector:()=>button};
+ const dialog={open:false,showModal(){this.open=true;opens++;},querySelectorAll:()=>[],querySelector:()=>form,addEventListener:(k,v)=>handlers[k]=v};
+ const document={getElementById:()=>dialog,addEventListener:()=>{},querySelector:()=>null,visibilityState:'visible',activeElement:{matches:()=>false}};
+ const context={document,window:{addEventListener:(k,v)=>windowHandlers[k]=v},location:{pathname:'/',hash:''},localStorage:{getItem:()=>String(deadline),setItem:(k,v)=>{deadline=Number(v);}},Date:{now:()=>now},setTimeout:(fn,ms)=>{scheduled=fn;delay=ms;return 1;},clearTimeout:()=>{},trackAudience:()=>{}};
+ vm.runInNewContext(source.replace(/^import .*$/m,''),context);
+ assert.equal(delay,15000);
+ scheduled();
+ assert.equal(opens,1);
+ assert.equal(deadline,now+3*day);
+ formHandlers.submit();
+ assert.equal(deadline,now+30*day);
+ handlers.close();
+ assert.equal(deadline,now+30*day);
+});
