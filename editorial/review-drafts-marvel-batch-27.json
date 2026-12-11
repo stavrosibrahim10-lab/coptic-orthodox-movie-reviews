@@ -119,11 +119,32 @@
           "absence_verified": false
         },
         "spiritual_material": {
-          "status": "unverified",
-          "findings": [],
-          "evidence": [],
+          "status": "specific_findings_verified",
+          "findings": [
+            "Dr. Mills explains that Steve's father developed FLAG from his own adrenal cells as a synthetic super-hormone. Steve's enhanced abilities are attributed to experimental science, not to magic, prayer or a religious rite. This finding concerns the origin of the powers only, not film-wide absence of religious material."
+          ],
+          "evidence": [
+            {
+              "provider": "Forever Dreaming posted dialogue transcript",
+              "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=144735",
+              "scope": "external_guide",
+              "checked_at": "2026-12-11"
+            },
+            {
+              "provider": "Apple TV release synopsis (1979, 97 minutes)",
+              "url": "https://tv.apple.com/us/movie/captain-america/umc.cmc.17u2yj7eca7ko35qfw5exr28u",
+              "scope": "external_guide",
+              "checked_at": "2026-12-11"
+            },
+            {
+              "provider": "Marc Allie review of the DVD release",
+              "url": "https://marcallie.com/2016/05/11/movie-review-captain-america-1979-tv-movie/",
+              "scope": "external_guide",
+              "checked_at": "2026-12-11"
+            }
+          ],
           "absence_verified": false,
-          "next_step": "Check references to Steve’s father and any religious imagery; family legacy alone is insufficient evidence."
+          "next_step": "Compare the posted dialogue with the selected released master and inspect all background imagery before claiming film-wide coverage."
         },
         "violence": {
           "status": "specific_findings_verified",
