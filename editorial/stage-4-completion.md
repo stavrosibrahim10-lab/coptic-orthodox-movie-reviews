@@ -2,6 +2,16 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; all 315 now have a Stage 4 evidence audit. Release screening and owner acceptance remain open. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 10 sixth direct non-Marvel theatrical survey batch
+
+Eleven genuinely open non-Marvel records received provisional descriptive prominence scores of 0/5: *The Secret Life of Pets*, *Sing*, *Kubo and the Two Strings*, *Ralph Breaks the Internet*, *Encanto*, *Raya and the Last Dragon*, *Sing 2*, *Puss in Boots: The Last Wish*, *The Bad Guys*, *Minions: The Rise of Gru*, and *Sonic the Hedgehog 2*. GLAAD's systematic 2016, 2018, 2021 and 2022 released-slate surveys fully account for the relevant Universal, Focus, Disney and Paramount inclusive titles; these eleven are outside those enumerated sets. This is affirmative survey coverage, not absence inferred from a limited parental guide.
+
+The checkpoint preserves exact-edition distinctions and the existing scene context. A fictional kiss sight gag, Raya/Namaari subtext, a disguise, isolated comic dialogue, admiration, family relationships and an actor's external interpretation are not converted into identity claims. Each number describes confirmed narrative prominence only, does not treat identity as harmful, does not change an overall moral verdict and remains `release_reconciled: false`.
+
+Numerical coverage moves from 119/315 to 130/315, leaving 185 open. All 315 final independent release-screening entries remain unresolved. This run adds 11 supported assessments, 39 short of this worker's 50-per-day target. Completing the remaining 185 numerical assessments plus exact-master independent clearance by the end of December 11 remains at severe evidence risk; the December 12 owner-review target cannot be represented as ready while these gates remain open.
+
+Validation: the generator produced the 315-row ledger identically twice; all IDs are unique; no checkpoint numerical ID is duplicated; and all 11 changed rows read back as 0/5 `rolling_proposal` entries. The available suite remains 27/30. The unchanged failures are Studio registration returning 119 instead of 1, the legacy library fixture returning 202 instead of 201, and the interpretation-display position assertion. Exact cinema/home comparisons, complete captions and complete visual reviews remain blockers for final clearance, not for these provisional survey-supported numbers.
+
 ## December 10 fifth direct theatrical survey batch
 
 December 10 fifth direct batch: Monsters University, The Amazing Spider-Man 2, X-Men: Days of Future Past, The Amazing Spider-Man, Men in Black 3 received provisional descriptive representation assessments supported by systematic 2012–2014 released-film surveys and title-specific evidence. Coverage 114 → 119/315, leaving 196 open. All 315 final independent release-screening entries remain unresolved. No moral verdict changes; no full-film absence certification. Reconciled affected TSV rows directly; generator and full tests not executed here.

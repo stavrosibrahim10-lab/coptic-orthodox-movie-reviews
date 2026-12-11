@@ -12,7 +12,7 @@ Snapshot refreshed December 10, 2026 on `editorial/stage-4-completion` for draft
 | Records passing the Studio draft validator | 315 |
 | Records with a source-linked entry in each of six content categories | 314 |
 | Records with one or more open content categories | 1 |
-| Entries without a numeric LGBTQ score in audited files | 196 |
+| Entries without a numeric LGBTQ score in audited files | 185 |
 | Entries with unresolved release screening | 315 |
 | Independently linked screening evidence notes | 315 |
 | Catalog titles without a separate screening evidence file | 0 |
@@ -31,6 +31,8 @@ Canonical reconciliation counts linked evidence records. All 315 have an initial
 The Studio draft validator checks required fields and rubric constraints. The content columns show whether the repository links an observation or an explicitly scoped absence in the six categories. They do not certify that reviewers watched every scene. All 315 release-screening entries remain unresolved; linked notes are limited-scope evidence unless exact full-release coverage is separately established.
 
 The numeric-score column distinguishes the new draft, the prior Studio snapshots in PRs [#13](https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/13) and [#14](https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/14), and the [rolling audit](https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/blob/editorial/lgbtq-audit-rolling/editorial/lgbtq-audit-checkpoint.json). Open scores stay open. Earlier Studio saves were recorded by those audits and did not constitute editorial approval.
+
+December 10 sixth direct non-Marvel batch: *The Secret Life of Pets*, *Sing*, *Kubo and the Two Strings*, *Ralph Breaks the Internet*, *Encanto*, *Raya and the Last Dragon*, *Sing 2*, *Puss in Boots: The Last Wish*, *The Bad Guys*, *Minions: The Rise of Gru*, and *Sonic the Hedgehog 2* received provisional 0/5 descriptive representation assessments. Each zero comes from a systematic released-slate survey that fully accounts for the relevant distributor's inclusive titles, combined with exact-edition or title-specific evidence; none comes from silence in a limited guide. Ambiguous subtext, disguise, jokes, performer interpretation and relationship scenes remain recorded without identity inference. Coverage moves 119 → 130/315, leaving 185 open; all 315 final release-screening entries remain unresolved.
 
 December 10 fifth non-Marvel pass: *Coco*, *Cars 3*, *Incredibles 2* and *Frozen II* are provisionally 0/5 from affirmative systematic or film-specific released-feature findings, not guide silence. *Toy Story 4* is 1/5 for a brief background family scene. The checkpoint separates a real person's off-screen biography and audience interpretation from what the finished film establishes, records edition differences and leaves complete-caption, visual and master comparisons open. Coverage is 75/315 recorded and 240 open; all 315 final release-screening entries remain unresolved.
 
