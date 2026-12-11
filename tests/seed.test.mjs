@@ -62,3 +62,23 @@ test('environment requires an HTTPS Supabase project URL and both key types',()=
  try{process.env.SUPABASE_URL='http://example.com';process.env.SUPABASE_PUBLISHABLE_KEY='sb_publishable_demo';process.env.SUPABASE_SECRET_KEY='sb_secret_demo';assert.equal(environment().ready,false);
  process.env.SUPABASE_URL='https://example.supabase.co';assert.equal(environment().ready,true)}finally{for(const [k,v] of Object.entries(old))if(v===undefined)delete process.env[k];else process.env[k]=v}
 });
+
+
+test('Zero A.D. has a provisional sourced review and all six content categories',()=>{
+ const review=supplementalReviews.find(r=>r.id==='film-zero-ad-the-birth-of-christ-2026');
+ assert.ok(review);
+ assert.equal(validateReview(review),review);
+ assert.equal(review.verdict,'edifying');
+ assert.equal(review.age,'16+');
+ assert.equal(review.theologicalApproval,'pending');
+ assert.equal(review.themes.find(t=>t.name==='LGBTQ Themes & Messaging').score,null);
+ assert.ok(review.biblicalParallels.length>=4);
+ assert.ok(review.patristic.url.startsWith('https://'));
+ const categories=supplementalContentEvidenceById[review.id].content_categories;
+ for(const category of ['sexual_content','language','violence','spiritual_material','substance_use','moral_themes']){
+   assert.ok(categories[category].findings.length);
+   assert.ok(categories[category].evidence.every(item=>item.url.startsWith('https://')));
+   assert.equal(categories[category].absence_verified,false);
+ }
+ assert.equal(categories.language.status,'source_reports_not_present');
+});
