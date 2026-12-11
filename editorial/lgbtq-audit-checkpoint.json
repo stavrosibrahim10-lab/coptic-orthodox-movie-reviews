@@ -3450,6 +3450,175 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 27,
+      "date": "2026-12-11",
+      "stage4_batch": "Direct non-Marvel theatrical transcript and scene-inventory reconciliation",
+      "films": [
+        {
+          "movie_id": "film-ratatouille-2007",
+          "title": "Ratatouille",
+          "year": 2007,
+          "edition": "Original 2007 theatrical feature; BBFC records 111m01s cinema and a shorter 106m28s home submission.",
+          "proposed_score": 0,
+          "observation": "The complete released-dialogue transcript and theatrical scene inventory document Linguini and Colette's courtship, several woman/man kisses, a love declaration, body humor and paternity dialogue. They do not identify a confirmed LGBTQ character, relationship or literal identity statement in the reviewed theatrical evidence.",
+          "rationale": "Provisional zero for confirmed narrative representation from complete dialogue and detailed theatrical scene coverage, not silence in a limited guide. The documented courtship remains factual context and is not treated as identity evidence or harm.",
+          "source_scope": "BBFC exact-release records, complete released-dialogue transcript and detailed theatrical sex/nudity inventory; exact catalog-master synchronization and complete independent background-visual review remain open.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/ratatouille-q29sbgvjdglvbjpwwc0znjkzmju",
+            "https://transcripts.simpleremix.com/script.php/ratatouille-2007-1bcK",
+            "https://kids-in-mind.com/r/ratatouille.htm"
+          ],
+          "remaining_uncertainty": "Pin the 111m01s cinema or 106m28s home master, synchronize the transcript and review complete visuals before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "bbfc-2006-cars",
+          "title": "Cars",
+          "year": 2006,
+          "edition": "Original 2006 theatrical feature; BBFC records a 121m05s UK cinema submission while the detailed feature inventory reports approximately 116 minutes.",
+          "proposed_score": 0,
+          "observation": "The complete released-dialogue transcript and theatrical inventory cover Lightning and Sally's flirting and drive, a cheek kiss, dinner invitation, female fans, a married car couple, a comic chassis-flashing gag and tattoo admiration. They do not identify a confirmed LGBTQ character, relationship or literal identity statement in the reviewed evidence.",
+          "rationale": "Provisional zero for confirmed representation from complete dialogue and detailed theatrical scene coverage. Ordinary affection, marriage and car-themed body humor are recorded consistently and are not treated as identity evidence or harm.",
+          "source_scope": "BBFC cinema record, complete released-dialogue transcript and detailed theatrical scene inventory; the UK submission/feature runtime difference and complete background visuals remain open.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/cars-q29sbgvjdglvbjpwwc00mtc2mjc",
+            "https://transcripts.simpleremix.com/script.php/cars-2006-1KWR",
+            "https://kids-in-mind.com/c/cars.htm"
+          ],
+          "remaining_uncertainty": "Pin the catalog master and determine whether its runtime includes the accompanying short, then synchronize dialogue and review complete visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "bbfc-2009-up",
+          "title": "Up",
+          "year": 2009,
+          "edition": "Original 2009 theatrical feature; BBFC records distinct 2D and 3D cinema submissions and a 92m08s feature-only home record.",
+          "proposed_score": 0,
+          "observation": "The complete dialogue transcript and theatrical inventory document Carl and Ellie's marriage through hand-holding, embraces, a kiss and lifelong companionship, followed by Carl's widowhood. They do not identify a confirmed LGBTQ character, relationship or literal identity statement in the reviewed evidence.",
+          "rationale": "Provisional zero for confirmed representation based on full dialogue and detailed theatrical scene coverage. Carl and Ellie's marriage is preserved under the same descriptive standard and is not classified as harmful.",
+          "source_scope": "BBFC 2D/3D cinema and home records, complete released-dialogue transcript and detailed theatrical scene inventory; exact master synchronization and complete visual review remain open.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/up-q29sbgvjdglvbjpwwc00mja2nde",
+            "https://transcripts.simpleremix.com/script.php/up-2009-4P01",
+            "https://kids-in-mind.com/u/up.htm"
+          ],
+          "remaining_uncertainty": "Pin the catalog's feature-only 2D/3D master, synchronize the transcript and review complete background visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "batch1-2004-the-incredibles",
+          "title": "The Incredibles",
+          "year": 2004,
+          "edition": "Original 2004 theatrical feature; BBFC records feature and presentation submissions, while the detailed theatrical inventory separately identifies the accompanying short.",
+          "proposed_score": 0,
+          "observation": "The released screenplay/transcript and theatrical inventory cover Bob and Helen's marriage, kisses, flirting, marital suspicion, a teenage girl's crush and sexualized clothing. They do not identify a confirmed LGBTQ character, relationship or literal identity statement in the feature evidence.",
+          "rationale": "Provisional zero for confirmed representation from feature-wide dialogue plus detailed theatrical scene coverage, not guide silence. Marriage, flirtation and attraction remain neutral factual context.",
+          "source_scope": "BBFC release records, released-feature screenplay/transcript and detailed theatrical inventory; the feature-versus-short presentation runtime and complete visual synchronization remain open.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/the-incredibles-q29sbgvjdglvbjpwwc0znty5mze",
+            "https://imsdb.com/scripts/Incredibles%2C-The.html",
+            "https://kids-in-mind.com/i/incredibles.htm"
+          ],
+          "remaining_uncertainty": "Pin the catalog's feature-only master, exclude the accompanying short unless cataloged, and review complete released-cut visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "batch1-2003-finding-nemo",
+          "title": "Finding Nemo",
+          "year": 2003,
+          "edition": "Original 2003 theatrical feature; BBFC records 96m22s original home and 96m41s later 2D/3D home masters.",
+          "proposed_score": 0,
+          "observation": "The complete released-dialogue transcript and detailed theatrical inventory cover Marlin and Coral as Nemo's parents and otherwise report no sexual or romantic presentation. They do not identify a confirmed LGBTQ character, relationship or literal identity statement in the reviewed feature evidence.",
+          "rationale": "Provisional zero for confirmed narrative representation from complete dialogue and a scene inventory that expressly rates sexual content at zero, rather than absence inferred from unrelated source silence.",
+          "source_scope": "BBFC original and later 2D/3D home records, complete released-dialogue transcript and detailed theatrical content inventory; exact master and background visuals remain open.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/finding-nemo-q29sbgvjdglvbjpwwc0znjmwndm",
+            "https://transcripts.simpleremix.com/script.php/finding-nemo-2003-17L5",
+            "https://kids-in-mind.com/f/findingnemo.htm"
+          ],
+          "remaining_uncertainty": "Pin the 96m22s original or 96m41s later master, synchronize the transcript and review complete visuals before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "batch1-2010-tangled",
+          "title": "Tangled",
+          "year": 2010,
+          "edition": "Original 2010 theatrical feature; BBFC records a 100m08s 2D cinema submission.",
+          "proposed_score": 0,
+          "observation": "The complete released-dialogue transcript and theatrical inventory document Rapunzel and Eugene's developing romance, embraces and kisses, the King and Queen's marriage, tavern presentation and a comic Cupid costume. They do not identify a confirmed LGBTQ character, relationship or literal identity statement in the reviewed release.",
+          "rationale": "Provisional zero for confirmed representation based on complete dialogue and detailed theatrical scene coverage. Romance, family structure and costume comedy remain factual context and are not treated as identity evidence or harm.",
+          "source_scope": "BBFC 100m08s cinema record, complete released-dialogue transcript and detailed theatrical scene inventory; exact catalog synchronization and complete visuals remain open.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/tangled-q29sbgvjdglvbjpwwc00mje1ndc",
+            "https://transcripts.simpleremix.com/script.php/tangled-2010-1fby",
+            "https://kids-in-mind.com/t/tangled.htm"
+          ],
+          "remaining_uncertainty": "Pin the catalog to the 100m08s cinema master or identified home equivalent and review complete visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "batch1-2010-toy-story-3",
+          "title": "Toy Story 3",
+          "year": 2010,
+          "edition": "Original 2010 theatrical feature; BBFC records 98m15s/98m20s 2D home and 98m16s 3D home versions.",
+          "proposed_score": 1,
+          "observation": "Ken is teased as a 'girl's toy,' rejects that label, displays and models an extensive wardrobe for Barbie, and is later impersonated by Barbie in his astronaut outfit. These brief gender-role jokes and costume scenes do not establish Ken's orientation or gender identity; Ken and Barbie's courtship remains the developed relationship.",
+          "rationale": "A provisional 1 records several brief gender-role presentation jokes with limited narrative prominence. Clothing, fashion interest and teasing are not converted into an identity claim, advocacy finding or moral harm.",
+          "source_scope": "BBFC 2D/3D release records, complete released-dialogue transcript, detailed theatrical scene inventory and exact scene transcript; final master synchronization and complete visual review remain open.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/toy-story-3-q29sbgvjdglvbjpwwc00nzawoty",
+            "https://movies.fandom.com/wiki/Toy_Story_3/Transcript",
+            "https://kids-in-mind.com/t/toystory3.htm",
+            "https://clip.cafe/toy-story-3-2010/ken-all-right-place-your-bets/"
+          ],
+          "remaining_uncertainty": "Pin the catalog's 2D or 3D master and review the complete visuals before final independent clearance; no identity should be inferred from costume or stereotype.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "bbfc-2001-shrek",
+          "title": "Shrek",
+          "year": 2001,
+          "edition": "Original 2001 theatrical feature; BBFC records 90m01s and 90m19s cinema submissions plus materially shorter home variants.",
+          "proposed_score": 1,
+          "observation": "The Big Bad Wolf appears in grandmother's nightgown and cap while occupying Shrek's bed, continuing the Little Red Riding Hood disguise as a visual joke. The feature does not state an orientation or gender identity for the character; Shrek and Fiona's romance and Donkey and Dragon's flirtation are the developed relationships.",
+          "rationale": "A provisional 1 records a brief recurring-in-the-feature gender-presentation image whose relevance depends on interpretation. Fairy-tale clothing is not treated as proof of identity, advocacy or harm.",
+          "source_scope": "BBFC cinema/home version records, complete released-dialogue transcript, detailed theatrical scene inventory and film-specific scene description; exact catalog master and complete visuals remain open.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/shrek-q29sbgvjdglvbjpwwc0zndmxnte",
+            "https://shrek.fandom.com/wiki/Shrek_(film)/Transcript",
+            "https://kids-in-mind.com/s/shrek_2001.htm",
+            "https://zooscope.group.shef.ac.uk/shrek-dir-andrew-adamson-vicky-jenson-dreamworks-pictures-2001/"
+          ],
+          "remaining_uncertainty": "Pin the catalog's cinema or home master and review complete visuals before final clearance; do not infer identity from the fairy-tale disguise.",
+          "verdict_effect": "None; descriptive prominence only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
