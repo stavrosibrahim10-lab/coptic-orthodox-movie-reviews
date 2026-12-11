@@ -2,6 +2,16 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; all 315 now have a Stage 4 evidence audit. Release screening and owner acceptance remain open. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 10 seventh direct non-Marvel animated/family survey batch
+
+Nine genuinely open non-Marvel records received provisional descriptive prominence scores of 0/5: *Dog Man*, *The Bad Guys 2*, *In Your Dreams*, *KPop Demon Hunters*, *Smurfs*, *The SpongeBob Movie: Search for SquarePants*, *Lilo & Stitch*, *How to Train Your Dragon*, and *Gabby's Dollhouse: The Movie*. GLAAD's systematic 2025 survey covers 225 theatrical and direct-to-streaming films from ten major distributors and reports zero inclusive titles among all 19 animated/family releases. Official platform, studio, classification and guide records establish the selected titles' 2025 family/animated scope and preserve their relevant edition distinctions. This is affirmative category-wide survey coverage, not absence inferred from a limited parental guide.
+
+The checkpoint preserves the existing title-specific context: kisses, flirting, crushes, family structures, supportive affection, friendship, lyrics, body humor and an ambiguous attraction joke. None is converted into identity, advocacy or harm. Each number describes confirmed narrative prominence only, does not change an overall moral verdict and remains `release_reconciled: false`.
+
+Numerical coverage moves from 140/315 to 149/315, leaving 166 open. Non-Marvel coverage moves from 82/202 to 91/202, leaving 111 open. All 315 final independent release-screening entries remain unresolved. This run adds nine supported assessments, 41 short of this worker's 50-per-day target. Completing the remaining 166 numerical assessments plus exact-master independent clearance by the end of December 11 remains at severe evidence risk; the December 12 owner-review target cannot be represented as ready while these gates remain open.
+
+Validation: the generator produced the 315-row ledger identically twice; all IDs are unique; no checkpoint numerical ID is duplicated; and all nine changed rows read back as 0/5 `rolling_proposal` entries. Exact cinema/home comparisons, complete captions and complete visual reviews remain blockers for final clearance, not for these provisional survey-supported numbers.
+
 ## December 10 sixth direct Marvel theatrical survey batch
 
 Ten genuinely open Marvel records received provisional descriptive prominence scores of 0/5: *Venom*, *Men in Black: International*, *Black Widow*, *Shang-Chi and the Legend of the Ten Rings*, *Spider-Man: No Way Home*, *Kraven the Hunter*, *Madame Web*, *Venom: The Last Dance*, *Captain America: Brave New World*, and *Thunderbolts\**. GLAAD's systematic 2018, 2019, 2021, 2024 and 2025 released-slate surveys fully account for the relevant Sony and Disney inclusive titles; these ten are outside those enumerated sets. This is affirmative survey coverage, not absence inferred from a limited parental guide.
