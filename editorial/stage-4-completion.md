@@ -2,6 +2,16 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; all 315 now have a Stage 4 evidence audit. Release screening and owner acceptance remain open. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 11 eighth direct non-Marvel theatrical survey batch
+
+Five genuinely open non-Marvel records received provisional descriptive prominence scores of 0/5: *The Croods: A New Age*, *Ron's Gone Wrong*, *Vivo*, *The Lord of the Rings: The War of the Rohirrim*, and *Superman*. GLAAD's systematic 2020, 2021, 2024 and 2025 released-slate surveys fully account for the relevant Universal, Disney, Sony and Warner Bros. theatrical releases and identify the inclusive titles; these five are outside those enumerated sets. This is affirmative released-slate coverage, not absence inferred from a limited parental guide.
+
+The checkpoint preserves the existing title-specific context: kisses, courtship, widowhood, friendship, marriage dialogue, female companionship and an established heterosexual couple. None is converted into identity, advocacy or harm. Each number describes confirmed narrative prominence only, does not change an overall moral verdict and remains `release_reconciled: false`.
+
+Numerical coverage moves from 153/315 to 158/315, leaving 157 open. Non-Marvel coverage moves from 91/202 to 96/202, leaving 106 open. All 315 final independent release-screening entries remain unresolved. This run adds five supported assessments, 45 short of this worker's 50-per-day target. Completing the remaining 157 numerical assessments plus exact-master independent clearance by the end of December 11 remains at severe evidence risk; the December 12 owner-review target cannot be represented as ready while these gates remain open.
+
+Validation: the generator produced the 315-row ledger identically twice; all IDs are unique; no checkpoint numerical ID is duplicated; and all five changed rows read back as 0/5 `rolling_proposal` entries. Exact catalog-master comparison, complete captions and complete visual review remain blockers for final clearance, not for these provisional survey-supported numbers.
+
 ## December 10 seventh direct Marvel theatrical survey batch
 
 Four genuinely open Marvel records received provisional descriptive prominence scores. *The Avengers* and *Iron Man 3* are 1/5 because GLAAD's systematic 2012 and 2013 released-film reviews identify Thomas Roberts appearing as himself for approximately eight seconds and two seconds, respectively. *The Wolverine* and *Fantastic Four* (2015) are 0/5 because GLAAD's complete 2013 and 2015 20th Century Fox slate reviews enumerate the inclusive films and exclude these titles. This is affirmative survey coverage, not absence inferred from a limited parental guide.

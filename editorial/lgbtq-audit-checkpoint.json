@@ -2791,6 +2791,93 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 23,
+      "date": "2026-12-11",
+      "stage4_batch": "Direct non-Marvel 2020, 2021, 2024 and 2025 theatrical survey reconciliation",
+      "films": [
+        {
+          "movie_id": "catalog-2020-thecroodsanewage",
+          "title": "The Croods: A New Age",
+          "year": 2020,
+          "edition": "Original 2020 US English theatrical release; the exact catalog playback master remains unverified.",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2020 survey reviewed Universal's complete qualifying US theatrical slate, including DreamWorks Animation releases, and identifies Freaky as the studio's sole inclusive title; The Croods: A New Age is outside that complete set. Existing title-specific evidence records Eep and Guy kissing and the director's decision to develop Eep and Dawn as friends rather than a love triangle.",
+          "rationale": "Provisional zero for confirmed character representation in the surveyed theatrical release, not silence in a parental guide. The heterosexual kiss and the girls' friendship remain factual relationship context; neither friendship nor identity is treated as harm, and the number is not a moral verdict.",
+          "source_scope": "Systematic 2020 major-studio theatrical survey plus a director interview and two detailed film-specific guides; exact catalog master and complete caption/visual comparison remain open.",
+          "sources": ["https://media.glaad.org/wp-content/uploads/2021/12/10064136/GLAAD-2021-STUDIO-RESPONSIBILITY-INDEX_0-91d.pdf", "https://kids-in-mind.com/c/croods-a-new-age-parents-guide-movie-review-rating.htm", "https://www.animationscoop.com/interview-director-joel-crawford-on-the-croods-a-new-age/", "https://raisingchildren.net.au/guides/movie-reviews/croods%2C-the-a-new-age"],
+          "remaining_uncertainty": "Pin the exact catalog theatrical master and review complete captions and visuals before final independent clearance; retain the girls' outing, parental matchmaking and closing scenes as explicit review targets.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2021-ronsgonewrong",
+          "title": "Ron's Gone Wrong",
+          "year": 2021,
+          "edition": "Original 2021 English-language theatrical animated feature; BBFC lists approximately 103 minutes while Common Sense Media and Apple TV list 106–107 minutes.",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2021 Disney theatrical survey reviewed all 12 qualifying releases and identifies Eternals, Free Guy, Jungle Cruise, West Side Story and The King's Man as the five inclusive titles; Ron's Gone Wrong is outside that complete set. Existing evidence identifies Barney's friendship with Ron as the central relationship and documents his father, grandmother, peer bullying and technology-mediated social relationships.",
+          "rationale": "Provisional zero for confirmed character representation within the complete theatrical-slate accounting, not a guide's category silence. Friendship, family and bullying remain factual narrative context; the number is not a complete visual-inventory certification or moral verdict.",
+          "source_scope": "Systematic 2021 major-studio theatrical survey plus BBFC, Apple TV, Australian classification and detailed film-specific guides; runtime mismatch and complete caption/visual review remain open.",
+          "sources": ["https://assets.glaad.org/m/1cc13086373985a9/original/GLAAD-2022-Studio-Responsibility-Index.pdf", "https://www.bbfc.co.uk/release/rons-gone-wrong-q29sbgvjdglvbjpwwc01mze0mjy", "https://www.commonsensemedia.org/movie-reviews/rons-gone-wrong", "https://tv.apple.com/us/movie/rons-gone-wrong/umc.cmc.75t5f0e7lid2rslfho07lgbrx", "https://www.classification.gov.au/titles/rons-gone-wrong"],
+          "remaining_uncertainty": "Resolve the 103/106–107-minute edition discrepancy and review the exact catalog master's complete captions and visuals before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2021-vivo",
+          "title": "Vivo",
+          "year": 2021,
+          "edition": "2021 English-language animated feature; BBFC records 95-minute cinema and 92- and 95-minute streaming submissions, while Common Sense Media lists 103 minutes.",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2021 Sony theatrical survey reviewed all 15 qualifying releases and identifies A Journal for Jordan and Our Ladies as the studio's two inclusive titles; Vivo is outside that complete set. Existing evidence records Andrés's unspoken love for Marta and love song, Rosa's widowhood and the spoonbills' courtship.",
+          "rationale": "Provisional zero for confirmed character representation within the complete Sony theatrical-slate accounting, not guide silence. The human and animal romances remain factual narrative context; the number is not a complete visual-inventory certification or moral verdict.",
+          "source_scope": "Systematic 2021 major-studio theatrical survey plus BBFC edition records and a detailed film-specific guide; runtime mismatch and complete caption/visual review remain open.",
+          "sources": ["https://assets.glaad.org/m/1cc13086373985a9/original/GLAAD-2022-Studio-Responsibility-Index.pdf", "https://www.bbfc.co.uk/release/vivo-q29sbgvjdglvbjpwwc01mziwmjc", "https://www.commonsensemedia.org/movie-reviews/vivo"],
+          "remaining_uncertainty": "Identify the catalog cut, resolve the 92-, 95- and 103-minute listings and review complete captions and visuals before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2024-thelordoftheringsthewaroftherohirrim",
+          "title": "The Lord of the Rings: The War of the Rohirrim",
+          "year": 2024,
+          "edition": "2024 English-language animated theatrical feature; BBFC lists approximately 134-minute 2D versions, while a guide's 172-minute listing remains unreconciled.",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2024 Warner Bros. survey tracked ten theatrical and five Max releases and identifies Trap as the sole inclusive theatrical title; The War of the Rohirrim is outside that complete set. Existing evidence records marriage discussion, Héra saying she does not plan to marry a man and her longtime female friend joining her travels, without inferring a romance or identity from friendship.",
+          "rationale": "Provisional zero for confirmed character representation in the surveyed theatrical release, not source silence. Marriage dialogue and female companionship remain factual context; no identity is inferred, and the number is not a moral verdict.",
+          "source_scope": "Systematic 2024 Warner Bros. theatrical/streaming survey plus BBFC edition records and two film-specific guides; runtime mismatch and complete caption/visual review remain open.",
+          "sources": ["https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf", "https://www.bbfc.co.uk/release/the-lord-of-the-rings-the-war-of-the-rohirrim-q29sbgvjdglvbjpwwc0xmdizntq4", "https://www.pluggedin.com/movie-reviews/lord-of-the-rings-war-of-the-rohirrim-2024/", "https://www.commonsensemedia.org/movie-reviews/the-lord-of-the-rings-the-war-of-the-rohirrim"],
+          "remaining_uncertainty": "Resolve the approximately 134-minute submissions against the 172-minute guide listing and review complete captions and visuals, including all marriage dialogue and the final departure, before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2025-superman",
+          "title": "Superman",
+          "year": 2025,
+          "edition": "Original 2025 English-language theatrical feature; BBFC lists the 2D/ScreenX feature at 129m14s, consistent with 129-minute platform listings.",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2025 Warner Bros. survey tracked all 14 theatrical and HBO Max releases and identifies Companion, The Parenting, Weapons, Mickey 17 and One Battle After Another as the five inclusive titles; Superman is outside that complete set. Existing evidence records Clark Kent/Superman and Lois Lane as an established couple, their flirting and several kisses, and dialogue questioning whether their relationship can work.",
+          "rationale": "Provisional zero for confirmed character representation within complete distributor-slate accounting, not silence in a limited guide. Clark and Lois's relationship remains factual context and is not treated as harmful; the number is not a complete visual-inventory certification or moral verdict.",
+          "source_scope": "Systematic 2025 major-distributor theatrical/streaming survey plus BBFC, Apple TV and two detailed film-specific guides; complete caption/visual comparison remains open.",
+          "sources": ["https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf", "https://www.bbfc.co.uk/release/superman-q29sbgvjdglvbjpwwc0xmdi2mdaz", "https://www.commonsensemedia.org/movie-reviews/superman", "https://kids-in-mind.com/s/superman-2025-parents-guide-movie-review-rating.htm", "https://tv.apple.com/us/movie/superman/umc.cmc.21bcbvncmlxz9o7gtxlxfe771"],
+          "remaining_uncertainty": "Review complete captions and visuals of the 129m14s catalog master before final independent clearance; preserve all Clark/Lois relationship scenes as separate factual content.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [

@@ -1,6 +1,6 @@
 # Review completion audit
 
-Snapshot refreshed December 10, 2026 on `editorial/stage-4-completion` for draft PR #25.
+Snapshot refreshed December 11, 2026 on `editorial/stage-4-completion` for draft PR #25.
 
 | Check | Films |
 | --- | ---: |
@@ -12,7 +12,7 @@ Snapshot refreshed December 10, 2026 on `editorial/stage-4-completion` for draft
 | Records passing the Studio draft validator | 315 |
 | Records with a source-linked entry in each of six content categories | 314 |
 | Records with one or more open content categories | 1 |
-| Entries without a numeric LGBTQ score in audited files | 162 |
+| Entries without a numeric LGBTQ score in audited files | 157 |
 | Entries with unresolved release screening | 315 |
 | Independently linked screening evidence notes | 315 |
 | Catalog titles without a separate screening evidence file | 0 |
@@ -31,6 +31,8 @@ Canonical reconciliation counts linked evidence records. All 315 have an initial
 The Studio draft validator checks required fields and rubric constraints. The content columns show whether the repository links an observation or an explicitly scoped absence in the six categories. They do not certify that reviewers watched every scene. All 315 release-screening entries remain unresolved; linked notes are limited-scope evidence unless exact full-release coverage is separately established.
 
 The numeric-score column distinguishes the new draft, the prior Studio snapshots in PRs [#13](https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/13) and [#14](https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/14), and the [rolling audit](https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/blob/editorial/lgbtq-audit-rolling/editorial/lgbtq-audit-checkpoint.json). Open scores stay open. Earlier Studio saves were recorded by those audits and did not constitute editorial approval.
+
+December 11 eighth direct non-Marvel batch: *The Croods: A New Age*, *Ron's Gone Wrong*, *Vivo*, *The Lord of the Rings: The War of the Rohirrim*, and *Superman* received provisional 0/5 descriptive prominence assessments. GLAAD's systematic 2020, 2021, 2024 and 2025 released-slate surveys completely account for the relevant Universal, Disney, Sony and Warner Bros. theatrical releases and identify the inclusive titles; these five are outside those sets. Existing kisses, courtship, friendship, marriage dialogue and established heterosexual relationships remain factual context without identity inference. Coverage moves 153 → 158/315, leaving 157 open; non-Marvel coverage moves 91 → 96/202, leaving 106 open. All 315 final release-screening entries remain unresolved.
 
 December 10 seventh direct Marvel batch: *The Avengers* and *Iron Man 3* received provisional 1/5 descriptive prominence assessments for Thomas Roberts's approximately eight-second and two-second appearances as himself in GLAAD's systematic released-film reviews. *The Wolverine* and *Fantastic Four* (2015) received provisional 0/5 assessments because GLAAD's complete 2013 and 2015 Fox slate reviews identify the inclusive titles and exclude these films. Existing flirting, kisses, sexual situations and bedroom context remain factual observations without identity inference. Coverage moves 149 → 153/315, leaving 162 open; Marvel coverage moves 58 → 62/113, leaving 51 open. All 315 final release-screening entries remain unresolved.
 
