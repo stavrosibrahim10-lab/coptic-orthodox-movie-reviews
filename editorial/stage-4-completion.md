@@ -2,6 +2,16 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; all 315 now have a Stage 4 evidence audit. Release screening and owner acceptance remain open. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 10 sixth direct Marvel theatrical survey batch
+
+Ten genuinely open Marvel records received provisional descriptive prominence scores of 0/5: *Venom*, *Men in Black: International*, *Black Widow*, *Shang-Chi and the Legend of the Ten Rings*, *Spider-Man: No Way Home*, *Kraven the Hunter*, *Madame Web*, *Venom: The Last Dance*, *Captain America: Brave New World*, and *Thunderbolts\**. GLAAD's systematic 2018, 2019, 2021, 2024 and 2025 released-slate surveys fully account for the relevant Sony and Disney inclusive titles; these ten are outside those enumerated sets. This is affirmative survey coverage, not absence inferred from a limited parental guide.
+
+The checkpoint preserves exact-edition distinctions and existing scene context. Friendship, sisterhood, family ties, attraction, affection, a fictional symbiote-mediated kiss, alien-pronoun dialogue and critical interpretation are not converted into identity claims. Each number describes confirmed narrative prominence only, does not treat identity as harmful, does not change an overall moral verdict and remains `release_reconciled: false`. *Morbius* remains open because the accessible 2022 Sony report display does not attribute its four Sony Pictures-inclusive titles completely enough to support a safe zero.
+
+Numerical coverage moves from 130/315 to 140/315, leaving 175 open. Marvel coverage moves from 48/113 to 58/113, leaving 55 open. All 315 final independent release-screening entries remain unresolved. This run adds 10 supported assessments, 40 short of this worker's 50-per-day target. Completing the remaining 175 numerical assessments plus exact-master independent clearance by the end of December 11 remains at severe evidence risk; the December 12 owner-review target cannot be represented as ready while these gates remain open.
+
+Validation: the generator produced the 315-row ledger identically twice; all IDs are unique; no checkpoint numerical ID is duplicated; and all ten changed rows read back as 0/5 `rolling_proposal` entries. Exact cinema/home comparisons, complete captions and complete visual reviews remain blockers for final clearance, not for these provisional survey-supported numbers.
+
 ## December 10 sixth direct non-Marvel theatrical survey batch
 
 Eleven genuinely open non-Marvel records received provisional descriptive prominence scores of 0/5: *The Secret Life of Pets*, *Sing*, *Kubo and the Two Strings*, *Ralph Breaks the Internet*, *Encanto*, *Raya and the Last Dragon*, *Sing 2*, *Puss in Boots: The Last Wish*, *The Bad Guys*, *Minions: The Rise of Gru*, and *Sonic the Hedgehog 2*. GLAAD's systematic 2016, 2018, 2021 and 2022 released-slate surveys fully account for the relevant Universal, Focus, Disney and Paramount inclusive titles; these eleven are outside those enumerated sets. This is affirmative survey coverage, not absence inferred from a limited parental guide.
