@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {moviePath,publicSynopsis,reviewStatus,inCollection,warningFinding,shareLinks,escapeHtml} from '../public/discovery.js';
+import {movieSearchMatches,moviePath,publicSynopsis,reviewStatus,inCollection,warningFinding,shareLinks,escapeHtml} from '../public/discovery.js';
 test('movie URLs disambiguate remakes and normalize titles',()=>{
   assert.equal(moviePath({title:'Spider-Man: No Way Home',year:2021}),'/movies/spider-man-no-way-home-2021/');
   assert.notEqual(moviePath({title:'Captain America',year:1979}),moviePath({title:'Captain America',year:1990}));
@@ -44,4 +44,16 @@ test('movie sharing is an icon-only control with an accessible name and status',
   assert.match(html,/<svg aria-hidden="true" focusable="false"/);
   assert.doesNotMatch(html,/data-share-label|>Share</);
   assert.match(html,/role="status" aria-live="polite" aria-atomic="true"/);
+});
+
+test('catalog search tolerates title punctuation and initials without changing movie URLs',()=>{
+ const title='Zero A.D.: The Birth of Christ';
+ for(const query of ['Zero AD','zero a.d.','ZERO AD  ','Zero A. D.','birth of christ','zero ad the birth of christ']){
+   assert.equal(movieSearchMatches(title,query),true,query);
+ }
+ assert.equal(movieSearchMatches('Spider-Man: No Way Home','spider man no way home'),true);
+ assert.equal(movieSearchMatches('Schindler’s List',"Schindler's List"),true);
+ assert.equal(movieSearchMatches('Amélie','amelie'),true);
+ assert.equal(movieSearchMatches(title,'Iron Man'),false);
+ assert.equal(moviePath({title,year:2026}),'/movies/zero-a-d-the-birth-of-christ-2026/');
 });
