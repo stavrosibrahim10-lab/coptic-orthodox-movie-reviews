@@ -1,6 +1,6 @@
 import {curateHome} from './home-curation.js';
 import {trackAudience} from "./audience.js";
-import {movieSlug,moviePath,publicSynopsis,reviewStatus,warningCategories,warningFinding,inCollection,guidanceKey,faithPrompts,newsletter,shareLinks} from './discovery.js';
+import {movieSearchMatches,movieSlug,moviePath,publicSynopsis,reviewStatus,warningCategories,warningFinding,inCollection,guidanceKey,faithPrompts,newsletter,shareLinks} from './discovery.js';
 import {catalogFilmKey, marvelCatalog} from './marvel-catalog.js';
 import {scriptureQuotes,scriptureUrl,isCatenaUrl} from './scripture-quotes.js';
 import {applyFamilyReviewRecommendation, supplementalReviews, supplementalContentEvidenceById} from './family-review-ratings.js';
@@ -153,7 +153,7 @@ function matchesFilters(r){
   if(!inCollection(r,currentCollection))return false;
   if(currentTheme!=='all'&&!(r.themes||[]).some(t=>t.name===currentTheme&&t.type==='positive'&&t.score>0))return false;
   if(currentWarning!=='all'&&!warningFinding(r,currentWarning,supplementalContentEvidenceById[r.contentEvidenceId||r.id]||contentEvidenceById[r.contentEvidenceId||r.id]))return false;
-  if(currentSearch && !hay.includes(currentSearch.toLowerCase())) return false;
+  if(currentSearch && !movieSearchMatches(hay,currentSearch)) return false;
   if(currentVerdict==='pending' && r.verdict) return false;
   if(currentVerdict!=='all' && currentVerdict!=='pending' && r.verdict!==currentVerdict) return false;
   if(currentAge!=='all' && (r.age||'')!==currentAge) return false;
