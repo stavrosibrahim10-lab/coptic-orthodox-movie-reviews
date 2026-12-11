@@ -354,3 +354,80 @@ supplementalContentEvidenceById[cat2003Review.id] = {content_categories:{
   substance_use:cat2003Findings(['Beer and joking references to drinking and smoking.'],cat2003CSM,cat2003PI),
   moral_themes:cat2003Findings(['The children break rules, then share responsibility; their mother expresses trust in Conrad.'],cat2003PI,cat2003CSM)
 }};
+
+
+/* Zero A.D. (2026): release-day source-informed draft; not a direct screening. */
+const zeroAdStudio = source('Angel Studios — official rating and release', 'https://support.angel.com/hc/en-us/articles/44609429754647-Zero-A-D-The-Birth-of-Christ-FAQ');
+const zeroAdPI = source('Plugged In — detailed parent guide', 'https://www.pluggedin.com/movie-reviews/zero-ad-the-birth-of-christ-2026/');
+const zeroAdMG = source('Movieguide — Christian review', 'https://www.movieguide.org/reviews/zero-a-d-the-birth-of-christ.html');
+const zeroAdAB = source('Alberta film classification', 'https://www.alberta.ca/search-movie-ratings.aspx?fid=33931');
+const zeroAdNCR = source('National Catholic Register — Nativity review', 'https://www.ncregister.com/features/zero-a-d-film-review');
+const zeroAdCT = source('Christianity Today — independent review', 'https://www.christianitytoday.com/2026/12/review-zero-a-d/');
+const zeroAdRT = source('Rotten Tomatoes — film metadata', 'https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ');
+const zeroAdIMDB = source('IMDb — parental guide', 'https://www.imdb.com/title/tt34491649/parentalguide/');
+const zeroAdReview = {
+  id:'film-zero-ad-the-birth-of-christ-2026',
+  title:'Zero A.D.: The Birth of Christ',year:2026,genre:'Biblical drama · Historical thriller',
+  runtime:'1h 55m',officialRating:'PG-13',
+  synopsis:'The birth of Jesus threatens Herod’s grip on power. Mary and Joseph face persecution as they seek to protect the Child, while the ruler’s fear brings tragedy to Bethlehem. This dramatic interpretation of the Nativity places the Holy Family’s faith and the suffering of the innocent at the center of a conflict between earthly power and divine hope.',
+  verdict:'edifying',
+  verdictRationale:'The central Christian message is that God enters a wounded world in humility, and that tyranny cannot defeat His saving purpose. Mary’s trust, Joseph’s protection of his family and the courage of those who resist injustice are worth contemplating. The film condemns cruelty rather than celebrating it. Nevertheless, intense violence surrounding the Holy Innocents and invented supernatural encounters require mature discernment. Its creative additions must never be mistaken for Scripture or received Orthodox Tradition. Edifying describes the dominant spiritual direction, not unrestricted family suitability.',
+  age:'16+',
+  ageRationale:'Although the official PG-13 classification and distributor guidance allow younger teens, this site recommends mature viewers aged 16 and older, with parental discretion. Extended child endangerment, bereavement, bloody aftermath, executions and ominous demonic imagery may be particularly distressing for children and sensitive viewers. A gentler Nativity film is preferable for younger family members.',
+  themes:[
+    theme('Faith and obedience to God','positive',5,'affirmed','Mary accepts her calling and Joseph responds to divine guidance despite danger and uncertainty.',zeroAdPI,zeroAdNCR),
+    theme('Incarnation and hope','positive',5,'affirmed','The birth of Christ is presented as hope that earthly tyranny cannot extinguish.',zeroAdNCR,zeroAdCT),
+    theme('Family and responsibility','positive',5,'affirmed','Joseph acts to safeguard Mary and Jesus; the family seeks refuge from persecution.',zeroAdAB,zeroAdNCR),
+    theme('Courage and self-sacrifice','positive',4,'affirmed','Several characters accept personal risk rather than abandon their convictions.',zeroAdPI),
+    theme('Compassion for the suffering','positive',4,'affirmed','The grief of bereaved families is treated seriously, and Mary offers comfort.',zeroAdPI,zeroAdAB),
+    theme('Violence and cruelty','harmful',5,'condemned','The massacre, assaults and bloody consequences of Herod’s persecution dominate the later narrative; the cruelty is portrayed as evil.',zeroAdStudio,zeroAdAB,zeroAdPI),
+    theme('Pride and abuse of power','harmful',5,'condemned','Herod places the preservation of his authority above innocent life.',zeroAdAB,zeroAdCT),
+    theme('Spiritual warfare and disturbing imagery','context',4,'mixed','The film dramatizes spiritual conflict through invented threatening visions and a dark ritual associated with Herod; it presents evil as hostile to God.',zeroAdPI,zeroAdMG),
+    theme('Betrayal and fear','harmful',3,'condemned','A character betrays the Holy Family in an attempt to protect his own child, illustrating the pressure of tyranny.',zeroAdPI,zeroAdAB),
+    theme('Accusation of infidelity','context',1,'descriptive','Joseph initially misunderstands Mary’s pregnancy; the story concerns her innocence, not a depiction of sexual activity.',zeroAdPI),
+    theme('Alcohol in historical context','context',1,'descriptive','Wine is consumed in the historical setting.',zeroAdPI),
+    {name:'LGBTQ Themes & Messaging',type:'context',score:null,portrayal:'unverified',evidence:'The consulted guides do not identify a specific on-screen finding; comprehensive screening is pending. No verified absence claim or numerical score is made.',references:[zeroAdPI,zeroAdMG]}
+  ],
+  warnings:[
+    {name:'Violence and child peril',severity:'Strong',details:'The persecution of Bethlehem’s children, bereaved families and bloody aftermath are sustained and upsetting. Adult violence and animal sacrifice also occur.'},
+    {name:'Spiritual imagery',severity:'Strong',details:'Threatening supernatural visions and invented demonic encounters can be frightening; distinguish cinematic imagery from biblical teaching.'},
+    {name:'Biblical dramatization',severity:'Significant',details:'Invented characters, dialogue and supernatural episodes go beyond Matthew and Luke. Read the Gospel accounts alongside the film.'},
+    {name:'Sexual content',severity:'Brief reference',details:'An accusation of infidelity arises from Joseph’s initial misunderstanding; the consulted guides report no sexual acts or nudity.'},
+    {name:'Alcohol',severity:'Brief',details:'Wine consumption is reported.'}
+  ],
+  reflection:'The Nativity is not simply a sentimental holiday scene. In the Orthodox Church it is the mystery of the eternal Word truly becoming human for our salvation, without ceasing to be God. The Theotokos freely receives God’s call, while Joseph models protective love rather than domination. The suffering of the Holy Innocents reminds us that the world into which Christ comes is wounded by sin. The flight into Egypt also invites Coptic families to remember the Holy Family’s refuge and the duty to welcome those who flee violence. The Gospel is not a guarantee of earthly safety: its hope is Christ’s victory over death. The film’s invented conversations with Satan and imagined visions should be evaluated as artistic choices, not as accounts of the Theotokos handed down by the Church. Read Matthew 1–2 and Luke 1–2, and seek the guidance of your father of confession or parish priest when needed.',
+  scripture:['Luke 1:38','Matthew 1:19–24','Matthew 2:13–18','John 1:14','Hebrews 2:14–15'],
+  themeScripture:{reference:'John 1:14',url:'https://catenabible.com/jn/1/14',connection:'The eternal Word becomes flesh and dwells among us. The central question is not whether Herod can preserve his throne, but how the humility of the Incarnation reveals God’s saving love.'},
+  patristic:{author:'St. Athanasius of Alexandria',work:'On the Incarnation of the Word',section:'8.3',url:'https://www.newadvent.org/fathers/2802.htm',quote:'He takes unto Himself a body, and that of no different sort from ours.',text:'He takes unto Himself a body, and that of no different sort from ours.'},
+  biblicalParallels:[
+    {title:'The free assent of the Theotokos',filmMoment:'Mary accepts her extraordinary vocation amid fear and opposition.',scriptureReference:'Luke 1:38',reflection:'Mary’s willing response to divine grace is a model of faithful cooperation, not passive fatalism. Her imagined experiences in the film should be distinguished from the Annunciation recorded by Luke.',sourceUrl:zeroAdPI.url},
+    {title:'Joseph’s righteousness and care',filmMoment:'Joseph chooses to protect Mary and later follows divine guidance.',scriptureReference:'Matthew 1:19–24',reflection:'Joseph’s righteousness is expressed through mercy and obedience. Family responsibility involves protecting others even when doing so is personally costly.',sourceUrl:zeroAdPI.url},
+    {title:'The Holy Family in Egypt',filmMoment:'Mary, Joseph and Jesus seek refuge in Egypt after Herod’s persecution.',scriptureReference:'Matthew 2:13–15',reflection:'The flight invites Coptic Christians to recall the Holy Family’s refuge and to practice hospitality toward families displaced by danger.',sourceUrl:zeroAdNCR.url},
+    {title:'The Holy Innocents',filmMoment:'Bethlehem’s families suffer under Herod’s decree and mourn their children.',scriptureReference:'Matthew 2:16–18',reflection:'The Church remembers the Holy Innocents, and the Gospel refuses to disguise grief. Christians can lament injustice without surrendering hope in the resurrection.',sourceUrl:zeroAdAB.url}
+  ],
+  questions:[
+    'What does Mary’s response to God teach us about freedom, trust and obedience?',
+    'How does Joseph’s treatment of Mary demonstrate mercy and responsibility?',
+    'What does Herod’s fear of losing power reveal about pride and the abuse of authority?',
+    'How can Christians respond to suffering without pretending that grief is easy?',
+    'Which scenes are actually recorded in Matthew or Luke, and which are cinematic inventions?',
+    'What does the Holy Family’s flight into Egypt mean to Coptic Christians, and how can we welcome displaced families today?',
+    'How does the birth of Christ point toward His death and Resurrection?'
+  ],
+  sources:[zeroAdStudio,zeroAdPI,zeroAdMG,zeroAdAB,zeroAdNCR,zeroAdCT,zeroAdRT,zeroAdIMDB],
+  sourceLinks:[zeroAdStudio,zeroAdPI,zeroAdMG,zeroAdAB,zeroAdNCR,zeroAdCT,zeroAdRT,zeroAdIMDB],
+  isSeed:true,isDemo:false,status:'provisional',featured:true,posterClass:'p3',
+  contentVerification:'partial_external_guidance',theologicalApproval:'pending',checkedAt:'2026-12-11',
+  editorNote:'Release-day review based on published source guidance, not direct viewing. No scene-by-scene verification, comprehensive absence claim or theological approval. Age recommendation uses the site’s established 16+ band.',
+  scoringNote:'Theme scores describe prominence, not moral endorsement; unverified categories remain unscored.'
+};
+supplementalReviews.push(zeroAdReview);
+const zeroAdFindings = (findings,...guides) => findingsCheckedOn(findings,'2026-12-11',...guides);
+supplementalContentEvidenceById[zeroAdReview.id] = {content_categories:{
+  sexual_content:zeroAdFindings(['Joseph initially suspects infidelity because of Mary’s pregnancy. Movieguide reports no sex or nudity.'],zeroAdPI,zeroAdMG),
+  language:{status:'source_reports_not_present',findings:['Plugged In and Movieguide report no profanity; this is not independent absence certification.'],evidence:[zeroAdPI,zeroAdMG].map(g=>({provider:g.label,url:g.url,checked_at:'2026-12-11',scope:'provider_reports_not_present'})),absence_verified:false},
+  violence:zeroAdFindings(['Sustained persecution of children and grieving families, bloody injuries and animal sacrifices.'],zeroAdStudio,zeroAdAB,zeroAdPI),
+  spiritual_material:zeroAdFindings(['The Nativity, divine guidance and spiritual conflict are central; some demonic visions and ritual imagery are fictional elaborations.'],zeroAdPI,zeroAdMG),
+  substance_use:zeroAdFindings(['Characters consume wine.'],zeroAdPI),
+  moral_themes:zeroAdFindings(['Faith, family protection, loyalty, betrayal, grief and abuse of power drive the story.'],zeroAdAB,zeroAdNCR,zeroAdCT)
+},special_advisories:[]};
