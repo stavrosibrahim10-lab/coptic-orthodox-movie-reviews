@@ -2720,6 +2720,77 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 22,
+      "date": "2026-12-10",
+      "stage4_batch": "Direct Marvel 2012, 2013 and 2015 theatrical survey reconciliation",
+      "films": [
+        {
+          "movie_id": "marvel-2012-the-avengers",
+          "title": "The Avengers",
+          "year": 2012,
+          "edition": "Original 2012 theatrical feature, released in the UK as Marvel Avengers Assemble; BBFC records a 142m37s 3D cinema submission and shorter later records.",
+          "proposed_score": 1,
+          "observation": "GLAAD's systematic 2012 Disney survey identifies The Avengers as the studio's only inclusive release and records out MSNBC anchor Thomas Roberts appearing as himself for roughly eight seconds while reporting on the alien invasion. The report characterizes the appearance as an easily missed cameo that depends on viewers recognizing the public figure.",
+          "rationale": "Provisional 1/5 for a seconds-long on-air cameo with no sustained character arc. This records affirmative released-film evidence rather than inference, does not classify identity as harmful and is not a moral verdict.",
+          "source_scope": "Systematic 2012 major-studio survey plus BBFC edition classification and a detailed film-specific guide; exact catalog master and complete caption/visual comparison remain open.",
+          "sources": ["https://media.glaad.org/wp-content/uploads/2013/08/25203504/GLAAD_2013_SRI-51f.pdf", "https://www.bbfc.co.uk/release/marvel-avengers-assemble-q29sbgvjdglvbjpwwc00mjg4ndy", "https://www.commonsensemedia.org/movie-reviews/the-avengers"],
+          "remaining_uncertainty": "Pin the exact catalog theatrical master and verify the complete released-cut captions and visuals before final independent clearance; the cameo duration is the survey's estimate.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2013-iron-man-3",
+          "title": "Iron Man 3",
+          "year": 2013,
+          "edition": "Iron Man 3 (2013), original English-language theatrical feature; exact playback master unverified.",
+          "proposed_score": 1,
+          "observation": "GLAAD's systematic 2013 Disney survey records out MSNBC anchor Thomas Roberts appearing as himself to deliver superhero-related news for about two seconds. Existing film-specific evidence separately records Tony finding two women in the Mandarin's bedroom; it does not establish a relationship between them and is not converted into an identity claim.",
+          "rationale": "Provisional 1/5 for a roughly two-second real-person news cameo. The bedroom setup remains documented without inference; neither identity nor a same-sex relationship is treated as harm, and the number is not a moral verdict.",
+          "source_scope": "Systematic 2013 major-studio survey plus release-period film-specific scene evidence; exact catalog master and complete caption/visual comparison remain open.",
+          "sources": ["https://media.glaad.org/wp-content/uploads/2014/07/25203457/2014_SRI-a6f.pdf", "https://www.deseret.com/2013/5/3/20518978/iron-man-3-3-points-for-parents/", "https://www.imdb.com/title/tt1300854/characters/nm3445312/"],
+          "remaining_uncertainty": "Verify the exact original theatrical master, complete captions and visuals before final independent clearance; retain the bedroom scene as separate contextual content.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2013-the-wolverine",
+          "title": "The Wolverine",
+          "year": 2013,
+          "edition": "Original classified 2013 theatrical feature; BBFC records a 120m54s 3D version. The separately distributed extended or unrated cut remains outside this proposal.",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2013 survey reviewed all 14 qualifying 20th Century Fox theatrical releases and identifies Broken City as the studio's only inclusive film; The Wolverine is outside that complete set. Existing title-specific evidence records kisses, flirting, an implied sexual encounter, a private rendezvous and a dangerous-kiss device without converting ordinary relationship or threat context into an identity claim.",
+          "rationale": "Provisional zero for confirmed character representation in the original theatrical feature based on complete released-slate accounting, not silence in a guide. It preserves the documented relationship and sexual situations, does not certify every incidental visual and is not a moral verdict.",
+          "source_scope": "Systematic 2013 major-studio survey plus BBFC theatrical-edition classification and a detailed film-specific guide; extended-cut and complete caption/visual review remain open.",
+          "sources": ["https://media.glaad.org/wp-content/uploads/2014/07/25203457/2014_SRI-a6f.pdf", "https://www.bbfc.co.uk/release/the-wolverine-q29sbgvjdglvbjpwwc00nzeymjc", "https://www.commonsensemedia.org/movie-reviews/the-wolverine"],
+          "remaining_uncertainty": "Pin the exact catalog theatrical master and review complete captions and visuals before final independent clearance; do not extend this proposal to an extended or unrated cut.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2015-fantastic-four",
+          "title": "Fantastic Four",
+          "year": 2015,
+          "edition": "Original 2015 theatrical feature; BBFC records 99m50s for cinema and 99m58s for home media. A guide's 106-minute listing remains an unresolved metadata mismatch.",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2015 survey reviewed all 17 qualifying 20th Century Fox theatrical releases and identifies Unfinished Business and Victor Frankenstein as the studio's two inclusive films; Fantastic Four is outside that complete set. Existing film-specific evidence records loaded looks and flirting without converting them into an identity claim.",
+          "rationale": "Provisional zero for confirmed character representation in the surveyed theatrical release, not silence in a parental guide. Flirting remains factual context; the number is not a complete visual-inventory certification or moral verdict.",
+          "source_scope": "Systematic 2015 major-studio survey plus BBFC cinema/home edition records and a detailed film-specific guide; runtime mismatch and complete caption/visual review remain open.",
+          "sources": ["https://media.glaad.org/wp-content/uploads/2016/04/10053115/2016_SRI-880.pdf", "https://www.bbfc.co.uk/release/fantastic-four-q29sbgvjdglvbjpwwc0zodu4mdq", "https://www.commonsensemedia.org/movie-reviews/fantastic-four-2015"],
+          "remaining_uncertainty": "Resolve the 99m50s/99m58s BBFC records against the guide's 106-minute listing and review the exact catalog master's complete captions and visuals before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
