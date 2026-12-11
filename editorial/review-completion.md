@@ -12,7 +12,7 @@ Snapshot refreshed December 11, 2026 on `editorial/stage-4-completion` for draft
 | Records passing the Studio draft validator | 315 |
 | Records with a source-linked entry in each of six content categories | 314 |
 | Records with one or more open content categories | 1 |
-| Entries without a numeric LGBTQ score in audited files | 157 |
+| Entries without a numeric LGBTQ score in audited files | 155 |
 | Entries with unresolved release screening | 315 |
 | Independently linked screening evidence notes | 315 |
 | Catalog titles without a separate screening evidence file | 0 |
@@ -31,6 +31,8 @@ Canonical reconciliation counts linked evidence records. All 315 have an initial
 The Studio draft validator checks required fields and rubric constraints. The content columns show whether the repository links an observation or an explicitly scoped absence in the six categories. They do not certify that reviewers watched every scene. All 315 release-screening entries remain unresolved; linked notes are limited-scope evidence unless exact full-release coverage is separately established.
 
 The numeric-score column distinguishes the new draft, the prior Studio snapshots in PRs [#13](https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/13) and [#14](https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/14), and the [rolling audit](https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/blob/editorial/lgbtq-audit-rolling/editorial/lgbtq-audit-checkpoint.json). Open scores stay open. Earlier Studio saves were recorded by those audits and did not constitute editorial approval.
+
+December 11 eighth direct Marvel batch: *Ghost Rider: Spirit of Vengeance* and *Morbius* received provisional 0/5 descriptive prominence assessments. GLAAD's systematic 2012 and 2022 Sony theatrical surveys cover the complete qualifying slates and account for the inclusive titles; these two releases are outside those sets. Existing rear nudity, an implied heterosexual pickup attempt, a Michael/Martine kiss, shirtless presentation and a song lyric remain factual content without identity inference. Coverage moves 158 → 160/315, leaving 155 open; Marvel coverage moves 62 → 64/113, leaving 49 open. All 315 final release-screening entries remain unresolved.
 
 December 11 eighth direct non-Marvel batch: *The Croods: A New Age*, *Ron's Gone Wrong*, *Vivo*, *The Lord of the Rings: The War of the Rohirrim*, and *Superman* received provisional 0/5 descriptive prominence assessments. GLAAD's systematic 2020, 2021, 2024 and 2025 released-slate surveys completely account for the relevant Universal, Disney, Sony and Warner Bros. theatrical releases and identify the inclusive titles; these five are outside those sets. Existing kisses, courtship, friendship, marriage dialogue and established heterosexual relationships remain factual context without identity inference. Coverage moves 153 → 158/315, leaving 157 open; non-Marvel coverage moves 91 → 96/202, leaving 106 open. All 315 final release-screening entries remain unresolved.
 

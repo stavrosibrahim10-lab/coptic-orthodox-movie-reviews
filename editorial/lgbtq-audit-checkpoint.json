@@ -2878,6 +2878,45 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 24,
+      "date": "2026-12-11",
+      "stage4_batch": "Direct Marvel 2012 and 2022 Sony theatrical survey reconciliation",
+      "films": [
+        {
+          "movie_id": "marvel-2011-ghost-rider-spirit-of-vengeance",
+          "title": "Ghost Rider: Spirit of Vengeance",
+          "year": 2011,
+          "edition": "Original Sony/Columbia feature released theatrically in the United States in 2012; AFI and Common Sense Media list 95 minutes. The catalog retains the 2011 production/premiere year.",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2012 survey reviewed all 19 qualifying Sony Columbia theatrical releases and identifies Skyfall, Think Like a Man, 21 Jump Street and That's My Boy as the four inclusive titles; Ghost Rider: Spirit of Vengeance is outside that complete set. Existing evidence separately records brief animated rear nudity and an implied heterosexual pickup attempt without converting either into an identity claim.",
+          "rationale": "Provisional zero for confirmed character representation in the surveyed US theatrical release, not silence in a parental guide. The pickup implication and body-content observation remain factual context; the number is not a complete visual-inventory certification or moral verdict.",
+          "source_scope": "Systematic 2012 Sony Columbia theatrical survey plus AFI release identity, Australian classification and a film-specific guide; territory dating and complete caption/visual comparison remain open.",
+          "sources": ["https://media.glaad.org/wp-content/uploads/2013/08/10053208/GLAAD_2013_SRI-51f.pdf", "https://catalog.afi.com/Film/68409-GHOST-RIDERSPIRITOFVENGEANCE", "https://www.classification.gov.au/titles/ghost-rider-spirit-vengeance-1", "https://www.commonsensemedia.org/movie-reviews/ghost-rider-spirit-of-vengeance"],
+          "remaining_uncertainty": "Retain the catalog's 2011 year while pinning the exact US 2012 theatrical playback master; review complete captions and visuals before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2022-morbius",
+          "title": "Morbius",
+          "year": 2022,
+          "edition": "Original 2022 Sony theatrical feature; BBFC records a 104-minute ScreenX submission and a 100-minute home version, while Common Sense Media lists 104 minutes. This proposal applies to the surveyed theatrical release, not an unverified alternate cut.",
+          "proposed_score": 0,
+          "observation": "GLAAD's systematic 2022 Sony survey reviewed the complete 38-film slate, including 30 theatrical releases, and counted eight inclusive theatrical films across Sony Pictures and Sony Pictures Classics; Morbius is not included in that accounting. Existing evidence records Michael and Martine kissing, shirtless male presentation and a song lyric using the word 'sex' without treating ordinary affection, bodies or lyrics as identity evidence.",
+          "rationale": "Provisional zero for confirmed character representation in the systematically reviewed theatrical release, not parental-guide silence. Kissing, body presentation and the lyric remain factual content; the number is not a complete visual-inventory certification or moral verdict.",
+          "source_scope": "Systematic 2022 Sony theatrical/streaming survey plus BBFC cinema/home records, Australian classification and a detailed film-specific guide; catalog-master reconciliation and complete caption/visual review remain open.",
+          "sources": ["https://assets.glaad.org/m/3235608fa1547fcf/original/GLAAD-2023-Studio-Responsibility-Index.pdf", "https://www.bbfc.co.uk/release/morbius-q29sbgvjdglvbjpwwc00otmzmja", "https://www.classification.gov.au/titles/morbius", "https://www.commonsensemedia.org/movie-reviews/morbius"],
+          "remaining_uncertainty": "Pin the catalog's 104-minute theatrical/ScreenX or 100-minute home master and review complete captions and visuals before final independent clearance; do not extend this proposal to an alternate cut without separate evidence.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [

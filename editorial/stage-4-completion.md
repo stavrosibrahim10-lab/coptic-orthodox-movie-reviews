@@ -2,6 +2,16 @@
 
 Status: in progress. The opening catalog has 315 films, including an original 59-film first-review queue; all 315 now have a Stage 4 evidence audit. Release screening and owner acceptance remain open. The table below fixes the original 59-film scope. The generated review-completion.tsv records current per-film progress.
 
+## December 11 eighth direct Marvel theatrical survey batch
+
+Two genuinely open Marvel records received provisional descriptive prominence scores of 0/5: *Ghost Rider: Spirit of Vengeance* and *Morbius*. GLAAD's systematic 2012 and 2022 Sony released-slate surveys cover the complete qualifying theatrical slates and account for the inclusive titles; neither film is within those sets. This is affirmative released-slate coverage, not absence inferred from a limited parental guide.
+
+The checkpoint preserves the exact-edition limits and existing factual context: brief animated rear nudity, an implied heterosexual pickup attempt, a Michael/Martine kiss, shirtless male presentation and a song lyric using the word “sex.” None is converted into identity, advocacy or harm. Each number describes confirmed narrative prominence only, does not change an overall moral verdict and remains `release_reconciled: false`.
+
+Numerical coverage moves from 158/315 to 160/315, leaving 155 open. Marvel coverage moves from 62/113 to 64/113, leaving 49 open. All 315 final independent release-screening entries remain unresolved. This run adds two supported assessments, 48 short of this worker's 50-per-day target. Completing the remaining 155 numerical assessments plus exact-master independent clearance by the end of December 11 remains at severe evidence risk; the December 12 owner-review target cannot be represented as ready while these gates remain open.
+
+Validation: the generator produced the 315-row ledger identically twice; all IDs are unique; no checkpoint numerical ID is duplicated; and both changed rows read back as 0/5 `rolling_proposal` entries. *Ghost Rider* still requires catalog-year/US-release-master reconciliation, while *Morbius* still requires its 104-minute theatrical/ScreenX versus 100-minute home master to be pinned. Complete captions and complete visuals remain blockers for final clearance, not for these provisional survey-supported numbers.
+
 ## December 11 eighth direct non-Marvel theatrical survey batch
 
 Five genuinely open non-Marvel records received provisional descriptive prominence scores of 0/5: *The Croods: A New Age*, *Ron's Gone Wrong*, *Vivo*, *The Lord of the Rings: The War of the Rohirrim*, and *Superman*. GLAAD's systematic 2020, 2021, 2024 and 2025 released-slate surveys fully account for the relevant Universal, Disney, Sony and Warner Bros. theatrical releases and identify the inclusive titles; these five are outside those enumerated sets. This is affirmative released-slate coverage, not absence inferred from a limited parental guide.
