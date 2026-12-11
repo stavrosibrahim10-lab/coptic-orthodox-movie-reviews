@@ -6,6 +6,18 @@ export function movieSlug(movie){
   return (title||'film')+'-'+String(movie.year||'unknown').replace(/[^a-z0-9]/gi,'');
 }
 export const moviePath=movie=>'/movies/'+movieSlug(movie)+'/';
+
+// Search independently of URL slugs: normalize initials, accents, apostrophes,
+// punctuation, capitalization and whitespace without changing canonical routes.
+export function normalizeMovieSearch(value){
+  return String(value??'').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase()
+    .replace(/\b(?:[a-z]\.\s*)+[a-z]\b\.?/g,initials=>initials.replace(/[\s.]/g,''))
+    .replace(/['’]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+}
+export function movieSearchMatches(haystack,query){
+  return normalizeMovieSearch(haystack).includes(normalizeMovieSearch(query));
+}
+
 // Expand a known short catalog synopsis without overwriting newer editorial copy.
 export function publicSynopsis(movie){
   const synopsis=movie.synopsis||'';
