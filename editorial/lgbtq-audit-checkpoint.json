@@ -3904,6 +3904,223 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 30,
+      "date": "2026-12-11",
+      "stage4_batch": "Even-parity non-Marvel released-feature transcript and scene-inventory reconciliation",
+      "films": [
+        {
+          "movie_id": "film-despicable-me-2010", "title": "Despicable Me", "year": 2010,
+          "edition": "Original 2010 theatrical feature; BBFC and Universal records identify the approximately 95-minute release.",
+          "proposed_score": 0,
+          "observation": "The complete released dialogue and theatrical inventory cover Gru's adoptive-family arc, body humor, an insult comparing a boy to a girl and no developed romance. They do not identify a confirmed LGBTQ character, relationship or literal identity statement.",
+          "rationale": "Provisional zero for confirmed representation from complete dialogue and detailed theatrical scene coverage. The insult and body humor are not converted into identity evidence or harm.",
+          "source_scope": "BBFC/Universal exact-title records, complete dialogue transcript and detailed theatrical inventory; exact master synchronization and complete background-visual review remain open.",
+          "sources": ["https://www.bbfc.co.uk/release/despicable-me-q29sbgvjdglvbjpwwc0xmdezndc1", "https://www.universalpicturesathome.com/movies/despicable-me", "https://www.springfieldspringfield.co.uk/movie_script.php?movie=despicable-me", "https://kids-in-mind.com/d/despicableme.htm"],
+          "remaining_uncertainty": "Pin the exact catalog runtime and review complete released-cut visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "review-theirongiant-1999", "title": "The Iron Giant", "year": 1999,
+          "edition": "Original 1999 theatrical feature; BBFC records an 86m30s 2D cinema submission.",
+          "proposed_score": 0,
+          "observation": "The complete dialogue and theatrical inventory cover brief adult man-woman flirtation, Hogarth's family relationships and Dean's friendship with Hogarth. They do not identify a confirmed LGBTQ character, relationship or literal identity statement.",
+          "rationale": "Provisional zero from complete dialogue and detailed theatrical scene coverage; friendship and flirtation remain factual context and are not treated as identity evidence or harm.",
+          "source_scope": "BBFC 86m30s cinema record, complete released-dialogue transcript and detailed theatrical inventory; later Signature Edition changes and complete background visuals remain outside final clearance.",
+          "sources": ["https://www.bbfc.co.uk/release/the-iron-giant-q29sbgvjdglvbjpwwc00mdg3mjm", "https://transcripts.foreverdreaming.org/viewtopic.php?t=126596", "https://kids-in-mind.com/i/irongiant99.htm"],
+          "remaining_uncertainty": "Pin the original theatrical master, exclude later Signature Edition additions and review complete visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "review-howtotrainyourdragon-2010", "title": "How to Train Your Dragon", "year": 2010,
+          "edition": "Original 2010 animated theatrical feature; live-action adaptations and sequels are excluded.",
+          "proposed_score": 0,
+          "observation": "The final screenplay and theatrical inventory cover Hiccup and Astrid's attraction, kisses and embrace, two boys flirting with Astrid, and family bonds. They do not identify a confirmed LGBTQ character, relationship or literal identity statement in this film.",
+          "rationale": "Provisional zero from a final screenplay plus detailed theatrical scene coverage. Attraction and affection are recorded consistently and are not treated as harm.",
+          "source_scope": "DreamWorks/BBFC exact-title records, February 2010 final screenplay and detailed theatrical inventory; exact 2D/3D master synchronization and background visuals remain open.",
+          "sources": ["https://www.dreamworks.com/movies/how-to-train-your-dragon", "https://www.bbfc.co.uk/release/how-to-train-your-dragon-q29sbgvjdglvbjpwwc00mjmzndc", "https://thescriptsavant.com/pdf/HowToTrainYourDragon.pdf", "https://kids-in-mind.com/h/howtotrainyourdragon.htm"],
+          "remaining_uncertainty": "Pin the catalog's 2D or 3D theatrical/home master and review complete released visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1990-homealone", "title": "Home Alone", "year": 1990,
+          "edition": "Original 1990 theatrical feature; sequels and later edits are excluded. BBFC records a 102m36s cinema submission.",
+          "proposed_score": 0,
+          "observation": "The complete dialogue and film-specific scene coverage document Kevin's parents and extended family, adult man-woman kisses, a gangster-film clip and background suggestive material. They do not identify a confirmed LGBTQ character, relationship or literal identity statement.",
+          "rationale": "Provisional zero from complete dialogue and film-wide scene coverage rather than guide silence. Family relationships and affection remain factual context.",
+          "source_scope": "20th Century/BBFC release records, complete dialogue transcript and detailed film-specific guide; exact catalog master and complete background visuals remain open.",
+          "sources": ["https://family.20thcenturystudios.com/movies/home-alone", "https://www.bbfc.co.uk/release/home-alone-q29sbgvjdglvbjpwwc0yoteymju", "https://transcripts.simpleremix.com/script.php/home-alone-1990-PxR", "https://findtowatch.com/parents-guide/home-alone/"],
+          "remaining_uncertainty": "Pin the catalog to the 102m36s cinema or corresponding home master and review complete visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1965-thesoundofmusic", "title": "The Sound of Music", "year": 1965,
+          "edition": "Original 1965 theatrical feature; BBFC records 170m00s and later 174m25s cinema submissions, while the US feature is commonly listed near 174 minutes.",
+          "proposed_score": 0,
+          "observation": "The complete released dialogue and BBFC content record cover Maria and Captain von Trapp's courtship and marriage, Liesl and Rolf's romance, tender kisses and future-relationship lyrics. They do not identify a confirmed LGBTQ character, relationship or literal identity statement.",
+          "rationale": "Provisional zero from complete dialogue and an authoritative film-wide content record. Courtship, marriage and affection are described consistently and are not treated as harm.",
+          "source_scope": "20th Century/BBFC release records and complete released-dialogue transcript; runtime differences and complete background visuals remain open.",
+          "sources": ["https://family.20thcenturystudios.com/movies/the-sound-of-music", "https://www.bbfc.co.uk/release/the-sound-of-music-q29sbgvjdglvbjpwwc0xmda2nta3", "https://transcripts.simpleremix.com/script.php/the-sound-of-music-1965-FXa"],
+          "remaining_uncertainty": "Pin the catalog's 170m00s, 174m25s or corresponding US master and review complete visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1996-thehunchbackofnotredame", "title": "The Hunchback of Notre Dame", "year": 1996,
+          "edition": "Original 1996 Disney animated theatrical feature; sequels are excluded.",
+          "proposed_score": 0,
+          "observation": "The complete transcript and theatrical inventory cover Quasimodo and Frollo's attraction toward Esmeralda, Phoebus and Esmeralda's romance, sexual innuendo and Esmeralda's dance. They do not identify a confirmed LGBTQ character, relationship or literal identity statement.",
+          "rationale": "Provisional zero from complete dialogue and detailed theatrical scene coverage. Attraction, gratitude, friendship and romance are distinguished without converting any gesture into identity evidence or harm.",
+          "source_scope": "Disney exact-title record, complete feature transcript and detailed theatrical inventory; exact master synchronization and background visuals remain open.",
+          "sources": ["https://d23.com/a-to-z/hunchback-of-notre-dame-the-film/", "https://taweb.aichi-u.ac.jp/satsukam/satoshi_tsukamoto_at_aichi_university/Transcripts_files/HunchbackNotre.pdf", "https://kids-in-mind.com/h/hunchback_of_notre_dame_1996__2.htm"],
+          "remaining_uncertainty": "Pin the exact catalog master and review complete released visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2008-thechroniclesofnarniaprincecaspian", "title": "The Chronicles of Narnia: Prince Caspian", "year": 2008,
+          "edition": "Original 2008 theatrical feature; the detailed theatrical inventory reports approximately 140 minutes.",
+          "proposed_score": 0,
+          "observation": "The complete theatrical dialogue and scene inventory cover Susan and Caspian's interest, kiss and hug, sibling relationships and a childbirth scene. They do not identify a confirmed LGBTQ character, relationship or literal identity statement.",
+          "rationale": "Provisional zero from complete dialogue and detailed theatrical coverage. Romance and family relationships are factual context and are not treated as harm.",
+          "source_scope": "Complete theatrical transcript and detailed theatrical inventory, corroborated by existing exact-title records; authoritative catalog-master matching and complete background visuals remain open.",
+          "sources": ["https://subsaga.com/bbc/films/drama/2010/the-chronicles-of-narnia-prince-caspian.html", "https://kids-in-mind.com/c/chroniclesofnarniaprincecaspian.htm", "https://www.commonsensemedia.org/movie-reviews/the-chronicles-of-narnia-prince-caspian"],
+          "remaining_uncertainty": "Add or pin the authoritative catalog runtime, synchronize the complete transcript and review all background visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1982-ettheextraterrestrial", "title": "E.T. the Extra-Terrestrial", "year": 1982,
+          "edition": "Original 1982 theatrical version with firearms, not the 2002 digitally altered edition; BBFC records a 114m21s 1982 cinema submission.",
+          "proposed_score": 0,
+          "observation": "The released screenplay and theatrical inventory cover Elliott's family, a boy-girl kiss, a man-woman kiss shown on television and E.T.'s friendship with the children. They do not identify a confirmed LGBTQ character, relationship or literal identity statement.",
+          "rationale": "Provisional zero from a released screenplay and detailed theatrical scene inventory. Friendship and kisses remain factual context and are not treated as harm.",
+          "source_scope": "BBFC original/later version records, released screenplay and detailed theatrical inventory; 1982 versus 2002 visual changes and exact catalog synchronization remain open.",
+          "sources": ["https://www.bbfc.co.uk/release/e-t-the-extra-terrestrial-q29sbgvjdglvbjpwwc0zmdgynjy", "https://assets.scriptslug.com/live/pdf/scripts/e-t-the-extra-terrestrial-1982.pdf", "https://kids-in-mind.com/e/et.htm"],
+          "remaining_uncertainty": "Pin the catalog to the original 114m21s theatrical version, exclude the 2002 alteration and review complete visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1984-thekaratekid", "title": "The Karate Kid", "year": 1984,
+          "edition": "Original 1984 theatrical feature; BBFC records a cut 126m23s UK cinema submission and shorter home submissions.",
+          "proposed_score": 0,
+          "observation": "The complete dialogue and classification record cover Daniel and Ali's courtship, kissing, Johnny forcing a kiss on Ali and Mr. Miyagi's deceased wife and child. They do not identify a confirmed LGBTQ character, relationship or literal identity statement.",
+          "rationale": "Provisional zero from complete dialogue and an authoritative film-wide classification record. Consensual romance and the criticized forced kiss are factual relationship context, not identity evidence or harm judgments.",
+          "source_scope": "BBFC cinema/home records and complete released-dialogue transcript; UK cuts, US master comparison and complete background visuals remain open.",
+          "sources": ["https://www.bbfc.co.uk/release/the-karate-kid-q29sbgvjdglvbjpwwc0zmza0mjg", "https://www.springfieldspringfield.co.uk/movie_script.php?movie=karate-kid-the"],
+          "remaining_uncertainty": "Pin the US theatrical or cut 126m23s UK master, reconcile the cuts and review complete visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2008-bolt", "title": "Bolt", "year": 2008,
+          "edition": "Original 2008 animated feature; BBFC records a 103m04s cinema presentation including an accompanying short, while the feature inventory is approximately 96 minutes.",
+          "proposed_score": 0,
+          "observation": "The complete released dialogue and theatrical inventory cover Penny and Bolt's bond, animal friendship and no sexual or romantic presentation in the feature. They do not identify a confirmed LGBTQ character, relationship or literal identity statement.",
+          "rationale": "Provisional zero from complete dialogue plus a theatrical inventory expressly rating sexual content at zero, not silence in an unrelated guide.",
+          "source_scope": "BBFC presentation record, complete feature transcript and detailed theatrical inventory; feature-versus-short runtime and complete background visuals remain open.",
+          "sources": ["https://www.bbfc.co.uk/release/bolt-q29sbgvjdglvbjpwwc00mty3odu", "https://movies.fandom.com/wiki/Bolt_%282008%29/Transcript", "https://kids-in-mind.com/b/bolt.htm"],
+          "remaining_uncertainty": "Pin the approximately 96-minute feature-only master, exclude the accompanying short unless cataloged and review complete visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2003-brotherbear", "title": "Brother Bear", "year": 2003,
+          "edition": "Original 2003 animated theatrical feature; Apple/Common Sense records identify an approximately 85-minute release while Disney+ displays a longer platform runtime.",
+          "proposed_score": 0,
+          "observation": "The complete dialogue and theatrical inventory cover brotherhood, Kenai and Koda's family bond, two male rams competing for a female ram and a male-female bear pair flirting and snuggling. They do not identify a confirmed LGBTQ character, relationship or literal identity statement.",
+          "rationale": "Provisional zero from complete dialogue and detailed theatrical scene coverage. Brotherhood, animal courtship and affection remain factual context and are not treated as harm.",
+          "source_scope": "Disney/Apple exact-title records, complete released-dialogue transcript and detailed theatrical inventory; platform runtime differences and complete background visuals remain open.",
+          "sources": ["https://movies.disney.com/brother-bear", "https://transcripts.simpleremix.com/script.php/brother-bear-2003-1NYW", "https://kids-in-mind.com/b/brotherbear.htm"],
+          "remaining_uncertainty": "Pin the 85-minute theatrical/home or longer platform master and review complete visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1989-thelittlemermaid", "title": "The Little Mermaid", "year": 1989,
+          "edition": "Original 1989 animated theatrical feature; BBFC records an 82m32s cinema submission and a longer 85m09s home submission. The 2023 remake is excluded.",
+          "proposed_score": 0,
+          "observation": "The complete script and theatrical inventory cover Ariel and Eric's romance and kiss, Ursula's transformation and body-language performance, and mermaid body presentation. They do not state an LGBTQ identity or relationship for any character in the 1989 film.",
+          "rationale": "Provisional zero for literal confirmed representation from complete dialogue and detailed theatrical coverage. Ursula's documented external design inspiration, costume and transformation are not treated as proof of on-screen identity or harm.",
+          "source_scope": "Disney/BBFC original-release records, complete feature script and detailed theatrical inventory; cinema/home runtime differences and complete visual synchronization remain open.",
+          "sources": ["https://d23.com/a-to-z/little-mermaid-the-film/", "https://www.bbfc.co.uk/release/the-little-mermaid-q29sbgvjdglvbjpwwc0yotq3ndi", "https://thescriptsavant.com/movies/The_Little_Mermaid.pdf", "https://kids-in-mind.com/l/little_mermaid_1989__131.htm"],
+          "remaining_uncertainty": "Pin the 82m32s cinema or 85m09s home master, exclude the 2023 remake and review complete visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2002-treasureplanet", "title": "Treasure Planet", "year": 2002,
+          "edition": "Original 2002 Disney animated theatrical feature.",
+          "proposed_score": 0,
+          "observation": "The complete dialogue and theatrical inventory cover Jim and Silver's father-figure bond, Captain Amelia and Dr. Doppler's subtle romance and an ending image implying their marriage and children. They do not identify a confirmed LGBTQ character, relationship or literal identity statement.",
+          "rationale": "Provisional zero from complete dialogue and detailed theatrical coverage. Family, mentorship and alien courtship are described consistently and are not treated as harm.",
+          "source_scope": "Disney exact-title record, complete released-dialogue transcript and detailed theatrical inventory; authoritative runtime matching and complete background visuals remain open.",
+          "sources": ["https://movies.disney.com/treasure-planet", "https://www.springfieldspringfield.co.uk/movie_script.php?movie=treasure-planet", "https://kids-in-mind.com/t/treasureplanet.htm"],
+          "remaining_uncertainty": "Pin an authoritative catalog runtime and review complete released visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1959-sleepingbeauty", "title": "Sleeping Beauty", "year": 1959,
+          "edition": "Original 1959 animated theatrical feature; BBFC records a 74m55s original cinema submission and a 75m36s 2016 cinema presentation.",
+          "proposed_score": 0,
+          "observation": "The complete dialogue and release record cover Aurora and Phillip's courtship, their arranged future marriage, a kiss that breaks the spell and the three fairies' caregiving. They do not identify a confirmed LGBTQ character, relationship or literal identity statement.",
+          "rationale": "Provisional zero from complete dialogue and exact-release coverage. Caregiving, courtship and marriage remain factual context and are not treated as harm.",
+          "source_scope": "Disney/BBFC original and later cinema records plus complete released-dialogue transcript; exact master synchronization and complete background visuals remain open.",
+          "sources": ["https://movies.disney.com/Sleeping-Beauty", "https://www.bbfc.co.uk/release/sleeping-beauty-q29sbgvjdglvbjpwwc0ymjgynjy", "https://movies.fandom.com/wiki/Sleeping_Beauty_%281959%29/Transcript"],
+          "remaining_uncertainty": "Pin the 74m55s original or 75m36s later cinema master and review complete visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1951-aliceinwonderland", "title": "Alice in Wonderland", "year": 1951,
+          "edition": "Original 1951 Disney animated theatrical feature; BBFC records a 75m14s cinema submission.",
+          "proposed_score": 0,
+          "observation": "The complete released dialogue and detailed content guide cover Alice's encounters, the Queen and King of Hearts' marriage, fantasy costumes and no developed romance. They do not identify a confirmed LGBTQ character, relationship or literal identity statement.",
+          "rationale": "Provisional zero from complete dialogue and film-wide content coverage, not guide silence alone. Fantasy presentation and marriage remain factual context.",
+          "source_scope": "BBFC 75m14s cinema record, complete released-dialogue transcript and detailed film-specific guide; complete background-visual review remains open.",
+          "sources": ["https://www.bbfc.co.uk/release/alice-in-wonderland-q29sbgvjdglvbjpwwc0ynta4nzu", "https://www.springfieldspringfield.co.uk/movie_script.php?movie=alice-in-wonderland", "https://www.commonsensemedia.org/movie-reviews/alice-in-wonderland"],
+          "remaining_uncertainty": "Pin the catalog to the 75m14s cinema or corresponding home master and review complete visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1977-therescuers", "title": "The Rescuers", "year": 1977,
+          "edition": "Original 1977 Disney animated theatrical feature; later sequel material is excluded.",
+          "proposed_score": 0,
+          "observation": "The complete dialogue and detailed feature guide cover Bernard and Bianca's rescue partnership and light affection, Penny's adoption by a mother and father, and family longing. They do not identify a confirmed LGBTQ character, relationship or literal identity statement.",
+          "rationale": "Provisional zero from complete dialogue and detailed feature-wide content coverage. Partnership, adoption and family relationships remain factual context and are not treated as harm.",
+          "source_scope": "Disney exact-title record, complete released-dialogue transcript and detailed film-specific guide; authoritative runtime matching and complete visuals remain open.",
+          "sources": ["https://movies.disney.com/the-rescuers", "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=39766", "https://www.commonsensemedia.org/movie-reviews/the-rescuers"],
+          "remaining_uncertainty": "Pin an authoritative catalog runtime and review complete released visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1997-hercules", "title": "Hercules", "year": 1997,
+          "edition": "Original 1997 Disney animated theatrical feature; BBFC records a 92m42s cinema submission.",
+          "proposed_score": 0,
+          "observation": "The complete dialogue and theatrical inventory cover Hercules and Meg's romance and kiss, Phil's past pursuit of women, sexual innuendo and mythological body presentation. They do not identify a confirmed LGBTQ character, relationship or literal identity statement.",
+          "rationale": "Provisional zero from complete dialogue and detailed theatrical coverage. Romance, innuendo and mythological presentation are recorded without converting them into identity evidence or harm.",
+          "source_scope": "Disney/BBFC exact-title records, complete released-dialogue transcript and detailed theatrical inventory; exact master synchronization and complete background visuals remain open.",
+          "sources": ["https://www.bbfc.co.uk/release/hercules-q29sbgvjdglvbjpwwc0zmdg2ndu", "https://movies.fandom.com/wiki/Hercules_%281997%29/Transcript", "https://kids-in-mind.com/h/hercules_1997__131.htm"],
+          "remaining_uncertainty": "Pin the 92m42s cinema or corresponding home master and review complete visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "batch1-2001-the-lord-of-the-rings-the-fellowship-of-the-ring", "title": "The Lord of the Rings: The Fellowship of the Ring", "year": 2001,
+          "edition": "Original 2001 theatrical feature only; BBFC records a 178m12s cinema submission and 170m59s/171m01s theatrical-version home submissions. The Extended Edition is excluded.",
+          "proposed_score": 0,
+          "observation": "The theatrical screenplay/dialogue and detailed scene inventory cover Aragorn and Arwen's romance and kiss, Bilbo's party relationships, the Fellowship's friendship and physical affection, and fantasy body presentation. They do not identify a confirmed LGBTQ character, relationship or literal identity statement in the theatrical feature.",
+          "rationale": "Provisional zero for literal confirmed representation from theatrical dialogue and detailed theatrical scene coverage. Friendship, loyalty, affection and romance are described consistently and are not treated as identity evidence or harm.",
+          "source_scope": "BBFC theatrical-version records, theatrical screenplay/dialogue and detailed theatrical inventory; Extended Edition material is excluded and final master synchronization/background review remain open.",
+          "sources": ["https://www.bbfc.co.uk/release/the-lord-of-the-rings-the-fellowship-of-the-ring-q29sbgvjdglvbjpwwc0zntaxmda", "https://assets.scriptslug.com/live/pdf/scripts/the-lord-of-the-rings-the-fellowship-of-the-ring-2001.pdf", "https://kids-in-mind.com/l/lord_of_the_rings_2001.htm"],
+          "remaining_uncertainty": "Pin the catalog to the 178m12s cinema or theatrical-version home master, exclude the Extended Edition and review complete released visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2022-matildathemusical", "title": "Roald Dahl's Matilda the Musical", "year": 2022,
+          "edition": "Original 2022 feature; BBFC records approximately 118 minutes and a 117m17s sing-along presentation.",
+          "proposed_score": 0,
+          "observation": "The complete released dialogue and theatrical inventory cover Matilda's mother and father, the married acrobat and escapologist in her story, Miss Honey's family history, friendship and body-related insults. They do not identify a confirmed LGBTQ character, relationship or literal identity statement.",
+          "rationale": "Provisional zero from complete dialogue and detailed theatrical scene coverage. Family, marriage, friendship and abusive gendered insults remain factual context and are not converted into identity evidence or harm.",
+          "source_scope": "BBFC exact-title records, complete released-dialogue transcript and detailed theatrical inventory; standard-versus-sing-along synchronization and complete background visuals remain open.",
+          "sources": ["https://www.bbfc.co.uk/release/roald-dahls-matilda-the-musical-q29sbgvjdglvbjpwwc0xmda0mdk3", "https://www.springfieldspringfield.co.uk/movie_script.php?movie=roald-dahls-matilda-the-musical", "https://kids-in-mind.com/r/roald-dahls-matilda-the-musical-parents-guide-movie-review-rating.htm"],
+          "remaining_uncertainty": "Pin the standard feature rather than the sing-along presentation and review complete released visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1984-theneverendingstory", "title": "The NeverEnding Story", "year": 1984,
+          "edition": "Original 1984 theatrical feature; BBFC records a 93m37s 1984 cinema submission and a 94m03s 2014 cinema presentation.",
+          "proposed_score": 0,
+          "observation": "The complete released dialogue and BBFC film-wide record cover Bastian's deceased mother and relationship with his father, Atreyu's friendships and fantasy characters presented in varied forms. They do not identify a confirmed LGBTQ character, relationship or literal identity statement.",
+          "rationale": "Provisional zero from complete dialogue and an authoritative film-wide content record. Friendship, grief and fantasy presentation are not converted into identity evidence or harm.",
+          "source_scope": "BBFC original/later cinema records and complete released-dialogue transcript; exact master synchronization and complete background-visual review remain open.",
+          "sources": ["https://www.bbfc.co.uk/release/the-never-ending-story-q29sbgvjdglvbjpwwc0zmjk5mtu", "https://transcripts.foreverdreaming.org/viewtopic.php?t=35118"],
+          "remaining_uncertainty": "Pin the 93m37s original or 94m03s later cinema master and review complete visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2010-thechroniclesofnarniathevoyageofthedawntreader", "title": "The Chronicles of Narnia: The Voyage of the Dawn Treader", "year": 2010,
+          "edition": "Original 2010 theatrical feature; official platform records and the detailed theatrical inventory identify the approximately 112-minute release.",
+          "proposed_score": 0,
+          "observation": "The complete released dialogue and theatrical inventory cover a young man and woman flirting, Caspian complimenting a woman, Lucy imitating flirtatious hair-twirling and merfolk body presentation. They do not identify a confirmed LGBTQ character, relationship or literal identity statement.",
+          "rationale": "Provisional zero from complete dialogue and detailed theatrical scene coverage. Flirtation, attraction and fantasy body presentation remain factual context and are not treated as harm.",
+          "source_scope": "20th Century/Apple exact-title records, complete released-dialogue transcript and detailed theatrical inventory; exact platform/master runtime synchronization and complete background visuals remain open.",
+          "sources": ["https://family.20thcenturystudios.com/movies/the-chronicles-of-narnia-the-voyage-of-the-dawn-treader", "https://transcripts.foreverdreaming.org/viewtopic.php?t=37645", "https://kids-in-mind.com/c/chroniclesofnarniathevoyageofthedawntreader.htm"],
+          "remaining_uncertainty": "Pin the exact catalog theatrical/home master and review complete released visuals before final independent clearance.", "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
