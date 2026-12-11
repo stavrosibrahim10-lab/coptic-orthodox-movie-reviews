@@ -10,9 +10,9 @@ Snapshot refreshed December 11, 2026 on `editorial/stage-4-completion` for draft
 | New Marvel review drafts attached to this audit | 113 |
 | Catalog titles still missing a review record | 0 |
 | Records passing the Studio draft validator | 315 |
-| Records with a source-linked entry in each of six content categories | 314 |
-| Records with one or more open content categories | 1 |
-| Entries without a numeric LGBTQ score in audited files | 155 |
+| Records with a source-linked entry in each of six content categories | 315 |
+| Records with one or more open content categories | 0 |
+| Entries without a numeric LGBTQ score in audited files | 94 |
 | Entries with unresolved release screening | 315 |
 | Independently linked screening evidence notes | 315 |
 | Catalog titles without a separate screening evidence file | 0 |
@@ -23,6 +23,8 @@ Snapshot refreshed December 11, 2026 on `editorial/stage-4-completion` for draft
 | Records needing an exact or otherwise verified Church Fathers quotation | 214 |
 | Records with a Stage 4 evidence audit proposal | 315 |
 | Records passing every repository checklist item | 0 |
+
+December 11 content-evidence reconciliation: the final open category, spiritual material in the 1979 Reb Brown *Captain America* pilot, now has a source-linked finding. The dialogue and release synopsis explicitly attribute the hero's enhanced abilities to an experimental hormone rather than magic or a religious rite. The finding is scoped to the origin sequence; complete released-master dialogue/visual review remains open. See [draft batch 27](review-drafts-marvel-batch-27.json). This does not change any numerical screening scores or provide final clearance.
 
 [Film-by-film results](review-completion.tsv) · [Marvel draft batch 1](review-drafts-marvel-batch-01.json) · [Marvel draft batch 2](review-drafts-marvel-batch-02.json) · [Marvel draft batch 3](review-drafts-marvel-batch-03.json) · [Marvel draft batch 4](review-drafts-marvel-batch-04.json) · [Marvel draft batch 5](review-drafts-marvel-batch-05.json) · [Marvel draft batch 6](review-drafts-marvel-batch-06.json) · [Marvel draft batch 7](review-drafts-marvel-batch-07.json) · [Marvel draft batch 8](review-drafts-marvel-batch-08.json) · [Marvel draft batch 9](review-drafts-marvel-batch-09.json) · [Marvel draft batch 10](review-drafts-marvel-batch-10.json) · [Marvel draft batch 11](review-drafts-marvel-batch-11.json) · [Marvel draft batch 12](review-drafts-marvel-batch-12.json)
 
