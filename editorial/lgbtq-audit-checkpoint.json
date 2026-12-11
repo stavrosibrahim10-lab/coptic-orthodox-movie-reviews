@@ -2234,7 +2234,12 @@
           "observation": "GLAAD's systematic 2016 theatrical survey reviewed Universal's 17-film slate and identifies the five inclusive releases in its Universal section; this feature is not one of them. Existing title-specific records cover the pets' household relationships and do not establish an identity-related character or relationship.",
           "rationale": "Provisional zero for confirmed character representation within the complete released-slate survey, not absence inferred from a general guide. It does not certify every incidental line or visual and is not a moral verdict.",
           "source_scope": "Systematic US theatrical survey plus exact-edition classification and title-specific guides; no complete caption/visual or alternate-master comparison.",
-          "sources": ["https://media.glaad.org/wp-content/uploads/2018/03/10080707/2017_SRI-9f7.pdf", "https://www.bbfc.co.uk/release/the-secret-life-of-pets-q29sbgvjdglvbjpwwc00mzuwmdy", "https://www.commonsensemedia.org/movie-reviews/the-secret-life-of-pets", "https://www.universalpicturesathome.com/movies/the-secret-life-of-pets"],
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2018/03/10080707/2017_SRI-9f7.pdf",
+            "https://www.bbfc.co.uk/release/the-secret-life-of-pets-q29sbgvjdglvbjpwwc00mzuwmdy",
+            "https://www.commonsensemedia.org/movie-reviews/the-secret-life-of-pets",
+            "https://www.universalpicturesathome.com/movies/the-secret-life-of-pets"
+          ],
           "remaining_uncertainty": "Compare the catalog master with the 90m44s BBFC version and review complete captions and visuals before final independent clearance; retain any incidental reference separately if found.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2250,7 +2255,11 @@
           "observation": "GLAAD's systematic 2016 theatrical survey reviewed Universal's 17-film slate and identifies all five inclusive releases; Sing is not one of them. Existing title-specific evidence records heterosexual romantic and family context without transferring performer identity or animal costuming into a character identity claim.",
           "rationale": "Provisional zero for confirmed character representation within the complete released-slate survey, not guide silence. It does not certify every incidental line or visual and does not signify moral harm.",
           "source_scope": "Systematic US theatrical survey plus BBFC cinema-edition and film-specific guide records; no complete caption/visual or alternate-master comparison.",
-          "sources": ["https://media.glaad.org/wp-content/uploads/2018/03/10080707/2017_SRI-9f7.pdf", "https://www.bbfc.co.uk/release/sing-q29sbgvjdglvbjpwwc00mzi2odu", "https://www.commonsensemedia.org/movie-reviews/sing"],
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2018/03/10080707/2017_SRI-9f7.pdf",
+            "https://www.bbfc.co.uk/release/sing-q29sbgvjdglvbjpwwc00mzi2odu",
+            "https://www.commonsensemedia.org/movie-reviews/sing"
+          ],
           "remaining_uncertainty": "Compare the catalog master with the 107m56s BBFC cinema version and review complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2266,7 +2275,11 @@
           "observation": "GLAAD's systematic 2016 survey separately reviewed Focus Features' ten-film slate and identifies Nocturnal Animals as its sole inclusive release; Kubo is not that release. Existing title-specific records describe Kubo's parents and family history without establishing an identity-related character or relationship.",
           "rationale": "Provisional zero for confirmed character representation within the complete specialty-slate survey, not guide silence. It does not certify every incidental line or visual and is not a moral verdict.",
           "source_scope": "Systematic US theatrical survey plus BBFC cinema-edition and title-specific guide records; no complete caption/visual or alternate-master comparison.",
-          "sources": ["https://media.glaad.org/wp-content/uploads/2018/03/10080707/2017_SRI-9f7.pdf", "https://www.bbfc.co.uk/release/kubo-and-the-two-strings-q29sbgvjdglvbjpwwc0zodu4mdy", "https://www.commonsensemedia.org/movie-reviews/kubo-and-the-two-strings"],
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2018/03/10080707/2017_SRI-9f7.pdf",
+            "https://www.bbfc.co.uk/release/kubo-and-the-two-strings-q29sbgvjdglvbjpwwc0zodu4mdy",
+            "https://www.commonsensemedia.org/movie-reviews/kubo-and-the-two-strings"
+          ],
           "remaining_uncertainty": "Compare the catalog master with the 102m4s BBFC cinema version and review complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2282,7 +2295,11 @@
           "observation": "GLAAD's systematic 2018 theatrical survey reviewed Disney's ten eligible releases and found zero inclusive films. Existing title-specific evidence preserves the brief frog-and-Prince-Naveen kiss sight gag as fictional media imagery rather than assigning an identity or relationship to either central character.",
           "rationale": "Provisional zero for confirmed character representation within a complete released-slate survey. The sight gag remains documented; the score does not erase incidental imagery, certify every line, or classify identity as harmful.",
           "source_scope": "Systematic US theatrical survey plus title-specific scene records; exact playback cut, full captions and visuals remain unchecked.",
-          "sources": ["https://media.glaad.org/wp-content/uploads/2019/05/10053053/GLAAD-2019-Studio-Responsibility-Index-148.pdf", "https://movies.disney.com/ralph-breaks-the-internet", "https://clip.cafe/ralph-breaks-the-internet-2018/look-up-there/"],
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2019/05/10053053/GLAAD-2019-Studio-Responsibility-Index-148.pdf",
+            "https://movies.disney.com/ralph-breaks-the-internet",
+            "https://clip.cafe/ralph-breaks-the-internet-2018/look-up-there/"
+          ],
           "remaining_uncertainty": "Verify the exact catalog master and the full context and duration of the background/sight-gag imagery through complete captions and visuals before final clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2298,7 +2315,11 @@
           "observation": "GLAAD reviewed all 12 eligible Disney theatrical releases from 2021 and fully accounts for its five inclusive films as Eternals, Free Guy, Jungle Cruise, West Side Story and The King's Man. Encanto is not among them. The film's marriage pressure around Isabela is recorded as family plot context and does not establish an unspoken identity.",
           "rationale": "Provisional zero for confirmed character representation within the complete released-slate survey, not silence in a parental guide. It does not certify every incidental line or visual and is not a moral verdict.",
           "source_scope": "Systematic US theatrical survey plus BBFC edition record and title-specific plot evidence; no complete caption/visual comparison.",
-          "sources": ["https://assets.glaad.org/m/1cc13086373985a9/original/GLAAD-2022-Studio-Responsibility-Index.pdf", "https://www.bbfc.co.uk/release/encanto-q29sbgvjdglvbjpwwc01mziwntc", "https://themoviespoiler.com/movies/encanto/"],
+          "sources": [
+            "https://assets.glaad.org/m/1cc13086373985a9/original/GLAAD-2022-Studio-Responsibility-Index.pdf",
+            "https://www.bbfc.co.uk/release/encanto-q29sbgvjdglvbjpwwc01mziwntc",
+            "https://themoviespoiler.com/movies/encanto/"
+          ],
           "remaining_uncertainty": "Separate the 98m feature from the 109m cinema package and compare the exact catalog master, complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2314,7 +2335,11 @@
           "observation": "GLAAD's complete 2021 Disney theatrical survey accounts for all five inclusive titles and does not include Raya and the Last Dragon. Existing screenplay evidence records Raya and Namaari's adversarial history, a pendant gift and reconciliation; an actor's external interpretation is not converted into on-screen confirmation.",
           "rationale": "Provisional zero for confirmed character representation within the systematic released-slate review. It preserves relationship subtext as interpretation, does not infer identity, and is neither a full absence certification nor a moral verdict.",
           "source_scope": "Systematic US theatrical survey plus released-feature screenplay pages and external performer commentary; exact master and complete visual/caption review open.",
-          "sources": ["https://assets.glaad.org/m/1cc13086373985a9/original/GLAAD-2022-Studio-Responsibility-Index.pdf", "https://assets.scriptslug.com/live/pdf/scripts/raya-and-the-last-dragon-2021.pdf?v=1729114977#page=13", "https://comicbook.com/movies/news/raya-and-the-last-dragon-kelly-marie-tran-lgbtq-raya-namaari-romance/"],
+          "sources": [
+            "https://assets.glaad.org/m/1cc13086373985a9/original/GLAAD-2022-Studio-Responsibility-Index.pdf",
+            "https://assets.scriptslug.com/live/pdf/scripts/raya-and-the-last-dragon-2021.pdf?v=1729114977#page=13",
+            "https://comicbook.com/movies/news/raya-and-the-last-dragon-kelly-marie-tran-lgbtq-raya-namaari-romance/"
+          ],
           "remaining_uncertainty": "Review the exact catalog master, complete captions and all interaction visuals before final clearance; preserve subtext and performer interpretation separately from confirmed identity.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2330,7 +2355,11 @@
           "observation": "GLAAD's systematic 2021 survey reviewed Universal's ten eligible theatrical films and identifies all three inclusive releases as Candyman, Dear Evan Hansen and Halloween Kills. Sing 2 is not among them. Existing film-specific evidence records admiration and performance relationships without inferring identity from mannerism, costume or performer biography.",
           "rationale": "Provisional zero for confirmed character representation within the complete released-slate survey, not guide silence. It does not certify every incidental line or visual and is not a moral verdict.",
           "source_scope": "Systematic US theatrical survey plus BBFC cinema/home edition records and a film-specific review; no complete caption/visual comparison.",
-          "sources": ["https://assets.glaad.org/m/1cc13086373985a9/original/GLAAD-2022-Studio-Responsibility-Index.pdf", "https://www.bbfc.co.uk/release/sing-2-q29sbgvjdglvbjpwwc01mze4mzu", "https://www.pluggedin.com/movie-reviews/sing-2-2021/"],
+          "sources": [
+            "https://assets.glaad.org/m/1cc13086373985a9/original/GLAAD-2022-Studio-Responsibility-Index.pdf",
+            "https://www.bbfc.co.uk/release/sing-2-q29sbgvjdglvbjpwwc01mze4mzu",
+            "https://www.pluggedin.com/movie-reviews/sing-2-2021/"
+          ],
           "remaining_uncertainty": "Compare the 110m cinema and 105m home versions with the catalog master and review complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2346,7 +2375,11 @@
           "observation": "GLAAD's systematic 2022 NBCUniversal survey reviewed the full eligible slate and enumerates the four Universal, four Focus and one Peacock inclusive releases; this DreamWorks feature is not among them. The official screenplay establishes the Puss/Kitty relationship and Goldilocks' family motive without an identity-related character or relationship.",
           "rationale": "Provisional zero for confirmed character representation within the complete released-slate review, not silence in a limited guide. It does not certify every incidental line or visual and is not a moral verdict.",
           "source_scope": "Systematic US distributor survey plus official DreamWorks screenplay; exact cinema/home master and complete visual review open.",
-          "sources": ["https://assets.glaad.org/m/3235608fa1547fcf/original/GLAAD-2023-Studio-Responsibility-Index.pdf", "https://pibfyc.dreamworks.com/wp-content/uploads/2023/02/PUSS-IN-BOOTS_THE-LAST-WISH_Screenplay.pdf#page=85", "https://pibfyc.dreamworks.com/wp-content/uploads/2023/02/PUSS-IN-BOOTS_THE-LAST-WISH_Screenplay.pdf#page=115"],
+          "sources": [
+            "https://assets.glaad.org/m/3235608fa1547fcf/original/GLAAD-2023-Studio-Responsibility-Index.pdf",
+            "https://pibfyc.dreamworks.com/wp-content/uploads/2023/02/PUSS-IN-BOOTS_THE-LAST-WISH_Screenplay.pdf#page=85",
+            "https://pibfyc.dreamworks.com/wp-content/uploads/2023/02/PUSS-IN-BOOTS_THE-LAST-WISH_Screenplay.pdf#page=115"
+          ],
           "remaining_uncertainty": "Reconcile the exact catalog master with complete captions and released visuals; screenplay coverage cannot independently establish every background visual.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2362,7 +2395,12 @@
           "observation": "GLAAD's complete 2022 NBCUniversal survey enumerates every inclusive Universal, Focus and Peacock release; The Bad Guys is not among them. The official screenplay records Wolf and Diane's dance and Shark's labor-disguise gag; neither is converted into an identity inference.",
           "rationale": "Provisional zero for confirmed character representation within the systematic released-slate review. Contextual disguise and relationship scenes remain documented; the number is not a complete absence certification or moral verdict.",
           "source_scope": "Systematic US distributor survey plus official screenplay, classification and film-specific guide; exact master and full caption/visual review open.",
-          "sources": ["https://assets.glaad.org/m/3235608fa1547fcf/original/GLAAD-2023-Studio-Responsibility-Index.pdf", "https://www.classification.gov.au/titles/bad-guys-7", "https://thebadguysfyc.dreamworks.com/wp-content/uploads/2023/01/TBG_Script-clean.pdf#page=79", "https://www.pluggedin.com/movie-reviews/bad-guys-2022/"],
+          "sources": [
+            "https://assets.glaad.org/m/3235608fa1547fcf/original/GLAAD-2023-Studio-Responsibility-Index.pdf",
+            "https://www.classification.gov.au/titles/bad-guys-7",
+            "https://thebadguysfyc.dreamworks.com/wp-content/uploads/2023/01/TBG_Script-clean.pdf#page=79",
+            "https://www.pluggedin.com/movie-reviews/bad-guys-2022/"
+          ],
           "remaining_uncertainty": "Compare the exact catalog master, complete captions and visuals before final independent clearance; preserve the disguise gag as context rather than identity.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2378,7 +2416,11 @@
           "observation": "GLAAD's systematic 2022 NBCUniversal survey enumerates every inclusive release and does not include Minions: The Rise of Gru. Existing title-specific evidence preserves the isolated 'smoochie smoochie' remark to Master Chow as comic dialogue, not an ongoing relationship or inferred identity.",
           "rationale": "Provisional zero for confirmed character representation within the complete released-slate review. The isolated joke remains factual context; the number does not certify every incidental line or visual and is not a moral verdict.",
           "source_scope": "Systematic US distributor survey plus BBFC cinema/home edition records and title-specific guide; no complete caption/visual comparison.",
-          "sources": ["https://assets.glaad.org/m/3235608fa1547fcf/original/GLAAD-2023-Studio-Responsibility-Index.pdf", "https://www.bbfc.co.uk/release/minions-the-rise-of-gru-q29sbgvjdglvbjpwwc0xmdaznzkz", "https://www.commonsensemedia.org/movie-reviews/minions-the-rise-of-gru"],
+          "sources": [
+            "https://assets.glaad.org/m/3235608fa1547fcf/original/GLAAD-2023-Studio-Responsibility-Index.pdf",
+            "https://www.bbfc.co.uk/release/minions-the-rise-of-gru-q29sbgvjdglvbjpwwc0xmdaznzkz",
+            "https://www.commonsensemedia.org/movie-reviews/minions-the-rise-of-gru"
+          ],
           "remaining_uncertainty": "Compare the 2D, 3D and shorter home masters with the catalog version and review complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2394,7 +2436,11 @@
           "observation": "GLAAD's systematic 2022 Paramount survey accounts for its three inclusive theatrical releases as Scream, Babylon and On the Come Up; Sonic the Hedgehog 2 is not one of them. Existing guide language about Agent Stone is not treated as proof without on-screen basis, while the wedding and family relationships are recorded consistently.",
           "rationale": "Provisional zero for confirmed character representation within the complete released-slate review, not guide silence. It does not certify every incidental line or visual and does not classify any identity as harmful.",
           "source_scope": "Systematic US distributor survey plus BBFC cinema/home edition records and title-specific guide; no complete caption/visual comparison.",
-          "sources": ["https://assets.glaad.org/m/3235608fa1547fcf/original/GLAAD-2023-Studio-Responsibility-Index.pdf", "https://www.bbfc.co.uk/release/sonic-the-hedgehog-2-q29sbgvjdglvbjpwwc0xmdaxmzq5", "https://www.commonsensemedia.org/movie-reviews/sonic-the-hedgehog-2"],
+          "sources": [
+            "https://assets.glaad.org/m/3235608fa1547fcf/original/GLAAD-2023-Studio-Responsibility-Index.pdf",
+            "https://www.bbfc.co.uk/release/sonic-the-hedgehog-2-q29sbgvjdglvbjpwwc0xmdaxmzq5",
+            "https://www.commonsensemedia.org/movie-reviews/sonic-the-hedgehog-2"
+          ],
           "remaining_uncertainty": "Compare the cinema and home masters with the catalog version and review complete captions and visuals before final independent clearance; do not assign Agent Stone an identity without on-screen support.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2417,7 +2463,12 @@
           "observation": "GLAAD's systematic 2018 theatrical survey reviewed Sony Pictures' complete 18-film eligible slate and identifies The Girl in the Spider's Web and Superfly as its two inclusive releases; Venom is not one of them. Existing title-specific evidence records Anne kissing Eddie while bonded with the symbiote and later crediting the symbiote with the idea, without converting the fictional possession context into an identity claim.",
           "rationale": "Provisional zero for confirmed character representation within the complete released-slate survey, not absence inferred from a limited guide. The kiss context remains documented; the score does not certify every incidental line or visual and is not a moral verdict.",
           "source_scope": "Systematic US theatrical survey plus title-specific transcript and scene evidence; exact master and complete caption/visual review remain open.",
-          "sources": ["https://media.glaad.org/wp-content/uploads/2019/05/10053053/GLAAD-2019-Studio-Responsibility-Index-148.pdf", "https://www.imdb.com/title/tt1270797/parentalguide/", "https://www.youtube.com/watch?v=os07Kkrz2hQ", "https://transcripts.foreverdreaming.org/viewtopic.php?t=37717"],
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2019/05/10053053/GLAAD-2019-Studio-Responsibility-Index-148.pdf",
+            "https://www.imdb.com/title/tt1270797/parentalguide/",
+            "https://www.youtube.com/watch?v=os07Kkrz2hQ",
+            "https://transcripts.foreverdreaming.org/viewtopic.php?t=37717"
+          ],
           "remaining_uncertainty": "Verify the exact catalog master and review complete captions and visuals before final independent clearance; preserve the symbiote-mediated kiss as factual context.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2433,7 +2484,11 @@
           "observation": "GLAAD's systematic 2019 theatrical survey reviewed Sony Pictures' complete 16-film eligible slate and identifies A Dog's Way Home and Charlie's Angels as its two inclusive releases; Men in Black: International is not one of them. Existing captions record the alien survivor correcting a reference to him as 'it,' while the arms-dealer sequence identifies Riza as Agent H's former girlfriend; neither supports a different identity inference.",
           "rationale": "Provisional zero for confirmed character representation within the complete released-slate survey, not guide silence. The pronoun correction and former relationship remain factual context; the number is not a complete absence certification or moral verdict.",
           "source_scope": "Systematic US theatrical survey plus title-specific captions and review evidence; exact master and complete visual comparison remain open.",
-          "sources": ["https://media.glaad.org/wp-content/uploads/2020/07/10053020/GLAAD-2020-Studio-Responsibility-Index-231.pdf", "https://www.subtitlecat.com/subs/907/Men%20in%20Black_%20International.en.closedcaptions.html", "https://www.pluggedin.com/movie-reviews/men-in-black-international-2019/"],
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2020/07/10053020/GLAAD-2020-Studio-Responsibility-Index-231.pdf",
+            "https://www.subtitlecat.com/subs/907/Men%20in%20Black_%20International.en.closedcaptions.html",
+            "https://www.pluggedin.com/movie-reviews/men-in-black-international-2019/"
+          ],
           "remaining_uncertainty": "Verify the exact catalog master and review complete captions and visuals before final independent clearance; retain the alien pronoun exchange without inferring identity beyond the dialogue.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2449,7 +2504,11 @@
           "observation": "GLAAD reviewed all 12 eligible Disney theatrical releases from 2021 and fully accounts for its five inclusive films as Eternals, Free Guy, Jungle Cruise, West Side Story and The King's Man; Black Widow is not among them. Existing title-specific evidence records Natasha and Yelena's sister relationship and the transfer of Yelena's vest without turning clothing, affection or external interpretation into identity.",
           "rationale": "Provisional zero for confirmed character representation within the complete released-slate survey, not silence in a film guide. The family relationship remains documented and the number neither certifies every incidental visual nor supplies a moral verdict.",
           "source_scope": "Systematic US theatrical survey plus title-specific published scene analysis; exact master and complete caption/visual review remain open.",
-          "sources": ["https://assets.glaad.org/m/1cc13086373985a9/original/GLAAD-2022-Studio-Responsibility-Index.pdf", "https://eprints.whiterose.ac.uk/id/eprint/234036/1/Beyond%20the%20Red%20Room%20%20Cold%20War%20II%20%20Genre%20and%20Feminism%20in%20Marvel%20Studios%20%20Black%20Widow.pdf#page=20", "https://www.salon.com/2021/07/19/black-widow-yelena-vest/"],
+          "sources": [
+            "https://assets.glaad.org/m/1cc13086373985a9/original/GLAAD-2022-Studio-Responsibility-Index.pdf",
+            "https://eprints.whiterose.ac.uk/id/eprint/234036/1/Beyond%20the%20Red%20Room%20%20Cold%20War%20II%20%20Genre%20and%20Feminism%20in%20Marvel%20Studios%20%20Black%20Widow.pdf#page=20",
+            "https://www.salon.com/2021/07/19/black-widow-yelena-vest/"
+          ],
           "remaining_uncertainty": "Compare the exact catalog master and complete captions and visuals before final independent clearance; retain the vest exchange as sisterly scene context without identity inference.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2465,7 +2524,11 @@
           "observation": "GLAAD's complete 2021 Disney theatrical survey accounts for all five inclusive titles and does not include Shang-Chi and the Legend of the Ten Rings. Existing title-specific evidence records Katy's grandmother asking when Katy and Shang-Chi will marry and Shang-Chi describing them as friends; friendship and family matchmaking are not converted into an unspoken identity.",
           "rationale": "Provisional zero for confirmed character representation within the systematic released-slate review. It preserves the friendship context, does not infer identity, and is neither a full absence certification nor a moral verdict.",
           "source_scope": "Systematic US theatrical survey plus title-specific release-period interview and film review; exact master and complete caption/visual review remain open.",
-          "sources": ["https://assets.glaad.org/m/1cc13086373985a9/original/GLAAD-2022-Studio-Responsibility-Index.pdf", "https://comicbook.com/marvel/news/shang-chi-and-katy-relationship-teased-simu-liu-awkwafina/", "https://reactormag.com/superhero-movie-rewatch-shang-chi-and-the-legend-of-the-ten-rings/"],
+          "sources": [
+            "https://assets.glaad.org/m/1cc13086373985a9/original/GLAAD-2022-Studio-Responsibility-Index.pdf",
+            "https://comicbook.com/marvel/news/shang-chi-and-katy-relationship-teased-simu-liu-awkwafina/",
+            "https://reactormag.com/superhero-movie-rewatch-shang-chi-and-the-legend-of-the-ten-rings/"
+          ],
           "remaining_uncertainty": "Review the exact catalog master, complete captions and all interaction visuals before final clearance; preserve external readings separately from confirmed on-screen identity.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2481,7 +2544,11 @@
           "observation": "GLAAD's systematic 2021 Sony survey reviewed all 15 eligible theatrical films and identifies A Journal for Jordan and Our Ladies as its two inclusive releases; Spider-Man: No Way Home is not among them. Existing final-cut script and release reporting record one Peter telling the other two he loves them and the three embracing; fraternal affection is not converted into romantic or identity inference.",
           "rationale": "Provisional zero for confirmed character representation within the complete released-slate survey, not guide silence. The affectionate friendship context remains documented and the number is not a complete absence certification or moral verdict.",
           "source_scope": "Systematic US theatrical survey plus final-cut screenplay and release-period reporting; extended-cut differences and complete visual review remain open.",
-          "sources": ["https://assets.glaad.org/m/1cc13086373985a9/original/GLAAD-2022-Studio-Responsibility-Index.pdf", "https://comicbook.com/movies/news/spider-man-no-way-home-andrew-garfield-improvised-line-love-you-guys-brothers/", "https://www.thinkmovies.it/wp-content/uploads/2022/01/Spider-Man-No-Way-Home-Read-The-Screenplay.pdf#page=28"],
+          "sources": [
+            "https://assets.glaad.org/m/1cc13086373985a9/original/GLAAD-2022-Studio-Responsibility-Index.pdf",
+            "https://comicbook.com/movies/news/spider-man-no-way-home-andrew-garfield-improvised-line-love-you-guys-brothers/",
+            "https://www.thinkmovies.it/wp-content/uploads/2022/01/Spider-Man-No-Way-Home-Read-The-Screenplay.pdf#page=28"
+          ],
           "remaining_uncertainty": "Verify the exact original theatrical master, compare the extended release separately, and review complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2497,7 +2564,11 @@
           "observation": "GLAAD's systematic 2024 Sony survey reviewed all 33 eligible releases and fully accounts for the four inclusive titles as Fly Me to the Moon, Tarot, The Room Next Door and Between the Temples; Kraven the Hunter is not among them. BBFC and the film-specific guide record references to promiscuity and a child born outside marriage without establishing an identity-related character or relationship.",
           "rationale": "Provisional zero for confirmed character representation within the complete released-slate survey, not absence inferred from a limited guide. Sexual and family references remain documented; the number is not a moral verdict.",
           "source_scope": "Systematic US distributor survey plus BBFC cinema-edition classification and film-specific guide; no complete caption/visual or alternate-master comparison.",
-          "sources": ["https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf", "https://www.bbfc.co.uk/release/kraven-the-hunter-q29sbgvjdglvbjpwwc0xmde0mdg1", "https://www.commonsensemedia.org/movie-reviews/kraven-the-hunter"],
+          "sources": [
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf",
+            "https://www.bbfc.co.uk/release/kraven-the-hunter-q29sbgvjdglvbjpwwc0xmde0mdg1",
+            "https://www.commonsensemedia.org/movie-reviews/kraven-the-hunter"
+          ],
           "remaining_uncertainty": "Compare the catalog master with the 126m48s BBFC cinema version and review complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2513,7 +2584,11 @@
           "observation": "GLAAD's complete 2024 Sony survey accounts for all four inclusive titles and does not include Madame Web. Existing title-specific evidence identifies Mary's pregnancy, Ben as her brother-in-law and Ben's mention of meeting someone new; those family and dating references are recorded consistently without inferring an unspoken identity.",
           "rationale": "Provisional zero for confirmed character representation within the systematic released-slate review, not silence in a guide. It preserves relationship context and is neither a complete absence certification nor a moral verdict.",
           "source_scope": "Systematic US distributor survey plus title-specific release reporting and transcript evidence; exact master and complete caption/visual review remain open.",
-          "sources": ["https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf", "https://ew.com/madame-web-spider-man-connections-explained-8582035", "https://maximumfun.org/wp-content/uploads/2024/05/MBMBaM-Ep706-Climax-Denouement-Spider-Man-Test.pdf#page=8"],
+          "sources": [
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf",
+            "https://ew.com/madame-web-spider-man-connections-explained-8582035",
+            "https://maximumfun.org/wp-content/uploads/2024/05/MBMBaM-Ep706-Climax-Denouement-Spider-Man-Test.pdf#page=8"
+          ],
           "remaining_uncertainty": "Verify the exact catalog master and review complete captions and visuals before final independent clearance; retain family and dating references as factual context.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2529,7 +2604,12 @@
           "observation": "GLAAD's systematic 2024 Sony survey fully accounts for its four inclusive releases and does not include Venom: The Last Dance. Existing title-specific sources record Mrs. Chen asking Venom to dance and Eddie and the symbiote discussing the Statue of Liberty; affection, dance and critical interpretation of their bond are not converted into confirmed identity or romance.",
           "rationale": "Provisional zero for confirmed character representation within the complete released-slate survey. The relationship context remains documented; the score does not erase interpretation, certify every incidental visual, or provide a moral verdict.",
           "source_scope": "Systematic US distributor survey plus title-specific plot, script and critical analysis; exact master and complete caption/visual review remain open.",
-          "sources": ["https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf", "https://thedirect.com/article/venom-3-the-last-dance-spoilers-plot-summary", "https://www.springfieldspringfield.co.uk/movie_script.php?movie=venom-the-last-dance", "https://www.denofgeek.com/movies/venom-3-finale-about-love-lost-between-eddie-and-symbiote/"],
+          "sources": [
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf",
+            "https://thedirect.com/article/venom-3-the-last-dance-spoilers-plot-summary",
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=venom-the-last-dance",
+            "https://www.denofgeek.com/movies/venom-3-finale-about-love-lost-between-eddie-and-symbiote/"
+          ],
           "remaining_uncertainty": "Review the exact catalog master, complete captions and all visuals before final clearance; preserve critical interpretation separately from confirmed on-screen identity.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2545,7 +2625,11 @@
           "observation": "GLAAD's systematic 2025 Disney survey reviewed all 30 eligible theatrical and original streaming releases and fully accounts for its five inclusive titles as Rental Family, Is This Thing On?, The Testament of Ann Lee, Swiped and The Hand That Rocks the Cradle; Captain America: Brave New World is not among them. Existing guide evidence records Ruth suggesting Joaquín is attractive without establishing a relationship or different identity.",
           "rationale": "Provisional zero for confirmed character representation within the complete released-slate survey, not guide silence. Attraction context remains documented; the number is not a complete absence certification or moral verdict.",
           "source_scope": "Systematic US distributor survey plus BBFC cinema-edition classification and film-specific guide; no complete caption/visual or alternate-master comparison.",
-          "sources": ["https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf", "https://www.bbfc.co.uk/release/captain-america-brave-new-world-q29sbgvjdglvbjpwwc0xmdiyodmz", "https://www.commonsensemedia.org/movie-reviews/captain-america-brave-new-world"],
+          "sources": [
+            "https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf",
+            "https://www.bbfc.co.uk/release/captain-america-brave-new-world-q29sbgvjdglvbjpwwc0xmdiyodmz",
+            "https://www.commonsensemedia.org/movie-reviews/captain-america-brave-new-world"
+          ],
           "remaining_uncertainty": "Compare the catalog master with the 118m23s BBFC cinema version and review complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2561,7 +2645,11 @@
           "observation": "GLAAD's complete 2025 Disney survey accounts for all five inclusive releases and does not include Thunderbolts*. The film-specific guide marks its sex, romance and nudity category not present; that guide result remains scoped and is not the basis of the zero, which comes from the systematic released-slate survey.",
           "rationale": "Provisional zero for confirmed character representation within the complete released-slate review, not silence in a limited guide. It does not certify every incidental line or visual and is not a moral verdict.",
           "source_scope": "Systematic US distributor survey plus BBFC cinema-edition classification and film-specific guide; no complete caption/visual or alternate-master comparison.",
-          "sources": ["https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf", "https://www.bbfc.co.uk/release/thunderbolts-q29sbgvjdglvbjpwwc0xmdi0njqz", "https://www.commonsensemedia.org/movie-reviews/thunderbolts"],
+          "sources": [
+            "https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf",
+            "https://www.bbfc.co.uk/release/thunderbolts-q29sbgvjdglvbjpwwc0xmdi0njqz",
+            "https://www.commonsensemedia.org/movie-reviews/thunderbolts"
+          ],
           "remaining_uncertainty": "Compare the catalog master with the BBFC cinema submissions and review complete captions and visuals before final independent clearance; do not elevate guide scope to film-wide absence proof.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2584,7 +2672,11 @@
           "observation": "GLAAD's systematic 2025 survey reviewed 225 theatrical and direct-to-streaming films from ten major distributors and found zero inclusive films among all 19 animated/family releases. Dog Man is an animated family release in that surveyed year. Existing title-specific evidence records heterosexual adult affection, Dog Man's former girlfriend and the central found-family bonds without establishing an identity-related character or relationship.",
           "rationale": "Provisional zero for confirmed character representation within the complete animated/family survey category, not silence in a parental guide. Relationship context remains documented; the number is not a complete visual-inventory certification or moral verdict.",
           "source_scope": "Systematic 2025 distributor survey plus BBFC edition classification and film-specific guide; no exact-master playback or complete caption/visual comparison.",
-          "sources": ["https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf", "https://www.bbfc.co.uk/release/dog-man-q29sbgvjdglvbjpwwc0xmdi0mjix", "https://www.commonsensemedia.org/movie-reviews/dog-man"],
+          "sources": [
+            "https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf",
+            "https://www.bbfc.co.uk/release/dog-man-q29sbgvjdglvbjpwwc0xmdi0mjix",
+            "https://www.commonsensemedia.org/movie-reviews/dog-man"
+          ],
           "remaining_uncertainty": "Compare the catalog master with the 89m26s BBFC version and review complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2600,7 +2692,12 @@
           "observation": "GLAAD's complete 2025 animated/family survey found zero inclusive films across the ten tracked distributors. Existing title-specific guides record Snake and Doom denying attraction while staring at each other, Wolf and Diane flirting and kissing, and a bride and groom kissing; none of those scenes is converted into an unspoken identity claim.",
           "rationale": "Provisional zero for confirmed character representation within the complete animated/family survey category, not guide silence. Flirting, jokes and kisses remain factual context; the number is neither a full absence certification nor a moral verdict.",
           "source_scope": "Systematic 2025 distributor survey plus two detailed film-specific guides; exact cinema/home master and complete caption/visual review remain open.",
-          "sources": ["https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf", "https://www.pluggedin.com/movie-reviews/bad-guys-2-2025/", "https://kids-in-mind.com/b/bad-guys-2-parents-guide-movie-review-rating.htm", "https://www.universalpictures.com/"],
+          "sources": [
+            "https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf",
+            "https://www.pluggedin.com/movie-reviews/bad-guys-2-2025/",
+            "https://kids-in-mind.com/b/bad-guys-2-parents-guide-movie-review-rating.htm",
+            "https://www.universalpictures.com/"
+          ],
           "remaining_uncertainty": "Pin the exact catalog master and review complete captions and visuals before final independent clearance; preserve the Snake/Doom exchange as ambiguous comic context.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2616,7 +2713,12 @@
           "observation": "GLAAD's systematic 2025 survey includes direct-to-streaming Netflix films and found zero inclusive animated/family releases. Netflix identifies In Your Dreams as a 2025 kids and family movie. Existing evidence records the parents' strained marriage and kiss, a girl's crush on a boy and impressionistic dream nudity without establishing an identity-related character or relationship.",
           "rationale": "Provisional zero for confirmed character representation within the complete animated/family survey category, not guide silence. Family, romance and body-presentation context remains documented; the number is not a moral verdict.",
           "source_scope": "Systematic 2025 distributor survey plus official Netflix genre/release record, BBFC edition records and film-specific guide; complete visual comparison remains open.",
-          "sources": ["https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf", "https://www.netflix.com/title/80992977", "https://www.bbfc.co.uk/release/in-your-dreams-q29sbgvjdglvbjpwwc0xmdi5nzg4", "https://www.commonsensemedia.org/movie-reviews/in-your-dreams"],
+          "sources": [
+            "https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf",
+            "https://www.netflix.com/title/80992977",
+            "https://www.bbfc.co.uk/release/in-your-dreams-q29sbgvjdglvbjpwwc0xmdi5nzg4",
+            "https://www.commonsensemedia.org/movie-reviews/in-your-dreams"
+          ],
           "remaining_uncertainty": "Compare the 90m50s cinema and 91m00s streaming masters with the catalog version and review complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2632,7 +2734,12 @@
           "observation": "GLAAD's 2025 survey includes direct-to-streaming Netflix films and found zero inclusive animated/family releases. Netflix classifies KPop Demon Hunters as a kids and family movie. Existing title-specific evidence records a presenter complimenting his co-host and two men holding each other while cheering; neither observation establishes romance or identity.",
           "rationale": "Provisional zero for confirmed character representation within the complete animated/family survey category, not silence in a limited review. Affection and compliments remain factual context; the number is not a complete visual-inventory certification or moral verdict.",
           "source_scope": "Systematic 2025 distributor survey plus official Netflix genre/runtime record and film-specific review; exact playback and complete caption/visual review remain open.",
-          "sources": ["https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf", "https://www.netflix.com/title/81498621", "https://www.netflix.com/tudum/kpop-demon-hunters", "https://www.pluggedin.com/movie-reviews/kpop-demon-hunters-2025/"],
+          "sources": [
+            "https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf",
+            "https://www.netflix.com/title/81498621",
+            "https://www.netflix.com/tudum/kpop-demon-hunters",
+            "https://www.pluggedin.com/movie-reviews/kpop-demon-hunters-2025/"
+          ],
           "remaining_uncertainty": "Verify the exact catalog playback master and review complete captions and visuals before final independent clearance; do not convert cheering or performer identity into character identity.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2648,7 +2755,14 @@
           "observation": "GLAAD's complete 2025 animated/family survey found zero inclusive films among the ten tracked distributors. Paramount identifies Smurfs within its animation slate. Existing evidence records Smurfette and No Name as friends and teammates and Ken's allusion to a former romance with Mama Poot, without inferring another relationship or identity.",
           "rationale": "Provisional zero for confirmed character representation within the complete animated/family survey category, not guide silence. Friendship and past-romance context remains documented; the number is not a complete absence certification or moral verdict.",
           "source_scope": "Systematic 2025 distributor survey plus official Paramount release/animation records, BBFC edition records and film-specific guides; complete caption/visual comparison remains open.",
-          "sources": ["https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf", "https://www.paramount.com/movies/smurfs", "https://www.paramount.com/animation", "https://www.bbfc.co.uk/release/smurfs-q29sbgvjdglvbjpwwc0xmdi4mtqz", "https://www.commonsensemedia.org/movie-reviews/smurfs", "https://www.pluggedin.com/movie-reviews/smurfs-2025/"],
+          "sources": [
+            "https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf",
+            "https://www.paramount.com/movies/smurfs",
+            "https://www.paramount.com/animation",
+            "https://www.bbfc.co.uk/release/smurfs-q29sbgvjdglvbjpwwc0xmdi4mtqz",
+            "https://www.commonsensemedia.org/movie-reviews/smurfs",
+            "https://www.pluggedin.com/movie-reviews/smurfs-2025/"
+          ],
           "remaining_uncertainty": "Resolve the 91m51s cut cinema, 89m31s home and 89-minute Paramount masters and review complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2664,7 +2778,12 @@
           "observation": "GLAAD's systematic 2025 animated/family survey found zero inclusive films across the ten tracked distributors. Paramount includes this feature in its animation slate. Existing evidence records a brief comic kiss between sea creatures, body humor and SpongeBob and Patrick's central friendship without converting the kiss or friendship into an identity inference.",
           "rationale": "Provisional zero for confirmed character representation within the complete animated/family survey category. The kiss and body humor remain documented; the number does not erase incidental content, certify every visual, or supply a moral verdict.",
           "source_scope": "Systematic 2025 distributor survey plus official Paramount animation listing, BBFC language/edition records and film-specific guide; no complete visual comparison.",
-          "sources": ["https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf", "https://www.paramount.com/animation", "https://www.bbfc.co.uk/release/the-spongebob-movie-search-for-squarepants-q29sbgvjdglvbjpwwc0xmdmxmtuw", "https://www.commonsensemedia.org/movie-reviews/the-spongebob-movie-search-for-squarepants"],
+          "sources": [
+            "https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf",
+            "https://www.paramount.com/animation",
+            "https://www.bbfc.co.uk/release/the-spongebob-movie-search-for-squarepants-q29sbgvjdglvbjpwwc0xmdmxmtuw",
+            "https://www.commonsensemedia.org/movie-reviews/the-spongebob-movie-search-for-squarepants"
+          ],
           "remaining_uncertainty": "Keep the 95m35s English and 88m40s Irish-dubbed submissions separate and review the exact catalog master, complete captions and visuals before final clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2680,7 +2799,12 @@
           "observation": "GLAAD's systematic 2025 survey found zero inclusive animated/family releases, and Disney officially classifies Lilo & Stitch as Family and Live Action. Existing evidence records David and Nani's mutual romantic interest and end-credit kiss, the sisters' guardian relationship and the chosen-family bond with Stitch without establishing another identity-related character or relationship.",
           "rationale": "Provisional zero for confirmed character representation within the complete animated/family survey category, not guide silence. Romance and family context remains documented; the number is not a complete visual-inventory certification or moral verdict.",
           "source_scope": "Systematic 2025 distributor survey plus official Disney genre/runtime record, BBFC edition record and film-specific guide; full master comparison remains open.",
-          "sources": ["https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf", "https://movies.disney.com/lilo-and-stitch-2025", "https://www.bbfc.co.uk/release/lilo-stitch-q29sbgvjdglvbjpwwc0xmdi2mtg5", "https://www.commonsensemedia.org/movie-reviews/lilo-stitch-2025"],
+          "sources": [
+            "https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf",
+            "https://movies.disney.com/lilo-and-stitch-2025",
+            "https://www.bbfc.co.uk/release/lilo-stitch-q29sbgvjdglvbjpwwc0xmdi2mtg5",
+            "https://www.commonsensemedia.org/movie-reviews/lilo-stitch-2025"
+          ],
           "remaining_uncertainty": "Reconcile Disney's 1h52m listing with the 107m32s BBFC 2D version and review complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2696,7 +2820,13 @@
           "observation": "GLAAD's complete 2025 survey found zero inclusive animated/family releases among the ten tracked distributors, and Universal markets the 2025 family adaptation. Existing evidence records crushes and a kiss, the father-son relationship between Hiccup and Stoick and Hiccup's non-romantic friendship with Toothless without inferring another identity.",
           "rationale": "Provisional zero for confirmed character representation within the complete animated/family survey category, not guide silence. Romance, family and friendship context remains documented; the number is neither final clearance nor a moral verdict.",
           "source_scope": "Systematic 2025 distributor survey plus classification, platform and film-specific guide records; exact cinema/home master and complete visual review remain open.",
-          "sources": ["https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf", "https://www.universalpictures.com/", "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/how-to-train-your-dragon-2025/", "https://www.commonsensemedia.org/movie-reviews/how-to-train-your-dragon-2025", "https://tv.apple.com/us/movie/how-to-train-your-dragon/umc.cmc.6xnfodk272f9zoyd6y7rlu4tw"],
+          "sources": [
+            "https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf",
+            "https://www.universalpictures.com/",
+            "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/how-to-train-your-dragon-2025/",
+            "https://www.commonsensemedia.org/movie-reviews/how-to-train-your-dragon-2025",
+            "https://tv.apple.com/us/movie/how-to-train-your-dragon/umc.cmc.6xnfodk272f9zoyd6y7rlu4tw"
+          ],
           "remaining_uncertainty": "Pin the exact catalog master and review complete captions and visuals before final independent clearance; keep romantic, family and friendship relationships described consistently.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2712,7 +2842,12 @@
           "observation": "GLAAD's systematic 2025 survey found zero inclusive animated/family releases from its ten tracked distributors, and Universal identifies this title as a 2025 feature. Existing evidence records Gabby's supportive relationship with her grandmother, intergenerational friendship, a kissing reference in lyrics and comic body humor without establishing an identity-related character or relationship.",
           "rationale": "Provisional zero for confirmed character representation within the complete animated/family survey category, not guide silence. Family support, lyrics and body humor remain factual context; the number is not a complete absence certification or moral verdict.",
           "source_scope": "Systematic 2025 distributor survey plus official Universal release page, BBFC cinema/VOD records and film-specific guide; complete caption/visual comparison remains open.",
-          "sources": ["https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf", "https://www.universalpictures.com/movies/gabbys-dollhouse-the-movie", "https://www.bbfc.co.uk/release/gabbys-dollhouse-the-movie-q29sbgvjdglvbjpwwc0xmdmwmdmz", "https://www.commonsensemedia.org/movie-reviews/gabbys-dollhouse-the-movie"],
+          "sources": [
+            "https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf",
+            "https://www.universalpictures.com/movies/gabbys-dollhouse-the-movie",
+            "https://www.bbfc.co.uk/release/gabbys-dollhouse-the-movie-q29sbgvjdglvbjpwwc0xmdmwmdmz",
+            "https://www.commonsensemedia.org/movie-reviews/gabbys-dollhouse-the-movie"
+          ],
           "remaining_uncertainty": "Resolve the 98m24s cinema, 98m05s VOD and 85-minute guide discrepancy and review complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2735,7 +2870,11 @@
           "observation": "GLAAD's systematic 2012 Disney survey identifies The Avengers as the studio's only inclusive release and records out MSNBC anchor Thomas Roberts appearing as himself for roughly eight seconds while reporting on the alien invasion. The report characterizes the appearance as an easily missed cameo that depends on viewers recognizing the public figure.",
           "rationale": "Provisional 1/5 for a seconds-long on-air cameo with no sustained character arc. This records affirmative released-film evidence rather than inference, does not classify identity as harmful and is not a moral verdict.",
           "source_scope": "Systematic 2012 major-studio survey plus BBFC edition classification and a detailed film-specific guide; exact catalog master and complete caption/visual comparison remain open.",
-          "sources": ["https://media.glaad.org/wp-content/uploads/2013/08/25203504/GLAAD_2013_SRI-51f.pdf", "https://www.bbfc.co.uk/release/marvel-avengers-assemble-q29sbgvjdglvbjpwwc00mjg4ndy", "https://www.commonsensemedia.org/movie-reviews/the-avengers"],
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2013/08/25203504/GLAAD_2013_SRI-51f.pdf",
+            "https://www.bbfc.co.uk/release/marvel-avengers-assemble-q29sbgvjdglvbjpwwc00mjg4ndy",
+            "https://www.commonsensemedia.org/movie-reviews/the-avengers"
+          ],
           "remaining_uncertainty": "Pin the exact catalog theatrical master and verify the complete released-cut captions and visuals before final independent clearance; the cameo duration is the survey's estimate.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2751,7 +2890,11 @@
           "observation": "GLAAD's systematic 2013 Disney survey records out MSNBC anchor Thomas Roberts appearing as himself to deliver superhero-related news for about two seconds. Existing film-specific evidence separately records Tony finding two women in the Mandarin's bedroom; it does not establish a relationship between them and is not converted into an identity claim.",
           "rationale": "Provisional 1/5 for a roughly two-second real-person news cameo. The bedroom setup remains documented without inference; neither identity nor a same-sex relationship is treated as harm, and the number is not a moral verdict.",
           "source_scope": "Systematic 2013 major-studio survey plus release-period film-specific scene evidence; exact catalog master and complete caption/visual comparison remain open.",
-          "sources": ["https://media.glaad.org/wp-content/uploads/2014/07/25203457/2014_SRI-a6f.pdf", "https://www.deseret.com/2013/5/3/20518978/iron-man-3-3-points-for-parents/", "https://www.imdb.com/title/tt1300854/characters/nm3445312/"],
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2014/07/25203457/2014_SRI-a6f.pdf",
+            "https://www.deseret.com/2013/5/3/20518978/iron-man-3-3-points-for-parents/",
+            "https://www.imdb.com/title/tt1300854/characters/nm3445312/"
+          ],
           "remaining_uncertainty": "Verify the exact original theatrical master, complete captions and visuals before final independent clearance; retain the bedroom scene as separate contextual content.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2767,7 +2910,11 @@
           "observation": "GLAAD's systematic 2013 survey reviewed all 14 qualifying 20th Century Fox theatrical releases and identifies Broken City as the studio's only inclusive film; The Wolverine is outside that complete set. Existing title-specific evidence records kisses, flirting, an implied sexual encounter, a private rendezvous and a dangerous-kiss device without converting ordinary relationship or threat context into an identity claim.",
           "rationale": "Provisional zero for confirmed character representation in the original theatrical feature based on complete released-slate accounting, not silence in a guide. It preserves the documented relationship and sexual situations, does not certify every incidental visual and is not a moral verdict.",
           "source_scope": "Systematic 2013 major-studio survey plus BBFC theatrical-edition classification and a detailed film-specific guide; extended-cut and complete caption/visual review remain open.",
-          "sources": ["https://media.glaad.org/wp-content/uploads/2014/07/25203457/2014_SRI-a6f.pdf", "https://www.bbfc.co.uk/release/the-wolverine-q29sbgvjdglvbjpwwc00nzeymjc", "https://www.commonsensemedia.org/movie-reviews/the-wolverine"],
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2014/07/25203457/2014_SRI-a6f.pdf",
+            "https://www.bbfc.co.uk/release/the-wolverine-q29sbgvjdglvbjpwwc00nzeymjc",
+            "https://www.commonsensemedia.org/movie-reviews/the-wolverine"
+          ],
           "remaining_uncertainty": "Pin the exact catalog theatrical master and review complete captions and visuals before final independent clearance; do not extend this proposal to an extended or unrated cut.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2783,7 +2930,11 @@
           "observation": "GLAAD's systematic 2015 survey reviewed all 17 qualifying 20th Century Fox theatrical releases and identifies Unfinished Business and Victor Frankenstein as the studio's two inclusive films; Fantastic Four is outside that complete set. Existing film-specific evidence records loaded looks and flirting without converting them into an identity claim.",
           "rationale": "Provisional zero for confirmed character representation in the surveyed theatrical release, not silence in a parental guide. Flirting remains factual context; the number is not a complete visual-inventory certification or moral verdict.",
           "source_scope": "Systematic 2015 major-studio survey plus BBFC cinema/home edition records and a detailed film-specific guide; runtime mismatch and complete caption/visual review remain open.",
-          "sources": ["https://media.glaad.org/wp-content/uploads/2016/04/10053115/2016_SRI-880.pdf", "https://www.bbfc.co.uk/release/fantastic-four-q29sbgvjdglvbjpwwc0zodu4mdq", "https://www.commonsensemedia.org/movie-reviews/fantastic-four-2015"],
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2016/04/10053115/2016_SRI-880.pdf",
+            "https://www.bbfc.co.uk/release/fantastic-four-q29sbgvjdglvbjpwwc0zodu4mdq",
+            "https://www.commonsensemedia.org/movie-reviews/fantastic-four-2015"
+          ],
           "remaining_uncertainty": "Resolve the 99m50s/99m58s BBFC records against the guide's 106-minute listing and review the exact catalog master's complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2806,7 +2957,12 @@
           "observation": "GLAAD's systematic 2020 survey reviewed Universal's complete qualifying US theatrical slate, including DreamWorks Animation releases, and identifies Freaky as the studio's sole inclusive title; The Croods: A New Age is outside that complete set. Existing title-specific evidence records Eep and Guy kissing and the director's decision to develop Eep and Dawn as friends rather than a love triangle.",
           "rationale": "Provisional zero for confirmed character representation in the surveyed theatrical release, not silence in a parental guide. The heterosexual kiss and the girls' friendship remain factual relationship context; neither friendship nor identity is treated as harm, and the number is not a moral verdict.",
           "source_scope": "Systematic 2020 major-studio theatrical survey plus a director interview and two detailed film-specific guides; exact catalog master and complete caption/visual comparison remain open.",
-          "sources": ["https://media.glaad.org/wp-content/uploads/2021/12/10064136/GLAAD-2021-STUDIO-RESPONSIBILITY-INDEX_0-91d.pdf", "https://kids-in-mind.com/c/croods-a-new-age-parents-guide-movie-review-rating.htm", "https://www.animationscoop.com/interview-director-joel-crawford-on-the-croods-a-new-age/", "https://raisingchildren.net.au/guides/movie-reviews/croods%2C-the-a-new-age"],
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2021/12/10064136/GLAAD-2021-STUDIO-RESPONSIBILITY-INDEX_0-91d.pdf",
+            "https://kids-in-mind.com/c/croods-a-new-age-parents-guide-movie-review-rating.htm",
+            "https://www.animationscoop.com/interview-director-joel-crawford-on-the-croods-a-new-age/",
+            "https://raisingchildren.net.au/guides/movie-reviews/croods%2C-the-a-new-age"
+          ],
           "remaining_uncertainty": "Pin the exact catalog theatrical master and review complete captions and visuals before final independent clearance; retain the girls' outing, parental matchmaking and closing scenes as explicit review targets.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2822,7 +2978,13 @@
           "observation": "GLAAD's systematic 2021 Disney theatrical survey reviewed all 12 qualifying releases and identifies Eternals, Free Guy, Jungle Cruise, West Side Story and The King's Man as the five inclusive titles; Ron's Gone Wrong is outside that complete set. Existing evidence identifies Barney's friendship with Ron as the central relationship and documents his father, grandmother, peer bullying and technology-mediated social relationships.",
           "rationale": "Provisional zero for confirmed character representation within the complete theatrical-slate accounting, not a guide's category silence. Friendship, family and bullying remain factual narrative context; the number is not a complete visual-inventory certification or moral verdict.",
           "source_scope": "Systematic 2021 major-studio theatrical survey plus BBFC, Apple TV, Australian classification and detailed film-specific guides; runtime mismatch and complete caption/visual review remain open.",
-          "sources": ["https://assets.glaad.org/m/1cc13086373985a9/original/GLAAD-2022-Studio-Responsibility-Index.pdf", "https://www.bbfc.co.uk/release/rons-gone-wrong-q29sbgvjdglvbjpwwc01mze0mjy", "https://www.commonsensemedia.org/movie-reviews/rons-gone-wrong", "https://tv.apple.com/us/movie/rons-gone-wrong/umc.cmc.75t5f0e7lid2rslfho07lgbrx", "https://www.classification.gov.au/titles/rons-gone-wrong"],
+          "sources": [
+            "https://assets.glaad.org/m/1cc13086373985a9/original/GLAAD-2022-Studio-Responsibility-Index.pdf",
+            "https://www.bbfc.co.uk/release/rons-gone-wrong-q29sbgvjdglvbjpwwc01mze0mjy",
+            "https://www.commonsensemedia.org/movie-reviews/rons-gone-wrong",
+            "https://tv.apple.com/us/movie/rons-gone-wrong/umc.cmc.75t5f0e7lid2rslfho07lgbrx",
+            "https://www.classification.gov.au/titles/rons-gone-wrong"
+          ],
           "remaining_uncertainty": "Resolve the 103/106–107-minute edition discrepancy and review the exact catalog master's complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2838,7 +3000,11 @@
           "observation": "GLAAD's systematic 2021 Sony theatrical survey reviewed all 15 qualifying releases and identifies A Journal for Jordan and Our Ladies as the studio's two inclusive titles; Vivo is outside that complete set. Existing evidence records Andrés's unspoken love for Marta and love song, Rosa's widowhood and the spoonbills' courtship.",
           "rationale": "Provisional zero for confirmed character representation within the complete Sony theatrical-slate accounting, not guide silence. The human and animal romances remain factual narrative context; the number is not a complete visual-inventory certification or moral verdict.",
           "source_scope": "Systematic 2021 major-studio theatrical survey plus BBFC edition records and a detailed film-specific guide; runtime mismatch and complete caption/visual review remain open.",
-          "sources": ["https://assets.glaad.org/m/1cc13086373985a9/original/GLAAD-2022-Studio-Responsibility-Index.pdf", "https://www.bbfc.co.uk/release/vivo-q29sbgvjdglvbjpwwc01mziwmjc", "https://www.commonsensemedia.org/movie-reviews/vivo"],
+          "sources": [
+            "https://assets.glaad.org/m/1cc13086373985a9/original/GLAAD-2022-Studio-Responsibility-Index.pdf",
+            "https://www.bbfc.co.uk/release/vivo-q29sbgvjdglvbjpwwc01mziwmjc",
+            "https://www.commonsensemedia.org/movie-reviews/vivo"
+          ],
           "remaining_uncertainty": "Identify the catalog cut, resolve the 92-, 95- and 103-minute listings and review complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2854,7 +3020,12 @@
           "observation": "GLAAD's systematic 2024 Warner Bros. survey tracked ten theatrical and five Max releases and identifies Trap as the sole inclusive theatrical title; The War of the Rohirrim is outside that complete set. Existing evidence records marriage discussion, Héra saying she does not plan to marry a man and her longtime female friend joining her travels, without inferring a romance or identity from friendship.",
           "rationale": "Provisional zero for confirmed character representation in the surveyed theatrical release, not source silence. Marriage dialogue and female companionship remain factual context; no identity is inferred, and the number is not a moral verdict.",
           "source_scope": "Systematic 2024 Warner Bros. theatrical/streaming survey plus BBFC edition records and two film-specific guides; runtime mismatch and complete caption/visual review remain open.",
-          "sources": ["https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf", "https://www.bbfc.co.uk/release/the-lord-of-the-rings-the-war-of-the-rohirrim-q29sbgvjdglvbjpwwc0xmdizntq4", "https://www.pluggedin.com/movie-reviews/lord-of-the-rings-war-of-the-rohirrim-2024/", "https://www.commonsensemedia.org/movie-reviews/the-lord-of-the-rings-the-war-of-the-rohirrim"],
+          "sources": [
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf",
+            "https://www.bbfc.co.uk/release/the-lord-of-the-rings-the-war-of-the-rohirrim-q29sbgvjdglvbjpwwc0xmdizntq4",
+            "https://www.pluggedin.com/movie-reviews/lord-of-the-rings-war-of-the-rohirrim-2024/",
+            "https://www.commonsensemedia.org/movie-reviews/the-lord-of-the-rings-the-war-of-the-rohirrim"
+          ],
           "remaining_uncertainty": "Resolve the approximately 134-minute submissions against the 172-minute guide listing and review complete captions and visuals, including all marriage dialogue and the final departure, before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2870,7 +3041,13 @@
           "observation": "GLAAD's systematic 2025 Warner Bros. survey tracked all 14 theatrical and HBO Max releases and identifies Companion, The Parenting, Weapons, Mickey 17 and One Battle After Another as the five inclusive titles; Superman is outside that complete set. Existing evidence records Clark Kent/Superman and Lois Lane as an established couple, their flirting and several kisses, and dialogue questioning whether their relationship can work.",
           "rationale": "Provisional zero for confirmed character representation within complete distributor-slate accounting, not silence in a limited guide. Clark and Lois's relationship remains factual context and is not treated as harmful; the number is not a complete visual-inventory certification or moral verdict.",
           "source_scope": "Systematic 2025 major-distributor theatrical/streaming survey plus BBFC, Apple TV and two detailed film-specific guides; complete caption/visual comparison remains open.",
-          "sources": ["https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf", "https://www.bbfc.co.uk/release/superman-q29sbgvjdglvbjpwwc0xmdi2mdaz", "https://www.commonsensemedia.org/movie-reviews/superman", "https://kids-in-mind.com/s/superman-2025-parents-guide-movie-review-rating.htm", "https://tv.apple.com/us/movie/superman/umc.cmc.21bcbvncmlxz9o7gtxlxfe771"],
+          "sources": [
+            "https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf",
+            "https://www.bbfc.co.uk/release/superman-q29sbgvjdglvbjpwwc0xmdi2mdaz",
+            "https://www.commonsensemedia.org/movie-reviews/superman",
+            "https://kids-in-mind.com/s/superman-2025-parents-guide-movie-review-rating.htm",
+            "https://tv.apple.com/us/movie/superman/umc.cmc.21bcbvncmlxz9o7gtxlxfe771"
+          ],
           "remaining_uncertainty": "Review complete captions and visuals of the 129m14s catalog master before final independent clearance; preserve all Clark/Lois relationship scenes as separate factual content.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2893,7 +3070,12 @@
           "observation": "GLAAD's systematic 2012 survey reviewed all 19 qualifying Sony Columbia theatrical releases and identifies Skyfall, Think Like a Man, 21 Jump Street and That's My Boy as the four inclusive titles; Ghost Rider: Spirit of Vengeance is outside that complete set. Existing evidence separately records brief animated rear nudity and an implied heterosexual pickup attempt without converting either into an identity claim.",
           "rationale": "Provisional zero for confirmed character representation in the surveyed US theatrical release, not silence in a parental guide. The pickup implication and body-content observation remain factual context; the number is not a complete visual-inventory certification or moral verdict.",
           "source_scope": "Systematic 2012 Sony Columbia theatrical survey plus AFI release identity, Australian classification and a film-specific guide; territory dating and complete caption/visual comparison remain open.",
-          "sources": ["https://media.glaad.org/wp-content/uploads/2013/08/10053208/GLAAD_2013_SRI-51f.pdf", "https://catalog.afi.com/Film/68409-GHOST-RIDERSPIRITOFVENGEANCE", "https://www.classification.gov.au/titles/ghost-rider-spirit-vengeance-1", "https://www.commonsensemedia.org/movie-reviews/ghost-rider-spirit-of-vengeance"],
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2013/08/10053208/GLAAD_2013_SRI-51f.pdf",
+            "https://catalog.afi.com/Film/68409-GHOST-RIDERSPIRITOFVENGEANCE",
+            "https://www.classification.gov.au/titles/ghost-rider-spirit-vengeance-1",
+            "https://www.commonsensemedia.org/movie-reviews/ghost-rider-spirit-of-vengeance"
+          ],
           "remaining_uncertainty": "Retain the catalog's 2011 year while pinning the exact US 2012 theatrical playback master; review complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2909,7 +3091,12 @@
           "observation": "GLAAD's systematic 2022 Sony survey reviewed the complete 38-film slate, including 30 theatrical releases, and counted eight inclusive theatrical films across Sony Pictures and Sony Pictures Classics; Morbius is not included in that accounting. Existing evidence records Michael and Martine kissing, shirtless male presentation and a song lyric using the word 'sex' without treating ordinary affection, bodies or lyrics as identity evidence.",
           "rationale": "Provisional zero for confirmed character representation in the systematically reviewed theatrical release, not parental-guide silence. Kissing, body presentation and the lyric remain factual content; the number is not a complete visual-inventory certification or moral verdict.",
           "source_scope": "Systematic 2022 Sony theatrical/streaming survey plus BBFC cinema/home records, Australian classification and a detailed film-specific guide; catalog-master reconciliation and complete caption/visual review remain open.",
-          "sources": ["https://assets.glaad.org/m/3235608fa1547fcf/original/GLAAD-2023-Studio-Responsibility-Index.pdf", "https://www.bbfc.co.uk/release/morbius-q29sbgvjdglvbjpwwc00otmzmja", "https://www.classification.gov.au/titles/morbius", "https://www.commonsensemedia.org/movie-reviews/morbius"],
+          "sources": [
+            "https://assets.glaad.org/m/3235608fa1547fcf/original/GLAAD-2023-Studio-Responsibility-Index.pdf",
+            "https://www.bbfc.co.uk/release/morbius-q29sbgvjdglvbjpwwc00otmzmja",
+            "https://www.classification.gov.au/titles/morbius",
+            "https://www.commonsensemedia.org/movie-reviews/morbius"
+          ],
           "remaining_uncertainty": "Pin the catalog's 104-minute theatrical/ScreenX or 100-minute home master and review complete captions and visuals before final independent clearance; do not extend this proposal to an alternate cut without separate evidence.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2932,7 +3119,10 @@
           "observation": "GLAAD's systematic 2025 major-distributor survey reviewed 225 qualifying films and reports zero inclusive films among all 19 animated/family releases. A Minecraft Movie is a 2025 Warner Bros. family feature within that released-film scope. Existing evidence records heterosexual attraction and family/friendship material without converting either into identity evidence.",
           "rationale": "Provisional zero for confirmed narrative representation in the systematically reviewed family slate, not silence in a parental guide. The number is descriptive, does not classify identity as harm, and is not final visual-inventory clearance.",
           "source_scope": "Systematic 2025 major-distributor animated/family survey plus exact-title Warner/BBFC release records; complete captions and visuals remain open.",
-          "sources": ["https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf", "https://www.bbfc.co.uk/release/a-minecraft-movie-q29sbgvjdglvbjpwwc0xmdi0mjm4"],
+          "sources": [
+            "https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf",
+            "https://www.bbfc.co.uk/release/a-minecraft-movie-q29sbgvjdglvbjpwwc0xmdi0mjm4"
+          ],
           "remaining_uncertainty": "Pin the catalog playback master and review complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2948,7 +3138,10 @@
           "observation": "GLAAD's systematic 2024 Lionsgate survey reviewed 44 films and names all eight inclusive releases: Float, Megalopolis, Miller's Girl, The Ministry of Ungentlemanly Warfare, The Radleys, Continue, Young Werther and Strictly Confidential. The Best Christmas Pageant Ever is outside that complete set.",
           "rationale": "Provisional zero from complete distributor-slate accounting, not source silence. Family and relationship material remains ordinary factual context; the score does not imply harm or final clearance.",
           "source_scope": "Systematic 2024 Lionsgate released-slate survey plus exact-title classification/guide records; runtime reconciliation and complete caption/visual review remain open.",
-          "sources": ["https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf", "https://www.commonsensemedia.org/movie-reviews/the-best-christmas-pageant-ever"],
+          "sources": [
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf",
+            "https://www.commonsensemedia.org/movie-reviews/the-best-christmas-pageant-ever"
+          ],
           "remaining_uncertainty": "Reconcile the approximately 95-minute classification master with the 99-minute US listing and review complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2964,7 +3157,10 @@
           "observation": "GLAAD's systematic 2023 Sony survey reviewed 31 films and identifies the seven inclusive titles as Anyone But You, Dumb Money, Love Again, Que Viva Mexico, Freud's Last Session, The Persian Version and Shortcomings. Journey to Bethlehem is outside that complete set.",
           "rationale": "Provisional zero from complete Sony released-slate accounting, not silence in a limited guide. Marriage and courtship in the Nativity narrative remain factual relationship content and are not treated as harmful.",
           "source_scope": "Systematic 2023 Sony released-film survey plus the exact catalog edition; complete captions and visuals remain open.",
-          "sources": ["https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf", "https://www.sonypictures.com/movies/journeytobethlehem"],
+          "sources": [
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf",
+            "https://www.sonypictures.com/movies/journeytobethlehem"
+          ],
           "remaining_uncertainty": "Review complete captions and visuals of the approximately 98m35s catalog master before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2980,7 +3176,10 @@
           "observation": "GLAAD's film-specific entry records a running Batman/Joker gag using relationship and breakup language throughout, plus Robin briefly misunderstanding Batman and Bruce Wayne as two dads. The report also states that no queer character is confirmed on screen and does not transfer external canonical identities to this film.",
           "rationale": "A provisional 2 reflects recurring relationship-coded parody with limited plot prominence, not confirmed identity and not a judgment that identity is harmful. The brief two-dads misunderstanding is recorded separately from the recurring gag.",
           "source_scope": "Film-specific GLAAD review of the 2017 theatrical feature plus existing classification evidence; exact-cut caption and visual verification remain open.",
-          "sources": ["https://media.glaad.org/wp-content/uploads/2018/05/25203349/2018-GLAAD-Studio-Responsibility-Index-11f.pdf", "https://www.bbfc.co.uk/release/the-lego-batman-movie-q29sbgvjdglvbjpwwc0zotk1mti"],
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2018/05/25203349/2018-GLAAD-Studio-Responsibility-Index-11f.pdf",
+            "https://www.bbfc.co.uk/release/the-lego-batman-movie-q29sbgvjdglvbjpwwc0zotk1mti"
+          ],
           "remaining_uncertainty": "Confirm the complete count and timing of the recurring gag and the brief two-dads misunderstanding against the exact catalog cut before final independent clearance.",
           "verdict_effect": "None; descriptive narrative prominence only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -2996,7 +3195,10 @@
           "observation": "GLAAD's systematic 2017 Lionsgate survey reviewed 19 qualifying films and identifies Hazlo Como Hombre and Un Padre No Tan Padre as the two inclusive titles. Wonder is outside that complete set. Existing family and adolescent relationship material is preserved without identity inference.",
           "rationale": "Provisional zero from complete distributor-slate accounting, not guide silence. Family structure, friendship and attraction remain factual content and are not classified as harm.",
           "source_scope": "Systematic 2017 Lionsgate released-film survey plus the exact catalog edition; complete caption/visual review remains open.",
-          "sources": ["https://media.glaad.org/wp-content/uploads/2018/05/25203349/2018-GLAAD-Studio-Responsibility-Index-11f.pdf", "https://www.lionsgate.com/movies/wonder"],
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2018/05/25203349/2018-GLAAD-Studio-Responsibility-Index-11f.pdf",
+            "https://www.lionsgate.com/movies/wonder"
+          ],
           "remaining_uncertainty": "Review complete captions and visuals of the approximately 113m01s catalog master before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -3012,7 +3214,11 @@
           "observation": "GLAAD's systematic 2015 Lionsgate survey reviewed 24 films and identifies A La Mala, American Ultra, Child 44, Cooties, The DUFF, Freeheld, Love the Coopers and Un Gallo con Muchos Huevos as the eight inclusive titles. Shaun the Sheep Movie is outside that complete set. A guide's flirtation involving sheep disguised as a woman remains factual comic context without identity inference.",
           "rationale": "Provisional zero from complete distributor-slate accounting, not parental-guide silence. The disguise gag is not converted into a character-identity claim or moral harm.",
           "source_scope": "Systematic 2015 Lionsgate survey plus BBFC cinema/home edition records and a film-specific guide; exact-version caption/visual comparison remains open.",
-          "sources": ["https://media.glaad.org/wp-content/uploads/2016/04/10053115/2016_SRI-880.pdf", "https://www.bbfc.co.uk/release/shaun-the-sheep-the-movie-q29sbgvjdglvbjpwwc0zodi1mzi", "https://www.commonsensemedia.org/movie-reviews/shaun-the-sheep-movie"],
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2016/04/10053115/2016_SRI-880.pdf",
+            "https://www.bbfc.co.uk/release/shaun-the-sheep-the-movie-q29sbgvjdglvbjpwwc0zodi1mzi",
+            "https://www.commonsensemedia.org/movie-reviews/shaun-the-sheep-movie"
+          ],
           "remaining_uncertainty": "Pin the catalog to the 84m58s cinema, 81m59s home or 85-minute US master and review complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -3028,7 +3234,10 @@
           "observation": "GLAAD's film-specific 2014 entry identifies Dumbledore among the popular-culture characters and notes that he has only a few lines; the relevance depends on external cultural knowledge rather than an in-film identity statement.",
           "rationale": "A provisional 1 reflects a brief appearance whose identity significance is external to the film, not inferred on-screen advocacy or harm. It remains below recurring or plot-relevant prominence.",
           "source_scope": "Film-specific GLAAD review of the 2014 theatrical release plus classification records; exact-cut caption/visual confirmation remains open.",
-          "sources": ["https://media.glaad.org/wp-content/uploads/2015/03/10053149/2015_SRI-b18.pdf", "https://www.bbfc.co.uk/release/the-lego-movie-q29sbgvjdglvbjpwwc0znza4ndu"],
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2015/03/10053149/2015_SRI-b18.pdf",
+            "https://www.bbfc.co.uk/release/the-lego-movie-q29sbgvjdglvbjpwwc0znza4ndu"
+          ],
           "remaining_uncertainty": "Pin the exact 100m26s/100m27s catalog master and verify Dumbledore's complete screen time and dialogue before final independent clearance.",
           "verdict_effect": "None; descriptive narrative prominence only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -3044,7 +3253,10 @@
           "observation": "GLAAD's systematic 2014 Paramount survey reviewed 13 films and identifies Anchorman 2: The Legend Continues Super-Sized R-Rated Version, Selma and Top Five as its three inclusive titles. Interstellar is outside that complete set. Marriage, parenthood and affection remain factual relationship context.",
           "rationale": "Provisional zero from complete distributor-slate accounting, not silence in a guide. The number does not classify any relationship or identity as harm and is not final exact-master clearance.",
           "source_scope": "Systematic 2014 Paramount released-film survey plus edition records; runtime reconciliation and complete caption/visual review remain open.",
-          "sources": ["https://media.glaad.org/wp-content/uploads/2015/03/10053149/2015_SRI-b18.pdf", "https://www.paramount.com/movies/interstellar"],
+          "sources": [
+            "https://media.glaad.org/wp-content/uploads/2015/03/10053149/2015_SRI-b18.pdf",
+            "https://www.paramount.com/movies/interstellar"
+          ],
           "remaining_uncertainty": "Reconcile the approximately 167m31s/168m49s records with the rounded 169-minute catalog listing and review complete captions and visuals before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -3060,7 +3272,10 @@
           "observation": "GLAAD's systematic 2024 Sony survey reviewed 33 films and identifies Fly Me to the Moon, Tarot, Between the Temples and The Room Next Door as the four inclusive titles. The Forge is outside that complete set. Mentorship, family and marriage material remains factual context.",
           "rationale": "Provisional zero from complete Sony released-slate accounting, not source silence. Family and spiritual mentorship are not converted into identity claims or harm.",
           "source_scope": "Systematic 2024 Sony released-film survey plus the exact catalog edition; complete captions and visuals remain open.",
-          "sources": ["https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf", "https://www.sonypictures.com/movies/theforge"],
+          "sources": [
+            "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf",
+            "https://www.sonypictures.com/movies/theforge"
+          ],
           "remaining_uncertainty": "Review complete captions and visuals of the approximately 117m46s catalog master before final independent clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
@@ -3076,9 +3291,160 @@
           "observation": "GLAAD's film-specific 2023 entry records one brief line in which a character says the group did 'everything, and everyone.' The report says the film does not otherwise reference the real-life figure's identity and omits that he later died of AIDS-related complications.",
           "rationale": "A provisional 1 reflects one brief dialogue reference with no sustained narrative development. This records limited prominence without inferring identity beyond the line, treating identity as harm, or changing the spiritual verdict.",
           "source_scope": "Film-specific GLAAD review of the 2023 theatrical feature plus release records; exact-cut caption verification remains open.",
-          "sources": ["https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf", "https://www.lionsgate.com/movies/jesus-revolution"],
+          "sources": [
+            "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf",
+            "https://www.lionsgate.com/movies/jesus-revolution"
+          ],
           "remaining_uncertainty": "Pin the 119/120-minute catalog master and verify the exact wording, timing and surrounding context against complete captions before final independent clearance.",
           "verdict_effect": "None; descriptive narrative prominence only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "date": "2026-12-11",
+      "stage4_batch": "Direct Marvel theatrical transcript and scene-inventory reconciliation",
+      "films": [
+        {
+          "movie_id": "marvel-2002-men-in-black-ii",
+          "title": "Men in Black II",
+          "year": 2002,
+          "edition": "Original 2002 theatrical feature; Australian Classification and the detailed theatrical guide identify an approximately 88-minute release.",
+          "proposed_score": 0,
+          "observation": "The released-dialogue transcript and the theatrical scene inventory document the film's flirting, woman/man kiss, alien tongue gag, revealing clothing, innuendo and body humor. They do not identify a confirmed LGBTQ character, relationship or literal identity statement in this release.",
+          "rationale": "Provisional zero for confirmed narrative representation in the reviewed theatrical release, based on affirmative full-dialogue and scene-inventory coverage rather than a limited guide's silence. Ordinary affection and sexualized presentation remain factual context and are not treated as identity evidence or harm.",
+          "source_scope": "Australian exact-release classification, complete released-dialogue transcript and detailed theatrical sex/nudity scene inventory; transcript/master synchronization and complete independent visual review remain open.",
+          "sources": [
+            "https://www.classification.gov.au/titles/men-black-ii-3",
+            "https://sony.fandom.com/wiki/Men_in_Black_II/Transcript",
+            "https://kids-in-mind.com/m/meninblackii.htm"
+          ],
+          "remaining_uncertainty": "Synchronize the transcript and scene inventory to the exact 88-minute catalog master and review every background visual before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2007-spider-man-3",
+          "title": "Spider-Man 3",
+          "year": 2007,
+          "edition": "Original 2007 theatrical feature, excluding the later Editor's Cut; BBFC records 138m58s cinema and 133m22s home versions.",
+          "proposed_score": 0,
+          "observation": "The complete released-dialogue transcript and theatrical scene inventory document Peter and Mary Jane's relationship, several woman/man kisses, Peter and Gwen's kiss, romantic and jealousy-driven dances, cleavage and relationship conflict. They do not identify a confirmed LGBTQ character, relationship or literal identity statement in the theatrical release.",
+          "rationale": "Provisional zero for confirmed narrative representation, supported by full dialogue plus a scene-by-scene theatrical inventory rather than parental-guide silence. The documented relationships and presentation remain neutral factual context.",
+          "source_scope": "BBFC cinema/home release records, complete released-dialogue transcript and detailed theatrical sex/nudity inventory; the Editor's Cut is excluded and final visual comparison remains open.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/spider-man-3-q29sbgvjdglvbjpwwc00mtu0mdu",
+            "https://transcripts.simpleremix.com/script.php/spider-man-3-2007-1jW8",
+            "https://kids-in-mind.com/s/spiderman3.htm"
+          ],
+          "remaining_uncertainty": "Pin the catalog to the 138m58s cinema or 133m22s home master, synchronize the transcript, and separately review the Editor's Cut if selected before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2008-the-incredible-hulk",
+          "title": "The Incredible Hulk",
+          "year": 2008,
+          "edition": "Original 2008 theatrical feature; BBFC records 112m05s cinema and 107m35s home versions, excluding later extended edits.",
+          "proposed_score": 0,
+          "observation": "The full released-dialogue transcript and theatrical inventory cover Bruce and Betty's relationship, several kisses, their interrupted intimate encounter, attraction dialogue and body presentation. They do not identify a confirmed LGBTQ character, relationship or literal identity statement in the theatrical release.",
+          "rationale": "Provisional zero for confirmed representation from complete dialogue and detailed theatrical visual-content coverage, not inference from silence in a limited guide. Bruce and Betty's affection is recorded consistently and is not treated as harmful.",
+          "source_scope": "BBFC cinema/home release records, complete released-dialogue transcript and detailed theatrical scene inventory; exact master synchronization and independent background-visual review remain open.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/the-incredible-hulk-q29sbgvjdglvbjpwwc0znje4mjy",
+            "https://transcripts.simpleremix.com/script.php/the-incredible-hulk-2008-3M8W",
+            "https://kids-in-mind.com/i/incrediblehulk.htm"
+          ],
+          "remaining_uncertainty": "Pin the 112m05s cinema or 107m35s home master, synchronize the transcript, and review complete visuals before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2009-x-men-origins-wolverine",
+          "title": "X-Men Origins: Wolverine",
+          "year": 2009,
+          "edition": "Original 2009 theatrical feature; 20th Century Studios and Google Play identify the film and approximately 107-minute release.",
+          "proposed_score": 0,
+          "observation": "The complete released-dialogue transcript and theatrical scene inventory cover Logan and Kayla as a committed couple, flirting and relationship language, an interrupted implied-sexual abduction, brief action-context nudity and a reference to an ex-girlfriend. They do not identify a confirmed LGBTQ character, relationship or literal identity statement in this release.",
+          "rationale": "Provisional zero for confirmed narrative representation based on full dialogue and detailed theatrical scene coverage. The score does not erase or morally classify the documented relationship, threat or nudity content.",
+          "source_scope": "Studio/release identity, complete released-dialogue transcript and detailed theatrical sex/nudity inventory; final exact-master synchronization and complete visuals remain open.",
+          "sources": [
+            "https://www.20thcenturystudios.com/movies/x-men-origins-wolverine/",
+            "https://play.google.com/store/movies/details/X_Men_Origins_Wolverine?hl=en_US&id=uLmPIh0xfig",
+            "https://transcripts.simpleremix.com/script.php/x-men-origins-wolverine-2009-1vHZ",
+            "https://kids-in-mind.com/x/xmenoriginswolverine.htm"
+          ],
+          "remaining_uncertainty": "Synchronize the transcript and inventory to the exact 107-minute catalog playback master and review complete visuals before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2010-iron-man-2",
+          "title": "Iron Man 2",
+          "year": 2010,
+          "edition": "Original 2010 theatrical feature; BBFC records 124m29s cinema, 125m29s IMAX and 119m24s home versions.",
+          "proposed_score": 0,
+          "observation": "The complete released-dialogue transcript and theatrical inventory cover Tony and Pepper's relationship and kiss, Tony's attraction to Natalie, sexual references, lingerie-like clothing and repeated sexualized framing. They do not identify a confirmed LGBTQ character, relationship or literal identity statement in the reviewed release.",
+          "rationale": "Provisional zero for confirmed representation from full dialogue and detailed theatrical scene coverage, not silence in a parental guide. Attraction, affection and sexualized presentation remain factual content and are not treated as identity evidence or harm.",
+          "source_scope": "BBFC cinema/IMAX/home records, complete released-dialogue transcript and detailed theatrical scene inventory; exact catalog-master synchronization and complete independent visuals remain open.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/iron-man-2-q29sbgvjdglvbjpwwc00mjiynzu",
+            "https://transcripts.simpleremix.com/script.php/iron-man-2-2010-59dp",
+            "https://kids-in-mind.com/i/ironman2.htm"
+          ],
+          "remaining_uncertainty": "Pin the cinema, IMAX or home master, synchronize the transcript and review complete visuals before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2011-captain-america-the-first-avenger",
+          "title": "Captain America: The First Avenger",
+          "year": 2011,
+          "edition": "Original 2011 theatrical feature; BBFC records 123m59s 2D/3D cinema and distinct 124m11s 3D and 119m00s 2D home records.",
+          "proposed_score": 0,
+          "observation": "The complete released-dialogue transcript and theatrical inventory cover Steve and Peggy's recurring romantic tension and kiss, flirting, ogling, underwear, implied mooning and shirtless presentation. They do not identify a confirmed LGBTQ character, relationship or literal identity statement in the theatrical release.",
+          "rationale": "Provisional zero for confirmed representation based on full dialogue plus a detailed theatrical visual-content inventory, not silence. Steve and Peggy's affection and the body-content observations remain factual and are not treated as intrinsically harmful.",
+          "source_scope": "BBFC 2D/3D cinema/home records, complete released-dialogue transcript and detailed theatrical scene inventory; exact playback-master synchronization and complete visuals remain open.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/captain-america-the-first-avenger-q29sbgvjdglvbjpwwc00mjg4nza",
+            "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=37605",
+            "https://kids-in-mind.com/c/captainamericathefirstavenger3d.htm"
+          ],
+          "remaining_uncertainty": "Pin the catalog's 2D/3D cinema or home master, synchronize the transcript and review complete visuals before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2011-thor",
+          "title": "Thor",
+          "year": 2011,
+          "edition": "Original 2011 theatrical feature; BBFC classifies distinct 2D/3D cinema and home versions.",
+          "proposed_score": 0,
+          "observation": "The complete released-dialogue transcript and theatrical scene inventory cover Thor and Jane's attraction and kiss, an ex-boyfriend reference, CPR flirting and physique comments. They do not identify a confirmed LGBTQ character, relationship or literal identity statement in the theatrical release.",
+          "rationale": "Provisional zero for confirmed representation from full dialogue and detailed theatrical scene coverage, not guide silence. Ordinary affection and attraction are recorded under the same standard used for every relationship and are not classified as harmful.",
+          "source_scope": "BBFC 2D/3D cinema/home records, complete released-dialogue transcript and detailed theatrical scene inventory; exact master synchronization and independent background-visual review remain open.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/thor-q29sbgvjdglvbjpwwc0zodi2ndq",
+            "https://transcripts.simpleremix.com/script.php/thor-2011-3MDB",
+            "https://kids-in-mind.com/t/thor.htm"
+          ],
+          "remaining_uncertainty": "Pin the catalog's 2D/3D cinema or home master, synchronize the transcript and review complete visuals before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
           "status": "provisional_source_supported",
           "release_reconciled": false
