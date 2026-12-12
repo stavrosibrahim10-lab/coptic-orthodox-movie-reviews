@@ -4868,6 +4868,37 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 39,
+      "date": "2026-12-12",
+      "stage4_batch": "Even-parity non-Marvel current-restoration visual relationship reconciliation",
+      "films": [
+        {
+          "movie_id": "catalog-1940-fantasia",
+          "title": "Fantasia",
+          "year": 1940,
+          "edition": "Current Disney+ digital presentation; Disney+ and two Australian film-specific guides list 126 minutes, while the official D23 history confirms the restored eight-sequence full-length program.",
+          "proposed_score": 0,
+          "observation": "The two independent 126-minute guides describe male and female centaurs courting and falling in love in The Pastoral Symphony. A detailed scene analysis identifies centaurs and centaurettes pairing off, including a lonely male centaur and lonely female centaurette brought together by cherubs. Dance of the Hours presents female ostriches, hippos and elephants with male alligators in a comic ballet. No reviewed sequence inventory identifies a literal LGBTQ identity or relationship. Mythic nudity, same-group dancing and gendered animation are not converted into identity evidence.",
+          "rationale": "Provisional zero for confirmed literal representation from current-edition runtime records, the complete eight-sequence program and multiple whole-film/scene-specific visual relationship inventories, not from silence in a limited guide. Male-female courtship, group dancing and nudity are described consistently without treating identity or ordinary affection as harm.",
+          "source_scope": "Disney+ current 126-minute listing, D23 official eight-sequence and restoration history, two independent 126-minute whole-film guides, a 124-minute feature-wide timed guide, and academic analysis of the relationship scenes; the two-minute presentation offset and independent frame-level review remain open.",
+          "sources": [
+            "https://www.disneyplus.com/browse/entity-f08e9233-5325-45ac-a070-134f9725f1fd",
+            "https://d23.com/a-to-z/fantasia-film/",
+            "https://raisingchildren.net.au/guides/movie-reviews/fantasia",
+            "https://childrenandmedia.org.au/movie-reviews/movies/fantasia",
+            "https://checkflicks.com/film/fantasia-parents-guide-age-rating/",
+            "https://www.researchgate.net/publication/228174581_Disney%27s_Pastoral_Symphony_An_Anatomy_of_Domestic_Life_Some_Working_Notes",
+            "https://www.researchgate.net/publication/228174592_Walt_Disney%27s_Fantasia_The_Cosmos_and_the_Mind_in_Two_Hours"
+          ],
+          "remaining_uncertainty": "Synchronize the 124-minute timed guide to the 126-minute Disney+ presentation, confirm the reframed historical Pastoral shots and independently review all background figures before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
