@@ -4590,6 +4590,133 @@
           "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 35,
+      "date": "2026-12-12",
+      "stage4_batch": "Marvel released-feature complete-dialogue and timed-inventory reconciliation",
+      "films": [
+        {
+          "movie_id": "marvel-1978-dr-strange", "title": "Dr. Strange", "year": 1978,
+          "edition": "Original 1978 English-language television film; 93-minute released feature.", "proposed_score": 0,
+          "observation": "The complete released dialogue and 30-moment feature-wide timed guide cover a nurse's lipstick/perfume teasing and a sorceress kissing a mortal man. They do not identify a confirmed LGBTQ identity or relationship in the reviewed feature evidence.",
+          "rationale": "Provisional zero from complete dialogue plus feature-wide timed coverage, not limited-guide silence. Flirtation and affection are described consistently without inferring identity or harm.",
+          "source_scope": "Exact-title 93-minute release record, complete English subtitles and feature-wide timed scene guide; final master synchronization and independent background-visual review remain open.",
+          "sources": ["https://tv.apple.com/us/movie/dr-strange/umc.cmc.65o1axpd5rfx0uwkb898tag9b", "https://www.subtitlecat.com/subs/518/Dr.Strange.1978.eng.html", "https://checkflicks.com/film/dr-strange-parents-guide-age-rating/"],
+          "remaining_uncertainty": "Synchronize subtitles and all 30 timed moments to the exact master and independently review background visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-1988-the-incredible-hulk-returns", "title": "The Incredible Hulk Returns", "year": 1988,
+          "edition": "Original 1988 English-language television film; approximately 94-minute released feature.", "proposed_score": 0,
+          "observation": "The complete released dialogue and 38-moment timed guide cover Banner's girlfriend, kisses, flirtation, widow status and a love declaration. They do not identify a confirmed LGBTQ identity or relationship in the reviewed feature evidence.",
+          "rationale": "Provisional zero from complete dialogue and feature-wide timed coverage. Romance and affection are recorded by the same descriptive standard without inferring identity or harm.",
+          "source_scope": "Complete released-dialogue transcript and exact-title 94-minute feature-wide timed guide; exact-master synchronization and independent background-visual review remain open.",
+          "sources": ["https://transcripts.foreverdreaming.org/viewtopic.php?t=68447", "https://checkflicks.com/film/the-incredible-hulk-returns-parents-guide-age-rating/"],
+          "remaining_uncertainty": "Synchronize the dialogue and 38 timed moments to the released master and independently review background visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-1989-the-punisher", "title": "The Punisher", "year": 1989,
+          "edition": "Original 1989 English-language feature; standard approximately 89-minute released cut.", "proposed_score": 0,
+          "observation": "The complete released dialogue and 49-moment timed guide cover the hero's rear nudity and a female villain touching a bound man's chest. They do not identify a confirmed LGBTQ identity or relationship in the reviewed cut evidence.",
+          "rationale": "Provisional zero from complete dialogue and feature-wide timed coverage, not silence in a limited guide. Nudity and coercive touching are described factually without inferring identity.",
+          "source_scope": "BBFC exact-title classification record, complete released-dialogue script and 89-minute feature-wide timed guide; cut synchronization and independent background-visual review remain open.",
+          "sources": ["https://www.bbfc.co.uk/release/the-punisher-q29sbgvjdglvbjpwwc0zmtazntq", "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-punisher", "https://checkflicks.com/film/the-punisher-1989-parents-guide-age-rating/"],
+          "remaining_uncertainty": "Confirm the exact classified cut, synchronize all sources and independently review background visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-1989-the-trial-of-the-incredible-hulk", "title": "The Trial of the Incredible Hulk", "year": 1989,
+          "edition": "Original 1989 English-language television film; approximately 95-minute released feature.", "proposed_score": 0,
+          "observation": "The complete released dialogue and 38-moment timed guide cover attempted sexual assaults and the film's relationship material. They do not identify a confirmed LGBTQ identity or relationship in the reviewed feature evidence.",
+          "rationale": "Provisional zero from complete dialogue and feature-wide timed coverage. Assault is recorded as coercion and is not converted into identity evidence.",
+          "source_scope": "Complete released-dialogue transcript and exact-title 95-minute feature-wide timed guide; final master synchronization and independent background-visual review remain open.",
+          "sources": ["https://www.transcripts.foreverdreaming.org/viewtopic.php?t=68448", "https://checkflicks.com/film/the-trial-of-the-incredible-hulk-parents-guide-age-rating/"],
+          "remaining_uncertainty": "Synchronize all 38 moments to the released master and independently review background visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-1990-captain-america", "title": "Captain America", "year": 1990,
+          "edition": "Standard 97-minute 1990 English-language release; later extended/director's-cut material excluded.", "proposed_score": 0,
+          "observation": "The complete released dialogue and 37-moment timed guide cover the standard release's relationship and physical-content context; the guide records no sex or romance moments and neither source identifies a confirmed LGBTQ identity or relationship.",
+          "rationale": "Provisional zero from complete dialogue and full 97-minute timed coverage, not limited-guide silence. The result does not transfer to an extended cut.",
+          "source_scope": "97-minute release record, complete released-dialogue transcript and feature-wide timed guide; extended cuts, exact-master synchronization and independent background visuals remain outside final clearance.",
+          "sources": ["https://dvdizzy.com/captainamerica-1990.html", "https://transcripts.foreverdreaming.org/viewtopic.php?t=41682", "https://checkflicks.com/film/captain-america-parents-guide-age-rating/"],
+          "remaining_uncertainty": "Synchronize all sources to the standard 97-minute master, exclude extended material and independently review background visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-1990-the-death-of-the-incredible-hulk", "title": "The Death of the Incredible Hulk", "year": 1990,
+          "edition": "Original 1990 English-language television film; approximately 95-minute released feature.", "proposed_score": 1,
+          "observation": "The complete dialogue and 39-moment timed guide cover an older married couple, a male-female couple kissing and spending the night, and one brief scene around 20 minutes in which a woman flirts over drinks with a female lab security guard. The scene does not establish either character's identity or a continuing relationship.",
+          "rationale": "Provisional one for brief same-sex flirtation, using the same descriptive prominence standard applied to all flirtation. No identity, advocacy or harm is inferred, and the observation does not affect the moral verdict.",
+          "source_scope": "Complete released-dialogue transcript and exact-title 95-minute feature-wide timed guide; precise master synchronization and independent background-visual review remain open.",
+          "sources": ["https://www.transcripts.foreverdreaming.org/viewtopic.php?t=68449", "https://checkflicks.com/film/the-death-of-the-incredible-hulk-parents-guide-age-rating/"],
+          "remaining_uncertainty": "Synchronize the brief flirtation and all 39 timed moments to the released master and independently review background visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-1998-nick-fury-agent-of-s-h-i-e-l-d", "title": "Nick Fury: Agent of S.H.I.E.L.D.", "year": 1998,
+          "edition": "Original 1998 English-language television film; approximately 90-minute released feature.", "proposed_score": 0,
+          "observation": "The complete English subtitles and 41-moment timed guide cover flirtation, seduction, kisses and a former relationship, all presented as male-female interactions. They do not identify a confirmed LGBTQ identity or relationship in the reviewed feature evidence.",
+          "rationale": "Provisional zero from complete dialogue and feature-wide timed coverage. All affection and relationships are recorded consistently without treating ordinary affection as harm.",
+          "source_scope": "Exact-title 90-minute platform record, complete English subtitles and feature-wide timed guide; exact-master synchronization and independent background-visual review remain open.",
+          "sources": ["https://play.google.com/store/movies/details/Nick_Fury_Agent_of_S_H_I_E_L_D?hl=en&id=11C02EC60244A9C0MV", "https://www.subtitlecat.com/subs/270/Nick%20Fury%20Agent%20of%20Shield%201998.eng.html", "https://checkflicks.com/film/nick-fury-agent-of-s-h-i-e-l-d-parents-guide-age-rating/"],
+          "remaining_uncertainty": "Synchronize subtitles and all 41 timed moments to the platform master and independently review background visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2002-blade-ii", "title": "Blade II", "year": 2002,
+          "edition": "Original 2002 English-language theatrical feature; 117-minute released edition.", "proposed_score": 0,
+          "observation": "The complete released dialogue and 54-moment timed guide cover a male mechanic recalling two women and threesome intent plus a strip-booth scene. They do not identify a confirmed LGBTQ identity or relationship in the reviewed theatrical evidence.",
+          "rationale": "Provisional zero from complete dialogue and feature-wide timed coverage. Sexual dialogue is described factually without converting conduct into identity evidence.",
+          "source_scope": "BFI 117-minute feature record, complete released-dialogue transcript and 117-minute feature-wide timed guide; final master synchronization and independent background-visual review remain open.",
+          "sources": ["https://www.bfi.org.uk/film/7e73db21-138e-50c2-b88d-6d2b7e5bb9af/blade-ii", "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=40307", "https://checkflicks.com/film/blade-ii-parents-guide-age-rating/"],
+          "remaining_uncertainty": "Synchronize all 54 moments to the 117-minute master and independently review background visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2005-man-thing", "title": "Man-Thing", "year": 2005,
+          "edition": "Original 2005 English-language feature; approximately 97-minute released edition.", "proposed_score": 0,
+          "observation": "The complete released script and 45-moment timed guide cover explicit male-female sex and the feature's other relationship material. They do not identify a confirmed LGBTQ identity or relationship in the reviewed feature evidence.",
+          "rationale": "Provisional zero from complete dialogue and feature-wide timed coverage. Sexual conduct is described consistently without inferring identity or harm.",
+          "source_scope": "Exact-title platform record, complete released script and 97-minute feature-wide timed guide; platform-master synchronization and independent background-visual review remain open.",
+          "sources": ["https://www.primevideo.com/detail/0OSMUVD7R2WBZ32WJBPA1NAB1L", "https://www.stockq.org/moviescript/M/man-thing.php", "https://checkflicks.com/film/man-thing-parents-guide-age-rating/"],
+          "remaining_uncertainty": "Synchronize all sources to the exact platform master and independently review background visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2006-ultimate-avengers-2-rise-of-the-panther", "title": "Ultimate Avengers 2: Rise of the Panther", "year": 2006,
+          "edition": "Original 2006 US Lionsgate animated feature, approximately 72–73 minutes; longer Australian package listing excluded pending extras reconciliation.", "proposed_score": 0,
+          "observation": "The complete Blu-ray subtitles and feature-wide timed guide cover Black Widow and Captain America kissing and a married couple, presented as male-female relationships. They do not identify a confirmed LGBTQ identity or relationship in the reviewed feature evidence.",
+          "rationale": "Provisional zero from complete dialogue and feature-wide timed coverage. Affection and marriage are recorded consistently and are not treated as harm.",
+          "source_scope": "US Lionsgate exact-title 72-minute review record, complete Blu-ray subtitles and feature-wide timed guide; 70/72/73-minute master offsets and longer package listing remain open.",
+          "sources": ["https://www.commonsensemedia.org/movie-reviews/ultimate-avengers-2-rise-of-the-panther", "https://www.subtitlecat.com/subs/1313/Ultimate.Avengers.2.Rise.Of.The.Panther.2006.LIMITED.720p.BluRay.x264-REVEiLLE.eng.html", "https://checkflicks.com/film/ultimate-avengers-2-parents-guide-age-rating/"],
+          "remaining_uncertainty": "Reconcile 70/72/73-minute offsets, confirm the longer listing contains extras, and independently review background visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2007-the-invincible-iron-man", "title": "The Invincible Iron Man", "year": 2007,
+          "edition": "Original 2007 English-language direct-to-video animated feature; 83-minute released edition.", "proposed_score": 0,
+          "observation": "The complete released dialogue and 35-moment timed guide cover a lipstick joke, Tony flirting with women, Tony and Li Mei's romance and nudity. They do not identify a confirmed LGBTQ identity or relationship in the reviewed feature evidence.",
+          "rationale": "Provisional zero from complete dialogue and feature-wide timed coverage. Romance, flirtation and nudity are described consistently without inferring identity or harm.",
+          "source_scope": "83-minute release record, complete released-dialogue transcript and 83-minute feature-wide timed guide; exact-master synchronization and independent background-visual review remain open.",
+          "sources": ["https://www.the-numbers.com/movie/Invincible-Iron-Man-The", "https://transcripts.foreverdreaming.org/viewtopic.php?t=144741", "https://checkflicks.com/film/the-invincible-iron-man-parents-guide-age-rating/"],
+          "remaining_uncertainty": "Synchronize all 35 moments to the 83-minute master and independently review background visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2013-iron-man-hulk-heroes-united", "title": "Iron Man & Hulk: Heroes United", "year": 2013,
+          "edition": "Original 2013 US English-language animated feature; Apple lists 71 minutes. Australian 86-minute package listing excluded pending extras reconciliation.", "proposed_score": 0,
+          "observation": "The complete released dialogue and 30-moment feature-wide timed guide cover the US feature and record no sex or romance moments; neither source identifies a confirmed LGBTQ identity or relationship.",
+          "rationale": "Provisional zero from complete dialogue and feature-wide timed coverage, not limited-guide silence. The result does not transfer to longer packages without comparison.",
+          "source_scope": "Official Disney title record, Apple 71-minute US feature record, complete dialogue and feature-wide timed guide; platform padding, longer package contents and background visuals remain open.",
+          "sources": ["https://movies.disney.com/iron-man-and-hulk-heroes-united", "https://tv.apple.com/us/movie/iron-man--hulk-heroes-united/umc.cmc.5cma5b9hlsn70idv2dqm83h2q", "https://transcripts.foreverdreaming.org/viewtopic.php?t=37673", "https://checkflicks.com/film/iron-man-hulk-heroes-united-parents-guide-age-rating/"],
+          "remaining_uncertainty": "Synchronize dialogue and 30 moments to the 71-minute master, reconcile platform padding and the longer package, and independently review backgrounds before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
