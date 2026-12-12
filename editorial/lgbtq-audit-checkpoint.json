@@ -4839,6 +4839,35 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 38,
+      "date": "2026-12-12",
+      "stage4_batch": "Even-parity non-Marvel released-feature speaker and edition reconciliation, fifth pass",
+      "films": [
+        {
+          "movie_id": "catalog-2026-goat",
+          "title": "GOAT",
+          "year": 2026,
+          "edition": "Original 2026 US English-language animated feature; Apple lists 99 minutes, CheckFlicks measures 100 minutes and BBFC records a 99m33s 3D submission.",
+          "proposed_score": 1,
+          "observation": "At about 33 minutes, a stadium Canoodle Camera shows several animal couples kissing. Near the end, a female fan calls 'Marry me, Modo,' followed by a male fan saying 'No, marry me' to Modo, a male player. The complete released subtitles preserve both lines, and Plugged In independently identifies the speakers' sexes. The second proposal is brief crowd dialogue; it does not establish the fan's identity, an ongoing relationship or advocacy.",
+          "rationale": "Provisional one for one brief same-sex marriage proposal in crowd dialogue, using the same low-prominence standard applied to comparable flirtation and proposals. No identity or harm is inferred, the mixed-couple kiss camera is described separately, and the finding does not affect the film's moral verdict.",
+          "source_scope": "Apple current US 99-minute record, BBFC 99m33s 3D record, complete Web subtitles, an 18-moment feature-wide 100-minute guide and an independent detailed relationship guide; one-minute platform/classification rounding and independent review of every background couple remain open.",
+          "sources": [
+            "https://tv.apple.com/us/movie/goat/umc.cmc.28bpljt75wyzb07vusickkrnz",
+            "https://www.bbfc.co.uk/release/goat-q29sbgvjdglvbjpwwc0xmdmxotm5",
+            "https://www.subtitlecat.com/subs/1433/GOAT%20%282026%29.html",
+            "https://checkflicks.com/film/goat-parents-guide-age-rating/",
+            "https://www.pluggedin.com/movie-reviews/goat-2026/"
+          ],
+          "remaining_uncertainty": "Synchronize the dialogue and 18 timed guide moments to the 99m33s/99–100-minute master and independently review every arena/background couple before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [

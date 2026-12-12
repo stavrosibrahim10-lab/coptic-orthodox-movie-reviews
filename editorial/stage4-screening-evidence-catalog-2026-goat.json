@@ -3,23 +3,27 @@
   "movie_id": "catalog-2026-goat",
   "title": "GOAT",
   "year": 2026,
-  "version": "2026 English-language animated feature; BBFC records a 99m33s 3D cinema submission, while Common Sense Media lists 95 minutes and Apple lists 99 minutes. The catalog edition is unresolved.",
-  "checked_at": "2026-12-04",
-  "observation": "A stadium Canoodle or kiss-cam montage shows several animal couples nuzzling or kissing, including rabbit, giraffe and parrot pairs. Fans call players attractive and use phrases such as 'thirst traps,' 'hot,' 'snack' and 'perfect pecs'; some spectators propose marriage. A landlord's wife announces another pregnancy. Species or apparent sex is factual visual context and does not establish character identity beyond the scene.",
-  "source_scope": "BBFC, Common Sense Media and the Australian Council on Children and the Media independently describe the kiss-cam and attraction jokes. Runtime listings conflict by roughly five minutes, and none of the sources is a complete transcript or full-film inventory.",
+  "version": "Original 2026 US English-language animated feature; Apple lists 99 minutes, while CheckFlicks measures the released feature at 100 minutes. The BBFC 99m33s 3D submission is treated as the same feature with platform/classification rounding retained as an open synchronization item.",
+  "checked_at": "2026-12-12",
+  "observation": "At about 33 minutes, a stadium Canoodle Camera shows several animal couples kissing. Near the end, a female fan calls 'Marry me, Modo,' followed by a male fan saying 'No, marry me' to Modo, a male player. The complete released subtitles preserve both lines, and Plugged In independently identifies the speakers' sexes. The second proposal is brief crowd dialogue and does not establish the fan's identity, an ongoing relationship or advocacy. Other attraction jokes and male-female family references are described under the same standard.",
+  "source_scope": "Apple's current US listing pins the feature at 99 minutes; CheckFlicks maps 18 moments across its 100-minute presentation and times the Canoodle Camera at about 33 minutes. Complete Web subtitles cover the released dialogue. Plugged In supplies the speaker-sex context, while Common Sense Media and the Australian Council on Children and the Media corroborate the kiss-camera and attraction material. Exact-master synchronization and independent review of every background couple remain open.",
   "sources": [
     "https://www.bbfc.co.uk/release/goat-q29sbgvjdglvbjpwwc0xmdmxotm5",
+    "https://tv.apple.com/us/movie/goat/umc.cmc.28bpljt75wyzb07vusickkrnz",
+    "https://www.subtitlecat.com/subs/1433/GOAT%20%282026%29.html",
+    "https://checkflicks.com/film/goat-parents-guide-age-rating/",
+    "https://www.pluggedin.com/movie-reviews/goat-2026/",
     "https://www.commonsensemedia.org/movie-reviews/goat-0",
     "https://childrenandmedia.org.au/movie-reviews/movies/goat"
   ],
   "coverage": {
     "classification_or_runtime_record": true,
     "detailed_film_specific_guide": true,
-    "complete_captions_reviewed": false,
+    "complete_captions_reviewed": true,
     "full_film_screened": false
   },
-  "proposed_score": null,
-  "status": "source_findings_pending_canonical_review",
-  "prominence": "One montage and recurring mild attraction jokes are documented, but edition, total screen time and all background relationship imagery remain unverified.",
-  "next_step": "Resolve the 95- versus 99-minute edition conflict and review the complete release, including arena crowds, social-media images and dialogue, before assigning prominence."
+  "proposed_score": 1,
+  "status": "provisional_source_supported_pending_independent_clearance",
+  "prominence": "Brief: one male fan's marriage proposal to a male player in crowd dialogue, plus a separate mixed-couple kiss-camera montage whose individual background pairings are not all independently identified.",
+  "next_step": "Synchronize the subtitles and all 18 timed guide moments to the 99m33s/99–100-minute master and independently review every arena/background couple before final release clearance."
 }
