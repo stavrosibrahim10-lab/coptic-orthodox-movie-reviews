@@ -627,6 +627,20 @@ The numerical ledger moves from 267/315 to 270/315 recorded, leaving 45 open. Th
 
 Exact subtitle-to-classified-master synchronization, independent frame-level/background review, final independent screening clearance and owner acceptance remain open for all three proposals. The four remaining assigned titles still lack complete exact-edition dialogue plus feature-wide relationship coverage; no score is inferred for them.
 
+## December 12 numerical assessment batch 42
+
+Two released Marvel additions received source-supported provisional 0/5 assessments: `marvel-1979-captain-america-ii-death-too-soon` and `marvel-1981-the-monster-of-frankenstein`.
+
+The *Captain America II: Death Too Soon* proposal is limited to Apple's current 98-minute Universal presentation. Its complete public transcript covers the story from the Venice Beach opening through the antidote delivery, while multiple independent whole-film reviews describe Steve Rogers' attraction to widowed mother Helen Moore and identify no kiss. Apple's English closed captions are available, but Universal separately lists an 88-minute digital edition; that runtime discrepancy and alternate opening material remain open rather than being silently conflated.
+
+The *Monster of Frankenstein* proposal is limited to the 93-minute Harmony Gold English-dubbed home-video presentation. The complete English-dub transcript and detailed visual scene inventory document Victor and Elizabeth's marriage, their daughter Emily, Emily and Philip's friendship, a bride-and-groom kiss prompt, and the creature's protective friendship with Emily. The longer 98-minute Japanese television presentation is excluded and requires its own edition check.
+
+Both numbers describe confirmed literal representation prominence only. Marriage, woman/man attraction, family relationships, a wedding, friendship, and ordinary affection are recorded under the same neutral standard; no identity or relationship is treated as harmful and neither proposal changes an overall moral verdict.
+
+The numerical ledger moves from 270/315 to 272/315 recorded, leaving 43 open. Marvel additions move from 109/113 to 111/113 recorded, leaving two open: `marvel-1980-dracula-sovereign-of-the-damned` and `marvel-2026-spider-man-brand-new-day`.
+
+For *Dracula: Sovereign of the Damned*, the currently located sources conflict between 89- and 94-minute presentations and between the Japanese original and renamed English dub; the accessible subtitle record has not been synchronized to one of those editions. *Spider-Man: Brand New Day* remains unreleased and has no complete released-film evidence. No score is inferred for either title. Exact-master synchronization, independent frame-level/background review, final independent screening clearance and owner acceptance remain open for the two new proposals.
+
 The original November 30 completion deadline was missed. The remaining 18 audit proposals are unreleased 2026 titles and require exact released versions plus scene evidence before responsible Stage 4 scoring. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 3 recovery target is missed on current evidence because 315 independent release screenings remain unresolved and 113 titles still lack a separate screening record. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
 
 ## Release decision

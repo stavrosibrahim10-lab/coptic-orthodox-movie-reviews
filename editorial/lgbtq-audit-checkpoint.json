@@ -5023,6 +5023,61 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 42,
+      "date": "2026-12-12",
+      "stage4_batch": "Marvel legacy released-feature dialogue and visual relationship reconciliation",
+      "films": [
+        {
+          "movie_id": "marvel-1979-captain-america-ii-death-too-soon",
+          "title": "Captain America II: Death Too Soon",
+          "year": 1979,
+          "edition": "Current Apple/Universal digital presentation listed at 98 minutes with English closed captions; Universal's separate 88-minute digital record is excluded from this proposal and remains an edition discrepancy.",
+          "proposed_score": 0,
+          "observation": "The complete public dialogue transcript runs from the Venice Beach opening through the final antidote delivery and Peter receiving a replacement dog. Multiple feature-wide visual reviews describe Steve Rogers' interest in widowed mother Helen Moore, including her changed interest after seeing him fight, but identify no kiss. The reviewed dialogue and visual relationship inventories do not identify a confirmed literal LGBTQ identity or relationship in the 98-minute presentation.",
+          "rationale": "Provisional zero for confirmed literal representation from complete feature dialogue plus several independent whole-film visual reviews, not from silence in a limited classification or parental guide. Steve and Helen's woman/man attraction, family relationships, friendship, and physical comedy are described under the same neutral standard; no identity or harm is inferred and the proposal does not change the film's moral verdict.",
+          "source_scope": "Apple's current Universal 98-minute listing with English CC, a complete public transcript, and four independent full-feature reviews with scene detail. Universal's separate 88-minute metadata, exact transcript-to-Apple-caption synchronization, alternate openings, and independent review of every background visual remain outside final clearance.",
+          "sources": [
+            "https://tv.apple.com/us/movie/captain-america-ii-death-too-soon/umc.cmc.52oibtqj7p48b75v22aqmo55q",
+            "https://www.universalpicturesathome.com/movies/captain-america-ii-death-too-soon",
+            "https://transcripts.foreverdreaming.org/viewtopic.php?t=144736",
+            "https://www.subtitlecat.com/subs/1046/Captain%20America%20II%20Death%20Too%20Soon%20%281979%29.html",
+            "https://www.herogohome.com/2012/06/18/super-tv-movies-captain-america-ii/",
+            "https://manapop.com/tv/captain-america-ii-death-too-soon-1979-review/",
+            "https://thecraggus.com/2026/02/16/captain-america-ii-death-too-soon-1979-review/",
+            "https://reactormag.com/not-the-hero-of-world-war-ii-captain-america-and-captain-america-ii-death-too-soon/"
+          ],
+          "remaining_uncertainty": "Synchronize the complete transcript to Apple's current 98-minute captioned master, reconcile Universal's 88-minute listing and alternate opening material, and independently review every background visual before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-1981-the-monster-of-frankenstein",
+          "title": "The Monster of Frankenstein",
+          "year": 1981,
+          "edition": "Harmony Gold English-dubbed U.S. home-video presentation, listed at 93 minutes; the longer 98-minute original Japanese television presentation is excluded and requires separate assessment.",
+          "proposed_score": 0,
+          "observation": "The complete English-dub subtitle transcript runs from Victor and Zuckel animating the creature through Victor and the creature's deaths. A detailed scene-by-scene inventory documents Victor and wife Elizabeth, their daughter Emily, Emily's friendship with Philip, a bride-and-groom kiss prompt, and the creature's protective friendship with Emily. Independent English-dub reviews corroborate those family and friendship arcs. No reviewed dialogue or visual relationship inventory identifies a confirmed literal LGBTQ identity or relationship in the English-dub presentation.",
+          "rationale": "Provisional zero for confirmed literal representation from complete English-dub dialogue plus an exhaustive visual scene inventory and independent whole-film reviews, not from silence in a limited guide. Marriage, a wedding, parent-child relationships, and the creature's friendship with Emily are described consistently; no identity or harm is inferred and the proposal does not change the film's moral verdict.",
+          "source_scope": "A complete English-dub subtitle transcription, a 93-minute Harmony Gold/Vestron edition record with detailed scene-by-scene synopsis, and two independent full-film English-dub reviews. The 98-minute Japanese original, exact subtitle-to-VHS synchronization, and independent review of every background visual remain outside final clearance.",
+          "sources": [
+            "https://www.subtitlecat.com/subs/1114/Monster%20Of%20Frankenstein%20%281981%29.html",
+            "https://marvelanimated.fandom.com/wiki/The_Monster_of_Frankenstein_(Video)",
+            "https://movierob.wordpress.com/2020/02/29/genre-grandeur-the-monster-of-frankenstein-1981-flights-tights-and-movienights/",
+            "https://letterboxd.com/mandrakegray/film/the-monster-of-frankenstein/",
+            "https://www.thedigitalbits.com/reviews/item/frankenstein-legend-of-terror-blu-ray-review",
+            "https://www.imdb.com/title/tt0270954/"
+          ],
+          "remaining_uncertainty": "Synchronize the complete English transcript to an identified 93-minute Harmony Gold/Vestron master, assess the longer 98-minute Japanese presentation separately, and independently review every background visual before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
