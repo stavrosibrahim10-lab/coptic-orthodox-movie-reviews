@@ -615,6 +615,18 @@ The numerical ledger moves from 265/315 to 267/315 recorded, leaving 48 open. Ma
 
 The four remaining Marvel blockers are `marvel-1979-captain-america-ii-death-too-soon`, whose 88- and 98-minute current records and alternate presentations are not reconciled to one complete dialogue/visual master; `marvel-1980-dracula-sovereign-of-the-damned` and `marvel-1981-the-monster-of-frankenstein`, which still lack exact-edition complete English dialogue plus feature-wide visual coverage; and `marvel-2026-spider-man-brand-new-day`, which has no released master or complete released-film evidence. No score is inferred for these four records.
 
+## December 12 numerical assessment batch 41
+
+Three even-parity non-Marvel titles received source-supported provisional assessments: `film-the-magic-faraway-tree-2026` at 0/5, `film-super-charlie-2026` at 0/5, and `film-chickenhare-and-the-secret-of-the-groundhog-2026` at 2/5. Each proposal is pinned to a released 82–110-minute presentation using an exact BBFC classified runtime, a matching film-specific guide, and a complete English subtitle record.
+
+For *The Magic Faraway Tree*, the reviewed relationship material consists of married parents Polly and Tim kissing and a comic pixie-to-broomstick kiss. For *Super-Charlie*, the complete dialogue identifies family and husband-and-wife relationships, and the detailed guide explicitly reports no romance content. Those provisional zeros therefore combine complete dialogue with affirmative visual-category review; they do not infer absence from a classification record's silence.
+
+For *Chickenhare and the Secret of the Groundhog*, complete dialogue gives Crolloq's stated desire to restore her past with Meg and remain together, while two independent reviews describe her interest as romantic and the connection as an implied same-sex relationship. The provisional 2/5 records a recurring secondary romantic pursuit that motivates an antagonist's scheme. It does not assign Meg an identity, treat the relationship as harmful, or change the film's overall moral verdict.
+
+The numerical ledger moves from 267/315 to 270/315 recorded, leaving 45 open. This worker's even-parity non-Marvel queue moves from seven to four open: `film-monster-mia-2026`, `film-the-cat-in-the-hat-2026`, `film-tom-and-jerry-forbidden-compass-2026`, and `film-forgotten-island-2026`.
+
+Exact subtitle-to-classified-master synchronization, independent frame-level/background review, final independent screening clearance and owner acceptance remain open for all three proposals. The four remaining assigned titles still lack complete exact-edition dialogue plus feature-wide relationship coverage; no score is inferred for them.
+
 The original November 30 completion deadline was missed. The remaining 18 audit proposals are unreleased 2026 titles and require exact released versions plus scene evidence before responsible Stage 4 scoring. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 3 recovery target is missed on current evidence because 315 independent release screenings remain unresolved and 113 titles still lack a separate screening record. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
 
 ## Release decision

@@ -4953,6 +4953,76 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 41,
+      "date": "2026-12-12",
+      "stage4_batch": "Even-parity non-Marvel released-feature complete-dialogue and relationship-guide reconciliation",
+      "films": [
+        {
+          "movie_id": "film-the-magic-faraway-tree-2026",
+          "title": "The Magic Faraway Tree",
+          "year": 2026,
+          "edition": "Released English-language feature; BBFC records 110m01s/110m07s classified presentations and Common Sense Media records 110 minutes. The complete English Amazon WEB subtitle record is used for dialogue coverage.",
+          "proposed_score": 0,
+          "observation": "The complete English subtitle record covers the released feature's dialogue, while the detailed film-specific guide identifies the relationship material: married parents Polly and Tim kiss several times and a pixie gives a comic kiss to a broomstick. The reviewed dialogue and relationship inventory do not identify a confirmed literal LGBTQ identity or relationship.",
+          "rationale": "Provisional zero for confirmed literal representation from complete released-feature dialogue plus a detailed visual relationship guide, not from silence in a classification record. Married affection and the comic object kiss are described under the same neutral standard; no identity or harm is inferred and the proposal does not change the film's moral verdict.",
+          "source_scope": "BBFC exact classified-runtime records, a 110-minute film-specific content guide, and complete English subtitles labeled for the Amazon WEB release; exact subtitle-to-BBFC-master synchronization and independent review of every background visual remain outside final clearance.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/the-magic-faraway-tree-q29sbgvjdglvbjpwwc0xmdmzmzyz",
+            "https://www.commonsensemedia.org/movie-reviews/the-magic-faraway-tree",
+            "https://www.subtitlecat.com/subs/1494/The.Magic.Faraway.Tree.2026.1080p2160p.AMAZON.WEB.ENGLISH-English.html"
+          ],
+          "remaining_uncertainty": "Synchronize the complete Amazon WEB subtitles to one identified 110m01s/110m07s BBFC master and independently review every background visual before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "film-super-charlie-2026",
+          "title": "Super-Charlie",
+          "year": 2026,
+          "edition": "Released English-language presentation; BBFC records 81m55s and Common Sense Media records 82 minutes. The complete English WEB subtitle record is used for dialogue coverage.",
+          "proposed_score": 0,
+          "observation": "The complete English subtitle record covers the released feature's dialogue and identifies the family relationships, including husband-and-wife references. The film-specific guide explicitly reports no sex, romance, or nudity. Neither source identifies a confirmed literal LGBTQ identity or relationship in the 82-minute presentation.",
+          "rationale": "Provisional zero for confirmed literal representation from complete released-feature dialogue plus an explicit film-specific romance-category finding, not from silence in a classification record. Family and marriage references are described consistently; no identity or harm is inferred and the proposal does not change the film's moral verdict.",
+          "source_scope": "BBFC's 81m55s classified runtime, Common Sense Media's 82-minute English-language guide with an explicit category finding, and a complete English WEB subtitle file; the subtitle filename's 2024 production label versus 2025/2026 distribution labels, exact master synchronization, and independent background-visual review remain outside final clearance.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/super-charlie-q29sbgvjdglvbjpwwc0xmdmxmdk2",
+            "https://www.commonsensemedia.org/movie-reviews/super-charlie",
+            "https://www.subtitlecat.com/subs/1519/English%20Super.Charlie.2024.MULTi.1080p.WEB.H.264-VideoGod.en.html"
+          ],
+          "remaining_uncertainty": "Synchronize the complete English WEB subtitles to the 81m55s BBFC master, reconcile the production/distribution year labels, and independently review every background visual before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "film-chickenhare-and-the-secret-of-the-groundhog-2026",
+          "title": "Chickenhare and the Secret of the Groundhog",
+          "year": 2026,
+          "edition": "Released English-language feature; BBFC records 88m32s and Common Sense Media records 88 minutes. The complete English Blu-ray subtitle record is used for dialogue coverage.",
+          "proposed_score": 2,
+          "observation": "Crolloq, a female lynx and recurring rival adventurer, says Chickenhare stole Meg from her and explains that she wants to change the past so that she and Meg will be together again for eternity. Two independent reviews describe Crolloq's interest in Meg as romantic and the pair's past connection as an implied same-sex relationship. The dialogue establishes a recurring romantic pursuit tied to Crolloq's scheme; it does not establish Meg's identity, and no kiss is identified in the complete subtitle record.",
+          "rationale": "Provisional 2/5 because the same-sex romantic pursuit is explicit in complete released-feature dialogue, recurs through a secondary antagonist's motivation, and receives plot-useful attention beyond a brief reference, while remaining secondary to the main adventure. The number measures narrative prominence only: the relationship and identities are not treated as harmful, Meg is not assigned an identity, and the proposal does not change the film's moral verdict.",
+          "source_scope": "BBFC's 88m32s classified runtime, an 88-minute film-specific guide, complete English Blu-ray subtitles, the official film page, and two independent released-film reviews that specifically characterize Crolloq's interest in Meg; exact subtitle-to-BBFC-master synchronization and independent frame-level background review remain outside final clearance.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/chickenhare-and-the-secret-of-the-groundhog-q29sbgvjdglvbjpwwc0xmte4mda3",
+            "https://www.commonsensemedia.org/movie-reviews/chickenhare-and-the-secret-of-the-groundhog",
+            "https://www.subtitlecat.com/subs/1797/Chickenhare.and.the.Secret.of.the.Groundhog.2025.NORDIC.ENG.BluRay.x264.AAC5.1-%5BYTS.BZ%5D.en.html",
+            "https://www.nwave.com/films/chickenhare-and-the-secret-of-the-groundhog",
+            "https://www.jbspins.com/2026/07/chickenhare-and-secret-of-groundhog.html?m=1",
+            "https://anygoodfilms.com/chickenhare-and-the-secret-of-the-groundhog-review/"
+          ],
+          "remaining_uncertainty": "Synchronize the complete English Blu-ray subtitles to the 88m32s BBFC master and independently review every visual appearance and background relationship before final clearance; do not infer Meg's identity from Crolloq's pursuit.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
