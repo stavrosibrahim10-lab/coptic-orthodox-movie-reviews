@@ -553,6 +553,12 @@ Batch 37 (December 1): IF; The Journey to Bethlehem; Jesus Revolution; Matilda t
 
 ## Recovery schedule
 
+## December 12 numerical assessment batch 33
+
+Six Marvel additions received source-supported provisional descriptive scores: `marvel-2008-punisher-war-zone`, `marvel-2013-iron-man-rise-of-technovore`, `marvel-2014-avengers-confidential-black-widow-punisher`, `marvel-2014-iron-man-captain-america-heroes-united`, `marvel-2015-marvel-super-hero-adventures-frost-fight`, and `marvel-2016-hulk-where-monsters-dwell`. Each proposal is zero for confirmed literal on-screen LGBTQ representation and rests on complete released dialogue plus feature-wide film-specific coverage, with exact-title runtime or edition records. Relationships, ordinary affection, friendship, clothing and difference/transformation themes were described consistently and were not treated as harm or converted into inferred identity.
+
+The numerical ledger moves from 236/315 to 242/315 recorded, leaving 73 open. Marvel additions move from 88/113 to 94/113 recorded, leaving 19 open. These are repository proposals only: exact-master synchronization, complete independent background-visual review, independent final screening clearance and owner acceptance remain open. `marvel-2026-spider-man-brand-new-day` remains blocked because the available records do not yet reconcile the 138m47s 2D, 144m49s ScreenX and approximately 145-minute listings to a complete accessible dialogue/visual master. Older Marvel television, animated and alternate-cut releases remain unscored where complete edition-specific evidence is unavailable.
+
 The original November 30 completion deadline was missed. The remaining 18 audit proposals are unreleased 2026 titles and require exact released versions plus scene evidence before responsible Stage 4 scoring. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 3 recovery target is missed on current evidence because 315 independent release screenings remain unresolved and 113 titles still lack a separate screening record. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
 
 ## Release decision
