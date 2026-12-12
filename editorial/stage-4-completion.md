@@ -641,6 +641,18 @@ The numerical ledger moves from 270/315 to 272/315 recorded, leaving 43 open. Ma
 
 For *Dracula: Sovereign of the Damned*, the currently located sources conflict between 89- and 94-minute presentations and between the Japanese original and renamed English dub; the accessible subtitle record has not been synchronized to one of those editions. *Spider-Man: Brand New Day* remains unreleased and has no complete released-film evidence. No score is inferred for either title. Exact-master synchronization, independent frame-level/background review, final independent screening clearance and owner acceptance remain open for the two new proposals.
 
+## December 12 numerical assessment batch 43
+
+The final two unscored Marvel additions received source-supported provisional 0/5 assessments: `marvel-1980-dracula-sovereign-of-the-damned` and `marvel-2026-spider-man-brand-new-day`.
+
+The *Dracula: Sovereign of the Damned* proposal is limited to the approximately 89-minute Harmony Gold English dub. A complete subtitle file runs through 89m19s, and multiple detailed whole-film reviews describe Dracula and Dolores's marriage and family, Layla's shower scene, Marissa as a former girlfriend, and Frank Drake's unwanted advance toward Rachel. The longer 94-minute Japanese television presentation is excluded and still requires separate comparison.
+
+The *Spider-Man: Brand New Day* proposal is limited to the original released feature, not the December extended cut. Apple and Common Sense Media list 145 minutes, a complete English subtitle record is labeled for the 1080p Movies Anywhere WEB-DL, and BBFC records 144m49s cinema and 138m47s physical/VOD presentations with matching content advice. Complete dialogue and the detailed original-feature guide identify M.J.'s male boyfriend, M.J. kissing another man, Peter's past relationship with a woman, other kissing, woman/man hot-pool flirtation, friendship, family grief and the support-network theme. The remaining timing discrepancy and separate extended cut are preserved as open edition work.
+
+Both numbers describe confirmed literal representation prominence only. Marriage, woman/man dating and attraction, nudity, unwanted contact, friendship and ordinary affection are recorded under the same neutral standard; no identity or relationship is treated as harmful and neither proposal changes an overall moral verdict.
+
+The numerical ledger moves from 272/315 to 274/315 recorded, leaving 41 open. Marvel additions move from 111/113 to 113/113 recorded, leaving zero unscored Marvel rows. Exact-master synchronization, independent frame-level/background review, final independent screening clearance and owner acceptance remain open; these repository proposals are not self-certified release approval.
+
 The original November 30 completion deadline was missed. The remaining 18 audit proposals are unreleased 2026 titles and require exact released versions plus scene evidence before responsible Stage 4 scoring. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 3 recovery target is missed on current evidence because 315 independent release screenings remain unresolved and 113 titles still lack a separate screening record. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
 
 ## Release decision

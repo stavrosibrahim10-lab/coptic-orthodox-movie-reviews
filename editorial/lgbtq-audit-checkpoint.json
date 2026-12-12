@@ -5078,6 +5078,60 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 43,
+      "date": "2026-12-12",
+      "stage4_batch": "Marvel final released-edition complete-dialogue and visual relationship reconciliation",
+      "films": [
+        {
+          "movie_id": "marvel-1980-dracula-sovereign-of-the-damned",
+          "title": "Dracula: Sovereign of the Damned",
+          "year": 1980,
+          "edition": "Harmony Gold English-dubbed home-video presentation, running approximately 89 minutes; the 94-minute original Japanese television presentation is excluded and requires separate assessment.",
+          "proposed_score": 0,
+          "observation": "The complete English-dub subtitle record runs from the creation prologue through the closing music at 89m19s. It identifies Dracula and Dolores as husband and wife, their son Janus, Frank Drake's unwanted sexual advance toward Rachel, Dracula's requests that female vampires Layla and Marissa restore him, and the recurring woman/man relationship material. Multiple detailed whole-film reviews independently describe Dolores as Dracula's wife, Layla's shower scene, Marissa as a former girlfriend, Frank's assault on Rachel, and Dracula's courtship, marriage and family. No reviewed dialogue or visual relationship inventory identifies a confirmed literal LGBTQ identity or relationship in the English-dub presentation.",
+          "rationale": "Provisional zero for confirmed literal representation from complete exact-runtime English-dub dialogue plus several independent whole-film visual relationship inventories, not from silence in a limited guide. Marriage, woman/man courtship, former partners, nudity and unwanted contact are described under the same neutral standard; no identity or harm is inferred from presentation, and the proposal does not change the film's moral verdict.",
+          "source_scope": "An 89m19s complete English-dub subtitle file, two independent 89-minute runtime records, and four detailed full-film reviews of the English-dub or same visual feature. The 94-minute Japanese original, exact subtitle-to-VHS synchronization and independent review of every background visual remain outside final clearance.",
+          "sources": [
+            "https://www.subtitlecat.com/subs/793/Tomb%20of%20Dracula%EF%BC%9A%20Sovereign%20of%20The%20Damned%20%281980%29.html",
+            "https://behindthevoiceactors.inyxception.com/movies/Dracula-Sovereign-of-the-Damned/",
+            "https://mubi.com/en/us/films/dracula-sovereign-of-the-damned",
+            "https://katthemovies.wordpress.com/2021/10/26/dracula-sovereign-of-the-damned/",
+            "https://www.grimoireofhorror.com/the-yurei/dracula-sovereign-of-the-damned-1980-anime-review/",
+            "https://johnnyalucard.com/2021/01/04/your-daily-dracula-yami-no-teio-kyuketsuki-dorakyura-dracula-sovereign-of-the-damned-1980/",
+            "https://meathookcinema.com/2024/11/03/review-dracula-sovereign-of-the-damned-1980/"
+          ],
+          "remaining_uncertainty": "Synchronize the complete English transcript to an identified 89-minute Harmony Gold/Vestron master, assess the longer 94-minute Japanese presentation separately and independently review every background visual before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "marvel-2026-spider-man-brand-new-day",
+          "title": "Spider-Man: Brand New Day",
+          "year": 2026,
+          "edition": "Original 2026 theatrical/home feature: Apple and Common Sense Media list 145 minutes, the complete subtitle record is labeled for the 1080p Movies Anywhere WEB-DL, and BBFC records a 144m49s cinema presentation and a 138m47s physical/VOD submission. The December extended cut is excluded.",
+          "proposed_score": 0,
+          "observation": "The complete English WEB-DL dialogue identifies M.J.'s male boyfriend, Peter's past relationship with a woman, Peter and Frank's friendship, Jean's family grief, and the central support-network theme. The film-specific visual guide identifies M.J. kissing another man, other kissing, a woman inviting a man to remove his clothes and join her in a hot pool, and a love letter. Its diversity inventory identifies the principal and supporting representation it observed but no confirmed literal LGBTQ identity or relationship in the original feature. BBFC independently describes the released feature's kissing and innuendo.",
+          "rationale": "Provisional zero for confirmed literal representation from complete released WEB-DL dialogue plus a detailed original-feature relationship and diversity inventory, corroborated by BBFC content advice. Woman/man kissing, dating, flirtation, friendship and family support are described under the same neutral standard; no identity or harm is inferred and the proposal does not change the film's moral verdict.",
+          "source_scope": "Sony's official released-title page, Apple's 145-minute current digital listing with English closed captions, a complete 1080p Movies Anywhere WEB-DL English subtitle record, Common Sense Media's 145-minute original-theatrical review and BBFC's cinema/home records. The 138m47s-versus-144m49s/145-minute presentation timing, exact caption-to-master synchronization, every background visual and the separate extended cut remain outside final clearance.",
+          "sources": [
+            "https://www.sonypictures.com/movies/spidermanbrandnewday",
+            "https://tv.apple.com/us/movie/spider-man-brand-new-day/umc.cmc.j7nnkr546ksfwf7f9aaihqsr",
+            "https://www.bbfc.co.uk/release/spider-man-brand-new-day-q29sbgvjdglvbjpwwc0xmtezmty0",
+            "https://www.commonsensemedia.org/movie-reviews/spider-man-brand-new-day",
+            "https://www.subtitlecat.com/subs/1707/Spider-Man.Brand.New.Day.2026.1080p.MA.WEB-DL.DDP5.1.Atmos.H.264.html",
+            "https://www.subtitlecat.com/subs/1731/Spider-Man.Brand.New.Day.2026.1080p.MA.WEB-DL.H.264-EniaHD.en%20SDH.html"
+          ],
+          "remaining_uncertainty": "Synchronize the complete Movies Anywhere WEB-DL subtitles to the 144m49s/145-minute original presentation, reconcile the 138m47s BBFC home timing, independently review every background visual and assess the December extended cut separately before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
