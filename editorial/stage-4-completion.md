@@ -605,6 +605,16 @@ The numerical ledger moves from 264/315 to 265/315 recorded, leaving 50 open. Th
 
 For *Fantasia*, a 124-minute timed guide remains two minutes shorter than the current Disney+ listing; exact-master synchronization, confirmation of the reframed historical Pastoral shots, independent frame-level background review, final independent screening clearance and owner acceptance remain open.
 
+## December 12 numerical assessment batch 40
+
+Two Marvel additions received source-supported provisional 0/5 assessments: `marvel-1979-captain-america` and `marvel-1996-generation-x`. The 1979 *Captain America* proposal is pinned to Universal's 97-minute television feature and combines its complete subtitle record with several detailed visual scene-by-scene reviews. Those sources describe Steve Rogers and Dr. Wendy Day flirting and kissing, Wendy's swimsuit framing, and Tina Hayden's family story. The *Generation X* proposal is pinned to the original 87-minute U.S. Fox presentation and combines complete exact-runtime subtitles with a detailed full-film visual review and academic scene analysis. Those sources describe Refrax's crush on Buff and their kiss, Skin's interest in a female townie, and Emma Frost and Sean Cassidy's banter. The longer UK home-video material and conflicting 97-minute listing are excluded.
+
+Neither zero relies on silence in a limited parental guide. Woman/man kisses, flirtation, attraction, sexualized framing, banter, friendship and family relationships are described under the same neutral standard. No identity is inferred, no ordinary affection or identity is treated as harm, and neither assessment changes an overall moral verdict.
+
+The numerical ledger moves from 265/315 to 267/315 recorded, leaving 48 open. Marvel additions move from 107/113 to 109/113 recorded, leaving four open. Exact-master synchronization, complete independent background-visual review, final independent screening clearance and owner acceptance remain open.
+
+The four remaining Marvel blockers are `marvel-1979-captain-america-ii-death-too-soon`, whose 88- and 98-minute current records and alternate presentations are not reconciled to one complete dialogue/visual master; `marvel-1980-dracula-sovereign-of-the-damned` and `marvel-1981-the-monster-of-frankenstein`, which still lack exact-edition complete English dialogue plus feature-wide visual coverage; and `marvel-2026-spider-man-brand-new-day`, which has no released master or complete released-film evidence. No score is inferred for these four records.
+
 The original November 30 completion deadline was missed. The remaining 18 audit proposals are unreleased 2026 titles and require exact released versions plus scene evidence before responsible Stage 4 scoring. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 3 recovery target is missed on current evidence because 315 independent release screenings remain unresolved and 113 titles still lack a separate screening record. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
 
 ## Release decision
