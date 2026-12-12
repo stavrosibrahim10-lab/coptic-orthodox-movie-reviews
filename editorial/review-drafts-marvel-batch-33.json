@@ -1,0 +1,2107 @@
+[
+  {
+    "id": "marvel-1996-generation-x",
+    "title": "Generation X",
+    "year": 1996,
+    "edition": "1996 Fox television pilot; broadcast version, full cut not screened.",
+    "genre": "Marvel · Action / adventure",
+    "age": "13+",
+    "verdict": "neutral",
+    "synopsis": "Jubilee and Skin find refuge at a school for mutants, where a former researcher attempts to exploit their dreams.",
+    "verdictRationale": "The teachers' offer of sanctuary and training affirms care for vulnerable young people, whereas Tresh's unethical experiments illustrate the abuse of power. The dream manipulation needs discernment.",
+    "ageRationale": "The invasive dream sequences and peril involving teenagers warrant a teen audience; specific language and sexual content remain unverified.",
+    "reflection": "Consider the moral choices in Generation X: The teachers' offer of sanctuary and training affirms care for vulnerable young people, whereas Tresh's unethical experiments illustrate the abuse of power. The dream manipulation needs discernment. Discuss the difference between a fictional hero's actions and Christ's call to love and responsibility.",
+    "sources": [
+      {
+        "url": "https://www.starburstmagazine.com/features/the-telephemera-years-1996-part-3/",
+        "label": "Film-specific release, review or classification source"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Generation_X_(film)",
+        "label": "Film-specific release, review or classification source"
+      }
+    ],
+    "themes": [
+      {
+        "name": "Hospitality",
+        "score": 4,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "Frost and Cassidy offer Jubilee a place at their school after her powers cause trouble.",
+        "references": [
+          {
+            "url": "https://www.starburstmagazine.com/features/the-telephemera-years-1996-part-3/",
+            "label": "Film-specific release, review or classification source"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Generation_X_(film)",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Education and responsibility",
+        "score": 3,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "The school exists to teach young mutants to handle their abilities.",
+        "references": [
+          {
+            "url": "https://www.starburstmagazine.com/features/the-telephemera-years-1996-part-3/",
+            "label": "Film-specific release, review or classification source"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Generation_X_(film)",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Exploitation",
+        "score": 4,
+        "type": "harmful",
+        "portrayal": "condemned",
+        "evidence": "Tresh pursues the students through dreams after dismissal for unethical research.",
+        "references": [
+          {
+            "url": "https://www.starburstmagazine.com/features/the-telephemera-years-1996-part-3/",
+            "label": "Film-specific release, review or classification source"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Generation_X_(film)",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "LGBTQ Themes & Messaging",
+        "score": null,
+        "type": "context",
+        "portrayal": "unverified",
+        "evidence": "Film-wide prominence has not been independently screened. Review the exact release before assigning a number; no absence or advocacy is inferred.",
+        "references": [
+          {
+            "url": "https://www.starburstmagazine.com/features/the-telephemera-years-1996-part-3/",
+            "label": "Film-specific release, review or classification source"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Generation_X_(film)",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      {
+        "name": "Spiritual material",
+        "details": "Tresh uses a fictional dream-manipulation experiment; distinguish technology from occult practice in a full screening.",
+        "severity": "Moderate",
+        "sourceUrl": "https://www.starburstmagazine.com/features/the-telephemera-years-1996-part-3/"
+      }
+    ],
+    "contentEvidence": {
+      "content_categories": {
+        "sexual_content": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Dialogue describes a kiss and a later account of involuntary X-ray vision through clothing; the transcript does not establish what is visually depicted."
+          ],
+          "evidence": [
+            {
+              "provider": "87-minute transcript mirror",
+              "url": "https://www.subtitlecat.com/subs/612/Pokolenie%20X%20-%20Generation%20X%20%281996%29%20Napisy%20PL%2087min.html",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
+        },
+        "language": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The transcript records repeated derogatory insults about the students' disabilities and abilities; the automated captions obscure some other words."
+          ],
+          "evidence": [
+            {
+              "provider": "87-minute transcript mirror",
+              "url": "https://www.subtitlecat.com/subs/612/Pokolenie%20X%20-%20Generation%20X%20%281996%29%20Napisy%20PL%2087min.html",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
+        },
+        "violence": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "A contemporary television violence study describes recurring comic-book combat, generally without graphic injury detail."
+          ],
+          "evidence": [
+            {
+              "provider": "UCLA television violence study (text mirror)",
+              "url": "https://doczz.net/doc/2874246/1995-96---center-for-the-digital-future",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
+        },
+        "spiritual_material": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Tresh uses a fictional dream-manipulation experiment; distinguish technology from occult practice in a full screening."
+          ],
+          "evidence": [
+            {
+              "provider": "Film-specific release, review or classification source",
+              "url": "https://www.starburstmagazine.com/features/the-telephemera-years-1996-part-3/",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "substance_use": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "An adult reprimands the students for drinking beer in town. This is a dialogue-supported report, not a verified visual observation."
+          ],
+          "evidence": [
+            {
+              "provider": "87-minute transcript mirror",
+              "url": "https://www.subtitlecat.com/subs/612/Pokolenie%20X%20-%20Generation%20X%20%281996%29%20Napisy%20PL%2087min.html",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
+        },
+        "moral_themes": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The adults provide sanctuary while Tresh attempts to exploit young people."
+          ],
+          "evidence": [
+            {
+              "provider": "Film-specific release, review or classification source",
+              "url": "https://www.starburstmagazine.com/features/the-telephemera-years-1996-part-3/",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        }
+      }
+    },
+    "questions": [
+      "What does Jubilee need after the arcade incident?",
+      "How can teachers use authority for good?",
+      "Why are Tresh's methods unethical?",
+      "How should a person respond to another's vulnerability?",
+      "What distinguishes responsible education from manipulation?"
+    ],
+    "editorialStatus": "draft",
+    "theologicalApproval": "pending"
+  },
+  {
+    "id": "marvel-1998-nick-fury-agent-of-s-h-i-e-l-d",
+    "title": "Nick Fury: Agent of S.H.I.E.L.D.",
+    "year": 1998,
+    "edition": "1998 Fox television feature, English broadcast version.",
+    "genre": "Marvel · Action / adventure",
+    "age": "13+",
+    "verdict": "neutral",
+    "synopsis": "A retired intelligence officer returns to service when Hydra threatens civilians with a deadly virus.",
+    "verdictRationale": "Fury's return to duty and the team's cooperation oppose Hydra's coercion. The action premise nevertheless centers on violent confrontation and revenge-driven threats.",
+    "ageRationale": "The threatened biological attack and action peril are better suited to teens; the full broadcast still needs a content screen.",
+    "reflection": "Consider the moral choices in Nick Fury: Agent of S.H.I.E.L.D.: Fury's return to duty and the team's cooperation oppose Hydra's coercion. The action premise nevertheless centers on violent confrontation and revenge-driven threats. Discuss the difference between a fictional hero's actions and Christ's call to love and responsibility.",
+    "sources": [
+      {
+        "url": "https://www.tvguide.com/movies/nick-fury-agent-of-shield/2030059431/",
+        "label": "Film-specific release, review or classification source"
+      },
+      {
+        "url": "https://reactormag.com/trapped-in-a-world-they-never-made-howard-the-duck-and-nick-fury-agent-of-s-h-i-e-l-d/",
+        "label": "Film-specific release, review or classification source"
+      }
+    ],
+    "themes": [
+      {
+        "name": "Service",
+        "score": 4,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "Fury accepts a return to dangerous public service after retirement.",
+        "references": [
+          {
+            "url": "https://www.tvguide.com/movies/nick-fury-agent-of-shield/2030059431/",
+            "label": "Film-specific release, review or classification source"
+          },
+          {
+            "url": "https://reactormag.com/trapped-in-a-world-they-never-made-howard-the-duck-and-nick-fury-agent-of-s-h-i-e-l-d/",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Teamwork",
+        "score": 3,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "The captured agents escape together and cooperate to stop Hydra.",
+        "references": [
+          {
+            "url": "https://www.tvguide.com/movies/nick-fury-agent-of-shield/2030059431/",
+            "label": "Film-specific release, review or classification source"
+          },
+          {
+            "url": "https://reactormag.com/trapped-in-a-world-they-never-made-howard-the-duck-and-nick-fury-agent-of-s-h-i-e-l-d/",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Coercion",
+        "score": 4,
+        "type": "harmful",
+        "portrayal": "condemned",
+        "evidence": "Viper threatens widespread harm using a deadly virus.",
+        "references": [
+          {
+            "url": "https://www.tvguide.com/movies/nick-fury-agent-of-shield/2030059431/",
+            "label": "Film-specific release, review or classification source"
+          },
+          {
+            "url": "https://reactormag.com/trapped-in-a-world-they-never-made-howard-the-duck-and-nick-fury-agent-of-s-h-i-e-l-d/",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "LGBTQ Themes & Messaging",
+        "score": null,
+        "type": "context",
+        "portrayal": "unverified",
+        "evidence": "Film-wide prominence has not been independently screened. Review the exact release before assigning a number; no absence or advocacy is inferred.",
+        "references": [
+          {
+            "url": "https://www.tvguide.com/movies/nick-fury-agent-of-shield/2030059431/",
+            "label": "Film-specific release, review or classification source"
+          },
+          {
+            "url": "https://reactormag.com/trapped-in-a-world-they-never-made-howard-the-duck-and-nick-fury-agent-of-s-h-i-e-l-d/",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      {
+        "name": "Violence",
+        "details": "Hydra threatens civilian lives, and the agents are captured and fight back.",
+        "severity": "Moderate",
+        "sourceUrl": "https://www.tvguide.com/movies/nick-fury-agent-of-shield/2030059431/"
+      }
+    ],
+    "contentEvidence": {
+      "content_categories": {
+        "sexual_content": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The transcript describes Viper using a kiss to poison Fury and former partners discussing infidelity."
+          ],
+          "evidence": [
+            {
+              "provider": "Forever Dreaming film transcript",
+              "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=144739",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
+        },
+        "language": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The transcript includes repeated mild profanity, including a curse after Fury hears of Clay's death."
+          ],
+          "evidence": [
+            {
+              "provider": "Forever Dreaming film transcript",
+              "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=144739",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
+        },
+        "violence": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Hydra threatens civilian lives, and the agents are captured and fight back."
+          ],
+          "evidence": [
+            {
+              "provider": "Film-specific release, review or classification source",
+              "url": "https://www.tvguide.com/movies/nick-fury-agent-of-shield/2030059431/",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "spiritual_material": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "An official expresses hope for divine help and tells Fury that their prayers accompany him; this is a brief religious reference."
+          ],
+          "evidence": [
+            {
+              "provider": "Forever Dreaming film transcript",
+              "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=144739",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
+        },
+        "substance_use": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "A review of the UK DVD describes Fury smoking cigars while delivering dialogue; the broadcast master is not independently screened."
+          ],
+          "evidence": [
+            {
+              "provider": "That Was A Bit Mental DVD review",
+              "url": "https://thatwasabitmental.com/2014/05/09/nick-fury-agent-of-shield-1998-review/",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
+        },
+        "moral_themes": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Fury returns to service to oppose Hydra's threat."
+          ],
+          "evidence": [
+            {
+              "provider": "Film-specific release, review or classification source",
+              "url": "https://www.tvguide.com/movies/nick-fury-agent-of-shield/2030059431/",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        }
+      }
+    },
+    "questions": [
+      "Why does Fury leave retirement?",
+      "What obligations do the agents have to civilians?",
+      "Why is threatening innocent people wrong?",
+      "What does cooperation contribute to the rescue?",
+      "How can courage avoid becoming recklessness?"
+    ],
+    "editorialStatus": "draft",
+    "theologicalApproval": "pending"
+  },
+  {
+    "id": "marvel-2009-hulk-vs",
+    "title": "Hulk Vs.",
+    "year": 2009,
+    "edition": "2009 animated double feature, Hulk Vs. Wolverine and Hulk Vs. Thor; English home-video release.",
+    "genre": "Marvel · Action / adventure",
+    "age": "16+",
+    "verdict": "neutral",
+    "synopsis": "Wolverine investigates Hulk's rampage while Weapon X seeks control of his powers; in the second story Loki uses magic to separate Hulk from Banner.",
+    "verdictRationale": "The stories expose the danger of treating people as weapons and illustrate resistance to exploitation, but repeated combat and mythological magic dominate the entertainment.",
+    "ageRationale": "The two stories involve intense animated battles, coercion and supernatural peril; mature teens are a more appropriate audience.",
+    "reflection": "Consider the moral choices in Hulk Vs.: The stories expose the danger of treating people as weapons and illustrate resistance to exploitation, but repeated combat and mythological magic dominate the entertainment. Discuss the difference between a fictional hero's actions and Christ's call to love and responsibility.",
+    "sources": [
+      {
+        "url": "https://www.commonsensemedia.org/movie-reviews/hulk-vs",
+        "label": "Common Sense Media parental guide"
+      }
+    ],
+    "themes": [
+      {
+        "name": "Resistance to exploitation",
+        "score": 3,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "Wolverine discovers Weapon X is trying to harness Hulk's powers.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/hulk-vs",
+            "label": "Common Sense Media parental guide"
+          }
+        ]
+      },
+      {
+        "name": "Human dignity",
+        "score": 3,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "The separation of Banner from Hulk foregrounds the vulnerable human behind the power.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/hulk-vs",
+            "label": "Common Sense Media parental guide"
+          }
+        ]
+      },
+      {
+        "name": "Manipulation",
+        "score": 4,
+        "type": "harmful",
+        "portrayal": "condemned",
+        "evidence": "Loki takes control of Hulk to use him against Thor.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/hulk-vs",
+            "label": "Common Sense Media parental guide"
+          }
+        ]
+      },
+      {
+        "name": "LGBTQ Themes & Messaging",
+        "score": null,
+        "type": "context",
+        "portrayal": "unverified",
+        "evidence": "Film-wide prominence has not been independently screened. Review the exact release before assigning a number; no absence or advocacy is inferred.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/hulk-vs",
+            "label": "Common Sense Media parental guide"
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      {
+        "name": "Violence",
+        "details": "Both parts feature sustained fights between superpowered characters.",
+        "severity": "Moderate",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/hulk-vs"
+      },
+      {
+        "name": "Spiritual material",
+        "details": "Loki uses mythological magic to control Hulk in the Thor segment.",
+        "severity": "Moderate",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/hulk-vs"
+      }
+    ],
+    "contentEvidence": {
+      "content_categories": {
+        "sexual_content": {
+          "status": "unverified",
+          "findings": [],
+          "evidence": [],
+          "absence_verified": false,
+          "next_step": "Screen the specified release for sex and romance; do not infer absence from source silence."
+        },
+        "language": {
+          "status": "unverified",
+          "findings": [],
+          "evidence": [],
+          "absence_verified": false,
+          "next_step": "Screen the specified release for language; do not infer absence from source silence."
+        },
+        "violence": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Both parts feature sustained fights between superpowered characters."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/hulk-vs",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "spiritual_material": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Loki uses mythological magic to control Hulk in the Thor segment."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/hulk-vs",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "substance_use": {
+          "status": "unverified",
+          "findings": [],
+          "evidence": [],
+          "absence_verified": false,
+          "next_step": "Screen the specified release for substance use; do not infer absence from source silence."
+        },
+        "moral_themes": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Weapon X and Loki try to use another being as an instrument."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/hulk-vs",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        }
+      }
+    },
+    "questions": [
+      "Why does Weapon X want Hulk's powers?",
+      "What makes a person more than their abilities?",
+      "Why is Loki's manipulation wrong?",
+      "What is the difference between fictional mythology and Christian faith?",
+      "When does action entertainment make violence seem attractive?"
+    ],
+    "editorialStatus": "draft",
+    "theologicalApproval": "pending"
+  },
+  {
+    "id": "marvel-2016-deadpool",
+    "title": "Deadpool",
+    "year": 2016,
+    "edition": "2016 R-rated theatrical feature, 108 minutes.",
+    "genre": "Marvel · Action / adventure",
+    "age": "18+",
+    "verdict": "destructive",
+    "synopsis": "After an abusive experiment changes his body, Wade Wilson pursues the man responsible while hoping to reconnect with Vanessa.",
+    "verdictRationale": "Wade's loyalty to Vanessa gives the story emotional weight, but the revenge-centered narrative repeatedly packages graphic violence, degrading humor and sexualized material as entertainment.",
+    "ageRationale": "Graphic injury, frequent profanity and explicit sexual material make this unsuitable for children and most family viewing.",
+    "reflection": "Consider the moral choices in Deadpool: Wade's loyalty to Vanessa gives the story emotional weight, but the revenge-centered narrative repeatedly packages graphic violence, degrading humor and sexualized material as entertainment. Discuss the difference between a fictional hero's actions and Christ's call to love and responsibility.",
+    "sources": [
+      {
+        "url": "https://www.commonsensemedia.org/movie-reviews/deadpool",
+        "label": "Common Sense Media parental guide"
+      },
+      {
+        "url": "https://www.bbfc.co.uk/release/deadpool-q29sbgvjdglvbjpwwc00mzaynjm",
+        "label": "Film-specific release, review or classification source"
+      }
+    ],
+    "themes": [
+      {
+        "name": "Loyalty",
+        "score": 3,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "Wade and Vanessa's attachment remains important after his transformation.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/deadpool",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.bbfc.co.uk/release/deadpool-q29sbgvjdglvbjpwwc00mzaynjm",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Vengeance",
+        "score": 5,
+        "type": "harmful",
+        "portrayal": "mixed",
+        "evidence": "Wade pursues personal revenge as the film's central action engine.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/deadpool",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.bbfc.co.uk/release/deadpool-q29sbgvjdglvbjpwwc00mzaynjm",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Graphic violence",
+        "score": 5,
+        "type": "harmful",
+        "portrayal": "mixed",
+        "evidence": "Repeated bloody combat and torture are used for action and dark comedy.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/deadpool",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.bbfc.co.uk/release/deadpool-q29sbgvjdglvbjpwwc00mzaynjm",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Sexual content",
+        "score": 4,
+        "type": "harmful",
+        "portrayal": "mixed",
+        "evidence": "The relationship is depicted in a sexual montage and the film also includes a strip club.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/deadpool",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.bbfc.co.uk/release/deadpool-q29sbgvjdglvbjpwwc00mzaynjm",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "LGBTQ Themes & Messaging",
+        "score": null,
+        "type": "context",
+        "portrayal": "unverified",
+        "evidence": "Film-wide prominence has not been independently screened. Review the exact release before assigning a number; no absence or advocacy is inferred.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/deadpool",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.bbfc.co.uk/release/deadpool-q29sbgvjdglvbjpwwc00mzaynjm",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      {
+        "name": "Sex and romance",
+        "details": "A sexual montage and nudity are documented by the parental guide.",
+        "severity": "Strong",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/deadpool"
+      },
+      {
+        "name": "Language",
+        "details": "Strong profanity is pervasive.",
+        "severity": "Strong",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/deadpool"
+      },
+      {
+        "name": "Violence",
+        "details": "The feature includes graphic violence and torture.",
+        "severity": "Strong",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/deadpool"
+      },
+      {
+        "name": "Substance use",
+        "details": "Adults drink alcohol and smoke.",
+        "severity": "Strong",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/deadpool"
+      }
+    ],
+    "contentEvidence": {
+      "content_categories": {
+        "sexual_content": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "A sexual montage and nudity are documented by the parental guide."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/deadpool",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "language": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Strong profanity is pervasive."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/deadpool",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "violence": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The feature includes graphic violence and torture."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/deadpool",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "spiritual_material": {
+          "status": "unverified",
+          "findings": [],
+          "evidence": [],
+          "absence_verified": false,
+          "next_step": "Screen the specified release for spiritual material; do not infer absence from source silence."
+        },
+        "substance_use": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Adults drink alcohol and smoke."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/deadpool",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "moral_themes": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Wade's pursuit of revenge drives the story."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/deadpool",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        }
+      }
+    },
+    "questions": [
+      "What motivates Wade after the experiment?",
+      "How does loyalty differ from possessiveness?",
+      "Does suffering justify personal revenge?",
+      "What happens when violence becomes a source of humor?",
+      "How would a Christian response to wrongdoing differ?"
+    ],
+    "editorialStatus": "draft",
+    "theologicalApproval": "pending"
+  },
+  {
+    "id": "marvel-2016-hulk-where-monsters-dwell",
+    "title": "Hulk: Where Monsters Dwell",
+    "year": 2016,
+    "edition": "2016 English animated direct-to-video feature.",
+    "genre": "Marvel · Action / adventure",
+    "age": "13+",
+    "verdict": "neutral",
+    "synopsis": "Doctor Strange calls Hulk and the Howling Commandos to protect the waking world from Nightmare and his dream-realm threat.",
+    "verdictRationale": "The heroes collaborate to protect others, including unconventional allies, but the film uses occult-like fantasy and threatening imagery as its central device.",
+    "ageRationale": "Monster transformations, nightmare peril and fantasy combat may frighten children; assess individual sensitivity.",
+    "reflection": "Consider the moral choices in Hulk: Where Monsters Dwell: The heroes collaborate to protect others, including unconventional allies, but the film uses occult-like fantasy and threatening imagery as its central device. Discuss the difference between a fictional hero's actions and Christ's call to love and responsibility.",
+    "sources": [
+      {
+        "url": "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell",
+        "label": "Common Sense Media parental guide"
+      },
+      {
+        "url": "https://tv.apple.com/us/movie/marvels-hulk-where-monsters-dwell/umc.cmc.2krstv74sf62sz8zpyjw5ob5g",
+        "label": "Film-specific release, review or classification source"
+      }
+    ],
+    "themes": [
+      {
+        "name": "Teamwork",
+        "score": 4,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "Strange, Hulk and the Howling Commandos unite against Nightmare.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://tv.apple.com/us/movie/marvels-hulk-where-monsters-dwell/umc.cmc.2krstv74sf62sz8zpyjw5ob5g",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Protection of others",
+        "score": 4,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "The allies defend New York and its waking inhabitants.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://tv.apple.com/us/movie/marvels-hulk-where-monsters-dwell/umc.cmc.2krstv74sf62sz8zpyjw5ob5g",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Domination",
+        "score": 4,
+        "type": "harmful",
+        "portrayal": "condemned",
+        "evidence": "Nightmare seeks to escape his realm and control Earth.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://tv.apple.com/us/movie/marvels-hulk-where-monsters-dwell/umc.cmc.2krstv74sf62sz8zpyjw5ob5g",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "LGBTQ Themes & Messaging",
+        "score": null,
+        "type": "context",
+        "portrayal": "unverified",
+        "evidence": "Film-wide prominence has not been independently screened. Review the exact release before assigning a number; no absence or advocacy is inferred.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://tv.apple.com/us/movie/marvels-hulk-where-monsters-dwell/umc.cmc.2krstv74sf62sz8zpyjw5ob5g",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      {
+        "name": "Violence",
+        "details": "The heroes battle emerging monsters and Nightmare.",
+        "severity": "Moderate",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell"
+      },
+      {
+        "name": "Spiritual material",
+        "details": "The fictional plot uses Doctor Strange's magic, a dream dimension and a supernatural adversary.",
+        "severity": "Moderate",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell"
+      }
+    ],
+    "contentEvidence": {
+      "content_categories": {
+        "sexual_content": {
+          "status": "unverified",
+          "findings": [],
+          "evidence": [],
+          "absence_verified": false,
+          "next_step": "Screen the specified release for sex and romance; do not infer absence from source silence."
+        },
+        "language": {
+          "status": "unverified",
+          "findings": [],
+          "evidence": [],
+          "absence_verified": false,
+          "next_step": "Screen the specified release for language; do not infer absence from source silence."
+        },
+        "violence": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The heroes battle emerging monsters and Nightmare."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "spiritual_material": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The fictional plot uses Doctor Strange's magic, a dream dimension and a supernatural adversary."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "substance_use": {
+          "status": "unverified",
+          "findings": [],
+          "evidence": [],
+          "absence_verified": false,
+          "next_step": "Screen the specified release for substance use; do not infer absence from source silence."
+        },
+        "moral_themes": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The heroes cooperate to protect the waking world."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        }
+      }
+    },
+    "questions": [
+      "Why does Strange ask Hulk for help?",
+      "What do the unusual allies contribute?",
+      "How do the heroes respond to a threat to others?",
+      "Why is domination different from protection?",
+      "How should families distinguish fantasy magic from prayer?"
+    ],
+    "editorialStatus": "draft",
+    "theologicalApproval": "pending"
+  },
+  {
+    "id": "marvel-2018-deadpool-2",
+    "title": "Deadpool 2",
+    "year": 2018,
+    "edition": "2018 R-rated original theatrical cut, not the edited Once Upon a Deadpool.",
+    "genre": "Marvel · Action / adventure",
+    "age": "18+",
+    "verdict": "destructive",
+    "synopsis": "Following a devastating loss, Wade meets Russell, an angry young mutant, and confronts Cable's plan to prevent a future tragedy.",
+    "verdictRationale": "The story values protecting a troubled child and the possibility of change, but graphic combat, persistent profanity and crude comedy overwhelm those constructive moments for family viewing.",
+    "ageRationale": "Graphic violence, depictions of self-harm, child abuse and continual strong language warrant adult-only guidance.",
+    "reflection": "Consider the moral choices in Deadpool 2: The story values protecting a troubled child and the possibility of change, but graphic combat, persistent profanity and crude comedy overwhelm those constructive moments for family viewing. Discuss the difference between a fictional hero's actions and Christ's call to love and responsibility.",
+    "sources": [
+      {
+        "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-2",
+        "label": "Common Sense Media parental guide"
+      },
+      {
+        "url": "https://www.bbfc.co.uk/release/deadpool-2-q29sbgvjdglvbjpwwc00odcymjk",
+        "label": "Film-specific release, review or classification source"
+      }
+    ],
+    "themes": [
+      {
+        "name": "Compassion",
+        "score": 4,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "Wade takes an interest in Russell rather than treating the child as beyond help.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-2",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.bbfc.co.uk/release/deadpool-2-q29sbgvjdglvbjpwwc00odcymjk",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Hope for change",
+        "score": 4,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "Russell's future is presented as something that can change through intervention.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-2",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.bbfc.co.uk/release/deadpool-2-q29sbgvjdglvbjpwwc00odcymjk",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Graphic violence",
+        "score": 5,
+        "type": "harmful",
+        "portrayal": "mixed",
+        "evidence": "Extreme violence and injury recur as part of the film's comedy-action style.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-2",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.bbfc.co.uk/release/deadpool-2-q29sbgvjdglvbjpwwc00odcymjk",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Abuse of authority",
+        "score": 4,
+        "type": "harmful",
+        "portrayal": "condemned",
+        "evidence": "Russell has suffered abuse within the institution meant to supervise him.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-2",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.bbfc.co.uk/release/deadpool-2-q29sbgvjdglvbjpwwc00odcymjk",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "LGBTQ Themes & Messaging",
+        "score": null,
+        "type": "context",
+        "portrayal": "unverified",
+        "evidence": "Film-wide prominence has not been independently screened. Review the exact release before assigning a number; no absence or advocacy is inferred.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-2",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.bbfc.co.uk/release/deadpool-2-q29sbgvjdglvbjpwwc00odcymjk",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      {
+        "name": "Sex and romance",
+        "details": "Sexual jokes and brief nudity appear.",
+        "severity": "Strong",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/deadpool-2"
+      },
+      {
+        "name": "Language",
+        "details": "Strong profanity occurs throughout.",
+        "severity": "Strong",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/deadpool-2"
+      },
+      {
+        "name": "Violence",
+        "details": "Graphic violence, self-harm and child abuse are depicted.",
+        "severity": "Strong",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/deadpool-2"
+      },
+      {
+        "name": "Substance use",
+        "details": "The parental guide documents smoking, drinking and drug use.",
+        "severity": "Strong",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/deadpool-2"
+      }
+    ],
+    "contentEvidence": {
+      "content_categories": {
+        "sexual_content": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Sexual jokes and brief nudity appear."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-2",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "language": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Strong profanity occurs throughout."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-2",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "violence": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Graphic violence, self-harm and child abuse are depicted."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-2",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "spiritual_material": {
+          "status": "unverified",
+          "findings": [],
+          "evidence": [],
+          "absence_verified": false,
+          "next_step": "Screen the specified release for spiritual material; do not infer absence from source silence."
+        },
+        "substance_use": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The parental guide documents smoking, drinking and drug use."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-2",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "moral_themes": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Wade's encounter with Russell illustrates the possibility of changing a child's future."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-2",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        }
+      }
+    },
+    "questions": [
+      "Why is Russell angry at the institution?",
+      "What difference can a caring adult make?",
+      "How should a child be held accountable with compassion?",
+      "What are the problems with violent methods of justice?",
+      "How can grief be addressed without harming oneself or others?"
+    ],
+    "editorialStatus": "draft",
+    "theologicalApproval": "pending"
+  },
+  {
+    "id": "marvel-2021-eternals",
+    "title": "Eternals",
+    "year": 2021,
+    "edition": "2021 original theatrical feature, English.",
+    "genre": "Marvel · Action / adventure",
+    "age": "16+",
+    "verdict": "neutral",
+    "synopsis": "Immortal protectors reunite when the Deviants return and question whether their assigned mission should take precedence over humanity's survival.",
+    "verdictRationale": "The choice to protect human lives and question destructive orders supports moral responsibility. The fictional cosmology and mature romantic material need clear family discussion.",
+    "ageRationale": "Frightening deaths, mass destruction, intimate material and abstract theological questions make the film better suited to older teens.",
+    "reflection": "Consider the moral choices in Eternals: The choice to protect human lives and question destructive orders supports moral responsibility. The fictional cosmology and mature romantic material need clear family discussion. Discuss the difference between a fictional hero's actions and Christ's call to love and responsibility.",
+    "sources": [
+      {
+        "url": "https://www.commonsensemedia.org/movie-reviews/eternals",
+        "label": "Common Sense Media parental guide"
+      },
+      {
+        "url": "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/eternals/",
+        "label": "Film-specific release, review or classification source"
+      }
+    ],
+    "themes": [
+      {
+        "name": "Protection of life",
+        "score": 4,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "The group must decide whether to intervene to protect humanity.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/eternals",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/eternals/",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Moral discernment",
+        "score": 4,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "The Eternals reconsider the Celestials' assigned mission.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/eternals",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/eternals/",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Blind obedience",
+        "score": 4,
+        "type": "harmful",
+        "portrayal": "criticized",
+        "evidence": "Loyalty to the original mission conflicts with concern for human lives.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/eternals",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/eternals/",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Fantasy cosmology",
+        "score": 4,
+        "type": "context",
+        "portrayal": "descriptive",
+        "evidence": "Celestials and immortal protectors frame the film's explanation of cosmic history.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/eternals",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/eternals/",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "LGBTQ Themes & Messaging",
+        "score": null,
+        "type": "context",
+        "portrayal": "unverified",
+        "evidence": "Film-wide prominence has not been independently screened. Review the exact release before assigning a number; no absence or advocacy is inferred.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/eternals",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/eternals/",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      {
+        "name": "Sex and romance",
+        "details": "The feature includes an intimate love scene.",
+        "severity": "Moderate",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/eternals"
+      },
+      {
+        "name": "Violence",
+        "details": "Deviant attacks kill people and the story includes mass destruction.",
+        "severity": "Moderate",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/eternals"
+      },
+      {
+        "name": "Spiritual material",
+        "details": "The Celestials' fictional cosmic mission raises questions about creation and obedience.",
+        "severity": "Moderate",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/eternals"
+      }
+    ],
+    "contentEvidence": {
+      "content_categories": {
+        "sexual_content": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The feature includes an intimate love scene."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/eternals",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "language": {
+          "status": "unverified",
+          "findings": [],
+          "evidence": [],
+          "absence_verified": false,
+          "next_step": "Screen the specified release for language; do not infer absence from source silence."
+        },
+        "violence": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Deviant attacks kill people and the story includes mass destruction."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/eternals",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "spiritual_material": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The Celestials' fictional cosmic mission raises questions about creation and obedience."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/eternals",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "substance_use": {
+          "status": "unverified",
+          "findings": [],
+          "evidence": [],
+          "absence_verified": false,
+          "next_step": "Screen the specified release for substance use; do not infer absence from source silence."
+        },
+        "moral_themes": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The group weighs its assigned mission against humanity's survival."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/eternals",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        }
+      }
+    },
+    "questions": [
+      "What happens when an order threatens innocent lives?",
+      "Why do the Eternals disagree about their mission?",
+      "How does Sersi's concern for people shape her decisions?",
+      "How does the fictional cosmology differ from Christian creation?",
+      "When should obedience be questioned?"
+    ],
+    "editorialStatus": "draft",
+    "theologicalApproval": "pending"
+  },
+  {
+    "id": "marvel-2022-thor-love-and-thunder",
+    "title": "Thor: Love and Thunder",
+    "year": 2022,
+    "edition": "2022 English theatrical feature, 119 minutes.",
+    "genre": "Marvel · Action / adventure",
+    "age": "16+",
+    "verdict": "neutral",
+    "synopsis": "Thor and Jane join allies to rescue kidnapped Asgardian children from Gorr, whose grief has become a campaign against the gods.",
+    "verdictRationale": "The rescue and Jane's courage affirm care for others and vulnerability. The film also centers fictional deities, revenge, sexual jokes and irreverent treatment of its mythology.",
+    "ageRationale": "Child peril, terminal illness, violent fantasy and sexual references make this a better fit for older teens.",
+    "reflection": "Consider the moral choices in Thor: Love and Thunder: The rescue and Jane's courage affirm care for others and vulnerability. The film also centers fictional deities, revenge, sexual jokes and irreverent treatment of its mythology. Discuss the difference between a fictional hero's actions and Christ's call to love and responsibility.",
+    "sources": [
+      {
+        "url": "https://www.commonsensemedia.org/movie-reviews/thor-love-and-thunder",
+        "label": "Common Sense Media parental guide"
+      },
+      {
+        "url": "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/thor-love-and-thunder/",
+        "label": "Film-specific release, review or classification source"
+      }
+    ],
+    "themes": [
+      {
+        "name": "Protection of children",
+        "score": 4,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "Thor and his allies set out to rescue kidnapped Asgardian children.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/thor-love-and-thunder",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/thor-love-and-thunder/",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Courage amid illness",
+        "score": 4,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "Jane fights despite a serious illness that her powers do not cure.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/thor-love-and-thunder",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/thor-love-and-thunder/",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Vengeance",
+        "score": 4,
+        "type": "harmful",
+        "portrayal": "condemned",
+        "evidence": "Gorr's grief drives his campaign against the fictional gods.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/thor-love-and-thunder",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/thor-love-and-thunder/",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Mythological religion",
+        "score": 4,
+        "type": "context",
+        "portrayal": "descriptive",
+        "evidence": "The heroes appeal to Zeus in a fictional realm of gods.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/thor-love-and-thunder",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/thor-love-and-thunder/",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "LGBTQ Themes & Messaging",
+        "score": null,
+        "type": "context",
+        "portrayal": "unverified",
+        "evidence": "Film-wide prominence has not been independently screened. Review the exact release before assigning a number; no absence or advocacy is inferred.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/thor-love-and-thunder",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/thor-love-and-thunder/",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      {
+        "name": "Sex and romance",
+        "details": "The guide describes sexual jokes and rear nudity.",
+        "severity": "Moderate",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/thor-love-and-thunder"
+      },
+      {
+        "name": "Language",
+        "details": "Repeated strong language is documented.",
+        "severity": "Moderate",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/thor-love-and-thunder"
+      },
+      {
+        "name": "Violence",
+        "details": "Children are kidnapped; battles and serious injuries occur.",
+        "severity": "Moderate",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/thor-love-and-thunder"
+      },
+      {
+        "name": "Spiritual material",
+        "details": "The story features fictional Norse and Greek deities and a god-killing sword.",
+        "severity": "Moderate",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/thor-love-and-thunder"
+      }
+    ],
+    "contentEvidence": {
+      "content_categories": {
+        "sexual_content": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The guide describes sexual jokes and rear nudity."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/thor-love-and-thunder",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "language": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Repeated strong language is documented."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/thor-love-and-thunder",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "violence": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Children are kidnapped; battles and serious injuries occur."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/thor-love-and-thunder",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "spiritual_material": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The story features fictional Norse and Greek deities and a god-killing sword."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/thor-love-and-thunder",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "substance_use": {
+          "status": "unverified",
+          "findings": [],
+          "evidence": [],
+          "absence_verified": false,
+          "next_step": "Screen the specified release for substance use; do not infer absence from source silence."
+        },
+        "moral_themes": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The heroes cooperate to rescue children while Gorr pursues revenge."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/thor-love-and-thunder",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        }
+      }
+    },
+    "questions": [
+      "How does grief shape Gorr's choices?",
+      "Why do the heroes risk themselves for children?",
+      "What can Jane's illness teach about compassion?",
+      "How does love differ from revenge?",
+      "How do fictional gods differ from the God Christians worship?"
+    ],
+    "editorialStatus": "draft",
+    "theologicalApproval": "pending"
+  },
+  {
+    "id": "marvel-2024-deadpool-wolverine",
+    "title": "Deadpool & Wolverine",
+    "year": 2024,
+    "edition": "2024 R-rated theatrical release.",
+    "genre": "Marvel · Action / adventure",
+    "age": "18+",
+    "verdict": "destructive",
+    "synopsis": "Wade recruits an unlikely version of Wolverine when the survival of his world is threatened.",
+    "verdictRationale": "Cooperation and the desire to protect others are constructive, but the movie repeatedly uses extreme violence, sexual innuendo and profanity as its comic style.",
+    "ageRationale": "Pervasive strong language, graphic injury and adult humor make this adult-only viewing guidance.",
+    "reflection": "Consider the moral choices in Deadpool & Wolverine: Cooperation and the desire to protect others are constructive, but the movie repeatedly uses extreme violence, sexual innuendo and profanity as its comic style. Discuss the difference between a fictional hero's actions and Christ's call to love and responsibility.",
+    "sources": [
+      {
+        "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-wolverine",
+        "label": "Common Sense Media parental guide"
+      },
+      {
+        "url": "https://www.bbfc.co.uk/release/deadpool-wolverine-q29sbgvjdglvbjpwwc0xmde5ndm4",
+        "label": "Film-specific release, review or classification source"
+      }
+    ],
+    "themes": [
+      {
+        "name": "Teamwork",
+        "score": 4,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "The reluctant partners cooperate to preserve Wade's world.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-wolverine",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.bbfc.co.uk/release/deadpool-wolverine-q29sbgvjdglvbjpwwc0xmde5ndm4",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Selflessness",
+        "score": 4,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "The protagonists' efforts to protect other people give their mission meaning.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-wolverine",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.bbfc.co.uk/release/deadpool-wolverine-q29sbgvjdglvbjpwwc0xmde5ndm4",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Graphic violence",
+        "score": 5,
+        "type": "harmful",
+        "portrayal": "mixed",
+        "evidence": "The film repeatedly presents gory confrontations as spectacle and humor.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-wolverine",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.bbfc.co.uk/release/deadpool-wolverine-q29sbgvjdglvbjpwwc0xmde5ndm4",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Crude humor",
+        "score": 5,
+        "type": "harmful",
+        "portrayal": "mixed",
+        "evidence": "Frequent sexual references and profanity are integral to the comic tone.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-wolverine",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.bbfc.co.uk/release/deadpool-wolverine-q29sbgvjdglvbjpwwc0xmde5ndm4",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "LGBTQ Themes & Messaging",
+        "score": null,
+        "type": "context",
+        "portrayal": "unverified",
+        "evidence": "Film-wide prominence has not been independently screened. Review the exact release before assigning a number; no absence or advocacy is inferred.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-wolverine",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://www.bbfc.co.uk/release/deadpool-wolverine-q29sbgvjdglvbjpwwc0xmde5ndm4",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      {
+        "name": "Sex and romance",
+        "details": "The film includes sustained sexual innuendo.",
+        "severity": "Strong",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/deadpool-wolverine"
+      },
+      {
+        "name": "Language",
+        "details": "Strong profanity is pervasive.",
+        "severity": "Strong",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/deadpool-wolverine"
+      },
+      {
+        "name": "Violence",
+        "details": "Gory combat and desecration of a corpse are documented.",
+        "severity": "Strong",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/deadpool-wolverine"
+      },
+      {
+        "name": "Substance use",
+        "details": "Adult characters smoke, drink excessively and refer to drugs.",
+        "severity": "Strong",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/deadpool-wolverine"
+      }
+    ],
+    "contentEvidence": {
+      "content_categories": {
+        "sexual_content": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The film includes sustained sexual innuendo."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-wolverine",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "language": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Strong profanity is pervasive."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-wolverine",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "violence": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Gory combat and desecration of a corpse are documented."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-wolverine",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "spiritual_material": {
+          "status": "unverified",
+          "findings": [],
+          "evidence": [],
+          "absence_verified": false,
+          "next_step": "Screen the specified release for spiritual material; do not infer absence from source silence."
+        },
+        "substance_use": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Adult characters smoke, drink excessively and refer to drugs."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-wolverine",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "moral_themes": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The reluctant partners cooperate to save a threatened world."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/deadpool-wolverine",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        }
+      }
+    },
+    "questions": [
+      "Why do Wade and Wolverine need each other?",
+      "What does selflessness mean in their mission?",
+      "Can good intentions excuse cruel behavior?",
+      "How does crude humor affect what audiences admire?",
+      "What kind of hero would a Christian want to imitate?"
+    ],
+    "editorialStatus": "draft",
+    "theologicalApproval": "pending"
+  },
+  {
+    "id": "marvel-2026-spider-man-brand-new-day",
+    "title": "Spider-Man: Brand New Day",
+    "year": 2026,
+    "edition": "2026 original theatrical version, not the extended cut.",
+    "genre": "Marvel · Action / adventure",
+    "age": "13+",
+    "verdict": "neutral",
+    "synopsis": "Peter fights crime alone after his friends have forgotten him, while a troubling change in his powers threatens his sense of control.",
+    "verdictRationale": "The story's emphasis on accepting help and finding community challenges self-reliance. Action violence and disturbing transformations require discernment rather than assuming a universally suitable superhero film.",
+    "ageRationale": "The theatrical edition includes superhero violence, distressing physical changes and strong language; sensitive younger viewers may struggle.",
+    "reflection": "Consider the moral choices in Spider-Man: Brand New Day: The story's emphasis on accepting help and finding community challenges self-reliance. Action violence and disturbing transformations require discernment rather than assuming a universally suitable superhero film. Discuss the difference between a fictional hero's actions and Christ's call to love and responsibility.",
+    "sources": [
+      {
+        "url": "https://www.commonsensemedia.org/movie-reviews/spider-man-brand-new-day",
+        "label": "Common Sense Media parental guide"
+      },
+      {
+        "url": "https://spidermanbrandnewday.movie/synopsis/",
+        "label": "Film-specific release, review or classification source"
+      }
+    ],
+    "themes": [
+      {
+        "name": "Community",
+        "score": 4,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "Peter's isolation and need for a support network are central to his struggle.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/spider-man-brand-new-day",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://spidermanbrandnewday.movie/synopsis/",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Service",
+        "score": 4,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "Peter continues protecting others even when his friends no longer remember him.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/spider-man-brand-new-day",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://spidermanbrandnewday.movie/synopsis/",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "Isolation",
+        "score": 4,
+        "type": "harmful",
+        "portrayal": "criticized",
+        "evidence": "His choice to live without support becomes a source of emotional strain.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/spider-man-brand-new-day",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://spidermanbrandnewday.movie/synopsis/",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      },
+      {
+        "name": "LGBTQ Themes & Messaging",
+        "score": null,
+        "type": "context",
+        "portrayal": "unverified",
+        "evidence": "Film-wide prominence has not been independently screened. Review the exact release before assigning a number; no absence or advocacy is inferred.",
+        "references": [
+          {
+            "url": "https://www.commonsensemedia.org/movie-reviews/spider-man-brand-new-day",
+            "label": "Common Sense Media parental guide"
+          },
+          {
+            "url": "https://spidermanbrandnewday.movie/synopsis/",
+            "label": "Film-specific release, review or classification source"
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      {
+        "name": "Violence",
+        "details": "The theatrical feature includes superhero fighting and disturbing transformations.",
+        "severity": "Moderate",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/spider-man-brand-new-day"
+      }
+    ],
+    "contentEvidence": {
+      "content_categories": {
+        "sexual_content": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The original 144m 49s cinema version contains brief kisses and occasional suggestive dialogue."
+          ],
+          "evidence": [
+            {
+              "provider": "BBFC",
+              "url": "https://www.bbfc.co.uk/release/spider-man-brand-new-day-q29sbgvjdglvbjpwwc0xmtezmty0",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
+        },
+        "language": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The cinema classification identifies an interrupted strong expletive, other profanity and religious exclamations."
+          ],
+          "evidence": [
+            {
+              "provider": "BBFC",
+              "url": "https://www.bbfc.co.uk/release/spider-man-brand-new-day-q29sbgvjdglvbjpwwc0xmtezmty0",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
+        },
+        "violence": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The theatrical feature includes superhero fighting and disturbing transformations."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/spider-man-brand-new-day",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "spiritual_material": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The film depicts fictional psychic abilities including telepathy and control of other bodies; this is a fantasy mechanism, not a finding of religious practice."
+          ],
+          "evidence": [
+            {
+              "provider": "Children and Media Australia",
+              "url": "https://childrenandmedia.org.au/movie-reviews/movies/spider-man-brand-new-day",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
+        },
+        "substance_use": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Party attendees consume alcoholic beverages."
+          ],
+          "evidence": [
+            {
+              "provider": "BBFC",
+              "url": "https://www.bbfc.co.uk/release/spider-man-brand-new-day-q29sbgvjdglvbjpwwc0xmtezmty0",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
+        },
+        "moral_themes": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Peter's isolation challenges him to recognize his need for help."
+          ],
+          "evidence": [
+            {
+              "provider": "Common Sense Media parental guide",
+              "url": "https://www.commonsensemedia.org/movie-reviews/spider-man-brand-new-day",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        }
+      }
+    },
+    "questions": [
+      "Why does Peter try to handle his problems alone?",
+      "What does he lose when his friends forget him?",
+      "How can serving others coexist with accepting help?",
+      "What makes vulnerability difficult for a hero?",
+      "Who can we ask for support when we feel alone?"
+    ],
+    "editorialStatus": "draft",
+    "theologicalApproval": "pending"
+  }
+]

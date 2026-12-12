@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2013-thor-the-dark-world",
+  "title": "Thor: The Dark World",
+  "year": 2013,
+  "version": "2013 theatrical feature; home-video alternate performance excluded.",
+  "checked_at": "2026-12-02",
+  "observation": "Loki uses an illusion to give Thor Sif’s appearance and teases his brother about it. Loki also appears as Captain America.",
+  "source_scope": "The quoted scene documents the Sif joke. Release reporting identifies Chris Evans in the theatrical cameo; a later bonus feature shows Hiddleston performing the imitation. These are magical disguises.",
+  "prominence": "A single comic sequence with multiple changes of appearance.",
+  "sources": [
+    "https://www.imdb.com/title/tt1981115/quotes/",
+    "https://www.darkhorizons.com/actors-talk-thor-cameo-scarlet-witch/",
+    "https://comicbook.com/comicbook/news/loki-as-captain-america-in-thor-the-dark-world-bonus-features/"
+  ],
+  "proposed_score": null,
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Confirm the theatrical sequence visually and screen other dialogue separately; do not count the alternate performance twice."
+}

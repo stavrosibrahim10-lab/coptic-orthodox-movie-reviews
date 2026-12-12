@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-pangolin-kulu-s-journey-2025",
+  "title": "Pangolin: Kulu’s Journey",
+  "year": 2025,
+  "version": "2025 documentary; BBFC 89m55s",
+  "checked_at": "2026-12-05",
+  "observation": "The parental guide describes a conservation documentary about a human caregiver and pangolin. Available descriptions do not establish complete relationship-content coverage.",
+  "source_scope": "Public classification, distributor or film-specific parental-guide search excerpts; complete source pages, captions and visuals not independently reviewed in this pass.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/pangolin-kulus-journey-q29sbgvjdglvbjpwwc0xmdi5nza1",
+    "https://www.commonsensemedia.org/movie-reviews/pangolin-kulus-journey"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": false,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; no film-wide absence or prominence claim.",
+  "next_step": "Read complete linked guides, confirm exact release and review complete dialogue and visuals before canonical acceptance."
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "review-theprincessbride-1987",
+  "title": "The Princess Bride",
+  "year": 1987,
+  "version": "1987 English-language feature, The Princess Bride; original release targeted, no independently played copy",
+  "checked_at": "2026-12-02",
+  "observation": "The grandson initially objects to kissing in the story. At the end he allows his grandfather to finish describing Westley and Buttercup’s kiss and invites him to read again.",
+  "source_scope": "AFI documents the framing device and romantic resolution. BBFC’s guidance summarizes sexual content for listed UK editions; it does not inventory all background or relationship references.",
+  "sources": [
+    "https://catalog.afi.com/Film/57788-the-princessbride",
+    "https://www.bbfc.co.uk/release/the-princess-bride-q29sbgvjdglvbjpwwc0yotq4nzi"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Match the screening copy to the BBFC edition record, then check other dialogue and background appearances outside the framing and wedding scenes."
+}

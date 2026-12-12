@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2014-captain-america-the-winter-soldier",
+  "title": "Captain America: The Winter Soldier",
+  "year": 2014,
+  "version": "Captain America: The Winter Soldier (2014), original English-language feature; released scene accounts, exact playback copy unverified",
+  "checked_at": "2026-12-02",
+  "observation": "While agents search a crowded shopping mall, Steve and Natasha kiss on an escalator to avoid recognition.",
+  "source_scope": "Two parental guides identify the kiss, its setting and the evasion context. This scene alone does not establish that the two are dating.",
+  "prominence": "One brief kiss used as cover.",
+  "sources": [
+    "https://kids-in-mind.com/c/captainamericathewintersoldier.htm",
+    "https://www.imdb.com/title/tt1843866/parentalguide/",
+    "https://mapsofmovies.com/f/captain-america-winter-soldier/"
+  ],
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check the subsequent discussion of the kiss and other relationship dialogue in the 2014 feature."
+}

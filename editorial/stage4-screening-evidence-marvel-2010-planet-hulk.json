@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2010-planet-hulk",
+  "title": "Planet Hulk",
+  "year": 2010,
+  "version": "2010 animated feature, 81 minutes per Common Sense Media",
+  "checked_at": "2026-12-05",
+  "observation": "Hulk and Caiera nearly kiss; the guide also describes revealing clothing on male and female characters.",
+  "source_scope": "Common Sense Media editorial parental-guide relationship section directly inspected; IMDb guide located but not independently verified. Exact cut, captions and complete visuals not confirmed.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/planet-hulk",
+    "https://www.imdb.com/title/tt1483025/parentalguide/"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; no claim of film-wide presence or absence beyond described source scope.",
+  "next_step": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
+}

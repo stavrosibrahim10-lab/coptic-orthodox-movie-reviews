@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-1980-dracula-sovereign-of-the-damned",
+  "title": "Dracula: Sovereign of the Damned",
+  "year": 1980,
+  "version": "1980 Japanese animated television special; English dub has different character names",
+  "checked_at": "2026-12-05",
+  "observation": "Plot summaries describe Dracula abducting Domini, marrying her and having a son. Kim Newman's review identifies differences in names and dialogue adaptation between Japanese and dubbed versions.",
+  "source_scope": "Retrieved public search excerpts from named film-specific sources; full pages, complete dialogue and visuals not independently reviewed. Plot summaries cannot establish exhaustive screening.",
+  "sources": [
+    "https://www.kaize.io/anime/yami-no-teio-kyuuketsuki-dracula",
+    "https://johnnyalucard.com/2021/01/04/your-daily-dracula-yami-no-teio-kyuketsuki-dorakyura-dracula-sovereign-of-the-damned-1980/"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": false,
+    "detailed_film_specific_guide": false,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; no film-wide absence claim.",
+  "next_step": "Confirm exact edition and review complete accessible dialogue and visuals; independently corroborate observations before canonical acceptance."
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2019-thelegomovie2thesecondpart",
+  "title": "The LEGO Movie 2: The Second Part",
+  "year": 2019,
+  "version": "2019 The LEGO Movie 2: The Second Part English-language feature; original feature release targeted, playback edition unverified",
+  "checked_at": "2026-12-02",
+  "observation": "Queen Watevra seeks marriage with Batman as a means of uniting their worlds. Emmet and Rex intervene in the wedding plot.",
+  "source_scope": "The proposed union is central to the conflict. The queen changes physical form; that fantasy ability alone supplies no evidence of a gender identity.",
+  "sources": [
+    "https://comicbook.com/dc/news/why-batman-gets-married-in-the-lego-movie-2/",
+    "https://www.visualhollywood.com/the-lego-movie-2-the-second-part-2019-production-notes"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the courtship song and wedding dialogue and visuals in the 2019 feature before assigning prominence under the screening rubric."
+}

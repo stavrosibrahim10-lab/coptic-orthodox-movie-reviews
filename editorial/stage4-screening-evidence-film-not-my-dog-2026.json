@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-not-my-dog-2026",
+  "title": "Not My Dog",
+  "year": 2026,
+  "version": "2026 English-language unrated streaming feature; Common Sense Media lists 82 minutes and a September 11, 2026 release.",
+  "checked_at": "2026-12-04",
+  "observation": "Common Sense Media reports no material in its sex, romance and nudity category. Its detailed review centers Bridget's friendship, responsibility and connection with a stray dog. This guide-scoped category result does not establish film-wide absence because complete captions and visuals were not reviewed.",
+  "source_scope": "One detailed film-specific guide supplies the 82-minute identity, plot context and category result. No classification record, transcript or independent full-feature viewing was available.",
+  "sources": ["https://www.commonsensemedia.org/movie-reviews/not-my-dog"],
+  "coverage": {"classification_or_runtime_record": false, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "No romantic or sexual scene is identified within the available guide's rubric. Film-wide absence, background imagery and prominence remain unverified.",
+  "next_step": "Obtain the exact 82-minute release and review complete captions and visuals, including neighborhood encounters and the ending, before assigning zero or any other prominence."
+}

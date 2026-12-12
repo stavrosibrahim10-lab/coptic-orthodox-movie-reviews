@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1997-hercules",
+  "title": "Hercules",
+  "year": 1997,
+  "version": "1997 animated feature, original English theatrical edition targeted; playback copy unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Meg’s history includes giving up her soul for a man who subsequently left her. The guide separately describes her flirting and Phil pursuing nymphs.",
+  "source_scope": "The guide distinguishes a relationship recalled in dialogue from conduct depicted during the story. Those descriptions alone cannot establish the complete extent of either.",
+  "sources": [
+    "https://www.familymoviedb.com/movies/hercules-1997",
+    "https://kids-in-mind.com/h/hercules_1997__131.htm"
+  ],
+  "next_step": "Check Meg’s account of the earlier relationship and identify the speakers, responses and duration of the nymph scenes.",
+  "proposed_score": null,
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review"
+}

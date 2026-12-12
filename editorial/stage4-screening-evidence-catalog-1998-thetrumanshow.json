@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1998-thetrumanshow",
+  "title": "The Truman Show",
+  "year": 1998,
+  "version": "1998 English-language theatrical feature; BBFC lists 102m54s, Apple TV 1h42m and Common Sense Media 103 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Truman's on-screen marriage to Meryl is a manufactured relationship controlled by the television production. His genuine attachment to Sylvia includes a passionate beach kiss and motivates his search for truth. The film critiques the coercive manipulation of intimacy for entertainment.",
+  "source_scope": "BBFC, Paramount and Apple TV identify the released feature and runtime. Common Sense Media, Kids-In-Mind and IMDb's guide document kissing and the relationship premise. No complete-caption screen was performed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/the-truman-show-q29sbgvjdglvbjpwwc0zmzq1mjq",
+    "https://www.paramount.com/movies/the-truman-show",
+    "https://www.commonsensemedia.org/movie-reviews/the-truman-show",
+    "https://kids-in-mind.com/t/truman_show_1998__133.htm",
+    "https://www.imdb.com/title/tt0120382/parentalguide/"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Romantic and marital relationships are recurring and plot-significant because the program manipulates them. Exact scene counts and complete dialogue coverage remain unmeasured.",
+  "next_step": "Review the 102m54s feature or complete captions, distinguishing staged marital scenes from Truman's Sylvia relationship before scoring prominence."
+}

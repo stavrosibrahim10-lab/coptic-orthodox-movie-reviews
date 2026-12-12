@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2022-thechosenseasonthreefinale",
+  "title": "The Chosen: Season Three Finale",
+  "year": 2023,
+  "version": "2023 cinema event, final two episodes of season 3",
+  "checked_at": "2026-12-05",
+  "observation": "Australian Classification identifies marital difficulties between Simon and Eden; series-wide parental guide is not episode-specific.",
+  "source_scope": "Public web results and accessible guide sections only; observations attributed to sources, not independent viewing. Exact edition and comprehensive relationship coverage remain unverified.",
+  "sources": [
+    "https://www.classification.gov.au/titles/chosen-season-three-finale-event",
+    "https://watch.thechosen.tv/seasons/season-3"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; source silence is not evidence of absence.",
+  "next_step": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
+}

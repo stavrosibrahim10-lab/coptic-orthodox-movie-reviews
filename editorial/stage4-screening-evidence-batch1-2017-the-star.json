@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-2017-the-star",
+  "title": "The Star",
+  "year": 2017,
+  "version": "2017 English-language animated feature; BBFC UK 2D version 85m58s and Common Sense Media listing 86 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Mary and Joseph travel together toward Bethlehem while expecting Jesus. The BBFC notes a reference to Mary’s conception; the detailed guide labels its sex, romance and nudity category “not present.”",
+  "source_scope": "BBFC identifies the exact UK 2D runtime and conception reference. Common Sense Media describes Mary and Joseph’s role and makes a category statement. No complete-film or caption review was performed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/the-star-q29sbgvjdglvbjpwwc0zotcyode",
+    "https://www.commonsensemedia.org/movie-reviews/the-star",
+    "https://kids-in-mind.com/s/star.htm"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "The expectant couple and Nativity context are central. The guide’s category statement does not prove that every frame and line lacks other relationship content.",
+  "next_step": "Review the 85m58s UK version or the catalog’s exact US release and complete captions, noting all Mary–Joseph and comic-animal relationship dialogue."
+}

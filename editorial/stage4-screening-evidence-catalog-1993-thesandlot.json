@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1993-thesandlot",
+  "title": "The Sandlot",
+  "year": 1993,
+  "version": "1993 The Sandlot, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Squints pretends to need rescue at the pool and takes the lifeguard by surprise with a kiss. In a separate exchange between rival teams, playing like a girl is used as an insult.",
+  "source_scope": "The pool scene turns on deception and consent. The playground insult invokes a gender stereotype. Neither establishes anyone’s orientation.",
+  "sources": [
+    "https://www.highdefdigest.com/news/show/Luke_Hickman/Fun_Stuff/The_Sandlot/HDD_Interviews_The_Sandlot_WriterDirector_David_Mickey_Evans_and_Actor_Daniel_Zacapa/12225",
+    "https://kids-in-mind.com/s/sandlot_1993__112.htm",
+    "https://assets.scriptslug.com/live/pdf/scripts/the-sandlot-1993.pdf#page=63"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check Wendy’s reaction, the closing narration and the full rival-team exchange in the original feature."
+}

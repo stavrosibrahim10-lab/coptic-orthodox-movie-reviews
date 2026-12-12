@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2022-sonicthehedgehog2",
+  "title": "Sonic the Hedgehog 2",
+  "year": 2022,
+  "version": "2022 English-language live-action/animated feature; BBFC records a 122m 0s UK 2D cinema version and 122m 8s physical-media/VOD version.",
+  "checked_at": "2026-12-03",
+  "observation": "Tom and Maddie act as Sonic's parents and describe themselves with him as a family. Maddie's sister Rachel has a wedding plot that includes expressed romantic feelings and a kiss. A guide says Robotnik's henchman Stone is signaled as gay, but the accessible source does not identify the exact gesture or dialogue, so no identity or relationship inference is made here.",
+  "source_scope": "BBFC pins the cinema and home releases and documents violence, language and rude humour. Common Sense Media describes the parent-child household, Rachel's wedding and kiss, and its own representation assessment of Stone; it does not provide a transcript or exact scene basis for that assessment.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/sonic-the-hedgehog-2-q29sbgvjdglvbjpwwc0xmdaxmzq5",
+    "https://www.commonsensemedia.org/movie-reviews/sonic-the-hedgehog-2"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Sonic's family bond and Rachel's wedding are substantial subplots. The guide's Stone characterization lacks enough accessible scene evidence to classify identity, relationship status, advocacy or prominence.",
+  "next_step": "Review the complete 122-minute released feature and captions, specifically the wedding, Tom-Maddie family dialogue, and every Stone-Robotnik interaction, without inferring identity from mannerisms or source labels alone."
+}

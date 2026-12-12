@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2016-hiddenfigures",
+  "title": "Hidden Figures",
+  "year": 2016,
+  "version": "2016 English-language theatrical feature; BBFC lists 126m37s, Common Sense Media 126 minutes and Apple TV 2h7m.",
+  "checked_at": "2026-12-03",
+  "observation": "Jim Johnson courts Katherine and tells her it is time he kissed her before they kiss; the relationship proceeds toward marriage. The film also centers the women's family, friendship and professional relationships. A lunch conversation contains mild suggestive dialogue about a man.",
+  "source_scope": "BBFC establishes the 126m37s feature. Common Sense Media, Kids-In-Mind and Apple TV corroborate the edition and the courtship/kiss or suggestive-dialogue context. No complete captions or full-film screening were reviewed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/hidden-figures-q29sbgvjdglvbjpwwc00mze2mje",
+    "https://www.commonsensemedia.org/movie-reviews/hidden-figures",
+    "https://kids-in-mind.com/h/hiddenfigures.htm",
+    "https://tv.apple.com/us/movie/hidden-figures/umc.cmc.4io2m0zk1cs9g1olb2hduzu6z"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Katherine–Jim courtship is a recurring secondary thread; family, friendship and professional partnership are central. Full dialogue coverage remains open.",
+  "next_step": "Review the 126m37s version or complete captions and count the courtship, kiss, marriage and suggestive-dialogue references."
+}

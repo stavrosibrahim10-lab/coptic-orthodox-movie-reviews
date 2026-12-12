@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2021-the-king-s-man",
+  "title": "The King's Man",
+  "year": 2021,
+  "version": "2021 English-language theatrical feature",
+  "checked_at": "2026-12-01",
+  "observation": "Polly proposes introducing Conrad to Rasputin based on his reported interest in young men. Rasputin and Orlando discuss the attempted seduction before Rasputin treats Orlando’s thigh wound.",
+  "classification": "documented_suggestive_dialogue",
+  "parental_content_note": "Polly proposes introducing Conrad to Rasputin based on his reported interest in young men. Rasputin and Orlando discuss the attempted seduction before Rasputin treats Orlando’s thigh wound.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/kings-man-2021/",
+    "https://www.imdb.com/title/tt6856242/characters/nm0000146/"
+  ],
+  "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
+  "context": "The idea recurs across the setup and dinner mission. It is a tactic within a secondary episode; it supplies no evidence that Conrad and Rasputin are partners.",
+  "proposed_score": 2,
+  "score_status": "tentative_prominence_only",
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Verify boundaries of this episode and any additional references before adopting the estimate."
+}

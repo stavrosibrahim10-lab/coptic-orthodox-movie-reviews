@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2014-the-amazing-spider-man-2",
+  "title": "The Amazing Spider-Man 2",
+  "year": 2014,
+  "version": "The Amazing Spider-Man 2 (2014), original English-language feature; released scene accounts, exact playback copy unverified",
+  "checked_at": "2026-12-02",
+  "observation": "Peter kisses Gwen onstage at graduation. A later bridge scene also features an embrace and kiss.",
+  "source_scope": "The scene-by-scene family guide identifies both settings. The plot account identifies Gwen and Peter in the graduation scene.",
+  "prominence": "Romantic affection recurs in at least two separate scenes.",
+  "sources": [
+    "https://kids-in-mind.com/a/amazingspiderman2.htm",
+    "https://spiderman.fandom.com/wiki/The_Amazing_Spider-Man_2_%282014_film%29"
+  ],
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check relationship dialogue and background scenes across the 2014 Andrew Garfield feature, separately from the first film."
+}

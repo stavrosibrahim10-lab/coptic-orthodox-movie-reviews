@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1937-snowwhiteandthesevendwarfs",
+  "title": "Snow White and the Seven Dwarfs",
+  "year": 1937,
+  "version": "Original 1937 English-language animated feature. Disney lists 1h23m; Common Sense Media lists 84 minutes; BBFC records an 83m16s 1987 cinema version and an altered 86m31s 1964 cinema version, so the exact playback asset remains to be matched.",
+  "checked_at": "2026-12-03",
+  "observation": "Snow White sings about the Prince and their hoped-for future. After she is rendered unconscious by the poisoned apple, the Prince kisses her; the film presents the kiss as restoring her. She later kisses several dwarfs goodbye. These are depicted fairy-tale relationship moments; the unconscious kiss is recorded factually and not treated as consent.",
+  "source_scope": "Disney identifies the 1937 feature, release date and 1h23m runtime. BBFC documents multiple classified versions, including a cut 1964 record. Common Sense Media describes the romantic songs and the Prince's kiss. No complete captions or matched full feature were reviewed.",
+  "sources": [
+    "https://movies.disney.com/snow-white-and-the-seven-dwarfs",
+    "https://www.bbfc.co.uk/release/snow-white-and-the-seven-dwarfs-q29sbgvjdglvbjpwwc0yndy5ntq",
+    "https://www.commonsensemedia.org/movie-reviews/snow-white-and-the-seven-dwarfs"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "The Prince/Snow White romance recurs through songs and the ending; exact screen time and edition-specific presentation remain unmeasured.",
+  "next_step": "Match the intended catalog asset to the Disney 83-minute presentation or another classified version, then review complete captions and the unconscious-kiss sequence before assigning prominence."
+}

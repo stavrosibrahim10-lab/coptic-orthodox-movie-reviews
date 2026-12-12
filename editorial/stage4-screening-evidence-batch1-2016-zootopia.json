@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-2016-zootopia",
+  "title": "Zootopia",
+  "year": 2016,
+  "version": "2016 feature described by linked sources; exact cut not independently played",
+  "checked_at": "2026-11-30",
+  "observation": "Judy's neighbors Bucky and Pronk are described by a director as a couple; the cited review reports no dialogue establishing a romantic relationship.",
+  "classification": "offscreen_confirmation_distinct_from_onscreen",
+  "parental_content_note": "Judy's neighbors Bucky and Pronk are described by a director as a couple; the cited review reports no dialogue establishing a romantic relationship.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/zootopia/"
+  ],
+  "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check the neighbors' actual on-screen scenes and separately verify the director attribution; do not equate external commentary with depicted romance."
+}

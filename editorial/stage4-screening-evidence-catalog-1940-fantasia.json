@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1940-fantasia",
+  "title": "Fantasia",
+  "year": 1940,
+  "version": "Current Disney+ digital presentation of the 1940 feature; Disney+ and two Australian film-specific guides list 126 minutes. The official D23 history describes the restored full-length program of eight sequences. A 124-minute current-platform listing and timed guide create a two-minute presentation offset retained for final synchronization.",
+  "checked_at": "2026-12-12",
+  "observation": "Across the eight-sequence program, the relationship material is visual rather than dialogue-led. Two independent 126-minute guides describe male and female centaurs courting and falling in love in The Pastoral Symphony. A detailed scene analysis identifies centaurs and centaurettes pairing off, including a lonely male centaur and lonely female centaurette brought together by cherubs. Dance of the Hours presents female ostriches, hippos and elephants with male alligators in a comic ballet. No reviewed sequence inventory identifies a literal LGBTQ identity or relationship. Mythic nudity, same-group dancing and gendered animation are not converted into identity evidence.",
+  "source_scope": "Disney+ current 126-minute listing; D23 official eight-sequence and restoration history; two independent 126-minute whole-film guides with explicit romance inventories; 124-minute feature-wide timed guide; and academic scene analysis of the Pastoral and Dance of the Hours relationships. The 124/126-minute offset, cropped historical centaurette shots and independent frame-level background review remain open.",
+  "sources": [
+    "https://d23.com/a-to-z/fantasia-film/",
+    "https://www.disneyplus.com/browse/entity-f08e9233-5325-45ac-a070-134f9725f1fd",
+    "https://raisingchildren.net.au/guides/movie-reviews/fantasia",
+    "https://childrenandmedia.org.au/movie-reviews/movies/fantasia",
+    "https://checkflicks.com/film/fantasia-parents-guide-age-rating/",
+    "https://www.researchgate.net/publication/228174581_Disney%27s_Pastoral_Symphony_An_Anatomy_of_Domestic_Life_Some_Working_Notes",
+    "https://www.researchgate.net/publication/228174592_Walt_Disney%27s_Fantasia_The_Cosmos_and_the_Mind_in_Two_Hours"
+  ],
+  "proposed_score": 0,
+  "prominence": "No confirmed literal LGBTQ representation in the reviewed 126-minute eight-sequence evidence. Male-female courtship occupies part of The Pastoral Symphony; the animal ballet is separately documented as gendered comic choreography.",
+  "status": "provisional_source_supported_pending_independent_clearance",
+  "full_film_screened": false,
+  "next_step": "Synchronize the 124-minute timed guide to the current 126-minute Disney+ presentation, confirm the reframed Pastoral shots in that master and independently review all background figures before final release clearance."
+}

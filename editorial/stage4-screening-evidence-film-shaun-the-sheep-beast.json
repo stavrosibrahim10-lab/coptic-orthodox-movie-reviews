@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-shaun-the-sheep-beast",
+  "title": "Shaun the Sheep: The Beast of Mossy Bottom",
+  "year": 2026,
+  "version": "2026 released Aardman Halloween feature reviewed by Plugged In",
+  "checked_at": "2026-12-02",
+  "observation": "A wedding cake is crushed; the two brides appear again in their gowns.",
+  "source_scope": "One guide explicitly describes recurrence. A second lists the wedding scene only. Their frequency supports minor recurring appearances; no dialogue or exact count was verified.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/shaun-the-sheep-the-beast-of-mossy-bottom-2026/",
+    "https://www.imdb.com/title/tt36841161/parentalguide/"
+  ],
+  "prior_ledger_score": 2,
+  "proposed_score": 2,
+  "score_status": "tentative_prominence_for_independent_review",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check every return of the brides in the catalog cut before converting recurrence into a precise count."
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-2010-tangled",
+  "title": "Tangled",
+  "year": 2010,
+  "version": "2010 animated feature, original English theatrical edition targeted; playback copy unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Rapunzel and Flynn sit opposite each other in a boat, hold hands and sing during the lantern festival.",
+  "source_scope": "A frame reproduced in a film study documents hand contact; the song analysis places the duet within their developing romance.",
+  "sources": [
+    "https://research-information.bris.ac.uk/ws/portalfiles/portal/196092124/Final_Copy_2019_01_23_Benhamou_PhD_Redacted.pdf#page=109",
+    "https://en.wikipedia.org/wiki/I_See_the_Light"
+  ],
+  "next_step": "Review the lead-in and interruption on the boat and the later reunion in the animated feature. Exclude the stage adaptation.",
+  "proposed_score": null,
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review"
+}

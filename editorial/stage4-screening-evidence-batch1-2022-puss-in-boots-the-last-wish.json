@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-2022-puss-in-boots-the-last-wish",
+  "title": "Puss in Boots: The Last Wish",
+  "year": 2022,
+  "version": "2022 Puss in Boots: The Last Wish, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Puss discusses the wedding in Santa Coloma with Kitty and his fear outside the church. In a separate conversation, Goldilocks tells the bears she wants a family and Papa Bear offers to help.",
+  "source_scope": "The former partners’ wedding is a relationship subplot. Goldilocks’s wish concerns family belonging. The studio screenplay distinguishes the speakers and contexts.",
+  "sources": [
+    "https://pibfyc.dreamworks.com/wp-content/uploads/2023/02/PUSS-IN-BOOTS_THE-LAST-WISH_Screenplay.pdf#page=92",
+    "https://pibfyc.dreamworks.com/wp-content/uploads/2023/02/PUSS-IN-BOOTS_THE-LAST-WISH_Screenplay.pdf#page=85",
+    "https://pibfyc.dreamworks.com/wp-content/uploads/2023/02/PUSS-IN-BOOTS_THE-LAST-WISH_Screenplay.pdf#page=115"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Compare both conversations and their resolutions with the release cut, including gestures and any background scenes omitted from dialogue."
+}

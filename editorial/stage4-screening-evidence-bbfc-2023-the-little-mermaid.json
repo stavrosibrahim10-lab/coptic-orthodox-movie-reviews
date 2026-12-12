@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "bbfc-2023-the-little-mermaid",
+  "title": "The Little Mermaid",
+  "year": 2023,
+  "version": "2023 feature covered by linked film review; exact cut not independently played",
+  "checked_at": "2026-11-30",
+  "observation": "The reviewer explicitly reports not noticing LGBTQ content in the film. This is a single reviewer's scoped observation, not independently verified film-wide absence.",
+  "classification": "source_reports_no_observation",
+  "parental_content_note": "The reviewer explicitly reports not noticing LGBTQ content in the film. This is a single reviewer's scoped observation, not independently verified film-wide absence.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/little-mermaid-2023/"
+  ],
+  "source_scope": "published film-specific review; no independent full-film playback",
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Verify exact release and context. Do not infer identity, romance or film-wide absence from the limited source."
+}

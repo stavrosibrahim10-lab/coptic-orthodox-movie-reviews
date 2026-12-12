@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2008-thechroniclesofnarniaprincecaspian",
+  "title": "The Chronicles of Narnia: Prince Caspian",
+  "year": 2008,
+  "version": "Original 2008 English-language theatrical feature; the detailed guide lists 147 minutes. Exact catalog playback copy has not been independently matched.",
+  "checked_at": "2026-12-03",
+  "observation": "Susan and Caspian mildly flirt and share a tender kiss at the end. The story also centers the Pevensie siblings' family bond and Caspian's conflict over leadership and revenge.",
+  "source_scope": "Common Sense Media and the IMDb parental guide independently identify the Susan-Caspian kiss; the former supplies the 147-minute runtime and broader family context. No complete-caption or full-film pass was completed.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/the-chronicles-of-narnia-prince-caspian",
+    "https://www.imdb.com/title/tt0499448/parentalguide/certificates"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": false,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Susan-Caspian attraction is a secondary thread culminating in one kiss; sibling, leadership and war relationships are more central. Exact scene count remains unverified.",
+  "next_step": "Match the catalog copy to an authoritative classification/runtime record and review the released film or complete captions for every Susan-Caspian interaction."
+}

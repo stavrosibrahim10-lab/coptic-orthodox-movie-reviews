@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2024-mufasathelionking",
+  "title": "Mufasa: The Lion King",
+  "year": 2024,
+  "version": "2024 English-language feature, Mufasa: The Lion King; original release targeted, no independently played copy",
+  "checked_at": "2026-12-02",
+  "observation": "Taka sings about wanting a brother as his bond with Mufasa develops. Later Taka flirts with Sarabi, while Mufasa and Sarabi grow affectionate and sing together.",
+  "source_scope": "The feature frames the first bond as brotherhood and distinguishes it from the courtship. The love triangle affects the plot; it does not resolve unrelated background references.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/mufasa-the-lion-king",
+    "https://www.familymoviedb.com/movies/mufasa-the-lion-king-2024",
+    "https://www.youtube.com/watch?v=sNWPE0C1oTM"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check Timon and Pumbaa’s framing scenes in this 2024 feature separately from commentary about other Lion King films."
+}

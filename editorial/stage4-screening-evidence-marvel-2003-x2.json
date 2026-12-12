@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2003-x2",
+  "title": "X2",
+  "year": 2003,
+  "version": "2003 X2 theatrical feature",
+  "checked_at": "2026-12-02",
+  "observation": "Bobby tells his family he is a mutant. His mother asks whether he has tried changing that.",
+  "source_scope": "The conversation explicitly concerns mutation. The screenwriter separately discusses the analogy to coming out.",
+  "sources": [
+    "https://www.academia.edu/6524513/X_Men_Films_as_Allegorical_Camp_and_Reparative_Reading",
+    "https://filmfreakcentral.net/2005/02/the-heros-ambassador-ffc-interviews-dan-harris/"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_scope_for_film_wide_score",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the released dialogue and other scenes for literal relationship references independently of the analogy."
+}

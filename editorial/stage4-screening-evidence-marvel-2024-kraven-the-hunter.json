@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2024-kraven-the-hunter",
+  "title": "Kraven the Hunter",
+  "year": 2024,
+  "version": "Original 2024 theatrical feature; BBFC records a 126m48s cinema submission and Common Sense Media lists 127 minutes.",
+  "checked_at": "2026-12-04",
+  "observation": "Dialogue refers to a son born outside marriage and attributes it to his father's 'wandering eye' or promiscuity. BBFC independently records references to promiscuity and an illegitimate child. The available guide does not document a central romance, but that limited category summary is not treated as proof of film-wide absence.",
+  "source_scope": "BBFC establishes the 126m48s theatrical version and records the promiscuity and child-parentage references. Common Sense Media independently lists 127 minutes and supplies the 'wandering eye' wording. Neither source is a complete caption transcript or full visual inventory.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/kraven-the-hunter-q29sbgvjdglvbjpwwc0xmde0mdg1",
+    "https://www.commonsensemedia.org/movie-reviews/kraven-the-hunter"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Two sources corroborate brief promiscuity and child-parentage references; complete captions and visuals are still needed before estimating prominence or concluding that no other relationship content occurs.",
+  "next_step": "Review complete captions and visuals for the 126m48s theatrical release, including family-history, Calypso and nightclub scenes, before assigning prominence or any absence finding."
+}

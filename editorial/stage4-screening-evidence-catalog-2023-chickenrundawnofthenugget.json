@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2023-chickenrundawnofthenugget",
+  "title": "Chicken Run: Dawn of the Nugget",
+  "year": 2023,
+  "version": "2023 English-language stop-motion feature; BBFC lists the 2D cinema and later VOD/streaming versions at 97m31s. Common Sense Media lists 101 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Ginger and Rocky are an established couple raising their daughter Molly. The central relationship conflict is mother-daughter: Ginger tries to protect Molly, while Molly seeks independence and must learn when to listen. A guide's romance-category result is not treated as a complete release-wide absence finding.",
+  "source_scope": "BBFC identifies matching 97m31s cinema and streaming versions. Common Sense Media describes the established family and central mother-daughter relationship. No complete-caption or full-film inventory was completed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/chicken-run-dawn-of-the-nugget-q29sbgvjdglvbjpwwc0xmde1mzg5",
+    "https://www.commonsensemedia.org/movie-reviews/chicken-run-dawn-of-the-nugget"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Ginger-Rocky parenting and Ginger-Molly conflict are central. Other romantic or identity-related content remains uncounted.",
+  "next_step": "Review the 97m31s release or complete captions for all family and relationship references and reconcile the guide's 101-minute listing."
+}

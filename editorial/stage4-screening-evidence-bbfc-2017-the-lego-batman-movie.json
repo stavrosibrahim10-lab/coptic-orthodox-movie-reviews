@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "bbfc-2017-the-lego-batman-movie",
+  "title": "The Lego Batman Movie",
+  "year": 2017,
+  "version": "2017 feature described by linked sources; exact cut not independently played",
+  "checked_at": "2026-11-30",
+  "observation": "The Joker expresses hurt about Batman's view of their rivalry. The parental guide discusses their relationship in the context of a hero and villain; this is not evidence of a romantic couple.",
+  "classification": "ambiguous_no_identity_inference",
+  "parental_content_note": "The Joker expresses hurt about Batman's view of their rivalry. The parental guide discusses their relationship in the context of a hero and villain; this is not evidence of a romantic couple.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/the-lego-batman-movie"
+  ],
+  "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check the actual dialogue and comedic framing; do not infer identity or romance from the rivalry alone."
+}

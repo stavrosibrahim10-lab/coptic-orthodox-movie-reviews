@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2003-hulk",
+  "title": "Hulk",
+  "year": 2003,
+  "version": "Original 2003 Ang Lee feature; BBFC records a 138m07s cinema submission and a 132m23s home version, while Common Sense Media lists 138 minutes.",
+  "checked_at": "2026-12-04",
+  "observation": "The detailed guide records brief non-sexual nudity. Its review also identifies Betty as in love with Bruce, establishing a heterosexual relationship context, but it does not enumerate all affection, dialogue or body-presentation scenes. No absence or prominence inference is drawn from that limited category summary.",
+  "source_scope": "BBFC establishes the original feature and materially different cinema and home runtimes. Common Sense Media supplies the 138-minute listing, brief non-sexual-nudity finding and relationship context. No complete captions or full-feature visual screening was available.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/hulk-q29sbgvjdglvbjpwwc0znjawmjg",
+    "https://www.commonsensemedia.org/movie-reviews/the-hulk"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "A Bruce-Betty relationship context and brief non-sexual nudity are established; the guide does not support a complete scene count, duration estimate or film-wide absence finding.",
+  "next_step": "Pin the 138m07s cinema or 132m23s home catalog master and review complete captions and visuals for every Bruce-Betty interaction and nudity/body-presentation scene before assigning prominence."
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2019-dark-phoenix",
+  "title": "Dark Phoenix",
+  "year": 2019,
+  "version": "Original 2019 feature; BBFC records 113m45s for cinema and 109m11s for home media. The detailed guide addresses the theatrical film but does not resolve that edition difference.",
+  "checked_at": "2026-12-04",
+  "observation": "Jean and Scott and Raven and Hank are depicted as established couples. The guide records flirting, passionate kisses, hugging, and the couples being together in rooms, with wording that they appear to live together.",
+  "source_scope": "BBFC establishes distinct cinema and home runtimes. Common Sense Media supplies the couple and scene descriptions. Neither source is a complete caption transcript or shot-by-shot inventory.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/x-men-dark-phoenix-q29sbgvjdglvbjpwwc00odq4nde",
+    "https://www.commonsensemedia.org/movie-reviews/dark-phoenix"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Established relationships and several affectionate moments are supported, but frequency and edition-specific prominence remain tentative.",
+  "next_step": "Confirm whether the catalog uses the 113m45s cinema or 109m11s home edition and review complete captions and visuals for both couples."
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2023-guardians-of-the-galaxy-vol-3",
+  "title": "Guardians of the Galaxy Vol. 3",
+  "year": 2023,
+  "version": "2023 theatrical Guardians of the Galaxy Vol. 3",
+  "checked_at": "2026-12-02",
+  "observation": "Mantis influences a male gatekeeper’s feelings toward Drax. The man flirts, Drax objects, and the dialogue indicates Mantis has played similar tricks before.",
+  "source_scope": "One depicted interaction and a reference to past pranks. The scene concerns manipulated feelings and supplies no independent evidence of anyone’s orientation.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/guardians-of-the-galaxy-vol-3-2023/",
+    "https://www.springfieldspringfield.co.uk/movie_script.php?movie=guardians-of-the-galaxy-volume-3"
+  ],
+  "prior_ledger_score": 1,
+  "proposed_score": 1,
+  "score_status": "tentative_prominence_for_independent_review",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the gatekeeper encounter and any later callback in the theatrical cut before treating it as the only occurrence."
+}

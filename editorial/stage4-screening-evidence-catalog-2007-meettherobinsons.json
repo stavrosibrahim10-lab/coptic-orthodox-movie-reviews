@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2007-meettherobinsons",
+  "title": "Meet the Robinsons",
+  "year": 2007,
+  "version": "Original 2007 Walt Disney animated feature, rated G. Disney identifies the March 30, 2007 release; Common Sense Media lists 102 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Young Lewis and Franny exchange flirtatious smiles; the later family reveal establishes their future marriage and family. The story's dominant relationship material concerns Lewis's abandonment fears, adoption and welcome into the Robinson family. The romantic cue is brief relative to the family narrative, but full-film frequency was not measured.",
+  "source_scope": "Disney confirms the released feature. Common Sense Media identifies the 102-minute edition, the flirtatious exchange and the multi-generational family/adoption storyline. It is a detailed guide, not complete captions.",
+  "sources": [
+    "https://movies.disney.com/meet-the-robinsons",
+    "https://www.commonsensemedia.org/movie-reviews/meet-the-robinsons"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "A brief childhood romantic cue is tied to a later family reveal; adoption and family belonging dominate the narrative.",
+  "next_step": "Review complete captions and the future-family reveal in the matched 102-minute feature before assigning numerical prominence."
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2007-fantastic-four-rise-of-the-silver-surfer",
+  "title": "Fantastic Four: Rise of the Silver Surfer",
+  "year": 2007,
+  "version": "2007 theatrical sequel",
+  "checked_at": "2026-12-02",
+  "observation": "After Reed stands up to the general, Sue expresses attraction to Reed and Johnny briefly echoes her.",
+  "source_scope": "The scene transcript establishes the single verbal gag. The rolling proposal of 1 and the first draft’s unknown can be reconciled for that exchange. The joke establishes no relationship.",
+  "sources": [
+    "https://clip.cafe/fantastic-4-rise-of-the-silver-surfer-2007/give-what-wants-s1/",
+    "https://transcripts.foreverdreaming.org/viewtopic.php?t=68446"
+  ],
+  "prior_ledger_score": 1,
+  "proposed_score": 1,
+  "score_status": "tentative_prominence_for_independent_review",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Confirm the speaker and extent of the exchange in theatrical audio before reconciling the differing draft fields."
+}

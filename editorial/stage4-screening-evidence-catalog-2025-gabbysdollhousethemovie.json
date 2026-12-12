@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2025-gabbysdollhousethemovie",
+  "title": "Gabby's Dollhouse: The Movie",
+  "year": 2025,
+  "version": "2025 English-language feature; BBFC records 98m24s cinema and 98m05s VOD/streaming submissions, while Common Sense Media lists 85 minutes. The runtime discrepancy is unresolved.",
+  "checked_at": "2026-12-03",
+  "observation": "Gabby has a loving, supportive relationship with her grandmother Gigi, and women and female-presenting characters support one another across generations. BBFC records a remark about another character's body and a kissing reference in song lyrics. Common Sense Media describes comic rear-end exposure and movement by an animated cupcake-marshmallow cat; it does not describe a romance.",
+  "source_scope": "BBFC establishes two approximately 98-minute submissions and identifies the body remark and kissing lyric. Common Sense Media supplies the family relationships and comic-body observation but lists a conflicting 85-minute runtime. Neither source is a complete caption or visual inventory.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/gabbys-dollhouse-the-movie-q29sbgvjdglvbjpwwc0xmdmwmdmz",
+    "https://www.commonsensemedia.org/movie-reviews/gabbys-dollhouse-the-movie"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Gabby and Gigi's family bond is substantial. The kissing lyric, body remark and comic rear-end material are brief according to the sources. Other relationship content and the guide's runtime mismatch remain unresolved.",
+  "next_step": "Reconcile the 85- and 98-minute records, then review the catalog version's complete captions and visuals for the kissing lyric, body remark, comic exposure and all family or romantic relationship material."
+}

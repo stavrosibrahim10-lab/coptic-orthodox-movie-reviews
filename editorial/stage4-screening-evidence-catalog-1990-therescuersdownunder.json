@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1990-therescuersdownunder",
+  "title": "The Rescuers Down Under",
+  "year": 1990,
+  "version": "Original 1990 Walt Disney animated sequel, rated G and released November 16, 1990. Runtime records conflict: one detailed guide lists 116 minutes, while another film guide lists 77 minutes; the exact catalog asset must be matched before final screening.",
+  "checked_at": "2026-12-03",
+  "observation": "Bernard repeatedly tries to propose marriage to Bianca. Jake flirts with Bianca, which makes Bernard jealous. A restaurant gag involves Bernard retrieving the dropped ring beneath another female mouse's table, prompting her to slap her date. The finale resolves the love-triangle tension around Bernard and Bianca. Cody's protection of Marahute and the rescue partnership remain separate family/adventure relationships.",
+  "source_scope": "Disney confirms title, 1990 release and story. Common Sense Media and a scene-specific parental guide describe the proposal plot, flirting and restaurant-ring gag. Because one guide's runtime appears inconsistent with the commonly listed feature length, the edition has not been declared exact.",
+  "sources": [
+    "https://movies.disney.com/the-rescuers-down-under",
+    "https://www.commonsensemedia.org/movie-reviews/the-rescuers-down-under",
+    "https://www.imdb.com/title/tt0100477/parentalguide/"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "The Bernard/Bianca proposal and Jake's flirting form a recurring secondary subplot, but no numerical prominence is proposed until the correct runtime is resolved.",
+  "next_step": "Resolve the 77-versus-116-minute metadata conflict against the actual catalog asset, then review complete captions for each proposal attempt, flirtation and final resolution."
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2016-hulk-where-monsters-dwell",
+  "title": "Hulk: Where Monsters Dwell",
+  "year": 2016,
+  "version": "2016 animated feature",
+  "checked_at": "2026-12-05",
+  "observation": "Common Sense Media labels its sexual/romantic/nudity category absent. Australian classification record located; no full scene inventory verified.",
+  "source_scope": "Public web results and accessible guide sections only; observations attributed to sources, not independent viewing. Exact edition and comprehensive relationship coverage remain unverified.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/marvels-hulk-where-monsters-dwell",
+    "https://www.classification.gov.au/titles/marvels-hulk-where-monsters-dwell"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": false,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; source silence is not evidence of absence.",
+  "next_step": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
+}

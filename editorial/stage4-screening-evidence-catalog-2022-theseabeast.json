@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2022-theseabeast",
+  "title": "The Sea Beast",
+  "year": 2022,
+  "version": "Original 2022 English-language animated feature; BBFC and platform listings identify a 115-minute feature.",
+  "checked_at": "2026-12-03",
+  "observation": "Maisie is an orphan whose parents died as hunters. Her relationship with Jacob develops from conflict into a protective mentor/found-family bond, while Jacob's relationship with Captain Crow functions as a surrogate family tie. These bonds, and the characters' changing relationship to the sea beasts, are the documented emotional center. The cited sources do not provide a complete romance- or identity-dialogue inventory.",
+  "source_scope": "BBFC, Apple TV, Common Sense Media, Raising Children Network, and a family guide identify the exact 2022 feature and document the central family/mentor relationships. No complete captions or full-film screening was performed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/the-sea-beast-q29sbgvjdglvbjpwwc0xmda0mdex",
+    "https://www.commonsensemedia.org/movie-reviews/the-sea-beast",
+    "https://raisingchildren.net.au/guides/movie-reviews/sea-beast",
+    "https://tv.apple.com/us/movie/the-sea-beast/umc.cmc.52soshvp2sbmc2yvgf9xtfe77",
+    "https://familyfilmcollection.com/films/the-sea-beast-2022/"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Jacob–Maisie found-family/mentorship and Jacob–Crow surrogate-family bonds are central; other relationship categories remain unmeasured.",
+  "next_step": "Review complete captions or the 115-minute feature to inventory any secondary romantic or identity-related references without inferring absence from guide silence."
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "bbfc-2018-incredibles-2",
+  "title": "Incredibles 2",
+  "year": 2018,
+  "version": "Incredibles 2 (2018), English-language theatrical feature targeted. Exact playback copy unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Voyd is introduced as an admirer of Elastigirl. Separately, Violet encounters Tony at dinner with her family.",
+  "source_scope": "Pixar and the clip coverage identify admiration of a superhero. Pixar’s side-by-side presentation identifies the Tony encounter as an embarrassing family dinner. Neither description establishes a romantic attachment between Voyd and Helen.",
+  "sources": [
+    "https://www.pixar.com/incredibles-2",
+    "https://pixarpost.com/2018/05/take-peek-at-voyds-powers-from.html",
+    "https://www.youtube.com/watch?v=N6aq9GIpmlE"
+  ],
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check Voyd’s introduction and later interactions, and Violet and Tony’s date storyline in the released feature."
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2019-abominable",
+  "title": "Abominable",
+  "year": 2019,
+  "version": "2019 English-language animated feature; Australian Classification records the original 2D/3D public-exhibition version at 97 minutes, and Universal lists US home runtimes of 97m 4s and 97m 10s.",
+  "checked_at": "2026-12-03",
+  "observation": "Yi has withdrawn from her mother and grandmother since her father's death. Her journey with Jin and Peng helps restore friendship and family connection. A guide reports references to Jin's many girlfriends, girls flirting with him, and lingering looks between Yi and Jin; it does not establish a settled relationship.",
+  "source_scope": "Australian Classification and Universal establish the original and home versions. Common Sense Media details Yi's family grief, the friendship journey, and the reported opposite-sex attraction material. The guide is not a complete transcript and does not establish every relationship reference.",
+  "sources": [
+    "https://www.classification.gov.au/titles/abominable",
+    "https://www.universalpicturesathome.com/press-release/abominable-press-release",
+    "https://www.commonsensemedia.org/movie-reviews/abominable"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Grief, family reconnection and friendship are central. References to girlfriends, flirting and lingering looks are secondary and not sufficiently timed for a prominence estimate.",
+  "next_step": "Pin the catalog home or theatrical version and review complete captions and visuals for all flirting, girlfriend references, looks and other relationship material."
+}

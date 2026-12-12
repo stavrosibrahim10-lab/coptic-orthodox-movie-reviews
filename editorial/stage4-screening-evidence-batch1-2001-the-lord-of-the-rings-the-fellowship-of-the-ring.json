@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-2001-the-lord-of-the-rings-the-fellowship-of-the-ring",
+  "title": "The Lord of the Rings: The Fellowship of the Ring",
+  "year": 2001,
+  "version": "2001 English-language feature; source coverage includes a 208-minute extended listing and the Evenstar scene, while theatrical and extended cuts require separate reconciliation.",
+  "checked_at": "2026-12-03",
+  "observation": "Aragorn and Arwen hold hands, pledge their commitment and kiss in Rivendell. In the extended scene numbering, Arwen gives Aragorn the Evenstar as a sign of her choice to become mortal for him.",
+  "source_scope": "Common Sense Media describes a committed couple’s chaste kiss and lists 208 minutes. Tolkien Gateway distinguishes the Evenstar scene’s theatrical and extended placement. This note does not treat those cuts as identical or fully screened.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/the-lord-of-the-rings-the-fellowship-of-the-ring",
+    "https://tolkiengateway.net/wiki/The_Evenstar_%28The_Lord_of_the_Rings%3A_The_Fellowship_of_the_Ring_scene%29",
+    "https://raisingchildren.net.au/guides/movie-reviews/lord-of-the-rings-the-fellowship-of-the-ring"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "The Aragorn-Arwen relationship is supporting but narratively significant; one kiss and declarations of commitment are documented. Cut-specific total prominence remains unresolved.",
+  "next_step": "Screen both theatrical and extended releases or compare complete captions, beginning with Rivendell and the Evenstar sequence."
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-1991-beauty-and-the-beast",
+  "title": "Beauty and the Beast",
+  "year": 1991,
+  "version": "1991 Beauty and the Beast, original US English theatrical release targeted. Playback edition unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Gaston pursues Belle and LeFou praises Gaston in the tavern. The final ballroom partner change discussed in remake coverage is from 2017.",
+  "source_scope": "The song documents admiration. Neither that performance nor scenes added for the remake establish the animated character’s orientation.",
+  "sources": [
+    "https://d23.com/a-to-z/beauty-and-the-beast-film/",
+    "https://www.cbsnews.com/news/beauty-and-the-beast-9-ways-the-new-movie-is-different/",
+    "https://time.com/4702119/beauty-and-the-beast-differences-original-version/"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the tavern and final ballroom in the original animated theatrical cut."
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2014-iron-man-captain-america-heroes-united",
+  "title": "Iron Man & Captain America: Heroes United",
+  "year": 2014,
+  "version": "2014 animated video",
+  "checked_at": "2026-12-05",
+  "observation": "Common Sense Media labels its sexual/romantic/nudity category absent; the available excerpt provides no scene inventory or exhaustive relationship coverage.",
+  "source_scope": "Public web results and accessible guide sections only; observations attributed to sources, not independent viewing. Exact edition and comprehensive relationship coverage remain unverified.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/iron-man-captain-america-heroes-united",
+    "https://www.imdb.com/title/tt3911200/parentalguide"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": false,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; source silence is not evidence of absence.",
+  "next_step": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
+}

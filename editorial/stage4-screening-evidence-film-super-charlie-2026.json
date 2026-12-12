@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-super-charlie-2026",
+  "title": "Super-Charlie",
+  "year": 2026,
+  "version": "English-dubbed streaming release listed by Common Sense Media as 82 minutes on July 14, 2026; BBFC records an 81m55s 2025 submission, so original production and catalog distribution labels differ.",
+  "checked_at": "2026-12-04",
+  "observation": "Common Sense Media reports no material in its sex, romance and nudity category. The guide centers the sibling relationship between Willie and baby Charlie and adult family roles. This explicit guide result remains scoped to that review and does not prove film-wide absence.",
+  "source_scope": "BBFC establishes the earlier 81m55s classified submission and Common Sense Media identifies the later English-dubbed streaming release and guide-category result. Complete captions for either language version were not reviewed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/super-charlie-q29sbgvjdglvbjpwwc0xmdmxmdk2",
+    "https://www.commonsensemedia.org/movie-reviews/super-charlie"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "No romantic or sexual scene is identified within the detailed guide's rubric. Version differences, background content and film-wide absence remain unverified.",
+  "next_step": "Pin the catalog dub and cut, compare the 81m55s and 82-minute records, and review complete captions and visuals before assigning zero or any other prominence."
+}
