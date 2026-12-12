@@ -4810,6 +4810,35 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 37,
+      "date": "2026-12-12",
+      "stage4_batch": "Marvel US uncut feature exact-edition reconciliation",
+      "films": [
+        {
+          "movie_id": "marvel-1986-howard-the-duck",
+          "title": "Howard the Duck",
+          "year": 1986,
+          "edition": "Original 1986 US uncut English-language theatrical feature; Universal, Apple and AFI list 111 minutes. The historically cut UK PG cinema/VHS/DVD editions are excluded.",
+          "proposed_score": 0,
+          "observation": "The complete screenplay and feature-wide timed guide cover female duck nudity, Howard's hot-tub-spa job, Beverly stripping to lingerie and flirting with Howard in bed, suggestive jokes, and the developing romance between Beverly, a woman, and Howard, a male anthropomorphic duck. They do not identify a confirmed LGBTQ identity or relationship in the reviewed US uncut feature evidence.",
+          "rationale": "Provisional zero for confirmed literal LGBTQ representation from complete dialogue and feature-wide timed coverage, not from limited-guide silence. The interspecies male-female romance, sexual content and nudity are described factually and are not converted into identity evidence or harm.",
+          "source_scope": "Universal and Apple 111-minute current US release records, AFI 111-minute original US theatrical record, complete screenplay and feature-wide timed guide; historical UK cuts, exact-master synchronization and independent background-visual review remain outside final clearance.",
+          "sources": [
+            "https://www.universalpicturesathome.com/movies/howard-the-duck",
+            "https://tv.apple.com/us/movie/howard-the-duck/umc.cmc.squh4fs9m7voz8y4y1m4isjb",
+            "https://catalog.afi.com/Film/67719-HOWARD-THE-DUCK",
+            "https://assets.scriptslug.com/live/pdf/scripts/howard-the-duck-1986.pdf",
+            "https://checkflicks.com/film/howard-the-duck-parents-guide-age-rating/"
+          ],
+          "remaining_uncertainty": "Synchronize the complete screenplay and all timed moments to the current 111-minute US master and independently review complete background visuals before final clearance; do not transfer this proposal to historically cut UK PG editions.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
