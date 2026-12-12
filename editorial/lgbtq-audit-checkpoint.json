@@ -4717,6 +4717,99 @@
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.", "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 36,
+      "date": "2026-12-12",
+      "stage4_batch": "Even-parity non-Marvel released-feature dialogue and guide reconciliation, fourth pass",
+      "films": [
+        {
+          "movie_id": "film-hola-frida-2025",
+          "title": "Hola Frida",
+          "year": 2025,
+          "edition": "Original 2025 US Level 33 English-dubbed release; Apple lists 82 minutes and Tubi lists 83 minutes. This proposal is pinned to the 82-minute Apple feature presentation, with the one-minute platform variance retained as an open synchronization item.",
+          "proposed_score": 0,
+          "observation": "The detailed theatrical guide inventories a young girl kissing a young boy on the cheek, the boy blushing and appearing smitten in several scenes, plus a mother pressing her daughter to wear a dress rather than pants. A second film-specific guide explicitly marks its sex/romance/nudity category not present. Neither guide identifies a confirmed LGBTQ identity or relationship in the reviewed feature.",
+          "rationale": "Provisional zero for confirmed literal representation from a detailed relationship-scene inventory corroborated by a second exact-title guide, not from silence. The cheek kiss, crush and clothing disagreement are described in context without converting gender expression into identity evidence or harm.",
+          "source_scope": "Apple exact-title 82-minute English-dub record, Tubi 83-minute English-subtitled record, detailed Kids-In-Mind theatrical scene inventory and Common Sense Media exact-title category review; platform offset and complete independent background-visual review remain open.",
+          "sources": [
+            "https://tv.apple.com/us/movie/hola-frida/umc.cmc.74agq4ujzllu2q8lztcw0gpq5",
+            "https://tubitv.com/movies/100051659/hola-frida",
+            "https://kids-in-mind.com/h/hola-frida-parents-guide-movie-review-rating.htm",
+            "https://www.commonsensemedia.org/movie-reviews/hola-frida"
+          ],
+          "remaining_uncertainty": "Reconcile the 82- and 83-minute platform offsets and independently review complete background visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "film-arco-2025",
+          "title": "Arco",
+          "year": 2025,
+          "edition": "Original 2025 English-language US feature; Apple lists 88 minutes and BBFC records the corresponding 2D cinema feature at 88m39s.",
+          "proposed_score": 0,
+          "observation": "The complete English released dialogue and 33-moment feature-wide timed guide cover Arco and Iris's childhood friendship and crush, a goodbye cheek kiss, an adult recalling once loving a girl, Arco's mother and father, and a nonsexual bath scene involving children. They do not identify a confirmed LGBTQ identity or relationship in the reviewed feature evidence.",
+          "rationale": "Provisional zero from complete released dialogue plus feature-wide timed coverage. Childhood affection, adult memories, parents and nonsexual nudity are recorded consistently without inferring identity or harm.",
+          "source_scope": "Apple 88-minute US record, BBFC 88m39s 2D cinema record, complete English transcript/subtitles and a 33-moment timed feature guide; exact-master synchronization and independent background-visual review remain open.",
+          "sources": [
+            "https://tv.apple.com/us/movie/arco/umc.cmc.16jgcgmdg48xptfayroel0yvy",
+            "https://www.bbfc.co.uk/release/arco-q29sbgvjdglvbjpwwc0xmdm0odi1",
+            "https://transcripts.foreverdreaming.org/viewtopic.php?t=233771",
+            "https://www.subtitlecat.com/subs/1429/Arco%202025%201080p%20WEB-DL%20AAC2.0%20x264eng.html",
+            "https://checkflicks.com/film/arco-parents-guide-age-rating/"
+          ],
+          "remaining_uncertainty": "Synchronize the complete dialogue and all 33 timed moments to the 88m39s master and independently review background visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "film-pangolin-kulu-s-journey-2025",
+          "title": "Pangolin: Kulu’s Journey",
+          "year": 2025,
+          "edition": "Original 2025 Netflix English-language documentary; BBFC records the VOD/streaming feature at 89m55s.",
+          "proposed_score": 0,
+          "observation": "The complete released documentary transcript follows a male caregiver's rehabilitation and gradual release of a rescued pangolin. The exact-title film guide explicitly marks sex, romance and nudity not present and does not identify a confirmed LGBTQ identity or relationship in the reviewed documentary.",
+          "rationale": "Provisional zero from complete released dialogue plus an explicit exact-title category assessment, not from limited-guide silence. Emotional care for an animal and male vulnerability are preserved in context and are not converted into identity evidence.",
+          "source_scope": "Official Netflix exact-title release, BBFC exact 89m55s VOD record, complete released transcript and Common Sense Media exact-title category review; exact-caption synchronization and independent background-visual review remain open.",
+          "sources": [
+            "https://www.netflix.com/title/81708252",
+            "https://www.bbfc.co.uk/release/pangolin-kulus-journey-q29sbgvjdglvbjpwwc0xmdi5nza1",
+            "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=200714",
+            "https://www.commonsensemedia.org/movie-reviews/pangolin-kulus-journey"
+          ],
+          "remaining_uncertainty": "Synchronize the complete transcript to Netflix's 89m55s master and independently review all background visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "film-grow-2025",
+          "title": "Grow",
+          "year": 2025,
+          "edition": "Original 2025 English-language feature; BBFC records 107m05s and 107m08s 2D submissions, while Apple lists 107 minutes.",
+          "proposed_score": 1,
+          "observation": "The complete released dialogue includes Mr. Gregory and his male assistant Kevin ending a phone call by mutually saying 'Love you.' A detailed guide describes this as suggesting a possible relationship but notes the comic pumpkin-parenting context, so neither identity nor a confirmed romantic partnership is asserted. Other relationship material includes a married man and woman, Dinah and Arlo recalling a school-disco kiss, and Polly's boyfriend.",
+          "rationale": "Provisional one for a brief same-sex affectionate exchange with tentative relationship context, using the same low-prominence standard applied to comparable affection. The score describes what is on screen; it does not infer either man's identity, classify affection as harm or affect the film's moral verdict.",
+          "source_scope": "BBFC 107m05s/107m08s cinema records, Apple 107-minute feature record, complete released dialogue, detailed Plugged In relationship inventory and Raising Children Network content guide; two BBFC offsets and independent background-visual review remain open.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/grow-q29sbgvjdglvbjpwwc0xmdmxnza1",
+            "https://tv.apple.com/us/movie/grow/umc.cmc.3hbj8acxqe8xl13igqahhoqvt",
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=grow",
+            "https://www.pluggedin.com/movie-reviews/grow-2025/",
+            "https://raisingchildren.net.au/guides/movie-reviews/grow"
+          ],
+          "remaining_uncertainty": "Synchronize the dialogue to the 107m05s/107m08s classified master, verify the visual context of the phone exchange and independently review all background visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
