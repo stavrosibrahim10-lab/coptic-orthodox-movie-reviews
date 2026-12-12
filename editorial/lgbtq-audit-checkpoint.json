@@ -5164,6 +5164,76 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 45,
+      "date": "2026-12-12",
+      "stage4_batch": "Even-parity non-Marvel current-release exact-edition blocker reconciliation",
+      "films": [
+        {
+          "movie_id": "film-tom-and-jerry-forbidden-compass-2026",
+          "title": "Tom and Jerry: Forbidden Compass",
+          "year": 2026,
+          "edition": "Current English-accessible digital records remain materially different: Disney+ lists a 2025 1h29m presentation with subtitles/closed captions, Apple lists a 2026 1h34m presentation with English (US) closed captions, BBFC records 99m25s, and the available QuickIO WEB-DL English subtitle record continues through 1h36m25s.",
+          "proposed_score": null,
+          "observation": "The 96m25s transcript identifies Jade as Phoenix Master's prized pupil whom he raised like his own child; it also contains closing-song references to Tom falling in love with a woman. The detailed guide separately documents Tom's recurring comic crush on Jade, including heart imagery, flirting and attempts to impress her. These are supported relationship observations, but they do not establish which dialogue and visuals appear in the current 89- or 94-minute English-captioned editions, and they do not establish complete feature-wide representation coverage.",
+          "rationale": "No numerical score is recorded. The recurring woman-directed crush, guardian/pupil bond and friendship material are described under the same neutral standard used for every relationship, but a film-wide zero cannot be inferred from a 96m25s transcript that does not match either current streaming runtime. No identity, affection or relationship is classified as harmful, and the overall moral verdict is unchanged.",
+          "source_scope": "Disney+ and Apple supply current edition, runtime, language and caption metadata; BBFC supplies a separate classified runtime; Subtitle Cat supplies a complete timed QuickIO WEB-DL dialogue record through 1h36m25s; Common Sense Media supplies a detailed visual relationship guide. Exact dialogue-to-master synchronization and a complete visual inventory for the current 89- or 94-minute English edition remain unavailable.",
+          "sources": [
+            "https://www.disneyplus.com/en-as/browse/entity-a58e38d3-27ea-472d-94c3-8d8b1ca81304",
+            "https://tv.apple.com/us/movie/tom-and-jerry-forbidden-compass/umc.cmc.7clx0uqkqjiuefew4dlizh4k0",
+            "https://www.bbfc.co.uk/release/tom-jerry-forbidden-compass-q29sbgvjdglvbjpwwc0xmte2mti3",
+            "https://www.subtitlecat.com/subs/1281/Tom.and.Jerry.Forbidden.Compass.2025.1080p.WEB-DL.H264.AAC-QuickIO.html",
+            "https://www.commonsensemedia.org/movie-reviews/tom-and-jerry-forbidden-compass"
+          ],
+          "remaining_uncertainty": "Acquire or lawfully access complete captions and visuals for the current Apple 94-minute English (US) master or Disney+ 89-minute master, compare all omitted or retimed material against the 96m25s QuickIO transcript, and independently inventory background relationships before assigning a score or final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "blocked_exact_edition_conflict",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "film-monster-mia-2026",
+          "title": "Monster Mia",
+          "year": 2026,
+          "edition": "Released English-language feature: IFCO records 82m22s, Austrian Films records 82 minutes and Four Star Films records 1h22m with English audio and Arabic subtitles.",
+          "proposed_score": null,
+          "observation": "The refreshed distributor and classification records pin an approximately 82-minute released feature, but no lawfully accessible complete exact-master captions or detailed feature-wide visual relationship inventory was located. No representation presence or absence is inferred from the release metadata.",
+          "rationale": "No numerical score is recorded because runtime, language and distribution records do not establish on-screen relationship content or film-wide absence. Unknown remains unverified and the overall moral verdict is unchanged.",
+          "source_scope": "Official classification, national-film catalog and distributor listings establish the released English-language feature and approximate runtime only; none supplies complete dialogue or a relationship inventory.",
+          "sources": [
+            "https://www.ifco.ie/en/ifco/pages/9ADAA21D004FA1BE",
+            "https://www.austrianfilms.com/films/Monster_Mia",
+            "https://www.fourstarfilms.me/movie/239/monster-mia/"
+          ],
+          "remaining_uncertainty": "Obtain complete captions synchronized to the 82m22s classified master and a detailed or direct feature-wide visual relationship review before assigning any numerical score.",
+          "verdict_effect": "None; no descriptive representation score or moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "blocked_complete_coverage_unavailable",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "film-the-cat-in-the-hat-2026",
+          "title": "The Cat in the Hat",
+          "year": 2026,
+          "edition": "Released 2026 animated feature with unresolved edition timing: Australian Classification and Apple list 107 minutes, a Singapore cinema listing records a 107-minute English presentation with Chinese and English subtitles, and BBFC records a 113m29s 2D/3D submission.",
+          "proposed_score": null,
+          "observation": "The refreshed official records establish released 107-minute captioned/subtitled editions and a materially longer 113m29s classified submission. No verified complete 2026 dialogue source or feature-wide visual relationship inventory was located; the available similarly titled subtitle search results could not be attributed safely to this release.",
+          "rationale": "No numerical score is recorded. Classification and caption availability do not establish feature-wide content, and an ambiguous title match is not treated as exact-edition evidence. Unknown remains unverified, no identity or relationship is treated as harmful and the moral verdict is unchanged.",
+          "source_scope": "Australian and BBFC classification records, Apple metadata and a Singapore cinema listing establish language, caption/subtitle availability and conflicting runtimes only. Complete exact-edition dialogue and visual relationship coverage remain unavailable.",
+          "sources": [
+            "https://www.classification.gov.au/titles/cat-hat-4",
+            "https://tv.apple.com/gb/movie/cat-in-the-hat/umc.cmc.4ivn5ix0n32h6xrvf4d53miqh",
+            "https://www.eaglewingscinematics.com.sg/movie/the-cat-in-the-hat/A000000631",
+            "https://www.bbfc.co.uk/release/the-cat-in-the-hat-q29sbgvjdglvbjpwwc0xmdmxmtq5"
+          ],
+          "remaining_uncertainty": "Identify the catalog's 107- or 113m29s master, obtain complete synchronized dialogue and review every relevant visual/background relationship in that exact edition before assigning a score.",
+          "verdict_effect": "None; no descriptive representation score or moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "blocked_exact_edition_and_complete_coverage",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
