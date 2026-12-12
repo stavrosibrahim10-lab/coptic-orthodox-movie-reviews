@@ -5142,23 +5142,25 @@
           "movie_id": "film-forgotten-island-2026",
           "title": "Forgotten Island",
           "year": 2026,
-          "edition": "Current U.S. home feature: Universal records 1h48m45s with English SDH, Apple records 1h49m with English closed captions, and the complete English subtitle record is labeled for the 1080p Movies Anywhere WEB-DL. BBFC separately records finished PG submissions around 108m44-50s after stronger material was removed.",
-          "proposed_score": 0,
-          "observation": "The complete Movies Anywhere WEB-DL dialogue repeatedly identifies Jo and Raissa as lifelong best friends, including 'best friends forever' language, and contains no dialogue establishing a romantic relationship between them. The detailed released-film guide likewise describes their central bond as friendship. Mermahn is addressed with he/his pronouns and as a prince and king's son; the guide describes gender-nonconforming styling, but styling alone does not establish identity. The reviewed complete dialogue and detailed visual relationship inventory do not identify a confirmed literal LGBTQ identity or relationship in the current home feature.",
-          "rationale": "Provisional zero for confirmed literal representation from complete released-feature dialogue plus a detailed visual relationship guide, not from silence in a classification record. The girls' intense central friendship and Mermahn's presentation are described factually without converting closeness or styling into identity or romance. The number measures confirmed on-screen representation only, treats all relationships consistently, and does not change the film's moral verdict.",
-          "source_scope": "Universal's 1h48m45s current home-release record with English SDH, Apple's 1h49m listing with English closed captions, complete English subtitles labeled for the 1080p Movies Anywhere WEB-DL, Common Sense Media's 108-minute released-film relationship and visual guide, BBFC's finished PG cut records, and an independent 109-minute review. Exact caption-to-disc synchronization and independent review of every background visual remain outside final clearance.",
+          "edition": "Released 2026 U.S. home feature with a material unresolved runtime conflict: Universal's technical press sheet records 1h48m45s/1h48m50s and Apple records 1h49m, while Universal's current product page records 1h39m and Movies Anywhere records 1h38m. A complete subtitle record is labeled for a Movies Anywhere WEB-DL, but it is not synchronized to one of those conflicting masters. BBFC separately records finished PG submissions around 108m44-50s after stronger material was removed.",
+          "proposed_score": null,
+          "observation": "The available Movies Anywhere-labeled dialogue repeatedly identifies Jo and Raissa as lifelong best friends, including 'best friends forever' language, and contains no dialogue establishing a romantic relationship between them. The detailed released-film guide likewise describes their central bond as friendship. Mermahn is addressed with he/his pronouns and as a prince and king's son; the guide describes gender-nonconforming styling, but styling alone does not establish identity. These observations are supported, but the 98/99-minute versus 108/109-minute home-master conflict prevents treating the dialogue and visual guide as exact-edition complete coverage for a film-wide numerical zero.",
+          "rationale": "No numerical score is recorded. The girls' central friendship and Mermahn's presentation are described factually without converting closeness or styling into identity or romance, but a zero would require reconciling the materially different current home runtimes and reviewing the exact matching visual master. The correction preserves consistent standards and does not change the film's moral verdict.",
+          "source_scope": "Universal's technical press sheet (1h48m45s 4K/Blu-ray and 1h48m50s DVD), Apple's 1h49m listing with English closed captions, Universal's current 1h39m product page, Movies Anywhere's current 1h38m listing with English captions, a complete subtitle record labeled for a Movies Anywhere WEB-DL, Common Sense Media's 108-minute released-film guide, and BBFC's finished PG records. The conflicting home masters, subtitle-to-master synchronization, and every background visual remain unresolved.",
           "sources": [
             "https://preview.universalpicturesathome.com/press-release/forgotten-island-press-release",
             "https://tv.apple.com/ai/movie/forgotten-island/umc.cmc.66c2hy95y80yqbhlcv58z84jl",
+            "https://www.universalpicturesathome.com/movies/forgotten-island",
+            "https://moviesanywhere.com/movie/forgotten-island-2026",
             "https://www.bbfc.co.uk/release/forgotten-island-q29sbgvjdglvbjpwwc0xmteynzmz",
             "https://www.commonsensemedia.org/movie-reviews/forgotten-island",
             "https://www.subtitlecat.com/subs/1758/Forgotten.Island.2026.1080p.MA.WEB-DL.DDP5.1.Atmos.H.264-BYNDR%201.html",
             "https://www.rogerebert.com/reviews/forgotten-island-animated-film-review-2026"
           ],
-          "remaining_uncertainty": "Synchronize the complete Movies Anywhere WEB-DL subtitles to Universal's 1h48m45s home master, compare the current home feature with the 108m44-50s BBFC PG submissions, and independently review every background visual before final clearance.",
+          "remaining_uncertainty": "Identify whether the 1h38m/1h39m listings are alternate masters or metadata errors; synchronize the complete Movies Anywhere WEB-DL subtitles to one verified home master, compare it with the 108m44-50s BBFC PG submissions, and independently review every background visual before assigning a score or final clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
-          "status": "provisional_source_supported",
+          "status": "blocked_exact_edition_conflict",
           "release_reconciled": false
         }
       ]
