@@ -4527,6 +4527,69 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 34,
+      "date": "2026-12-12",
+      "stage4_batch": "Even-parity non-Marvel released-feature dialogue and theatrical-inventory reconciliation, third pass",
+      "films": [
+        {
+          "movie_id": "film-hoppers",
+          "title": "Hoppers",
+          "year": 2026,
+          "edition": "Original 2026 Disney/Pixar English-language theatrical feature; BBFC records the UK 2D cinema master at 104m26s and Disney lists the US release at approximately 105 minutes.",
+          "proposed_score": 0,
+          "observation": "The complete released dialogue and detailed theatrical inventory cover Mabel's friendship with George, George mistakenly assuming she is proposing and saying he is not looking for a mate, birds flirting, family history and a man showering behind an opaque curtain. They do not state or depict a confirmed LGBTQ identity or relationship in the reviewed theatrical evidence.",
+          "rationale": "Provisional zero for literal confirmed representation from complete released dialogue and detailed film-wide theatrical coverage, not from silence in a limited guide. Friendship, mistaken courtship, flirting, family relationships and body presentation are described consistently and are not treated as identity evidence or harm.",
+          "source_scope": "Official Disney exact-title record, BBFC 104m26s 2D cinema record, complete released-dialogue transcript and detailed theatrical scene inventory; US/UK master synchronization and complete independent background-visual review remain open.",
+          "sources": ["https://movies.disney.com/hoppers", "https://www.bbfc.co.uk/release/hoppers-q29sbgvjdglvbjpwwc0xmteyndmy", "https://www.springfieldspringfield.co.uk/movie_script.php?movie=hoppers", "https://kids-in-mind.com/h/hoppers-parents-guide-movie-review-rating.htm"],
+          "remaining_uncertainty": "Synchronize the transcript and inventory to the 104m26s UK 2D cinema master or corresponding 105-minute US release and independently review all background visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "film-coyote-vs-acme-2026",
+          "title": "Coyote vs. Acme",
+          "year": 2026,
+          "edition": "Original 2026 theatrical feature; BBFC records the UK 2D cinema master at 102m47s. The 103m03s home master is not used for this proposal.",
+          "proposed_score": 0,
+          "observation": "The complete released dialogue and detailed theatrical inventory cover an animated husband and wife hugging, a goose making an attraction-and-egg joke, an artist asking two people to remove their pants and Wile E. Coyote's implied cartoon nudity. They do not state or depict a confirmed LGBTQ identity or relationship in the reviewed theatrical evidence.",
+          "rationale": "Provisional zero for literal confirmed representation from complete released dialogue and detailed theatrical coverage. Marriage, affection, jokes and cartoon nudity are recorded consistently without inferring identity or harm.",
+          "source_scope": "BBFC exact 102m47s cinema record, complete released-dialogue transcript and detailed theatrical scene inventory; the 103m03s home master and complete independent background-visual review remain outside final clearance.",
+          "sources": ["https://www.bbfc.co.uk/release/coyote-vs-acme-q29sbgvjdglvbjpwwc0xmte4mde4", "https://transcripts.foreverdreaming.org/viewtopic.php?p=376034", "https://kids-in-mind.com/c/coyote-vs-acme-parents-guide-movie-review-rating.htm"],
+          "remaining_uncertainty": "Synchronize the complete dialogue to the 102m47s theatrical master and independently review all background visuals; do not transfer the 103m03s home master without comparison.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "film-a-tooth-fairy-tale-2025",
+          "title": "A Tooth Fairy Tale",
+          "year": 2025,
+          "edition": "Original 2025 English-language animated feature; BBFC records an 88m38s 2D cinema master and an 88m25s VOD/streaming master. This proposal is pinned to the 88m38s cinema edition.",
+          "proposed_score": 0,
+          "observation": "The complete released dialogue and feature-wide guides cover Van and Gemma's male-female courtship, mutual attraction, hand-holding and an off-camera kiss, their parents, and a female character wanting to watch a male character work out. They do not state or depict a confirmed LGBTQ identity or relationship in the reviewed cinema-edition evidence.",
+          "rationale": "Provisional zero for literal confirmed representation from complete dialogue and feature-wide exact-title coverage. Courtship, attraction, affection and family relationships are recorded consistently and are not treated as harm.",
+          "source_scope": "BBFC 88m38s cinema record, complete released-dialogue transcript and detailed feature-wide guide; the 88m25s streaming master and complete independent background-visual review remain outside final clearance.",
+          "sources": ["https://www.bbfc.co.uk/release/a-tooth-fairy-tale-q29sbgvjdglvbjpwwc0xmdmxodq3", "https://www.springfieldspringfield.co.uk/movie_script.php?movie=a-tooth-fairy-tale", "https://www.commonsensemedia.org/movie-reviews/a-tooth-fairy-tale"],
+          "remaining_uncertainty": "Synchronize the transcript to the 88m38s cinema master, compare the 88m25s streaming version and independently review complete background visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        },
+        {
+          "movie_id": "review-thesupermariogalaxymovie-2026",
+          "title": "The Super Mario Galaxy Movie",
+          "year": 2026,
+          "edition": "Original 2026 English-language animated theatrical feature; BBFC records the UK 2D cinema master at 98m07s. The 94m07s physical-media/VOD submission is not used for this proposal.",
+          "proposed_score": 1,
+          "observation": "The complete released dialogue and detailed theatrical inventory cover Mario's attraction toward Peach, a woman kissing a man on the cheek, a man tenderly touching a woman's hand, and one brief comic moment in which a male-presented turtle kisses a man on the lips. No character states an LGBTQ identity and no same-sex romantic relationship is developed.",
+          "rationale": "Provisional one for a single brief same-sex physical-affection gag within complete dialogue and detailed theatrical coverage. The moment is recorded by the same descriptive standard used for other kisses; it does not establish identity, advocacy or harm and does not affect the film's moral verdict.",
+          "source_scope": "BBFC exact 98m07s 2D cinema record, complete released-dialogue transcript and detailed theatrical scene inventory; the 94m07s home edition, precise shot synchronization and complete independent background-visual review remain open.",
+          "sources": ["https://www.bbfc.co.uk/release/the-super-mario-galaxy-movie-q29sbgvjdglvbjpwwc0xmdmzndy5", "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-super-mario-galaxy-movie", "https://kids-in-mind.com/s/super-mario-galaxy-movie-parents-guide-movie-review-rating.htm"],
+          "remaining_uncertainty": "Synchronize the brief kiss to the 98m07s 2D cinema master, identify the characters from the released shot and compare the 94m07s home edition before final independent clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only", "status": "provisional_source_supported", "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
