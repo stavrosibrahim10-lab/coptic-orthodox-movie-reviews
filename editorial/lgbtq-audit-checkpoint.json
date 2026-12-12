@@ -4288,6 +4288,116 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 32,
+      "date": "2026-12-11",
+      "stage4_batch": "Even-parity non-Marvel released-feature complete-dialogue reconciliation, second pass",
+      "films": [
+        {
+          "movie_id": "film-paddington-peru",
+          "title": "Paddington in Peru",
+          "year": 2024,
+          "edition": "Original 2024 English-language feature; BBFC records the StudioCanal 2D physical-media/VOD master at 106m15s, matching the approximately 106-minute released feature covered by the transcript and theatrical inventory.",
+          "proposed_score": 0,
+          "observation": "The complete released dialogue and detailed feature inventory cover Henry and Mary Brown's marriage and parenting, the Brown children's growing independence, Paddington's family bond with Aunt Lucy and the Browns, Gina and Hunter's partnership, ancestor and lost-parent references, a 'nice buns' joke, and a covered shirt-lift for a tattoo. They do not state or depict a confirmed LGBTQ identity or relationship in the reviewed evidence.",
+          "rationale": "Provisional zero for literal confirmed representation from complete released dialogue and a detailed feature-wide scene inventory, not from silence in a limited guide. Family bonds, marriage, partnership, jokes and ordinary affection are described consistently and are not converted into identity claims or harm.",
+          "source_scope": "BBFC exact home/VOD edition record, complete released-dialogue transcript and detailed feature-wide theatrical inventory; final transcript-to-master synchronization and complete independent background-visual review remain open.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/paddington-in-peru-q29sbgvjdglvbjpwwc0xmdixnjc3",
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=paddington-in-peru",
+            "https://kids-in-mind.com/p/paddington-in-peru-parents-guide-movie-review-rating.htm"
+          ],
+          "remaining_uncertainty": "Synchronize the complete transcript to the 106m15s StudioCanal home/VOD master and independently review all released background visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "review-theboyandtheheron-2023",
+          "title": "The Boy and the Heron",
+          "year": 2023,
+          "edition": "2023 animated feature, English-dubbed theatrical presentation; BBFC records UK 2D cinema submissions at 123m42s and 123m48s and a 123m55s physical-media/VOD master.",
+          "proposed_score": 0,
+          "observation": "The complete English released dialogue and detailed theatrical inventory cover Mahito's grief, Shoichi and Natsuko's remarriage and implied kiss, Natsuko's pregnancy, Mahito's family relationships, Kiriko and Himi's roles, and Mahito's friendships. They do not state or depict a confirmed LGBTQ identity or relationship in the reviewed feature evidence.",
+          "rationale": "Provisional zero for literal confirmed representation from complete released dialogue and detailed theatrical scene coverage. Remarriage, pregnancy, an implied kiss, family resemblance and friendship are recorded factually and are not treated as identity evidence or harm.",
+          "source_scope": "BBFC cinema/home version records, complete English-dub released dialogue and detailed theatrical inventory; Japanese-track comparison, exact master synchronization and complete independent background-visual review remain open.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/the-boy-and-the-heron-q29sbgvjdglvbjpwwc0xmde3mtkz",
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-boy-and-the-heron",
+            "https://kids-in-mind.com/b/boy-and-the-heron-parents-guide-movie-review-rating.htm"
+          ],
+          "remaining_uncertainty": "Pin the catalog to the English theatrical or 123m55s home master, compare Japanese-track wording where material and independently review complete released visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2022-theseabeast",
+          "title": "The Sea Beast",
+          "year": 2022,
+          "edition": "Original 2022 English-language Netflix animated feature; BBFC and the detailed feature inventory identify a 115-minute release.",
+          "proposed_score": 0,
+          "observation": "The complete released dialogue and detailed 115-minute feature inventory cover Maisie's deceased parents, Jacob and Maisie's mentor/found-family bond, Crow's surrogate-parent relationship with Jacob, the king and queen, mixed-gender crews and a shirtless man. They do not state or depict a confirmed LGBTQ identity or relationship in the reviewed evidence.",
+          "rationale": "Provisional zero for literal confirmed representation from complete released dialogue and a detailed film-wide inventory, not from guide silence. Found-family bonds, surrogate parenthood, royalty and body presentation are described consistently without inferring identity or harm.",
+          "source_scope": "BBFC exact-title record, complete released-dialogue transcript and detailed 115-minute feature inventory; final platform-master synchronization and complete independent background-visual review remain open.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/the-sea-beast-q29sbgvjdglvbjpwwc0xmda0mdex",
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-sea-beast",
+            "https://kids-in-mind.com/s/sea-beast-parents-guide-movie-review-rating.htm"
+          ],
+          "remaining_uncertainty": "Synchronize the transcript to the current 115-minute Netflix master and independently review complete released background visuals before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2020-wolfwalkers",
+          "title": "Wolfwalkers",
+          "year": 2020,
+          "edition": "Original 2020 English-language animated feature; BBFC records the UK 2D cinema submission at 100m00s, while the detailed inventory lists approximately 103 minutes.",
+          "proposed_score": 0,
+          "observation": "The complete released dialogue repeatedly identifies Robyn and Mebh as friends, centers each girl's parent-child bond, and ends with their joined family pack. The detailed film-wide inventory records no sex or nudity and describes their bond as friendship. No released dialogue confirms an LGBTQ identity or romantic relationship.",
+          "rationale": "Provisional zero for literal confirmed representation from complete released dialogue and detailed feature-wide coverage. The girls' affection, play, loyalty and joined-family bond are not converted into identity claims. External discussion of a possible first-crush reading remains interpretation and is not treated as harm or as a confirmed on-screen identity.",
+          "source_scope": "BBFC 100-minute cinema record, complete released-dialogue transcript and detailed feature-wide scene inventory; runtime reconciliation, transcript synchronization and complete independent visual review remain open.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/wolfwalkers-q29sbgvjdglvbjpwwc00otk3nza",
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=wolfwalkers",
+            "https://kids-in-mind.com/w/wolfwalkers-parents-guide-movie-review-rating.htm",
+            "https://sbiff.org/wolfwalkers/"
+          ],
+          "remaining_uncertainty": "Reconcile the 100- versus approximately 103-minute presentation, synchronize the transcript and independently review complete visuals. Preserve the distinction between released-text facts and external first-crush interpretation during final review.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2022-thechosenseasonthreefinale",
+          "title": "The Chosen: Season Three Finale",
+          "year": 2023,
+          "edition": "Original 2023 theatrical DCP combining Season 3 episodes 7 and 8; Australian Classification records 151 minutes and BBFC records 151m07s. The official streaming episodes run 1:04:45 and 1:39:31 and provide a dialogue superset rather than a synchronized theatrical transcript.",
+          "proposed_score": 0,
+          "observation": "The complete published dialogue for both component episodes and the exact theatrical classification inventory cover Simon and Eden's marriage and miscarriage, Thomas and Ramah's intended courtship, Gaius's adulterous fatherhood of a servant's son, King David and his queen, prostitution references, prejudice, and family and friendship bonds. They do not confirm an LGBTQ identity or relationship in the theatrical event evidence.",
+          "rationale": "Provisional zero for literal confirmed representation from a complete dialogue superset for both component episodes plus exact-cut classification coverage. Marriage, courtship, adultery, parenthood, friendship and discrimination are kept in their stated contexts and are not converted into identity claims or harm judgments.",
+          "source_scope": "Official episode identities and runtimes, complete published dialogue for both component episodes, Australian 151-minute DCP record and BBFC 151m07s cinema inventory; a synchronized theatrical-cut transcript and complete independent background-visual review remain open.",
+          "sources": [
+            "https://watch.thechosen.tv/season-3",
+            "https://www.classification.gov.au/titles/chosen-season-three-finale-event",
+            "https://www.bbfc.co.uk/release/the-chosen-q29sbgvjdglvbjpwwc0xmda5nti0",
+            "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s03e07&tv-show=the-chosen-2017",
+            "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s03e08&tv-show=the-chosen-2017"
+          ],
+          "remaining_uncertainty": "Synchronize the episode-dialogue superset to the 151m07s theatrical DCP and independently review complete released visuals before final clearance; do not transfer later-series continuity into this event.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
