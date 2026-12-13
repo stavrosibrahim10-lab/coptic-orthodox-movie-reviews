@@ -34727,6 +34727,24 @@
         "https://www.subtitlecat.com/subs/1707/Spider-Man.Brand.New.Day.2026.1080p.MA.WEB-DL.DDP5.1.Atmos.H.264.html"
       ],
       "remaining_screening_input": "Synchronize the complete Movies Anywhere subtitles to the 145-minute Apple master, reconcile the 138m47s home presentation, independently inspect every background visual and assess the later extended cut separately before final clearance."
+    },
+    {
+      "checked_at": "2026-12-12",
+      "movie_id": "film-tom-and-jerry-forbidden-compass-2026",
+      "result": "numerical_proposal_supported_for_original_99m25s_100_minute_english_presentation_only_final_clearance_open",
+      "version_check": "Independent source review confirms BBFC's 99m25s English cinema/VOD presentation and Australian Classification's 100-minute ORIGINAL English Online/DCP submission. Those records are mutually consistent after minute rounding and support the scoped original-master proposal. Apple's separate 94-minute presentation and Disney+'s 89-minute listing remain excluded.",
+      "scene_evidence_check": "The complete released-film transcript, Common Sense Media's romance inventory and the Australian Council on Children and the Media's 100-minute feature-wide guide consistently identify Tom's recurring woman-directed attraction to Jade, friendship/rivalry, guardian/pupil care, a 'hunk' comment and comic clothing imagery. None of those observations establishes a protected identity or same-sex relationship, and the reviewed inventories do not identify confirmed literal LGBTQ representation in the scoped original presentation.",
+      "score_check": "Retain provisional 0/5 only for confirmed literal representation in the original 99m25s/100-minute English presentation. Common Sense Media's coarse 104-minute listing and the unverified exact transcript timing do not authorize transfer to a different cut or constitute final caption synchronization.",
+      "neutrality_check": "Woman-directed attraction, friendship, guardian/pupil care, ordinary affection and comic clothing imagery remain neutral factual context. They are not classified as harm and do not change the overall moral verdict.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/tom-jerry-forbidden-compass-q29sbgvjdglvbjpwwc0xmte2mti3",
+        "https://www.classification.gov.au/titles/tom-and-jerry-forbidden-compass",
+        "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=223530",
+        "https://www.commonsensemedia.org/movie-reviews/tom-and-jerry-forbidden-compass",
+        "https://childrenandmedia.org.au/movie-reviews/movies/tom-and-jerry-forbidden-compass",
+        "https://tv.apple.com/us/movie/tom-and-jerry-forbidden-compass/umc.cmc.7clx0uqkqjiuefew4dlizh4k0"
+      ],
+      "remaining_screening_input": "Synchronize complete captions frame-for-frame to the classified 99m25s/100-minute original master, independently inspect every background visual and assess the 89- and 94-minute streaming presentations separately before final clearance."
     }
   ]
 }

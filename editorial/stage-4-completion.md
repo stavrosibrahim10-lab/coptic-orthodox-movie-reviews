@@ -697,6 +697,14 @@ The complete released-film dialogue, Common Sense Media relationship inventory a
 
 Numerical coverage moves from 275/315 to 276/315, leaving 39 open. This worker's even-parity non-Marvel queue moves from three to two open: `film-monster-mia-2026` and `film-the-cat-in-the-hat-2026`. Exact caption-to-frame synchronization, independent background-visual review, assessment of the shorter streaming masters, final independent screening clearance and owner acceptance remain open. *Monster Mia* still needs complete captions synchronized to its 82m22s English master plus a feature-wide relationship inventory. *The Cat in the Hat* still needs the 107m versus 113m29s editions reconciled and complete dialogue plus feature-wide visual coverage.
 
+## December 12 independent quality review — Tom and Jerry original master
+
+Because the Marvel numerical queue is exhausted at 113/113, this pass did not duplicate another worker's scoring queue. It independently reviewed the new `film-tom-and-jerry-forbidden-compass-2026` proposal against the exact-edition, evidence-scope and neutrality gates.
+
+The provisional 0/5 remains supported only for the original English presentation: BBFC records matching 99m25s cinema and VOD submissions, and Australian Classification identifies a 100-minute `ORIGINAL` English Online/DCP version. The complete film transcript, Common Sense Media's romance inventory and the Australian Council on Children and the Media's 100-minute feature-wide guide consistently describe Tom's recurring woman-directed attraction to Jade, friendship/rivalry, guardian/pupil care, a “hunk” comment and comic clothing imagery. Those factual observations do not establish a protected identity or same-sex relationship and are not treated as harm.
+
+Numerical coverage remains 276/315 with 39 open. The review does not transfer the score to Apple's 94-minute presentation or Disney+'s 89-minute listing. Common Sense Media's coarse 104-minute runtime and the transcript's unverified exact timing remain explicit scope limits. Frame-level caption synchronization, independent background-visual review, assessment of the shorter streaming masters, final independent screening clearance and owner acceptance remain open.
+
 The original November 30 completion deadline was missed. The remaining 18 audit proposals are unreleased 2026 titles and require exact released versions plus scene evidence before responsible Stage 4 scoring. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 3 recovery target is missed on current evidence because 315 independent release screenings remain unresolved and 113 titles still lack a separate screening record. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
 
 ## Release decision
