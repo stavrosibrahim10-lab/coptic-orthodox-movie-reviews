@@ -35340,6 +35340,25 @@
         "https://sightlines.media/film/756/fantasia-1940"
       ],
       "remaining_screening_input": "Independently inspect every figure in the current 126-minute Disney+ master, confirm the exact reframing used for the historically edited Pastoral shots, and assess any historical or uncropped presentation separately before final clearance."
+    },
+    {
+      "checked_at": "2026-12-13",
+      "movie_id": "marvel-1979-captain-america",
+      "result": "numerical_proposal_supported_for_97_minute_1979_universal_television_feature_only_final_clearance_open",
+      "version_check": "Apple identifies the original 1979 Universal feature at 1h37m with English audio and English CC/SDH. IMDb independently records the same 97-minute Universal Television movie, and current Apple, Amazon and Fandango storefront metadata all list 97 minutes. The separate 1979 sequel remains excluded.",
+      "scene_evidence_check": "The complete released-film transcript covers the story's dialogue. Independent scene-by-scene reviews consistently identify Steve Rogers and Dr. Wendy Day spending time on the beach and sharing one woman/man kiss, after which Wendy is later taken hostage; they also identify Tina Hayden's family role. No reviewed complete dialogue or visual relationship inventory identifies confirmed literal LGBTQ representation in this scoped feature.",
+      "score_check": "Retain provisional 0/5 only for confirmed literal representation in the 97-minute 1979 Universal television feature. The complete dialogue and multiple detailed visual inventories support the repository proposal, but exact caption-to-master synchronization and independent inspection of every background figure remain open.",
+      "neutrality_check": "The Steve/Wendy kiss, flirtation, swimsuit framing, family relationships and ordinary affection are described under the same neutral standard. No identity or relationship is classified as harmful, and the film's overall moral verdict is unchanged.",
+      "sources": [
+        "https://tv.apple.com/us/movie/captain-america/umc.cmc.17u2yj7eca7ko35qfw5exr28u",
+        "https://www.imdb.com/title/tt0078937/technical/",
+        "https://www.wheretowatchtv.com/movie/captain-america-1979",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=144735",
+        "https://jabootu.net/2002/05/captain-america-i-ii-tv-movies-1979/",
+        "https://marcallie.com/2016/05/11/movie-review-captain-america-1979-tv-movie/",
+        "https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/"
+      ],
+      "remaining_screening_input": "Synchronize the complete transcript frame-for-frame to Apple's 97-minute English master, independently inspect every background visual, and assess Captain America II: Death Too Soon separately before final clearance."
     }
   ]
 }
