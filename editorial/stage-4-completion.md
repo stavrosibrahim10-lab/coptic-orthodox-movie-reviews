@@ -722,6 +722,15 @@ The provisional 0/5 remains supported only for the original 108/109-minute Engli
 
 Numerical coverage remains 276/315 with 39 open. The review does not independently validate or transfer the score to the isolated 98/99-minute provider displays. Exact transcript-to-master synchronization, provider confirmation of those duration fields, independent inspection of every background visual, final independent screening clearance and owner acceptance remain open. Lifelong friendship, woman/man attraction, ordinary affection and gender-nonconforming presentation are not classified as harm and do not change the film's moral verdict.
 
+
+## December 13 independent quality review — Chickenhare source conflict
+
+With the Marvel queue already complete at 113/113, this pass independently reviewed another worker's `film-chickenhare-and-the-secret-of-the-groundhog-2026` proposal instead of duplicating scoring. BBFC pins the released English cinema presentation to 88m32s. The complete dialogue makes Crolloq's desire to change the past and be together with Meg again part of her Groundhog pursuit, then gives the prior relationship a substantial reconciliation scene: Meg rejects Crolloq's possessiveness, calls their relationship unhealthy and says she still cares for Crolloq “in my way, not yours.”
+
+The provisional 2/5 remains supportable as a limited secondary implied romantic pursuit, but the record now states the material interpretation conflict. Any Good Films calls Crolloq's interest romantic, J.B. Spins describes an implied lesbian relationship and The Guardian asks whether Crolloq is a former friend or girlfriend. Common Sense Media instead calls the pair former friends, marks romance absent and interprets the subplot as possessive friendship. The dialogue itself therefore does not confirm either character's identity or a mutual couple; the score records the recurring implied pursuit and its narrative prominence, not identity or harm.
+
+Numerical coverage remains 276/315 with 39 open, including zero unscored Marvel rows. Exact caption-to-88m32s synchronization, independent visual review and resolution of the romance-versus-friendship source conflict remain required for final clearance. Crolloq's controlling conduct is evaluated separately from any identity or same-sex interest, and the proposal does not change the film's overall moral verdict or constitute owner acceptance.
+
 The original November 30 completion deadline was missed. The remaining 18 audit proposals are unreleased 2026 titles and require exact released versions plus scene evidence before responsible Stage 4 scoring. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 3 recovery target is missed on current evidence because 315 independent release screenings remain unresolved and 113 titles still lack a separate screening record. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
 
 ## Release decision
