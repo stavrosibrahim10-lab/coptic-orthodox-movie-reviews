@@ -5793,6 +5793,37 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 49,
+      "date": "2026-12-13",
+      "stage4_batch": "Disney 2025 systematic slate evidence reconciliation",
+      "films": [
+        {
+          "movie_id": "catalog-2025-thefantasticfourfirststeps",
+          "title": "The Fantastic Four: First Steps",
+          "year": 2025,
+          "edition": "Original 2025 English-language theatrical feature; BBFC lists the ScreenX feature at 114m29s and major platform listings round to 115 minutes.",
+          "proposed_score": 0,
+          "observation": "Reed Richards and Sue Storm are married, affectionate, and expecting a child. Guides document hand-holding, gentle kisses, Sue awaiting and then sharing a pregnancy result, and the couple embracing and kissing. Their marriage, pregnancy, and impending parenthood are central family-story elements. A guide also notes a secondary dating reference involving Ben Grimm; its extent is not fully inventoried here. The 2026 GLAAD study accounts for the five titles with LGBTQ representation among Disney's 30 qualifying 2025 scripted features: three Searchlight theatrical titles and two Hulu originals. This Marvel Studios theatrical film is outside those five.",
+          "rationale": "Provisional descriptive prominence zero within the systematic released-slate study's methodology, not an assertion of absence from every background frame and not a moral judgment. The film-specific relationship descriptions are preserved without identity inference.",
+          "source_scope": "GLAAD 2026 Where We Are in Film, printed pages 50–51 and 62, accounts for the full qualifying Disney scripted slate; the distributor and BBFC/Apple records establish the 2025 theatrical title and runtime. Existing title-specific guides supply scene context; no full film viewing performed.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/the-fantastic-four-first-steps-q29sbgvjdglvbjpwwc0xmdi3otcx",
+            "https://www.commonsensemedia.org/movie-reviews/the-fantastic-four-first-steps",
+            "https://kids-in-mind.com/f/fantastic-four-first-steps-parents-guide-movie-review-rating.htm",
+            "https://www.pluggedin.com/movie-reviews/fantastic-four-first-steps-2025/",
+            "https://tv.apple.com/us/movie/the-fantastic-four-first-steps/umc.cmc.i8en6ccbtt7tcb61g7psc3zz",
+            "https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf#page=51",
+            "https://www.disneyplus.com/explore/articles/fantastic-four-first-steps-movie?msockid=3410c90ae61c629236efdf97e7bd63f6"
+          ],
+          "remaining_uncertainty": "Confirm synchronization to the 114m29s ScreenX master and compare alternative presentations; independently review all dialogue and background visuals. Final clearance remains open.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [

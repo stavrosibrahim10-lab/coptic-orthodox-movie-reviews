@@ -123,3 +123,10 @@ Seven previously unscored baseline titles now have source-supported provisional 
 The checkpoint records the exact edition target, factual observation, source URLs, scope, 1/5 rationale and remaining uncertainty for each title. Brief jokes, background symbols, a party dance and minor background-couple appearances are described without inferring identity where the scene does not establish it. Every entry remains `release_reconciled: false`; these are repository proposals, not full-film screening or final clearance.
 
 The generated ledger moves from 34/315 recorded and 281 open to 41/315 recorded and 274 open. All 315 final independent release-screening entries remain unresolved. Background-parent speculation, deleted material, metaphor-only readings, guide silence and ambiguous relationships were not scored. The Friday recovery target remains at severe evidence risk: 274 supported assessments plus independent release reconciliation remain before owner review can satisfy the release gate.
+
+
+## December 13 direct numerical reconciliation
+
+- `catalog-2025-thefantasticfourfirststeps`: provisional descriptive prominence 0 from the [systematic 2025 Disney slate study](https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf#page=51), printed pages 50–51 and methodology p. 62, with existing title-specific edition evidence. All five qualifying inclusive titles are accounted for; this Marvel theatrical title is not among them. No change to moral verdict; no full-film clearance.
+- Numerical coverage 276/315 → 277/315; 38 unverified. Final independent release screening remains open for all 315.
+- Do not transfer the slate inference to documentaries or titles with uncertain survey eligibility, including Guardians of the Galapagos, Pets, and Dora and the Search for Sol Dorado (simultaneous linear TV release).
