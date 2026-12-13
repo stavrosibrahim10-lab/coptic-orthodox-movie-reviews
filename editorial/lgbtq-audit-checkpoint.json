@@ -34796,6 +34796,25 @@
         "https://tv.apple.com/us/movie/tom-and-jerry-forbidden-compass/umc.cmc.7clx0uqkqjiuefew4dlizh4k0"
       ],
       "remaining_screening_input": "Synchronize complete captions frame-for-frame to the classified 99m25s/100-minute original master, independently inspect every background visual and assess the 89- and 94-minute streaming presentations separately before final clearance."
+    },
+    {
+      "checked_at": "2026-12-12",
+      "movie_id": "film-forgotten-island-2026",
+      "result": "numerical_proposal_supported_for_108_109_minute_original_english_presentation_only_final_clearance_open",
+      "version_check": "Independent source review confirms a consistent original-feature chain: Universal's official home-release specifications record 1h48m45s for 4K/Blu-ray and 1h48m50s for DVD with English SDH; Apple records 1h49m with English captions; Google Play records 108 minutes; and Australian Classification records a 109-minute ORIGINAL English DCP. These records support the scoped 108/109-minute presentation but do not independently validate the isolated 98/99-minute provider displays.",
+      "scene_evidence_check": "The complete released-film transcript repeatedly calls Jo and Raissa best friends, including their childhood pledge and the adult closing scene. It also depicts a comic prospective woman/man triangle involving Raissa, Raww and Prince Mermahn. Common Sense Media's 108-minute guide and Plugged In identify the central bond as friendship. Mermahn's masculine/feminine styling is factual presentation evidence, not evidence of identity; no identity is inferred from clothing, friendship, affection or performer information.",
+      "score_check": "Retain provisional 0/5 only for confirmed literal representation in the scoped 108/109-minute original English presentation. The complete dialogue plus detailed released-film guides support the proposal, but do not constitute independent frame-level review of every background figure or authorize transfer to an independently established shorter cut.",
+      "neutrality_check": "Lifelong friendship, woman/man attraction, ordinary affection and gender-nonconforming styling are recorded under the same neutral descriptive standard. None is classified as harm or used to alter the overall moral verdict.",
+      "sources": [
+        "https://www.universalpicturesathome.com/press-release/forgotten-island-press-release",
+        "https://tv.apple.com/ai/movie/forgotten-island/umc.cmc.66c2hy95y80yqbhlcv58z84jl",
+        "https://play.google.com/store/movies/details/Forgotten_Island?hl=en-US&id=An4LhDcUGdU.P",
+        "https://www.classification.gov.au/titles/forgotten-island-3",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=265106",
+        "https://www.commonsensemedia.org/movie-reviews/forgotten-island",
+        "https://www.pluggedin.com/movie-reviews/forgotten-island-2026/"
+      ],
+      "remaining_screening_input": "Synchronize the complete transcript frame-for-frame to Universal's 1h48m45s English home master, independently inspect every background visual and obtain provider confirmation concerning the isolated 98/99-minute displays before final clearance."
     }
   ]
 }
