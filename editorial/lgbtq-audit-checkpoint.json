@@ -35359,6 +35359,27 @@
         "https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/"
       ],
       "remaining_screening_input": "Synchronize the complete transcript frame-for-frame to Apple's 97-minute English master, independently inspect every background visual, and assess Captain America II: Death Too Soon separately before final clearance."
+    },
+    {
+      "checked_at": "2026-12-13",
+      "movie_id": "marvel-1979-captain-america-ii-death-too-soon",
+      "result": "numerical_proposal_supported_for_current_apple_listed_98_minute_presentation_at_dialogue_and_scene_inventory_scope_final_clearance_open",
+      "version_check": "Apple lists the Universal title at 1h38m, Movies Anywhere lists 1h35m with English captions, and Universal Pictures At Home plus IMDb list 1h28m. The recheck therefore retains the proposal only for the current Apple-listed 98-minute presentation at the documented dialogue and scene-inventory scope; the 88-, 95-, and 98-minute metadata discrepancy remains unresolved.",
+      "scene_evidence_check": "The complete released-film transcript and subtitle transcription cover the Belleville and Portland plot through Steve sketching Helen and giving Peter a puppy. Independent whole-film reviews consistently identify Helen as a widowed mother and Steve's mild woman/man romantic interest, including her inviting him to the farm after the fight, but do not identify a kiss or confirmed literal LGBTQ representation in their feature-wide dialogue and visual relationship inventories.",
+      "score_check": "Retain provisional 0/5 only at complete-dialogue plus independent scene-inventory scope for the current Apple-listed 98-minute presentation. This is not a final absence finding: exact caption-to-master synchronization, reconciliation of the official runtime variants, alternate material, and inspection of every background visual remain open.",
+      "neutrality_check": "Steve and Helen's attraction, family relationships, friendship, shirtless framing, and ordinary affection are described under the same neutral standard. No identity or relationship is classified as harmful, and the film's overall moral verdict is unchanged.",
+      "sources": [
+        "https://tv.apple.com/us/movie/captain-america-ii-death-too-soon/umc.cmc.52oibtqj7p48b75v22aqmo55q",
+        "https://develop.universalpicturesathome.com/movies/captain-america-ii-death-too-soon",
+        "https://auth-web.moviesanywhere.com/movie/captain-america-ii-death-too-soon-1979",
+        "https://www.imdb.com/title/tt0078938/technical/",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=144736",
+        "https://www.subtitlecat.com/subs/334/Captain%20America%20II%20-%20Death%20Too%20Soon%20%281979%29.html",
+        "https://reactormag.com/not-the-hero-of-world-war-ii-captain-america-and-captain-america-ii-death-too-soon/",
+        "https://aytiws.com/2011/04/captain-america-ii-death-too-soon-1979/",
+        "https://manapop.com/tv/captain-america-ii-death-too-soon-1979-review/"
+      ],
+      "remaining_screening_input": "Identify and obtain the exact 88-, 95-, and 98-minute digital masters, compare their opening and any added or omitted material, synchronize the complete transcript or captions frame-for-frame to the chosen release master, and independently inspect every background visual before final clearance."
     }
   ]
 }
