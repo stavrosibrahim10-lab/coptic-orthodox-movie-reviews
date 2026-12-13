@@ -35399,6 +35399,26 @@
         "https://reactormag.com/with-great-power-comes-great-boredom-spider-man-1977-and-dr-strange-1978/"
       ],
       "remaining_screening_input": "Obtain the exact 93-minute released master, synchronize the complete transcript or English captions frame-for-frame, compare Apple's current 100-minute/1983-labelled presentation for added or omitted material, and independently inspect all background visuals before final clearance."
+    },
+    {
+      "checked_at": "2026-12-13",
+      "movie_id": "marvel-1986-howard-the-duck",
+      "result": "numerical_proposal_supported_for_original_111_minute_uncut_us_theatrical_feature_at_screenplay_and_scene_inventory_scope_final_clearance_open",
+      "version_check": "Universal Pictures At Home and Apple list the 1986 feature at 1h51m, while AFI records the original US theatrical release at 111 minutes. The proposal is limited to that uncut US feature. Historically cut UK editions and the altered US television version with added bath bubbles are excluded.",
+      "scene_evidence_check": "The screenplay and independent film reviews corroborate the Playduck image, a female anthropomorphic duck bathing, Howard's Hot Tub Fever job, Beverly undressing to lingerie, Beverly and Howard's bedroom flirtation and goodnight kiss, and their developing woman/male-anthropomorphic-duck romance. The reviewed feature evidence does not establish a confirmed LGBTQ identity or relationship; Beverly's line about not needing to seek a man leads directly to flirtation with the explicitly male Howard and is not converted into identity evidence.",
+      "score_check": "Retain provisional 0/5 for confirmed literal LGBTQ representation only in the original 111-minute uncut US feature, at screenplay plus independent whole-film scene-inventory scope. This is not final absence verification because the screenplay has not been synchronized line-by-line to the current master and every background visual remains independently uninspected.",
+      "neutrality_check": "The interspecies woman/male romance, nudity, lingerie, flirtation, kiss, sexual jokes and ordinary affection are described factually. They are not treated as LGBTQ identity evidence or as identity-based moral harm, and the film's overall spiritual verdict is unchanged.",
+      "sources": [
+        "https://www.universalpicturesathome.com/movies/howard-the-duck",
+        "https://tv.apple.com/fm/movie/howard-the-duck/umc.cmc.squh4fs9m7voz8y4y1m4isjb",
+        "https://catalog.afi.com/Film/67719-HOWARD-THEDUCK",
+        "https://assets.scriptslug.com/live/pdf/scripts/howard-the-duck-1986.pdf",
+        "https://www.imdb.com/title/tt0091225/parentalguide/",
+        "https://www.flickeringmyth.com/blu-ray-review-howard-the-duck-1986/",
+        "https://www.deepfocusfilmstudies.com/howard-the-duck.html",
+        "https://www.fast-rewind.com/making_howardduck.htm"
+      ],
+      "remaining_screening_input": "Synchronize the screenplay and English captions line-by-line to the current 111-minute uncut US master, independently inspect all background visuals, and keep historically cut UK and altered US television presentations separate before final clearance."
     }
   ]
 }
