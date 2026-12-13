@@ -713,6 +713,15 @@ Fresh source review did not justify numerical scores for the final two even-pari
 
 Numerical coverage therefore remains 276/315 with 39 open. This worker's assigned even-parity queue remains two open: `film-monster-mia-2026` needs complete 82m23s English captions plus character identification across every affection scene, while `film-the-cat-in-the-hat-2026` needs complete 107-minute dialogue and reconciliation against the 113m29s UK master. No source silence, performer identity, ordinary affection or comic gesture is treated as identity or harm. Final independent screening clearance and owner acceptance remain separate.
 
+
+## December 12 independent quality review — Forgotten Island original master
+
+The Marvel numerical queue remains exhausted at 113/113, so this pass did not duplicate another worker's scoring queue. It independently reviewed the current `film-forgotten-island-2026` proposal against the edition, complete-dialogue, source-scope and neutrality gates.
+
+The provisional 0/5 remains supported only for the original 108/109-minute English presentation. Universal's official home-release specifications record 1h48m45s for 4K/Blu-ray and 1h48m50s for DVD with English SDH; Apple records 1h49m with English captions; Google Play records 108 minutes; and Australian Classification identifies a 109-minute `ORIGINAL` English DCP. The complete released-film transcript repeatedly identifies Jo and Raissa as best friends and later depicts a comic prospective woman/man triangle involving Raissa, Raww and Prince Mermahn. Common Sense Media's 108-minute guide and Plugged In likewise describe the central bond as friendship. Mermahn's styling is described factually and is not converted into an identity inference.
+
+Numerical coverage remains 276/315 with 39 open. The review does not independently validate or transfer the score to the isolated 98/99-minute provider displays. Exact transcript-to-master synchronization, provider confirmation of those duration fields, independent inspection of every background visual, final independent screening clearance and owner acceptance remain open. Lifelong friendship, woman/man attraction, ordinary affection and gender-nonconforming presentation are not classified as harm and do not change the film's moral verdict.
+
 The original November 30 completion deadline was missed. The remaining 18 audit proposals are unreleased 2026 titles and require exact released versions plus scene evidence before responsible Stage 4 scoring. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 3 recovery target is missed on current evidence because 315 independent release screenings remain unresolved and 113 titles still lack a separate screening record. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
 
 ## Release decision
