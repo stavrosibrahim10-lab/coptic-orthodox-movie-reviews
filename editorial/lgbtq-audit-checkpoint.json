@@ -34663,6 +34663,38 @@
         "https://www.pluggedin.com/movie-reviews/ant-man/"
       ],
       "remaining_screening_input": "Add an authoritative classification/runtime record, pin the catalog theatrical master and review complete captions and visuals before assigning prominence."
+    },
+    {
+      "checked_at": "2026-12-12",
+      "movie_id": "marvel-1980-dracula-sovereign-of-the-damned",
+      "result": "numerical_proposal_supported_for_89_minute_english_dub_only_final_clearance_open",
+      "version_check": "Independent source review distinguishes the approximately 89-minute Harmony Gold/Intersound English dub from the 94-minute original Japanese television presentation. A VHS-focused source records 89 minutes and Behind the Voice Actors identifies the English telefilm as 89 minutes; the longer Japanese presentation remains excluded.",
+      "scene_evidence_check": "The complete English-dub dialogue and the detailed whole-film reviews used in numerical batch 43 describe Dracula and Dolores's marriage and family, Layla and Marissa, and Frank's unwanted advance toward Rachel. The evidence is sufficient to retain the edition-limited repository proposal but does not clear the Japanese presentation or every background visual.",
+      "score_check": "Retain provisional 0/5 only for confirmed literal representation in the approximately 89-minute Harmony Gold English dub. Do not transfer the number to the 94-minute Japanese presentation or treat it as independent release clearance.",
+      "neutrality_check": "Marriage, former partners, woman/man attraction, nudity and unwanted contact remain factual relationship context; none is converted into an identity-based harm judgment or an overall moral-verdict change.",
+      "sources": [
+        "https://behindthevoiceactors.inyxception.com/movies/Dracula-Sovereign-of-the-Damned/",
+        "https://www.vampyres-online.com/sovereign.html",
+        "https://www.subtitlecat.com/subs/793/Tomb%20of%20Dracula%EF%BC%9A%20Sovereign%20of%20The%20Damned%20%281980%29.html"
+      ],
+      "remaining_screening_input": "Synchronize the transcript to an identified 89-minute English-dub master, independently inspect every background visual and assess the 94-minute Japanese presentation separately before final clearance."
+    },
+    {
+      "checked_at": "2026-12-12",
+      "movie_id": "marvel-2026-spider-man-brand-new-day",
+      "result": "numerical_proposal_supported_for_145_minute_original_presentation_only_final_clearance_open",
+      "version_check": "Apple records a 145-minute English-captioned presentation and the complete subtitle source is labeled for a Movies Anywhere WEB-DL. BBFC separately records a 144m49s ScreenX cinema presentation and a materially shorter 138m47s 2D physical/VOD presentation; the proposal remains confined to the 145-minute original presentation and cannot be transferred to the shorter home master or later extended cut.",
+      "scene_evidence_check": "The complete Movies Anywhere-labeled dialogue documents M.J.'s male boyfriend, Peter's past relationship with a woman, and a generic question asking whether Spider-Man has a 'girlfriend or boyfriend or whatever.' The generic question does not confirm Spider-Man's identity or a relationship. The detailed visual guide and BBFC advice document kissing and woman/man relationship material under the same descriptive standard.",
+      "score_check": "Retain provisional 0/5 for confirmed literal representation in the scoped 145-minute original presentation, while preserving exact subtitle-to-master synchronization and background-visual review as open. Do not apply the number to the 138m47s home presentation or extended cut without separate evidence.",
+      "neutrality_check": "Generic inclusive wording, woman/man dating, kissing, friendship and ordinary affection are recorded as context and are not classified as harmful or used to change the overall moral verdict.",
+      "sources": [
+        "https://www.sonypictures.com/movies/spidermanbrandnewday",
+        "https://tv.apple.com/us/movie/spider-man-brand-new-day/umc.cmc.j7nnkr546ksfwf7f9aaihqsr",
+        "https://www.bbfc.co.uk/release/spider-man-brand-new-day-q29sbgvjdglvbjpwwc0xmtezmty0",
+        "https://www.commonsensemedia.org/movie-reviews/spider-man-brand-new-day",
+        "https://www.subtitlecat.com/subs/1707/Spider-Man.Brand.New.Day.2026.1080p.MA.WEB-DL.DDP5.1.Atmos.H.264.html"
+      ],
+      "remaining_screening_input": "Synchronize the complete Movies Anywhere subtitles to the 145-minute Apple master, reconcile the 138m47s home presentation, independently inspect every background visual and assess the later extended cut separately before final clearance."
     }
   ]
 }

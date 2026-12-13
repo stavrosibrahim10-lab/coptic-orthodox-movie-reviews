@@ -679,6 +679,16 @@ The complete Movies Anywhere WEB-DL dialogue and the detailed 108-minute visual 
 
 Numerical coverage moves from 274/315 to 275/315, leaving 40 open. This worker's even-parity non-Marvel queue moves from four to three open: `film-monster-mia-2026`, `film-the-cat-in-the-hat-2026`, and `film-tom-and-jerry-forbidden-compass-2026`. Provider confirmation of the erroneous 98/99-minute display fields, exact frame synchronization, independent background-visual review, final independent screening clearance and owner acceptance remain open.
 
+## December 12 Marvel numerical quality recheck
+
+The Marvel scoring queue is exhausted at 113/113, so this pass did not duplicate another worker's scoring. It independently rechecked the two batch 43 proposals against the edition and neutrality gates.
+
+`marvel-1980-dracula-sovereign-of-the-damned` remains a provisional 0/5 only for the approximately 89-minute Harmony Gold/Intersound English dub. Independent runtime sources distinguish that presentation from the 94-minute Japanese television version. The longer Japanese presentation still needs its own assessment, and exact transcript synchronization plus complete background-visual review remain open.
+
+`marvel-2026-spider-man-brand-new-day` remains a provisional 0/5 only for the 145-minute Apple/Movies Anywhere original presentation. BBFC separately records a 144m49s ScreenX cinema version and a 138m47s 2D physical/VOD presentation, so the score is not transferred to the shorter master or the later extended cut. The complete dialogue includes a generic question about whether Spider-Man has a “girlfriend or boyfriend or whatever”; that wording is recorded factually but does not establish Spider-Man's identity or an actual relationship. M.J.'s male boyfriend, Peter's past relationship with a woman, kissing, friendship and family support remain neutral descriptive context.
+
+Numerical coverage remains 275/315 with 40 open after the concurrent *Forgotten Island* reconciliation; Marvel additions remain 113/113 numerically recorded. Neither recheck changes a moral verdict, treats identity or ordinary affection as harm, supplies final independent screening clearance or constitutes owner acceptance.
+
 The original November 30 completion deadline was missed. The remaining 18 audit proposals are unreleased 2026 titles and require exact released versions plus scene evidence before responsible Stage 4 scoring. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 3 recovery target is missed on current evidence because 315 independent release screenings remain unresolved and 113 titles still lack a separate screening record. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
 
 ## Release decision
