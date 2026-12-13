@@ -3711,18 +3711,22 @@
           "movie_id": "marvel-2003-x2",
           "title": "X2",
           "year": 2003,
-          "edition": "Original 2003 theatrical feature; BBFC records a 133m24s cinema submission and shorter 128m13s/128m14s home submissions.",
+          "edition": "Original 2003 theatrical feature; BBFC records the 2003 cinema submission at 133m24s. Shorter 128m13s/128m14s home submissions remain separate.",
           "proposed_score": 1,
-          "observation": "Bobby tells his family that he is a mutant; his mother says they still love him and asks whether he has tried not being a mutant. The released dialogue, theatrical inventory and contemporaneous creator reporting establish this as one intentional coming-out analogy. The film does not state that Bobby has an LGBTQ identity, and his relationship with Rogue remains separately depicted.",
-          "rationale": "A provisional 1 records a single plot-relevant analogy with limited screen duration. It distinguishes intentional thematic reference from literal character identity, makes no orientation inference and does not classify identity or the analogy as harm.",
-          "source_scope": "BBFC cinema/home records, complete released-dialogue transcript, detailed theatrical scene inventory and contemporaneous creator reporting; exact-cut timing and complete visuals remain open.",
+          "observation": "Bobby explicitly tells his family that he is a mutant; his mother says they still love him, asks when he first knew, and asks whether he has tried not being a mutant. Complete released dialogue establishes that the literal subject is mutation. Co-writer Dan Harris and contemporaneous creator reporting identify the sequence as an intentional coming-out analogy. The film does not state that Bobby has an LGBTQ identity, and his relationship with Rogue remains separately depicted.",
+          "rationale": "Provisional 1 records a single, plot-relevant, creator-confirmed analogy with limited screen duration. It distinguishes the intentional thematic reference from literal identity, makes no orientation inference, and treats neither identity nor the analogy as harm.",
+          "source_scope": "Official 20th Century and BBFC edition records, complete released-dialogue transcripts, a scene timestamp, feature-wide guide, and co-writer/creator reporting. Exact-cut synchronization and background visuals remain open.",
           "sources": [
+            "https://www.20thcenturystudios.com/movies/x2",
             "https://www.bbfc.co.uk/release/x2-q29sbgvjdglvbjpwwc0zndm1mzg",
             "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=144656",
-            "https://kids-in-mind.com/x/x2xmenunited.htm",
-            "https://comicbookmovie.com/x_men/a-sequel-opportunity-talex2-a270"
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=x2",
+            "https://clip.cafe/x2-x-men-united-2003/not-being-a-mutant/",
+            "https://filmfreakcentral.net/2005/02/the-heros-ambassador-ffc-interviews-dan-harris/",
+            "https://comicbookmovie.com/x_men/a-sequel-opportunity-talex2-a270",
+            "https://checkflicks.com/film/x2-parents-guide-age-rating/"
           ],
-          "remaining_uncertainty": "Pin the 133m24s cinema or shorter home master and verify the complete sequence timing and background visuals before final independent clearance; do not transfer later comic continuity to this film.",
+          "remaining_uncertainty": "Synchronize the family sequence to the selected 133m24s theatrical master, compare the shorter home submissions, inspect complete background visuals, and obtain independent final clearance. Do not describe Bobby as LGBTQ without literal film evidence.",
           "verdict_effect": "None; descriptive thematic prominence only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
           "status": "provisional_source_supported",
@@ -10662,11 +10666,21 @@
             ]
           },
           "lgbtq_screening": {
-            "proposed_score": null,
-            "observation": "Bobby tells his family about being a mutant. The coming-out parallel is an interpretation of that scene. Released-cut evidence of a literal reference or relationship is still needed.",
+            "proposed_score": 1,
+            "observation": "Bobby explicitly tells his family that he is a mutant; his mother says they still love him, asks when he first knew, and asks whether he has tried not being a mutant. Complete released dialogue establishes that the literal subject is mutation. Co-writer Dan Harris and contemporaneous creator reporting identify the sequence as an intentional coming-out analogy. The film does not state that Bobby has an LGBTQ identity, and his relationship with Rogue remains separately depicted.",
             "sources": [
-              "https://cmsw.mit.edu/wp/wp-content/uploads/2016/10/146381147-Susannah-Mandel-Mask-or-Closet-or-Under-the-Hood-Metaphors-and-Representations-of-Homosexuality-in-American-Superhero-Comics-After-1985.pdf"
-            ]
+              "https://www.20thcenturystudios.com/movies/x2",
+              "https://www.bbfc.co.uk/release/x2-q29sbgvjdglvbjpwwc0zndm1mzg",
+              "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=144656",
+              "https://www.springfieldspringfield.co.uk/movie_script.php?movie=x2",
+              "https://clip.cafe/x2-x-men-united-2003/not-being-a-mutant/",
+              "https://filmfreakcentral.net/2005/02/the-heros-ambassador-ffc-interviews-dan-harris/",
+              "https://comicbookmovie.com/x_men/a-sequel-opportunity-talex2-a270",
+              "https://checkflicks.com/film/x2-parents-guide-age-rating/"
+            ],
+            "source_scope": "Official 20th Century and BBFC edition records, complete released-dialogue transcripts, a scene timestamp, feature-wide guide, and co-writer/creator reporting. Exact-cut synchronization and background visuals remain open.",
+            "rationale": "Provisional 1 records a single, plot-relevant, creator-confirmed analogy with limited screen duration. It distinguishes the intentional thematic reference from literal identity, makes no orientation inference, and treats neither identity nor the analogy as harm.",
+            "remaining_input": "Synchronize the family sequence to the selected 133m24s theatrical master, compare the shorter home submissions, inspect complete background visuals, and obtain independent final clearance. Do not describe Bobby as LGBTQ without literal film evidence."
           },
           "stage5_status": {
             "scripture": "John 15:13",
@@ -35530,6 +35544,26 @@
         "https://www.the-independent.com/arts-entertainment/films/news/itv-spiderman-homophobic-joke-b2066056.html"
       ],
       "remaining_screening_input": "Synchronize the line to the selected 121m20s theatrical master, inspect complete background visuals, and obtain independent final clearance. Do not apply this score to the documented ITV2 edit."
+    },
+    {
+      "checked_at": "2026-12-13",
+      "movie_id": "marvel-2003-x2",
+      "result": "numerical_proposal_1_supported_for_133m24s_2003_theatrical_presentation_as_creator_confirmed_analogy_not_literal_identity_final_clearance_open",
+      "version_check": "20th Century lists 2h13m and BBFC records a 133m24s 2003 cinema submission plus shorter 128m13s/128m14s home submissions. This recheck is scoped to the 133m24s theatrical presentation.",
+      "scene_evidence_check": "Complete dialogue records Bobby telling his family he is a mutant, his mother asking when he first knew and whether he has tried not being a mutant. A scene record places the key line around 59m38s. Co-writer Dan Harris and contemporaneous creator reporting describe the sequence as an intentional coming-out analogy. The literal film dialogue concerns mutation and does not identify Bobby as LGBTQ.",
+      "score_check": "Retain provisional descriptive prominence score 1 for one plot-relevant, creator-confirmed analogy of limited duration. The score is thematic prominence, not a claim about Bobby's orientation or an actual same-sex relationship.",
+      "neutrality_check": "Identity and ordinary relationships are not treated as harmful. Bobby's relationship with Rogue is kept separate from the analogy, no orientation is inferred, and the overall moral verdict is unchanged.",
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x2",
+        "https://www.bbfc.co.uk/release/x2-q29sbgvjdglvbjpwwc0zndm1mzg",
+        "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=144656",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=x2",
+        "https://clip.cafe/x2-x-men-united-2003/not-being-a-mutant/",
+        "https://filmfreakcentral.net/2005/02/the-heros-ambassador-ffc-interviews-dan-harris/",
+        "https://comicbookmovie.com/x_men/a-sequel-opportunity-talex2-a270",
+        "https://checkflicks.com/film/x2-parents-guide-age-rating/"
+      ],
+      "remaining_screening_input": "Synchronize the family sequence to the selected 133m24s theatrical master, compare the shorter home submissions, inspect complete background visuals, and obtain independent final clearance. Do not describe Bobby as LGBTQ without literal film evidence."
     }
   ]
 }
