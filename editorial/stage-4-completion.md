@@ -763,6 +763,14 @@ The provisional 0/5 remains supported for confirmed literal representation in th
 
 Numerical coverage remains 276/315 with 39 open, including zero unscored Marvel rows. Independent frame-level inspection of every figure, confirmation of the current Pastoral reframing, separate assessment of historical or uncropped presentations, final independent screening clearance and owner acceptance remain open. Courtship, dancing, nudity and ordinary affection are described neutrally; no identity or relationship is treated as harm and the overall moral verdict is unchanged.
 
+## December 13 independent quality review — Captain America 1979 television feature
+
+The Marvel numerical queue remains exhausted at 113/113, so this pass independently reviewed the completed `marvel-1979-captain-america` proposal rather than duplicating scoring. Apple identifies the original 1979 Universal feature at 97 minutes with English audio and English CC/SDH, IMDb independently records the same 97-minute Universal Television movie, and current Apple, Amazon and Fandango storefront metadata agree on that duration. The separate 1979 sequel remains outside this record.
+
+The provisional 0/5 remains supported only for that 97-minute feature. The complete released-film transcript covers the dialogue, while multiple detailed scene-by-scene reviews consistently identify Steve Rogers and Dr. Wendy Day spending time on the beach and sharing one woman/man kiss, Wendy's later abduction and Tina Hayden's family role. No reviewed complete dialogue or visual relationship inventory identifies confirmed literal LGBTQ representation in the scoped feature. The kiss, flirtation, swimsuit framing and family relationships remain neutral factual context; none is treated as harm and the overall moral verdict is unchanged.
+
+Numerical coverage remains 276/315 with 39 open, including zero unscored Marvel rows. Exact transcript-to-Apple synchronization, independent inspection of every background visual, separate assessment of *Captain America II: Death Too Soon*, final independent screening clearance and owner acceptance remain open. This quality review retains an edition-limited repository proposal and does not self-certify release readiness.
+
 The original November 30 completion deadline was missed. The remaining 18 audit proposals are unreleased 2026 titles and require exact released versions plus scene evidence before responsible Stage 4 scoring. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 3 recovery target is missed on current evidence because 315 independent release screenings remain unresolved and 113 titles still lack a separate screening record. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
 
 ## Release decision
