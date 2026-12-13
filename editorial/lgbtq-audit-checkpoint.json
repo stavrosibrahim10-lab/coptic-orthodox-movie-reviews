@@ -5268,6 +5268,38 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 47,
+      "date": "2026-12-12",
+      "stage4_batch": "Tom and Jerry original 100-minute English theatrical master reconciliation",
+      "films": [
+        {
+          "movie_id": "film-tom-and-jerry-forbidden-compass-2026",
+          "title": "Tom and Jerry: Forbidden Compass",
+          "year": 2026,
+          "edition": "Original English-language theatrical presentation classified at 99m25s by BBFC and 100 minutes by Australian Classification. Australian Classification identifies the 100-minute submission as ORIGINAL, English, Online/DCP; release metadata separately identifies an approximately 99-minute Amazon WEB-DL. The materially shorter 89- and 94-minute streaming presentations remain excluded from this proposal.",
+          "proposed_score": 0,
+          "observation": "The complete released-film dialogue and the two detailed feature-wide relationship guides identify Tom's recurring comic attraction to the female cat Jade, including heart imagery, flirting, attempts to impress her and a flower offered to a female cat. They also identify Phoenix Master's guardian/pupil relationship with Jade, Tom and Jerry's friendship/rivalry, a comment calling Phoenix Master a 'hunk', and mild nonsexual boxer-short imagery. The reviewed complete dialogue and feature-wide relationship inventories do not identify a confirmed literal LGBTQ identity or relationship in the scoped original 99m25s/100-minute English theatrical presentation.",
+          "rationale": "Provisional zero for confirmed literal representation in the original 99m25s/100-minute English theatrical master, supported by complete released dialogue, an exact-release subtitle record and two detailed feature-wide relationship inventories rather than by silence in a classification record. Woman-directed attraction, friendship, guardian/pupil care, ordinary affection and comic clothing imagery are recorded neutrally and are not treated as harm or used to change the film's moral verdict.",
+          "source_scope": "BBFC's 99m25s English VOD submission; Australian Classification's 100-minute ORIGINAL English Online/DCP record; a subtitle index identifying an approximately 99-minute Amazon WEB-DL with English captions; the complete film transcript; Common Sense Media's relationship inventory; and the Australian Council on Children and the Media's 100-minute feature-wide guide. Apple and Disney+ list shorter 94- and 89-minute presentations, which are not covered by this numerical proposal. Exact frame synchronization and independent review of every background visual remain outside final clearance.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/tom-jerry-forbidden-compass-q29sbgvjdglvbjpwwc0xmte2mti3",
+            "https://www.classification.gov.au/titles/tom-and-jerry-forbidden-compass",
+            "https://subtitles.world/movie/tom-and-jerry-forbidden-compass-2025-1497970/",
+            "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=223530",
+            "https://www.commonsensemedia.org/movie-reviews/tom-and-jerry-forbidden-compass",
+            "https://childrenandmedia.org.au/movie-reviews/movies/tom-and-jerry-forbidden-compass",
+            "https://tv.apple.com/us/movie/tom-and-jerry-forbidden-compass/umc.cmc.7clx0uqkqjiuefew4dlizh4k0",
+            "https://www.disneyplus.com/en-as/browse/entity-a58e38d3-27ea-472d-94c3-8d8b1ca81304"
+          ],
+          "remaining_uncertainty": "Synchronize the indexed Amazon WEB-DL captions frame-for-frame to the 99m25s BBFC/100-minute Australian original master, independently inspect every background visual and assess the shorter 89- and 94-minute streaming masters separately before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
