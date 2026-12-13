@@ -35419,6 +35419,27 @@
         "https://www.fast-rewind.com/making_howardduck.htm"
       ],
       "remaining_screening_input": "Synchronize the screenplay and English captions line-by-line to the current 111-minute uncut US master, independently inspect all background visuals, and keep historically cut UK and altered US television presentations separate before final clearance."
+    },
+    {
+      "checked_at": "2026-12-13",
+      "movie_id": "marvel-1988-the-incredible-hulk-returns",
+      "result": "numerical_proposal_supported_for_93_minute_prime_imdb_presentation_at_complete_dialogue_and_scene_inventory_scope_final_clearance_open",
+      "version_check": "Prime Video and IMDb identify the 1988 New World Television feature at 1h33m. JustWatch describes current English streams as 94 minutes, consistent with rounding, while Apple and Rotten Tomatoes list 1h40m. The proposal is limited to the 93-minute Prime/IMDb presentation represented by the complete transcript; the 100-minute listing is excluded pending comparison.",
+      "scene_evidence_check": "The complete transcript covers David and Maggie's established woman/man relationship, mutual kisses, Maggie's widow status, her proposal that David live with her, and their mutual declaration of love. It also covers Thor's interest in women and the ending. Independent whole-film reviews corroborate Maggie as Banner's romantic partner and Thor drinking, dancing and socializing with women. No reviewed complete dialogue or scene inventory establishes a confirmed LGBTQ identity or relationship in the scoped presentation.",
+      "score_check": "Retain provisional 0/5 for confirmed literal LGBTQ representation only in the 93-minute Prime/IMDb presentation, at complete-dialogue plus independent scene-inventory scope. This is not final absence verification because the transcript has not been synchronized frame-for-frame, the 100-minute listing has not been compared, and every background visual remains independently uninspected.",
+      "neutrality_check": "David and Maggie's kisses, cohabitation discussion, widowhood, love declaration, Thor's dancing and attraction, friendship, and ordinary affection are described under the same neutral standard. No identity or relationship is classified as harmful, and the film's overall spiritual verdict is unchanged.",
+      "sources": [
+        "https://www.primevideo.com/region/na/detail/0MIUR6WT3X9PRX5TW0MF5Y0QK4",
+        "https://www.imdb.com/title/tt0095368/",
+        "https://www.justwatch.com/us/movie/the-incredible-hulk-returns",
+        "https://tv.apple.com/ch/movie/the-incredible-hulk-returns/umc.cmc.172co5e6ino5oneoca9mic41h?l=en",
+        "https://www.rottentomatoes.com/m/incredible_hulk_returns",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=68447",
+        "https://subtitlecat.com/subs/568/The.Incredible.Hulk.Returns.1988.INTERNAL.WEB.x264-ASSOCiATE.eng.html",
+        "https://ap2hyc.com/2014/08/review-the-incredible-hulk-returns/",
+        "https://mutantreviewersmovies.com/2021/12/06/the-incredible-hulk-returns-1988-also-starring-thor-why-not/"
+      ],
+      "remaining_screening_input": "Obtain the exact 93- and 100-minute digital masters, compare them for added or omitted material, synchronize the transcript or English captions frame-for-frame to the selected release, and independently inspect every background visual before final clearance."
     }
   ]
 }
