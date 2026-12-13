@@ -840,3 +840,14 @@ Before requesting Stage 4 acceptance, account for every original queue ID and au
 | Kraven the Hunter | 2024 | marvel-2024-kraven-the-hunter |
 | Venom: The Last Dance | 2024 | marvel-2024-venom-the-last-dance |
 | Spider-Man: Brand New Day | 2026 | marvel-2026-spider-man-brand-new-day |
+
+## December 13 independent quality review — Captain America II: Death Too Soon
+
+- **Changed ID:** `marvel-1979-captain-america-ii-death-too-soon`.
+- **Numerical result:** retained provisional **0/5** only for the current Apple-listed 98-minute presentation at complete-dialogue and independent scene-inventory scope. This does not constitute final absence verification or independent release clearance.
+- **Edition check:** current official metadata conflicts: Apple lists 98 minutes, Movies Anywhere 95 minutes with English captions, and Universal Pictures At Home plus IMDb list 88 minutes. The 88-, 95-, and 98-minute releases have not been compared frame-for-frame.
+- **Observed relationship context:** the complete transcript and subtitle transcription cover the story through the Belleville resolution. Multiple whole-film reviews consistently describe Helen as a widowed mother and Steve's mild woman/man romantic interest, including her offering shelter after the fight. They do not identify a kiss or confirmed literal LGBTQ representation in their feature-wide dialogue and visual relationship inventories.
+- **Neutrality:** attraction, family relationships, friendship, shirtless framing, and ordinary affection are described consistently and are not classified as moral harm. The overall spiritual verdict is unchanged.
+- **Sources:** [Apple TV](https://tv.apple.com/us/movie/captain-america-ii-death-too-soon/umc.cmc.52oibtqj7p48b75v22aqmo55q), [Universal Pictures At Home](https://develop.universalpicturesathome.com/movies/captain-america-ii-death-too-soon), [Movies Anywhere](https://auth-web.moviesanywhere.com/movie/captain-america-ii-death-too-soon-1979), [IMDb technical specifications](https://www.imdb.com/title/tt0078938/technical/), [complete transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=144736), [subtitle transcription](https://www.subtitlecat.com/subs/334/Captain%20America%20II%20-%20Death%20Too%20Soon%20%281979%29.html), [Reactor scene review](https://reactormag.com/not-the-hero-of-world-war-ii-captain-america-and-captain-america-ii-death-too-soon/), [And You Thought It Was Safe scene review](https://aytiws.com/2011/04/captain-america-ii-death-too-soon-1979/), and [Mana Pop scene review](https://manapop.com/tv/captain-america-ii-death-too-soon-1979-review/).
+- **Still required:** obtain and compare the exact runtime variants, synchronize the transcript or captions to the selected master, inspect all background visuals independently, obtain independent final clearance, and preserve owner acceptance.
+
