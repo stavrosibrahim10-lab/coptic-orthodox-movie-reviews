@@ -5300,6 +5300,57 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 48,
+      "date": "2026-12-12",
+      "stage4_batch": "Final even-parity exact-dialogue blocker reconciliation",
+      "films": [
+        {
+          "movie_id": "film-monster-mia-2026",
+          "title": "Monster Mia",
+          "year": 2026,
+          "edition": "Released English-language 82-minute feature: BBFC records an 82m23s English cinema submission, Apple lists 1h22m, and Four Star Films lists a 1h22m English presentation with Arabic subtitles.",
+          "proposed_score": null,
+          "observation": "Common Sense Media's 83-minute relationship category reports flirting, hugging, hand-holding and heart symbols, but does not identify the characters or establish their identities. The exact classified and distributor records establish the released master and language only. No complete English captions or independent feature-wide character/relationship inventory was found, so neither presence nor absence of literal LGBTQ representation is inferred.",
+          "rationale": "No numerical score is recorded. A detailed guide's unidentified flirting and affection cannot establish character identities, and the lack of an identified representation finding in classification metadata cannot support a film-wide zero. Ordinary affection remains neutral factual context and the overall moral verdict is unchanged.",
+          "source_scope": "BBFC supplies the exact 82m23s English classified master; Apple and Four Star Films corroborate an approximately 82-minute released feature; Common Sense Media supplies a detailed but character-unidentified relationship category. Complete synchronized English dialogue and a feature-wide visual identity/relationship inventory remain unavailable.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/monster-mia-q29sbgvjdglvbjpwwc0xmte2ndey",
+            "https://tv.apple.com/se/movie/monster-mia/umc.cmc.5vc26jlb75bizv2db5yfvx5kr?l=en",
+            "https://www.fourstarfilms.me/movie/239/monster-mia/",
+            "https://www.commonsensemedia.org/movie-reviews/monster-mia"
+          ],
+          "remaining_uncertainty": "Obtain complete English captions synchronized to the 82m23s master, identify the characters in every flirting/heart/hand-holding scene, inventory all background relationships and independently review the complete visual master before assigning a provisional score.",
+          "verdict_effect": "None; no descriptive representation score or moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "blocked_complete_dialogue_and_character_identity_coverage",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "film-the-cat-in-the-hat-2026",
+          "title": "The Cat in the Hat",
+          "year": 2026,
+          "edition": "Original 107-minute English presentation identified by Australian Classification as ORIGINAL English DCP and listed by Apple with English closed captions. BBFC separately records a materially longer 113m29s UK cinema submission.",
+          "proposed_score": null,
+          "observation": "Plugged In and Kids-In-Mind provide detailed 107-minute relationship and sexual-content inventories: a man and woman kiss in a still/flashback, a finger-puppet melodrama includes a kiss and a baby-parentage line, couples dance, and the Cat attempts to kiss a talking fish before the fish refuses. A performer voice does not establish the animated character's identity, the rejected comic kiss is not treated as a relationship, and no identity is inferred. These sources substantially improve visual coverage, but no complete exact-master dialogue source was found. Common Sense Media's otherwise similar guide lists 91 minutes, and the longer BBFC presentation remains unreconciled.",
+          "rationale": "No numerical score is recorded. Two detailed exact-runtime visual guides narrow the 107-minute presentation's relationship content, but without complete synchronized dialogue they cannot exclude identity or relationship information elsewhere in the film. The rejected comic kiss, woman/man kiss, family context and ordinary affection are described neutrally and do not change the moral verdict.",
+          "source_scope": "Australian Classification and Apple establish the original 107-minute English presentation and caption availability; Plugged In and Kids-In-Mind supply detailed 107-minute scene inventories; BBFC identifies a separate 113m29s 2D/3D cinema submission; Common Sense Media supplies corroborating relationship categories but lists 91 minutes. No complete lawful transcript or caption text was accessible for either classified master.",
+          "sources": [
+            "https://www.classification.gov.au/titles/cat-hat-4",
+            "https://tv.apple.com/us/movie/the-cat-in-the-hat/umc.cmc.4ivn5ix0n32h6xrvf4d53miqh",
+            "https://www.pluggedin.com/movie-reviews/cat-in-the-hat-2026/",
+            "https://kids-in-mind.com/c/cat-in-the-hat-2026-parents-guide-movie-review-rating.htm",
+            "https://www.bbfc.co.uk/release/the-cat-in-the-hat-q29sbgvjdglvbjpwwc0xmdmxmtq5",
+            "https://www.commonsensemedia.org/movie-reviews/the-cat-in-the-hat"
+          ],
+          "remaining_uncertainty": "Obtain complete English captions synchronized to the 107-minute original master, reconcile every dialogue and visual difference with the 113m29s UK presentation, confirm the animated Cat and fish characterization from the film rather than performer identity, and independently inspect all background relationships before assigning a score.",
+          "verdict_effect": "None; no descriptive representation score or moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "blocked_complete_dialogue_and_alternate_edition_reconciliation",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
