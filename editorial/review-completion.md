@@ -1,6 +1,6 @@
 # Review completion audit
 
-Snapshot refreshed December 11, 2026 on `editorial/stage-4-completion` for draft PR #25.
+Snapshot refreshed December 13, 2026 on `editorial/stage-4-completion` for draft PR #25.
 
 | Check | Films |
 | --- | ---: |
@@ -12,7 +12,7 @@ Snapshot refreshed December 11, 2026 on `editorial/stage-4-completion` for draft
 | Records passing the Studio draft validator | 315 |
 | Records with a source-linked entry in each of six content categories | 315 |
 | Records with one or more open content categories | 0 |
-| Entries without a numeric LGBTQ score in audited files | 94 |
+| Entries without a numeric LGBTQ score in audited files | 37 |
 | Entries with unresolved release screening | 315 |
 | Independently linked screening evidence notes | 315 |
 | Catalog titles without a separate screening evidence file | 0 |
@@ -130,3 +130,6 @@ The generated ledger moves from 34/315 recorded and 281 open to 41/315 recorded 
 - `catalog-2025-thefantasticfourfirststeps`: provisional descriptive prominence 0 from the [systematic 2025 Disney slate study](https://assets.glaad.org/asset/3f0c6918-78ce-4bbd-b158-069794a94fcb/2026-Where-We-Are-in-Film.pdf#page=51), printed pages 50–51 and methodology p. 62, with existing title-specific edition evidence. All five qualifying inclusive titles are accounted for; this Marvel theatrical title is not among them. No change to moral verdict; no full-film clearance.
 - Numerical coverage 276/315 → 277/315; 38 unverified. Final independent release screening remains open for all 315.
 - Do not transfer the slate inference to documentaries or titles with uncertain survey eligibility, including Guardians of the Galapagos, Pets, and Dora and the Search for Sol Dorado (simultaneous linear TV release).
+
+
+- December 13 additional numerical reconciliation: `catalog-2022-guillermodeltorospinocchio` has a provisional descriptive score of 0 from the [2023 Netflix theatrical slate study](https://assets.glaad.org/m/3235608fa1547fcf/original/GLAAD-2023-Studio-Responsibility-Index.pdf#page=44) and [Netflix official release record](https://media.netflix.com/en/only-on-netflix/80218455). The four qualifying inclusive theatrical titles are accounted for. Runtime and full-film independent clearance remain open. Numerical coverage 277/315 → 278/315; 37 unverified. No moral verdict changed.

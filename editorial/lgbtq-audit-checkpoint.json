@@ -5815,6 +5815,38 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 50,
+      "date": "2026-12-13",
+      "stage4_batch": "Netflix 2022 systematic theatrical slate reconciliation",
+      "films": [
+        {
+          "movie_id": "catalog-2022-guillermodeltorospinocchio",
+          "title": "Guillermo del Toro’s Pinocchio",
+          "year": 2022,
+          "edition": "Original 2022 English-language stop-motion feature; official and guide listings vary between approximately 117 and 120 minutes, and that discrepancy is retained pending exact platform-edition matching. Netflix's official Media Center confirms theatrical and streaming releases in November and December 2022.",
+          "proposed_score": 0,
+          "observation": "The central relationship is Geppetto's father-son bond with Carlo and then Pinocchio, shaped by bereavement, grief, creation, rejection, reconciliation, and sacrificial love. Netflix and film guides support the family-relationship focus. A guide labels its sex/romance category as not present, but because the guide is not a complete transcript, that label is recorded only as source scope and not converted into a verified absence finding. The 2023 GLAAD study reports 19 qualifying Netflix theatrical releases in 2022, four containing confirmed representation. The four theater-released positive entries are Blonde, The Bubble, Glass Onion: A Knives Out Mystery, and Wendell & Wild. Enola Holmes 2 and Hustle are explicitly described as having no confirmed representation and are not part of the four. Pinocchio is not one of the four.",
+          "rationale": "Provisional zero for confirmed representation within the systematic theatrical survey's methodology, supported by Netflix's official release record and the existing film-specific evidence. No conclusion about every background frame or an inferred identity. No moral verdict change.",
+          "source_scope": "2023 Studio Responsibility Index printed pages 44–53, especially pp. 44, 46–48 and 52; Netflix Media Center theatrical-release announcement; existing title-specific sources. PDF text retrieved and reviewed; page screenshot could not be fetched. The 117/120-minute runtime difference remains unresolved.",
+          "sources": [
+            "https://www.netflix.com/Title/80218455",
+            "https://www.commonsensemedia.org/movie-reviews/guillermo-del-toros-pinocchio",
+            "https://tv.apple.com/us/movie/guillermo-del-toros-pinocchio/umc.cmc.3wy4xv6exijeds2ybvvkts2pl",
+            "https://sede.mcu.gob.es/CatalogoICAA/Peliculas/GetPdf?Pelicula=195922#page=1",
+            "https://www.rottentomatoes.com/m/guillermo_del_toros_pinocchio",
+            "https://assets.glaad.org/m/3235608fa1547fcf/original/GLAAD-2023-Studio-Responsibility-Index.pdf#page=44",
+            "https://media.netflix.com/en/only-on-netflix/80218455",
+            "https://www.bbfc.co.uk/release/guillermo-del-toros-pinocchio-q29sbgvjdglvbjpwwc0xmda4ntyx"
+          ],
+          "remaining_uncertainty": "Reconcile the theatrical and streaming runtime variants, inspect complete synchronized dialogue and background visuals, and obtain independent final clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
