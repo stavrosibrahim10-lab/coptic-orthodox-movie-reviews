@@ -9702,12 +9702,18 @@
           },
           "lgbtq_screening": {
             "proposed_score": 1,
-            "observation": "Peter taunts the male wrestler by suggesting a husband gave him his outfit. This is an insult, not an identified couple. ITV2 shortened the line in a later broadcast.",
+            "observation": "In the original 2002 theatrical feature, Peter taunts the male wrestler Bonesaw by asking whether his husband gave him the outfit. The line is a brief insult and does not establish Bonesaw's identity or an actual relationship. A 2022 ITV2 broadcast removed the husband clause, so that television edit is excluded from this score.",
             "sources": [
-              "https://www.thepinknews.com/2022/04/25/spider-man-homophobic-joke-tobey-maguire/",
+              "https://www.bbfc.co.uk/release/spider-man-q29sbgvjdglvbjpwwc0zmzq0mdq",
+              "https://transcripts.foreverdreaming.org/viewtopic.php?t=37688",
+              "https://www.springfieldspringfield.co.uk/movie_script.php?movie=spider-man",
+              "https://www.subtitlecat.com/subs/1563/Spider-Man%20%282002%29%20%2835mm%29.html",
+              "https://www.imdb.com/title/tt0145487/alternateversions/",
               "https://www.the-independent.com/arts-entertainment/films/news/itv-spiderman-homophobic-joke-b2066056.html"
             ],
-            "remaining_input": null
+            "remaining_input": "Synchronize the line to the selected 121m20s theatrical master, inspect complete background visuals, and obtain independent final clearance. Do not apply this score to the documented ITV2 edit.",
+            "source_scope": "BBFC's uncut 121m20s 2002 cinema submission, two complete released-dialogue transcripts, and a 35mm subtitle record support the original theatrical line. The later ITV2 television edit is separately documented and excluded.",
+            "rationale": "Provisional 1 for one brief direct husband reference used as a taunt. The score records limited on-screen prominence, not identity, advocacy, or moral harm, and does not change the film's verdict."
           },
           "stage5_status": {
             "scripture": "Philippians 2:4",
@@ -35506,6 +35512,24 @@
         "https://checkflicks.com/film/the-death-of-the-incredible-hulk-parents-guide-age-rating/"
       ],
       "remaining_screening_input": "Synchronize the dialogue and all 39 timed moments to the selected 95-minute master, inspect background visuals, and independently clear the film before treating absence as verified."
+    },
+    {
+      "checked_at": "2026-12-13",
+      "movie_id": "marvel-2002-spider-man",
+      "result": "numerical_proposal_1_supported_for_uncut_121m20s_2002_theatrical_presentation_final_clearance_open",
+      "version_check": "BBFC records the 2002 cinema submission at 121m20s and passed it uncut. IMDb and contemporaneous reporting separately document a 2022 ITV2 edit that removed the husband clause; that edit is outside this score.",
+      "scene_evidence_check": "Two complete dialogue transcripts and a 35mm subtitle record reproduce Peter's single wrestling-ring taunt asking Bonesaw whether his husband gave him the outfit. The remark does not identify an actual spouse or establish Bonesaw's orientation.",
+      "score_check": "Retain provisional descriptive prominence score 1 for one brief direct husband reference in the original theatrical release. The later ITV2 edit lacks that clause and must not inherit the score without edition-specific review.",
+      "neutrality_check": "The record describes the line as a taunt and does not treat identity or a same-sex relationship as harmful. No identity is inferred, and the overall moral verdict remains unchanged.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/spider-man-q29sbgvjdglvbjpwwc0zmzq0mdq",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=37688",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=spider-man",
+        "https://www.subtitlecat.com/subs/1563/Spider-Man%20%282002%29%20%2835mm%29.html",
+        "https://www.imdb.com/title/tt0145487/alternateversions/",
+        "https://www.the-independent.com/arts-entertainment/films/news/itv-spiderman-homophobic-joke-b2066056.html"
+      ],
+      "remaining_screening_input": "Synchronize the line to the selected 121m20s theatrical master, inspect complete background visuals, and obtain independent final clearance. Do not apply this score to the documented ITV2 edit."
     }
   ]
 }
