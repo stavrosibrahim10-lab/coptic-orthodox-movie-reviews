@@ -5014,18 +5014,23 @@
           "title": "The Death of the Incredible Hulk",
           "year": 1990,
           "edition": "Original 1990 English-language television film; approximately 95-minute released feature.",
-          "proposed_score": 1,
-          "observation": "The complete dialogue and 39-moment timed guide cover an older married couple, a male-female couple kissing and spending the night, and one brief scene around 20 minutes in which a woman flirts over drinks with a female lab security guard. The scene does not establish either character's identity or a continuing relationship.",
-          "rationale": "Provisional one for brief same-sex flirtation, using the same descriptive prominence standard applied to all flirtation. No identity, advocacy or harm is inferred, and the observation does not affect the moral verdict.",
-          "source_scope": "Complete released-dialogue transcript and exact-title 95-minute feature-wide timed guide; precise master synchronization and independent background-visual review remain open.",
+          "proposed_score": 0,
+          "observation": "The complete released dialogue identifies Jasmin's bar target as a male lab security guard; independent reviews likewise describe her obtaining a male guard's fingerprints while chatting or seducing him. Betty is a separate female guard whose uniform Jasmin steals and later impersonates. The 95-minute timed guide conflates those two guards when it labels the bar target female. No confirmed literal LGBTQ identity or relationship was located in the reviewed complete dialogue and feature-wide scene inventory.",
+          "rationale": "Corrected from provisional 1 to provisional 0 because the only cited same-sex flirtation resulted from a source's character/gender conflation. This correction applies neutral standards to the actual on-screen relationship evidence; it is not final absence verification.",
+          "source_scope": "Google Play, JustWatch and the timed guide identify a 95-minute 1990 television feature; complete released-dialogue transcript, cast records, and feature-wide timed inventory reviewed. Master synchronization and independent background-visual review remain open.",
           "sources": [
+            "https://play.google.com/store/movies/details/The_Death_of_the_Incredible_Hulk?hl=en_US&id=EB75EA458D3CC80BMV",
+            "https://www.justwatch.com/us/movie/the-death-of-the-incredible-hulk",
             "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=68449",
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-death-of-the-incredible-hulk",
+            "https://www.tvguide.com/movies/the-death-of-the-incredible-hulk/cast/2000029515/",
+            "https://reactormag.com/first-draft-of-the-mcu-the-incredible-hulk-returns-the-trial-of-the-incredible-hulk-and-the-death-of-the-incredible-hulk/",
             "https://checkflicks.com/film/the-death-of-the-incredible-hulk-parents-guide-age-rating/"
           ],
-          "remaining_uncertainty": "Synchronize the brief flirtation and all 39 timed moments to the released master and independently review background visuals before final clearance.",
+          "remaining_uncertainty": "Synchronize the dialogue and all 39 timed moments to the selected 95-minute master, inspect background visuals, and independently clear the film before treating absence as verified.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
-          "status": "provisional_source_supported",
+          "status": "provisional_source_supported_corrected",
           "release_reconciled": false
         },
         {
@@ -35482,6 +35487,25 @@
         "https://reactormag.com/first-draft-of-the-mcu-the-incredible-hulk-returns-the-trial-of-the-incredible-hulk-and-the-death-of-the-incredible-hulk/"
       ],
       "remaining_screening_input": "Obtain the 95-, 96-, and 100-minute masters; compare runtimes and edits; synchronize captions to the selected release master; inspect background visuals; then perform independent final screening clearance."
+    },
+    {
+      "checked_at": "2026-12-13",
+      "movie_id": "marvel-1990-the-death-of-the-incredible-hulk",
+      "result": "numerical_proposal_corrected_from_1_to_0_for_95_minute_presentation_after_guard_identity_conflation_found_final_clearance_open",
+      "version_check": "Google Play, JustWatch, and CheckFlicks identify a 95-minute 1990 television presentation. The correction is limited to that edition evidence.",
+      "scene_evidence_check": "At the bar, the complete dialogue has Jasmin ask a guard what he does; he says he is a government-lab security guard and bets the next round. Reactor independently describes Jasmin obtaining a male guard's fingerprints while chatting him up. Cast records identify Betty as a separate female security officer; the transcript later shows Jasmin impersonating Betty. CheckFlicks conflates the male bar target with Betty.",
+      "score_check": "Correct provisional descriptive prominence score from 1 to 0 because the sole cited same-sex flirtation is contradicted by the complete dialogue, cast identities, and independent review. Zero remains provisional rather than verified absence because master synchronization and background visuals are open.",
+      "neutrality_check": "The correction follows the same descriptive standard for flirtation regardless of sex. No identity or orientation is inferred, and the film's moral verdict remains unchanged.",
+      "sources": [
+        "https://play.google.com/store/movies/details/The_Death_of_the_Incredible_Hulk?hl=en_US&id=EB75EA458D3CC80BMV",
+        "https://www.justwatch.com/us/movie/the-death-of-the-incredible-hulk",
+        "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=68449",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-death-of-the-incredible-hulk",
+        "https://www.tvguide.com/movies/the-death-of-the-incredible-hulk/cast/2000029515/",
+        "https://reactormag.com/first-draft-of-the-mcu-the-incredible-hulk-returns-the-trial-of-the-incredible-hulk-and-the-death-of-the-incredible-hulk/",
+        "https://checkflicks.com/film/the-death-of-the-incredible-hulk-parents-guide-age-rating/"
+      ],
+      "remaining_screening_input": "Synchronize the dialogue and all 39 timed moments to the selected 95-minute master, inspect background visuals, and independently clear the film before treating absence as verified."
     }
   ]
 }
