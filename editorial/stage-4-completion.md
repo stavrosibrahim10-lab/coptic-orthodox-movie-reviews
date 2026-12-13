@@ -747,6 +747,14 @@ The provisional 0/5 remains supported only for the scoped 81–82-minute English
 
 Numerical coverage remains 276/315 with 39 open, including zero unscored Marvel rows. Exact caption-to-frame synchronization against the 81m55s English cinema master, independent inspection of every background visual, provider confirmation of Prime Video's 78-minute display, final independent screening clearance and owner acceptance remain open. This quality review retains an edition-limited repository proposal; it does not self-certify release readiness.
 
+## December 13 independent quality review — GOAT crowd proposal
+
+The Marvel numerical queue remains exhausted at 113/113, so this pass independently reviewed another worker's `catalog-2026-goat` proposal rather than duplicating scoring. BBFC records 99m33s 3D cinema and 99m39s 2D physical-media/VOD submissions, Apple and Google Play list 99 minutes, and Sony Pictures UK and Kids-In-Mind list 100 minutes. Those records support one consistent 99–100-minute original English presentation after normal minute rounding.
+
+The provisional 1/5 remains supported for a single fleeting crowd line. The complete transcript gives one fan's “Marry me, Modo” call followed by another fan's “No, marry me.” Plugged In identifies the first voice as female and the second as male, while Common Sense Media independently states that both male and female spectators propose marriage to Modo, a male player. The line does not establish the male fan's identity, an ongoing relationship, mutual interest or advocacy. BBFC and detailed guides separately record a Canoodle Camera montage of kissing animal couples, but no additional representation is inferred because the reviewed evidence does not establish each background pair's sexes.
+
+Numerical coverage remains 276/315 with 39 open, including zero unscored Marvel rows. Frame-level synchronization to the 99m39s 2D VOD master, independent visual confirmation of the two speakers and every Canoodle Camera pair, final independent screening clearance and owner acceptance remain open. Same-sex and mixed-sex proposals, kissing and attraction are described under the same neutral standard; none is treated as harm and the overall moral verdict is unchanged.
+
 The original November 30 completion deadline was missed. The remaining 18 audit proposals are unreleased 2026 titles and require exact released versions plus scene evidence before responsible Stage 4 scoring. Report unresolved evidence separately and escalate repeated nonproductive runs. The December 3 recovery target is missed on current evidence because 315 independent release screenings remain unresolved and 113 titles still lack a separate screening record. The December 7/14/21/31 catalog goals remain conditional on Stage 4 acceptance, technical checks and verified downstream capacity; no later stage is deemed complete merely because a draft exists.
 
 ## Release decision
