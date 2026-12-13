@@ -5234,6 +5234,40 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 46,
+      "date": "2026-12-12",
+      "stage4_batch": "Forgotten Island exact Movies Anywhere WEB-DL runtime reconciliation",
+      "films": [
+        {
+          "movie_id": "film-forgotten-island-2026",
+          "title": "Forgotten Island",
+          "year": 2026,
+          "edition": "Current 108/109-minute U.S. home feature: Universal records 1h48m45s for 4K/Blu-ray and 1h48m50s for DVD, Apple records 1h49m, Google Play records 108 minutes, and independent release metadata identifies the subtitle-matched Movies Anywhere WEB-DL as 1h48m. The isolated 1h38m Movies Anywhere display and 1h39m Universal product display are treated as metadata errors, not separate evidenced cuts.",
+          "proposed_score": 0,
+          "observation": "The complete 108-minute Movies Anywhere WEB-DL dialogue repeatedly identifies Jo and Raissa as lifelong best friends, including 'best friends forever' language, and contains no dialogue establishing a romantic relationship between them. The detailed 108-minute released-film guide likewise describes their central bond as friendship. Mermahn is addressed with he/his pronouns and as a prince and king's son; the guide describes gender-nonconforming styling, but styling alone does not establish identity. The reviewed complete dialogue and detailed visual relationship inventory do not identify a confirmed literal LGBTQ identity or relationship in the scoped 108/109-minute home feature.",
+          "rationale": "Provisional zero for confirmed literal representation from complete exact-release dialogue plus a detailed visual relationship guide, supported by a reconciled 108/109-minute home-master chain rather than silence in a limited guide. The girls' central friendship and Mermahn's presentation are described factually without converting closeness or styling into identity or romance. The score measures confirmed on-screen representation only and does not change the film's moral verdict.",
+          "source_scope": "Universal's 1h48m45s/1h48m50s technical home-release record with English SDH, Apple's 1h49m English-captioned listing, Google Play's 108-minute listing, release metadata identifying the 1080p Movies Anywhere WEB-DL as 1h48m, complete English subtitles labeled for that same Movies Anywhere WEB-DL, Common Sense Media's 108-minute relationship and visual guide, BBFC's finished PG submissions, and an independent 109-minute review. Exact subtitle-to-disc synchronization and independent review of every background visual remain outside final clearance.",
+          "sources": [
+            "https://www.universalpicturesathome.com/press-release/forgotten-island-press-release",
+            "https://tv.apple.com/ai/movie/forgotten-island/umc.cmc.66c2hy95y80yqbhlcv58z84jl",
+            "https://play.google.com/store/movies/details/Forgotten_Island?hl=en-US&id=An4LhDcUGdU.P",
+            "https://thesubtitledb.org/title/tt36583977-forgotten-island",
+            "https://www.subtitlecat.com/subs/1758/Forgotten.Island.2026.1080p.MA.WEB-DL.DDP5.1.Atmos.H.264-BYNDR%201.html",
+            "https://www.commonsensemedia.org/movie-reviews/forgotten-island",
+            "https://www.bbfc.co.uk/release/forgotten-island-q29sbgvjdglvbjpwwc0xmteynzmz",
+            "https://www.rogerebert.com/reviews/forgotten-island-animated-film-review-2026",
+            "https://moviesanywhere.com/movie/forgotten-island-2026",
+            "https://www.universalpicturesathome.com/movies/forgotten-island"
+          ],
+          "remaining_uncertainty": "Confirm the Movies Anywhere and Universal product-page duration fields as metadata errors with the providers, synchronize the complete WEB-DL subtitles frame-for-frame to Universal's 1h48m45s master, compare the 108m44-50s BBFC PG submissions, and independently review every background visual before final clearance.",
+          "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
