@@ -35301,6 +35301,26 @@
         "https://www.primevideo.com/detail/0PMDV1I5MW9W6FJSTGCIND0OYS"
       ],
       "remaining_screening_input": "Synchronize the complete 81m21s subtitle record frame-for-frame to BBFC's 81m55s English cinema master, independently inspect every background visual, and obtain provider confirmation of Prime Video's materially shorter 78-minute display before final clearance."
+    },
+    {
+      "checked_at": "2026-12-13",
+      "movie_id": "catalog-2026-goat",
+      "result": "provisional_1_supported_for_single_brief_male_to_male_crowd_proposal_final_clearance_open",
+      "version_check": "BBFC records 99m33s 3D cinema and 99m39s 2D physical-media/VOD submissions; Apple and Google Play list 99 minutes, while Sony Pictures UK and Kids-In-Mind list 100 minutes. Those records form a consistent 99–100-minute original English presentation after normal minute rounding.",
+      "scene_evidence_check": "The complete released-film transcript preserves a fan calling 'Marry me, Modo' followed by another fan saying 'No, marry me.' Plugged In identifies the first voice as female and the second as male; Common Sense Media independently states that both male and female spectators propose marriage to Modo, a male player. BBFC and three detailed visual inventories separately document the Canoodle Camera montage of kissing animal couples, but the reviewed sources do not establish each background pair's sexes.",
+      "score_check": "Retain provisional 1/5 for one brief male-to-male marriage proposal in crowd dialogue. The line is fleeting and does not establish the fan's identity, an ongoing relationship, mutual interest or advocacy. Do not count visually ambiguous background couples as additional representation without evidence.",
+      "neutrality_check": "The number describes narrative prominence only. A same-sex proposal, mixed-sex proposals, kissing couples and Modo's attractiveness are recorded under the same neutral standard; none is classified as harmful and the film's overall moral verdict is unchanged.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/goat-q29sbgvjdglvbjpwwc0xmdmxotm5",
+        "https://tv.apple.com/us/movie/goat/umc.cmc.28bpljt75wyzb07vusickkrnz",
+        "https://www.sonypictures.co.uk/movies/goat",
+        "https://play.google.com/store/movies/details/GOAT?hl=en_US&id=nEDIIGqKOvM.P",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=goat-2026",
+        "https://www.pluggedin.com/movie-reviews/goat-2026/",
+        "https://www.commonsensemedia.org/movie-reviews/goat-0",
+        "https://kids-in-mind.com/g/goat-parents-guide-movie-review-rating.htm"
+      ],
+      "remaining_screening_input": "Synchronize the complete dialogue frame-for-frame to the 99m39s 2D VOD master, independently inspect the Canoodle Camera and every background couple, and confirm the two crowd speakers visually before final clearance."
     }
   ]
 }
