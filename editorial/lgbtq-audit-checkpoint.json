@@ -35283,6 +35283,24 @@
         "https://www.familymoviedb.com/movies/the-magic-faraway-tree-2026"
       ],
       "remaining_screening_input": "Synchronize the complete Amazon WEB captions frame-for-frame to the 110m01s cinema or 110m07s VOD master, independently inspect every background visual, and determine why one Australian guide reports 104 minutes before final clearance."
+    },
+    {
+      "checked_at": "2026-12-13",
+      "movie_id": "film-super-charlie-2026",
+      "result": "numerical_proposal_supported_for_81_82_minute_english_presentation_only_78_minute_display_and_final_clearance_open",
+      "version_check": "BBFC records an 81m55s English cinema presentation. Apple lists the production at 81 minutes with English (United Kingdom) audio, Common Sense Media and the European Children's Film Association list 82 minutes, and the complete WEB subtitle record ends at 81m21s. Those records support an approximately 81–82-minute presentation chain. Prime Video's separate 78-minute display is materially shorter and remains excluded until the provider confirms whether it is a metadata error or alternate master.",
+      "scene_evidence_check": "The complete WEB dialogue covers the film through its final credit translation line and identifies the central sibling, parent, husband-and-wife and extended-family relationships. Common Sense Media explicitly marks sex, romance and nudity not present for its 82-minute English-dubbed review and supplies a feature-wide family and violence inventory. Neither source identifies confirmed literal LGBTQ representation in the scoped 81–82-minute presentation.",
+      "score_check": "Retain provisional 0/5 only for confirmed literal representation in the scoped 81–82-minute English presentation. The complete dialogue and affirmative film-specific category review support the repository proposal; they do not authorize transfer to the unresolved 78-minute Prime display or constitute final frame-level background review.",
+      "neutrality_check": "Marriage, parenthood, siblings and family care are recorded as neutral relationship context. No identity is inferred, no ordinary affection or protected identity is classified as harm, and the film's overall moral verdict is unchanged.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/super-charlie-q29sbgvjdglvbjpwwc0xmdmxmdk2",
+        "https://tv.apple.com/us/movie/super-charlie/umc.cmc.3puinzh9g76xr8jtpq2hmcpb6",
+        "https://www.commonsensemedia.org/movie-reviews/super-charlie",
+        "https://www.ecfaweb.org/european-childrens-film-network/feature-films/?f=3461&y=2024",
+        "https://www.subtitlecat.com/subs/1519/English%20Super.Charlie.2024.MULTi.1080p.WEB.H.264-VideoGod.en.html",
+        "https://www.primevideo.com/detail/0PMDV1I5MW9W6FJSTGCIND0OYS"
+      ],
+      "remaining_screening_input": "Synchronize the complete 81m21s subtitle record frame-for-frame to BBFC's 81m55s English cinema master, independently inspect every background visual, and obtain provider confirmation of Prime Video's materially shorter 78-minute display before final clearance."
     }
   ]
 }
