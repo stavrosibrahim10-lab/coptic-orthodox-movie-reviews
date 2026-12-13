@@ -4952,16 +4952,19 @@
           "title": "The Punisher",
           "year": 1989,
           "edition": "Original 1989 English-language feature; standard approximately 89-minute released cut.",
-          "proposed_score": 0,
-          "observation": "The complete released dialogue and 49-moment timed guide cover the hero's rear nudity and a female villain touching a bound man's chest. They do not identify a confirmed LGBTQ identity or relationship in the reviewed cut evidence.",
-          "rationale": "Provisional zero from complete dialogue and feature-wide timed coverage, not silence in a limited guide. Nudity and coercive touching are described factually without inferring identity.",
-          "source_scope": "BBFC exact-title classification record, complete released-dialogue script and 89-minute feature-wide timed guide; cut synchronization and independent background-visual review remain open.",
+          "proposed_score": 1,
+          "observation": "The complete released dialogue includes one brief anti-gay slur during the dock exchange. The transcript and 49-moment timed guide also cover Frank's rear nudity, dimly visible topless women dancing in a club, and Lady Tanaka touching the bound, shirtless Frank's chest during torture. The isolated slur is LGBTQ-related dialogue, but the reviewed evidence does not establish any character's LGBTQ identity or relationship.",
+          "rationale": "Provisional 1 for one brief derogatory LGBTQ-related dialogue reference with no sustained narrative development, applying the same prominence standard used for other isolated dialogue references. The number describes on-screen prominence, not moral harm; the slur is not converted into an identity claim, and nudity or coercive woman/man touching are recorded separately.",
+          "source_scope": "Standard 89-minute US R-rated/home-video cut identified by IMDb, complete released-dialogue transcript and feature-wide timed guide. The 98-minute workprint, shorter BBFC-cut UK cinema/home editions, exact master synchronization and independent background-visual review remain outside final clearance.",
           "sources": [
+            "https://www.imdb.com/title/tt0098141/technical/",
             "https://www.bbfc.co.uk/release/the-punisher-q29sbgvjdglvbjpwwc0zmtazntq",
-            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-punisher",
-            "https://checkflicks.com/film/the-punisher-1989-parents-guide-age-rating/"
+            "https://transcripts.foreverdreaming.org/viewtopic.php?t=68413",
+            "https://checkflicks.com/film/the-punisher-1989-parents-guide-age-rating/",
+            "https://www.imdb.com/title/tt0098141/parentalguide/",
+            "https://www.movie-censorship.com/report.php?ID=4918&hc_location=ufi"
           ],
-          "remaining_uncertainty": "Confirm the exact classified cut, synchronize all sources and independently review background visuals before final clearance.",
+          "remaining_uncertainty": "Synchronize the transcript and all timed moments to the exact 89-minute US master, verify whether the isolated slur and all visual material are present identically in that release, compare the 98-minute workprint and shorter BBFC-cut editions separately, and independently inspect background visuals before final clearance.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
           "status": "provisional_source_supported",
@@ -35440,6 +35443,24 @@
         "https://mutantreviewersmovies.com/2021/12/06/the-incredible-hulk-returns-1988-also-starring-thor-why-not/"
       ],
       "remaining_screening_input": "Obtain the exact 93- and 100-minute digital masters, compare them for added or omitted material, synchronize the transcript or English captions frame-for-frame to the selected release, and independently inspect every background visual before final clearance."
+    },
+    {
+      "checked_at": "2026-12-13",
+      "movie_id": "marvel-1989-the-punisher",
+      "result": "numerical_proposal_corrected_from_0_to_1_for_one_brief_anti_gay_slur_in_standard_89_minute_us_cut_final_clearance_open",
+      "version_check": "IMDb identifies the standard feature at 89 minutes and a separate 98-minute US workprint. BBFC records cut UK versions at 88m08s, 85m23s and 84m18s. The corrected proposal is limited to the standard 89-minute US R-rated/home-video cut; the workprint and shorter UK edits are excluded.",
+      "scene_evidence_check": "The complete released-dialogue transcript contains one brief anti-gay slur in the dock exchange. The transcript and feature-wide timed guide also document Frank's rear nudity, dimly visible topless women dancing in a club, and Lady Tanaka's coercive touch across the bound, shirtless Frank's chest. These latter scenes are sexual-content evidence but do not establish LGBTQ identity or relationships.",
+      "score_check": "Correct provisional prominence from 0/5 to 1/5 because one brief derogatory LGBTQ-related dialogue reference is affirmatively present. A 1 matches the repository standard for an isolated dialogue reference with no sustained narrative development. It does not classify identity as harmful, infer any character's identity, or alter the moral verdict.",
+      "neutrality_check": "The slur is described as derogatory dialogue rather than identity evidence. Nudity, club presentation and coercive woman/man touching are recorded factually under the same standard; no identity or relationship is treated as harmful.",
+      "sources": [
+        "https://www.imdb.com/title/tt0098141/technical/",
+        "https://www.bbfc.co.uk/release/the-punisher-q29sbgvjdglvbjpwwc0zmtazntq",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=68413",
+        "https://checkflicks.com/film/the-punisher-1989-parents-guide-age-rating/",
+        "https://www.imdb.com/title/tt0098141/parentalguide/",
+        "https://www.movie-censorship.com/report.php?ID=4918&hc_location=ufi"
+      ],
+      "remaining_screening_input": "Synchronize the transcript and all timed moments to the exact 89-minute US master, verify whether the isolated slur and all visual material are present identically in that release, compare the 98-minute workprint and shorter BBFC-cut editions separately, and independently inspect background visuals before final clearance."
     }
   ]
 }
