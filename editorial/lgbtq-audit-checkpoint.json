@@ -35380,6 +35380,25 @@
         "https://manapop.com/tv/captain-america-ii-death-too-soon-1979-review/"
       ],
       "remaining_screening_input": "Identify and obtain the exact 88-, 95-, and 98-minute digital masters, compare their opening and any added or omitted material, synchronize the complete transcript or captions frame-for-frame to the chosen release master, and independently inspect every background visual before final clearance."
+    },
+    {
+      "checked_at": "2026-12-13",
+      "movie_id": "marvel-1978-dr-strange",
+      "result": "numerical_proposal_supported_for_93_minute_1978_movies_anywhere_imdb_edition_at_dialogue_and_scene_inventory_scope_final_clearance_open",
+      "version_check": "Movies Anywhere and IMDb identify the 1978 Universal Television feature at 1h33m; current storefront aggregation also reports the 93-minute English release. Apple currently displays a 1h40m presentation with a 1983 release label but a 1978 Universal copyright. The provisional finding is therefore limited to the 93-minute edition; Apple's longer listing is excluded pending direct comparison.",
+      "scene_evidence_check": "The complete released-film transcript covers Clea and Stephen arranging a date, Morgan stating her attraction to a mortal man, Morgan possessing Clea during the date, the seduction attempt and kiss with Stephen, Clea's restored memory state, and the ending. Independent full-film reviews corroborate that sequence. One review interprets Morgan's earlier campus gaze toward Clea as suggestive, but the reviewed dialogue and visual inventories do not establish Morgan or Clea's identity or a literal same-sex relationship; no identity is inferred from framing alone.",
+      "score_check": "Retain provisional 0/5 for confirmed literal representation only in the 93-minute 1978 edition, at complete-dialogue plus independent scene-inventory scope. This is not final absence verification: the transcript has not been synchronized frame-for-frame to the 93-minute master, Apple's 100-minute listing has not been compared, and every background visual remains independently uninspected.",
+      "neutrality_check": "Stephen and Clea's dating conversation, Morgan's attraction to Stephen, possession-based seduction, the kiss, and the reviewer's interpretation of Morgan's gaze are recorded factually without treating identity, attraction, or ordinary affection as harmful. The overall moral verdict is unchanged.",
+      "sources": [
+        "https://auth-web.moviesanywhere.com/movie/dr-strange-1978",
+        "https://www.imdb.com/title/tt0077469/",
+        "https://www.justwatch.com/us/movie/dr-strange",
+        "https://tv.apple.com/us/movie/dr-strange/umc.cmc.65o1axpd5rfx0uwkb898tag9b",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=144734",
+        "https://comicsalliance.com/doctor-strange-1978-review/",
+        "https://reactormag.com/with-great-power-comes-great-boredom-spider-man-1977-and-dr-strange-1978/"
+      ],
+      "remaining_screening_input": "Obtain the exact 93-minute released master, synchronize the complete transcript or English captions frame-for-frame, compare Apple's current 100-minute/1983-labelled presentation for added or omitted material, and independently inspect all background visuals before final clearance."
     }
   ]
 }
