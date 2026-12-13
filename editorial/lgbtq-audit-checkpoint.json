@@ -34815,6 +34815,24 @@
         "https://www.pluggedin.com/movie-reviews/forgotten-island-2026/"
       ],
       "remaining_screening_input": "Synchronize the complete transcript frame-for-frame to Universal's 1h48m45s English home master, independently inspect every background visual and obtain provider confirmation concerning the isolated 98/99-minute displays before final clearance."
+    },
+    {
+      "checked_at": "2026-12-13",
+      "movie_id": "film-chickenhare-and-the-secret-of-the-groundhog-2026",
+      "result": "provisional_2_supported_as_implied_secondary_romantic_pursuit_source_conflict_and_final_clearance_open",
+      "version_check": "BBFC identifies the released English-language 2D cinema presentation at 88m32s, classified June 24, 2026 for a July 24, 2026 release. The complete dialogue record is labeled as the 2025 production; that production-year versus 2026 UK-release labeling is compatible, but exact caption-to-cinema synchronization remains open.",
+      "scene_evidence_check": "The complete dialogue makes Crolloq's desire to undo the past and be together with Meg again part of her Groundhog pursuit, then gives their prior relationship a substantial reconciliation scene: Meg rejects Crolloq's possessiveness, says their relationship was unhealthy, and says she still cares for Crolloq 'in my way, not yours.' Any Good Films calls Crolloq's interest romantic; J.B. Spins calls the relationship implied lesbian; and The Guardian raises 'friend (girlfriend?)'. Common Sense Media instead calls them former friends, marks sex/romance absent and treats the subplot as possessive friendship. The record therefore supports an implied one-sided romantic reading, not a confirmed identity for either character or a confirmed mutual couple.",
+      "score_check": "Retain provisional 2/5 as a limited, secondary, recurring implied romantic pursuit because it motivates Crolloq's quest and receives a dedicated reconciliation scene. Do not describe the dialogue itself as explicitly confirming orientation or a mutual relationship. The conflicting Common Sense classification and the film's deliberately friendship-compatible wording must remain visible through final review.",
+      "neutrality_check": "The proposed number describes narrative prominence only. Crolloq's controlling conduct is evaluated separately from any identity or same-sex interest; neither character is assigned an identity, ordinary care is not treated as harm and the overall moral verdict is unchanged.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/chickenhare-and-the-secret-of-the-groundhog-q29sbgvjdglvbjpwwc0xmte4mda3",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=249049",
+        "https://anygoodfilms.com/chickenhare-and-the-secret-of-the-groundhog-review/",
+        "https://www.jbspins.com/2026/07/chickenhare-and-secret-of-groundhog.html?m=1",
+        "https://www.theguardian.com/film/2026/jul/21/chickenhare-and-the-secret-of-the-groundhog-review-time-travel-fun-for-plucky-hybrid-critters",
+        "https://www.commonsensemedia.org/movie-reviews/chickenhare-and-the-secret-of-the-groundhog"
+      ],
+      "remaining_screening_input": "Synchronize the complete dialogue frame-for-frame to the 88m32s English cinema master, inspect every relevant visual and background relationship, and resolve the romance-versus-friendship source conflict without assigning either character an identity before final clearance."
     }
   ]
 }
