@@ -35321,6 +35321,25 @@
         "https://kids-in-mind.com/g/goat-parents-guide-movie-review-rating.htm"
       ],
       "remaining_screening_input": "Synchronize the complete dialogue frame-for-frame to the 99m39s 2D VOD master, independently inspect the Canoodle Camera and every background couple, and confirm the two crowd speakers visually before final clearance."
+    },
+    {
+      "checked_at": "2026-12-13",
+      "movie_id": "catalog-1940-fantasia",
+      "result": "numerical_proposal_supported_for_current_126_minute_disney_plus_presentation_only_historical_variants_and_final_clearance_open",
+      "version_check": "Disney+ identifies its current presentation as 2h06m and an eight-sequence program; the Walt Disney Family Museum independently lists 126 minutes, while D23 identifies the same eight sequences at 125 minutes. AFI documents historical runtime uncertainty, and other records identify materially different 80-, 115-, 120- and 124-minute versions. The proposal therefore remains confined to the current 126-minute Disney+ presentation and is not transferred to historical cuts or the original roadshow master.",
+      "scene_evidence_check": "The Australian Council on Children and the Media's 126-minute whole-film review identifies Centaurs and Centaurettes courting and falling in love in The Pastoral Symphony. Common Sense Media independently describes male and female centaurs in courtship and romance. Disney+'s complete sequence inventory also identifies the mixed-gender animal ballet in Dance of the Hours. No reviewed current-presentation sequence inventory identifies confirmed literal LGBTQ representation.",
+      "score_check": "Retain provisional 0/5 only for confirmed literal representation in the current 126-minute Disney+ presentation. Same-group dancing, mythic nudity and gendered animation are not converted into identity evidence. The score does not cover historical cuts, the uncropped original Pastoral imagery or another restoration without separate review.",
+      "neutrality_check": "Male-female courtship, dancing, nudity and ordinary affection are described under the same neutral standard. No identity or relationship is classified as harmful, and the film's overall moral verdict is unchanged.",
+      "sources": [
+        "https://www.disneyplus.com/browse/entity-f08e9233-5325-45ac-a070-134f9725f1fd",
+        "https://www.waltdisney.org/education/films/fantasia-1940-0",
+        "https://d23.com/a-to-z/fantasia-film/",
+        "https://catalog.afi.com/Film/27633-FANTASIA",
+        "https://childrenandmedia.org.au/movie-reviews/movies/fantasia",
+        "https://www.commonsensemedia.org/movie-reviews/fantasia",
+        "https://sightlines.media/film/756/fantasia-1940"
+      ],
+      "remaining_screening_input": "Independently inspect every figure in the current 126-minute Disney+ master, confirm the exact reframing used for the historically edited Pastoral shots, and assess any historical or uncropped presentation separately before final clearance."
     }
   ]
 }
