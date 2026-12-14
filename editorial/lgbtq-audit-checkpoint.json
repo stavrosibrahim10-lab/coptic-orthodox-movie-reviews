@@ -5856,6 +5856,123 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 51,
+      "date": "2026-12-14",
+      "stage4_batch": "Five classic Disney titles — published whole-feature thematic analysis",
+      "films": [
+        {
+          "movie_id": "catalog-1937-snowwhiteandthesevendwarfs",
+          "title": "Snow White and the Seven Dwarfs",
+          "year": 1937,
+          "edition": "83-minute 1937 animated feature, as listed by Disney; exclude the 2025 remake.",
+          "proposed_score": 0,
+          "observation": "Snow White befriends the dwarfs and the Prince kisses her while she is unconscious; the fantasy treats the kiss as reversing the spell. Record the unconscious kiss without implying consent. Towbin et al. (2004) explicitly include this title in their whole-feature thematic sample and report no depicted same-sex relationships across the sample.",
+          "rationale": "Provisional descriptive zero within the published study's observed relationship-representation scope, corroborated by the official original-feature identity and existing film-specific sources. This is not a claim that every identity reference, joke or background image has been ruled out, and does not assign harm to any identity or alter the moral verdict.",
+          "source_scope": "Towbin et al., Journal of Feminist Family Therapy 15(4), 19–44, DOI 10.1300/J086v15n04_02: Table 1, methods, and results section on same-sex relationships, printed pp. 26–27, 33–34. Researchers coded full movies for interactions, dialogue, songs and visual characterization, with peer review; no formal inter-rater reliability was calculated. PDF text checked; screenshot retrieval was unavailable. The precise playback master was not specified by the study. Official Disney title page and prior scoped evidence retained.",
+          "sources": [
+            "https://www.tandfonline.com/doi/pdf/10.1300/j086v15n04_02#page=9",
+            "https://www.tandfonline.com/doi/pdf/10.1300/j086v15n04_02#page=16",
+            "https://movies.disney.com/snow-white-and-the-seven-dwarfs",
+            "https://www.bbfc.co.uk/release/snow-white-and-the-seven-dwarfs-q29sbgvjdglvbjpwwc0yndy5ntq",
+            "https://www.commonsensemedia.org/movie-reviews/snow-white-and-the-seven-dwarfs"
+          ],
+          "remaining_uncertainty": "Match the exact catalog master to the reviewed release, inspect complete synchronized dialogue and visuals independently, and resolve any other representations or ambiguous scenes before final release clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1940-pinocchio",
+          "title": "Pinocchio",
+          "year": 1940,
+          "edition": "87-minute 1940 Disney animated feature; the existing BBFC note lists an 87m41s edition. Exclude later adaptations.",
+          "proposed_score": 0,
+          "observation": "Geppetto's parental attachment and Jiminy Cricket's guidance drive the narrative. The existing guide identifies Jiminy's brief comic contact with a statue; the published thematic study discusses nontraditional traits without establishing a romance. Towbin et al. (2004) explicitly include this title in their whole-feature thematic sample and report no depicted same-sex relationships across the sample.",
+          "rationale": "Provisional descriptive zero within the published study's observed relationship-representation scope, corroborated by the official original-feature identity and existing film-specific sources. This is not a claim that every identity reference, joke or background image has been ruled out, and does not assign harm to any identity or alter the moral verdict.",
+          "source_scope": "Towbin et al., Journal of Feminist Family Therapy 15(4), 19–44, DOI 10.1300/J086v15n04_02: Table 1, methods, and results section on same-sex relationships, printed pp. 26–27, 33–34. Researchers coded full movies for interactions, dialogue, songs and visual characterization, with peer review; no formal inter-rater reliability was calculated. PDF text checked; screenshot retrieval was unavailable. The precise playback master was not specified by the study. Official Disney title page and prior scoped evidence retained.",
+          "sources": [
+            "https://www.tandfonline.com/doi/pdf/10.1300/j086v15n04_02#page=9",
+            "https://www.tandfonline.com/doi/pdf/10.1300/j086v15n04_02#page=16",
+            "https://movies.disney.com/pinocchio",
+            "https://www.bbfc.co.uk/release/pinocchio-q29sbgvjdglvbjpwwc0ynzewntm",
+            "https://www.commonsensemedia.org/movie-reviews/pinocchio"
+          ],
+          "remaining_uncertainty": "Match the exact catalog master to the reviewed release, inspect complete synchronized dialogue and visuals independently, and resolve any other representations or ambiguous scenes before final release clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1950-cinderella",
+          "title": "Cinderella",
+          "year": 1950,
+          "edition": "74-minute 1950 animated Disney feature; exclude live-action adaptations and sequels.",
+          "proposed_score": 0,
+          "observation": "The ballroom meeting, midnight departure and marriage are the established romantic plot. Cinderella's animal friendships and family relationships are separate from romantic content. Towbin et al. (2004) explicitly include this title in their whole-feature thematic sample and report no depicted same-sex relationships across the sample.",
+          "rationale": "Provisional descriptive zero within the published study's observed relationship-representation scope, corroborated by the official original-feature identity and existing film-specific sources. This is not a claim that every identity reference, joke or background image has been ruled out, and does not assign harm to any identity or alter the moral verdict.",
+          "source_scope": "Towbin et al., Journal of Feminist Family Therapy 15(4), 19–44, DOI 10.1300/J086v15n04_02: Table 1, methods, and results section on same-sex relationships, printed pp. 26–27, 33–34. Researchers coded full movies for interactions, dialogue, songs and visual characterization, with peer review; no formal inter-rater reliability was calculated. PDF text checked; screenshot retrieval was unavailable. The precise playback master was not specified by the study. Official Disney title page and prior scoped evidence retained.",
+          "sources": [
+            "https://www.tandfonline.com/doi/pdf/10.1300/j086v15n04_02#page=9",
+            "https://www.tandfonline.com/doi/pdf/10.1300/j086v15n04_02#page=16",
+            "https://movies.disney.com/cinderella-1950",
+            "https://www.commonsensemedia.org/movie-reviews/cinderella",
+            "https://silver.afi.com/movies/detail/0100005310/"
+          ],
+          "remaining_uncertainty": "Match the exact catalog master to the reviewed release, inspect complete synchronized dialogue and visuals independently, and resolve any other representations or ambiguous scenes before final release clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1995-pocahontas",
+          "title": "Pocahontas",
+          "year": 1995,
+          "edition": "81-minute 1995 Disney animated feature, not a later extended edition or sequel.",
+          "proposed_score": 0,
+          "observation": "The story depicts Pocahontas and John Smith's attraction and cultural conflict; she elects to remain with her community. The study also discusses stereotyped villain characterization. Gendered mannerisms do not establish sexual orientation. Towbin et al. (2004) explicitly include this title in their whole-feature thematic sample and report no depicted same-sex relationships across the sample.",
+          "rationale": "Provisional descriptive zero within the published study's observed relationship-representation scope, corroborated by the official original-feature identity and existing film-specific sources. This is not a claim that every identity reference, joke or background image has been ruled out, and does not assign harm to any identity or alter the moral verdict.",
+          "source_scope": "Towbin et al., Journal of Feminist Family Therapy 15(4), 19–44, DOI 10.1300/J086v15n04_02: Table 1, methods, and results section on same-sex relationships, printed pp. 26–27, 33–34. Researchers coded full movies for interactions, dialogue, songs and visual characterization, with peer review; no formal inter-rater reliability was calculated. PDF text checked; screenshot retrieval was unavailable. The precise playback master was not specified by the study. Official Disney title page and prior scoped evidence retained.",
+          "sources": [
+            "https://www.tandfonline.com/doi/pdf/10.1300/j086v15n04_02#page=9",
+            "https://www.tandfonline.com/doi/pdf/10.1300/j086v15n04_02#page=16",
+            "https://movies.disney.com/pocahontas",
+            "https://movies.fandom.com/wiki/Pocahontas_%281995%29/Transcript",
+            "https://www.andyfilm.com/5-10-05.html"
+          ],
+          "remaining_uncertainty": "Match the exact catalog master to the reviewed release, inspect complete synchronized dialogue and visuals independently, and resolve any other representations or ambiguous scenes before final release clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1999-tarzan",
+          "title": "Tarzan",
+          "year": 1999,
+          "edition": "1999 Disney animated feature identified by Disney's June 18, 1999 release listing; exclude sequels and unrelated adaptations.",
+          "proposed_score": 0,
+          "observation": "Tarzan's attachment to his gorilla family and romance with Jane anchor the narrative. The study describes Terk's athletic and leadership traits and Tarzan's emotional expressiveness; neither supports inferring sexual orientation or gender identity. Towbin et al. (2004) explicitly include this title in their whole-feature thematic sample and report no depicted same-sex relationships across the sample.",
+          "rationale": "Provisional descriptive zero within the published study's observed relationship-representation scope, corroborated by the official original-feature identity and existing film-specific sources. This is not a claim that every identity reference, joke or background image has been ruled out, and does not assign harm to any identity or alter the moral verdict.",
+          "source_scope": "Towbin et al., Journal of Feminist Family Therapy 15(4), 19–44, DOI 10.1300/J086v15n04_02: Table 1, methods, and results section on same-sex relationships, printed pp. 26–27, 33–34. Researchers coded full movies for interactions, dialogue, songs and visual characterization, with peer review; no formal inter-rater reliability was calculated. PDF text checked; screenshot retrieval was unavailable. The precise playback master was not specified by the study. Official Disney title page and prior scoped evidence retained.",
+          "sources": [
+            "https://www.tandfonline.com/doi/pdf/10.1300/j086v15n04_02#page=9",
+            "https://www.tandfonline.com/doi/pdf/10.1300/j086v15n04_02#page=16",
+            "https://movies.disney.com/tarzan",
+            "https://www.commonsensemedia.org/movie-reviews/tarzan",
+            "https://www.imdb.com/title/tt0120855/characters/nm0000378/"
+          ],
+          "remaining_uncertainty": "Match the exact catalog master to the reviewed release, inspect complete synchronized dialogue and visuals independently, and resolve any other representations or ambiguous scenes before final release clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
