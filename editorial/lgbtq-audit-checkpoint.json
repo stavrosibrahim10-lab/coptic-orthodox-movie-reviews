@@ -3711,18 +3711,22 @@
           "movie_id": "marvel-2003-x2",
           "title": "X2",
           "year": 2003,
-          "edition": "Original 2003 theatrical feature; BBFC records a 133m24s cinema submission and shorter 128m13s/128m14s home submissions.",
+          "edition": "Original 2003 theatrical feature; BBFC records the 2003 cinema submission at 133m24s. Shorter 128m13s/128m14s home submissions remain separate.",
           "proposed_score": 1,
-          "observation": "Bobby tells his family that he is a mutant; his mother says they still love him and asks whether he has tried not being a mutant. The released dialogue, theatrical inventory and contemporaneous creator reporting establish this as one intentional coming-out analogy. The film does not state that Bobby has an LGBTQ identity, and his relationship with Rogue remains separately depicted.",
-          "rationale": "A provisional 1 records a single plot-relevant analogy with limited screen duration. It distinguishes intentional thematic reference from literal character identity, makes no orientation inference and does not classify identity or the analogy as harm.",
-          "source_scope": "BBFC cinema/home records, complete released-dialogue transcript, detailed theatrical scene inventory and contemporaneous creator reporting; exact-cut timing and complete visuals remain open.",
+          "observation": "Bobby explicitly tells his family that he is a mutant; his mother says they still love him, asks when he first knew, and asks whether he has tried not being a mutant. Complete released dialogue establishes that the literal subject is mutation. Co-writer Dan Harris and contemporaneous creator reporting identify the sequence as an intentional coming-out analogy. The film does not state that Bobby has an LGBTQ identity, and his relationship with Rogue remains separately depicted.",
+          "rationale": "Provisional 1 records a single, plot-relevant, creator-confirmed analogy with limited screen duration. It distinguishes the intentional thematic reference from literal identity, makes no orientation inference, and treats neither identity nor the analogy as harm.",
+          "source_scope": "Official 20th Century and BBFC edition records, complete released-dialogue transcripts, a scene timestamp, feature-wide guide, and co-writer/creator reporting. Exact-cut synchronization and background visuals remain open.",
           "sources": [
+            "https://www.20thcenturystudios.com/movies/x2",
             "https://www.bbfc.co.uk/release/x2-q29sbgvjdglvbjpwwc0zndm1mzg",
             "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=144656",
-            "https://kids-in-mind.com/x/x2xmenunited.htm",
-            "https://comicbookmovie.com/x_men/a-sequel-opportunity-talex2-a270"
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=x2",
+            "https://clip.cafe/x2-x-men-united-2003/not-being-a-mutant/",
+            "https://filmfreakcentral.net/2005/02/the-heros-ambassador-ffc-interviews-dan-harris/",
+            "https://comicbookmovie.com/x_men/a-sequel-opportunity-talex2-a270",
+            "https://checkflicks.com/film/x2-parents-guide-age-rating/"
           ],
-          "remaining_uncertainty": "Pin the 133m24s cinema or shorter home master and verify the complete sequence timing and background visuals before final independent clearance; do not transfer later comic continuity to this film.",
+          "remaining_uncertainty": "Synchronize the family sequence to the selected 133m24s theatrical master, compare the shorter home submissions, inspect complete background visuals, and obtain independent final clearance. Do not describe Bobby as LGBTQ without literal film evidence.",
           "verdict_effect": "None; descriptive thematic prominence only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
           "status": "provisional_source_supported",
@@ -5014,18 +5018,23 @@
           "title": "The Death of the Incredible Hulk",
           "year": 1990,
           "edition": "Original 1990 English-language television film; approximately 95-minute released feature.",
-          "proposed_score": 1,
-          "observation": "The complete dialogue and 39-moment timed guide cover an older married couple, a male-female couple kissing and spending the night, and one brief scene around 20 minutes in which a woman flirts over drinks with a female lab security guard. The scene does not establish either character's identity or a continuing relationship.",
-          "rationale": "Provisional one for brief same-sex flirtation, using the same descriptive prominence standard applied to all flirtation. No identity, advocacy or harm is inferred, and the observation does not affect the moral verdict.",
-          "source_scope": "Complete released-dialogue transcript and exact-title 95-minute feature-wide timed guide; precise master synchronization and independent background-visual review remain open.",
+          "proposed_score": 0,
+          "observation": "The complete released dialogue identifies Jasmin's bar target as a male lab security guard; independent reviews likewise describe her obtaining a male guard's fingerprints while chatting or seducing him. Betty is a separate female guard whose uniform Jasmin steals and later impersonates. The 95-minute timed guide conflates those two guards when it labels the bar target female. No confirmed literal LGBTQ identity or relationship was located in the reviewed complete dialogue and feature-wide scene inventory.",
+          "rationale": "Corrected from provisional 1 to provisional 0 because the only cited same-sex flirtation resulted from a source's character/gender conflation. This correction applies neutral standards to the actual on-screen relationship evidence; it is not final absence verification.",
+          "source_scope": "Google Play, JustWatch and the timed guide identify a 95-minute 1990 television feature; complete released-dialogue transcript, cast records, and feature-wide timed inventory reviewed. Master synchronization and independent background-visual review remain open.",
           "sources": [
+            "https://play.google.com/store/movies/details/The_Death_of_the_Incredible_Hulk?hl=en_US&id=EB75EA458D3CC80BMV",
+            "https://www.justwatch.com/us/movie/the-death-of-the-incredible-hulk",
             "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=68449",
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-death-of-the-incredible-hulk",
+            "https://www.tvguide.com/movies/the-death-of-the-incredible-hulk/cast/2000029515/",
+            "https://reactormag.com/first-draft-of-the-mcu-the-incredible-hulk-returns-the-trial-of-the-incredible-hulk-and-the-death-of-the-incredible-hulk/",
             "https://checkflicks.com/film/the-death-of-the-incredible-hulk-parents-guide-age-rating/"
           ],
-          "remaining_uncertainty": "Synchronize the brief flirtation and all 39 timed moments to the released master and independently review background visuals before final clearance.",
+          "remaining_uncertainty": "Synchronize the dialogue and all 39 timed moments to the selected 95-minute master, inspect background visuals, and independently clear the film before treating absence as verified.",
           "verdict_effect": "None; descriptive representation only, not moral harm or overall verdict change.",
           "studio_status": "repository_proposal_only",
-          "status": "provisional_source_supported",
+          "status": "provisional_source_supported_corrected",
           "release_reconciled": false
         },
         {
@@ -9760,12 +9769,18 @@
           },
           "lgbtq_screening": {
             "proposed_score": 1,
-            "observation": "Peter taunts the male wrestler by suggesting a husband gave him his outfit. This is an insult, not an identified couple. ITV2 shortened the line in a later broadcast.",
+            "observation": "In the original 2002 theatrical feature, Peter taunts the male wrestler Bonesaw by asking whether his husband gave him the outfit. The line is a brief insult and does not establish Bonesaw's identity or an actual relationship. A 2022 ITV2 broadcast removed the husband clause, so that television edit is excluded from this score.",
             "sources": [
-              "https://www.thepinknews.com/2022/04/25/spider-man-homophobic-joke-tobey-maguire/",
+              "https://www.bbfc.co.uk/release/spider-man-q29sbgvjdglvbjpwwc0zmzq0mdq",
+              "https://transcripts.foreverdreaming.org/viewtopic.php?t=37688",
+              "https://www.springfieldspringfield.co.uk/movie_script.php?movie=spider-man",
+              "https://www.subtitlecat.com/subs/1563/Spider-Man%20%282002%29%20%2835mm%29.html",
+              "https://www.imdb.com/title/tt0145487/alternateversions/",
               "https://www.the-independent.com/arts-entertainment/films/news/itv-spiderman-homophobic-joke-b2066056.html"
             ],
-            "remaining_input": null
+            "remaining_input": "Synchronize the line to the selected 121m20s theatrical master, inspect complete background visuals, and obtain independent final clearance. Do not apply this score to the documented ITV2 edit.",
+            "source_scope": "BBFC's uncut 121m20s 2002 cinema submission, two complete released-dialogue transcripts, and a 35mm subtitle record support the original theatrical line. The later ITV2 television edit is separately documented and excluded.",
+            "rationale": "Provisional 1 for one brief direct husband reference used as a taunt. The score records limited on-screen prominence, not identity, advocacy, or moral harm, and does not change the film's verdict."
           },
           "stage5_status": {
             "scripture": "Philippians 2:4",
@@ -10714,11 +10729,21 @@
             ]
           },
           "lgbtq_screening": {
-            "proposed_score": null,
-            "observation": "Bobby tells his family about being a mutant. The coming-out parallel is an interpretation of that scene. Released-cut evidence of a literal reference or relationship is still needed.",
+            "proposed_score": 1,
+            "observation": "Bobby explicitly tells his family that he is a mutant; his mother says they still love him, asks when he first knew, and asks whether he has tried not being a mutant. Complete released dialogue establishes that the literal subject is mutation. Co-writer Dan Harris and contemporaneous creator reporting identify the sequence as an intentional coming-out analogy. The film does not state that Bobby has an LGBTQ identity, and his relationship with Rogue remains separately depicted.",
             "sources": [
-              "https://cmsw.mit.edu/wp/wp-content/uploads/2016/10/146381147-Susannah-Mandel-Mask-or-Closet-or-Under-the-Hood-Metaphors-and-Representations-of-Homosexuality-in-American-Superhero-Comics-After-1985.pdf"
-            ]
+              "https://www.20thcenturystudios.com/movies/x2",
+              "https://www.bbfc.co.uk/release/x2-q29sbgvjdglvbjpwwc0zndm1mzg",
+              "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=144656",
+              "https://www.springfieldspringfield.co.uk/movie_script.php?movie=x2",
+              "https://clip.cafe/x2-x-men-united-2003/not-being-a-mutant/",
+              "https://filmfreakcentral.net/2005/02/the-heros-ambassador-ffc-interviews-dan-harris/",
+              "https://comicbookmovie.com/x_men/a-sequel-opportunity-talex2-a270",
+              "https://checkflicks.com/film/x2-parents-guide-age-rating/"
+            ],
+            "source_scope": "Official 20th Century and BBFC edition records, complete released-dialogue transcripts, a scene timestamp, feature-wide guide, and co-writer/creator reporting. Exact-cut synchronization and background visuals remain open.",
+            "rationale": "Provisional 1 records a single, plot-relevant, creator-confirmed analogy with limited screen duration. It distinguishes the intentional thematic reference from literal identity, makes no orientation inference, and treats neither identity nor the analogy as harm.",
+            "remaining_input": "Synchronize the family sequence to the selected 133m24s theatrical master, compare the shorter home submissions, inspect complete background visuals, and obtain independent final clearance. Do not describe Bobby as LGBTQ without literal film evidence."
           },
           "stage5_status": {
             "scripture": "John 15:13",
@@ -35524,6 +35549,84 @@
         "https://www.movie-censorship.com/report.php?ID=4918&hc_location=ufi"
       ],
       "remaining_screening_input": "Synchronize the transcript and all timed moments to the exact 89-minute US master, verify whether the isolated slur and all visual material are present identically in that release, compare the 98-minute workprint and shorter BBFC-cut editions separately, and independently inspect background visuals before final clearance."
+    },
+    {
+      "checked_at": "2026-12-13",
+      "movie_id": "marvel-1989-the-trial-of-the-incredible-hulk",
+      "result": "numerical_proposal_supported_for_95_minute_prime_justwatch_streaming_presentation_at_complete_dialogue_and_scene_inventory_scope_final_clearance_open",
+      "version_check": "Prime Video and JustWatch identify current English streaming presentations at 95 minutes. Apple lists 96 minutes and IMDb lists 100 minutes. This recheck is limited to the identified 95-minute presentation; the 96- and 100-minute listings remain unresolved edition variants.",
+      "scene_evidence_check": "The complete dialogue transcript covers the subway attackers coercing Ellie, David's intervention, Ellie's later abduction, Edgar's woman-and-man dinner fantasy and flirtation, Matt and Christa's working relationship, and the closing David/Matt exchange. Reactor independently confirms the film identity, May 7, 1989 release, and Ellie's role. No confirmed literal LGBTQ identity or relationship was located in the scoped complete dialogue plus feature-wide scene inventory.",
+      "score_check": "Retain provisional descriptive prominence score 0 only for the identified 95-minute presentation at complete-dialogue plus feature-wide scene-inventory scope. This is not final absence verification: the transcript has not been synchronized to a master, the 96- and 100-minute listings have not been compared, and background visuals remain uninspected.",
+      "neutrality_check": "The subway attack is recorded as coercion and attempted sexual assault, not identity evidence. Flirtation, attraction, ordinary affection, and working relationships are treated neutrally; the moral verdict is unchanged.",
+      "sources": [
+        "https://www.primevideo.com/detail/0J9GB079D5QA6GGILW61ZQQFBP",
+        "https://www.justwatch.com/us/movie/the-trial-of-the-incredible-hulk",
+        "https://tv.apple.com/us/movie/the-trial-of-the-incredible-hulk/umc.cmc.4rdxcbojls2ctgbukl47vw8fv",
+        "https://www.imdb.com/title/tt0098512/",
+        "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=68448",
+        "https://www.scripts.com/script/the_trial_of_the_incredible_hulk_21162",
+        "https://www.imdb.com/title/tt0098512/parentalguide/",
+        "https://www.whenitwascool.com/the-trial-of-the-incredible-hulk-review",
+        "https://reactormag.com/first-draft-of-the-mcu-the-incredible-hulk-returns-the-trial-of-the-incredible-hulk-and-the-death-of-the-incredible-hulk/"
+      ],
+      "remaining_screening_input": "Obtain the 95-, 96-, and 100-minute masters; compare runtimes and edits; synchronize captions to the selected release master; inspect background visuals; then perform independent final screening clearance."
+    },
+    {
+      "checked_at": "2026-12-13",
+      "movie_id": "marvel-1990-the-death-of-the-incredible-hulk",
+      "result": "numerical_proposal_corrected_from_1_to_0_for_95_minute_presentation_after_guard_identity_conflation_found_final_clearance_open",
+      "version_check": "Google Play, JustWatch, and CheckFlicks identify a 95-minute 1990 television presentation. The correction is limited to that edition evidence.",
+      "scene_evidence_check": "At the bar, the complete dialogue has Jasmin ask a guard what he does; he says he is a government-lab security guard and bets the next round. Reactor independently describes Jasmin obtaining a male guard's fingerprints while chatting him up. Cast records identify Betty as a separate female security officer; the transcript later shows Jasmin impersonating Betty. CheckFlicks conflates the male bar target with Betty.",
+      "score_check": "Correct provisional descriptive prominence score from 1 to 0 because the sole cited same-sex flirtation is contradicted by the complete dialogue, cast identities, and independent review. Zero remains provisional rather than verified absence because master synchronization and background visuals are open.",
+      "neutrality_check": "The correction follows the same descriptive standard for flirtation regardless of sex. No identity or orientation is inferred, and the film's moral verdict remains unchanged.",
+      "sources": [
+        "https://play.google.com/store/movies/details/The_Death_of_the_Incredible_Hulk?hl=en_US&id=EB75EA458D3CC80BMV",
+        "https://www.justwatch.com/us/movie/the-death-of-the-incredible-hulk",
+        "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=68449",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-death-of-the-incredible-hulk",
+        "https://www.tvguide.com/movies/the-death-of-the-incredible-hulk/cast/2000029515/",
+        "https://reactormag.com/first-draft-of-the-mcu-the-incredible-hulk-returns-the-trial-of-the-incredible-hulk-and-the-death-of-the-incredible-hulk/",
+        "https://checkflicks.com/film/the-death-of-the-incredible-hulk-parents-guide-age-rating/"
+      ],
+      "remaining_screening_input": "Synchronize the dialogue and all 39 timed moments to the selected 95-minute master, inspect background visuals, and independently clear the film before treating absence as verified."
+    },
+    {
+      "checked_at": "2026-12-13",
+      "movie_id": "marvel-2002-spider-man",
+      "result": "numerical_proposal_1_supported_for_uncut_121m20s_2002_theatrical_presentation_final_clearance_open",
+      "version_check": "BBFC records the 2002 cinema submission at 121m20s and passed it uncut. IMDb and contemporaneous reporting separately document a 2022 ITV2 edit that removed the husband clause; that edit is outside this score.",
+      "scene_evidence_check": "Two complete dialogue transcripts and a 35mm subtitle record reproduce Peter's single wrestling-ring taunt asking Bonesaw whether his husband gave him the outfit. The remark does not identify an actual spouse or establish Bonesaw's orientation.",
+      "score_check": "Retain provisional descriptive prominence score 1 for one brief direct husband reference in the original theatrical release. The later ITV2 edit lacks that clause and must not inherit the score without edition-specific review.",
+      "neutrality_check": "The record describes the line as a taunt and does not treat identity or a same-sex relationship as harmful. No identity is inferred, and the overall moral verdict remains unchanged.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/spider-man-q29sbgvjdglvbjpwwc0zmzq0mdq",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=37688",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=spider-man",
+        "https://www.subtitlecat.com/subs/1563/Spider-Man%20%282002%29%20%2835mm%29.html",
+        "https://www.imdb.com/title/tt0145487/alternateversions/",
+        "https://www.the-independent.com/arts-entertainment/films/news/itv-spiderman-homophobic-joke-b2066056.html"
+      ],
+      "remaining_screening_input": "Synchronize the line to the selected 121m20s theatrical master, inspect complete background visuals, and obtain independent final clearance. Do not apply this score to the documented ITV2 edit."
+    },
+    {
+      "checked_at": "2026-12-13",
+      "movie_id": "marvel-2003-x2",
+      "result": "numerical_proposal_1_supported_for_133m24s_2003_theatrical_presentation_as_creator_confirmed_analogy_not_literal_identity_final_clearance_open",
+      "version_check": "20th Century lists 2h13m and BBFC records a 133m24s 2003 cinema submission plus shorter 128m13s/128m14s home submissions. This recheck is scoped to the 133m24s theatrical presentation.",
+      "scene_evidence_check": "Complete dialogue records Bobby telling his family he is a mutant, his mother asking when he first knew and whether he has tried not being a mutant. A scene record places the key line around 59m38s. Co-writer Dan Harris and contemporaneous creator reporting describe the sequence as an intentional coming-out analogy. The literal film dialogue concerns mutation and does not identify Bobby as LGBTQ.",
+      "score_check": "Retain provisional descriptive prominence score 1 for one plot-relevant, creator-confirmed analogy of limited duration. The score is thematic prominence, not a claim about Bobby's orientation or an actual same-sex relationship.",
+      "neutrality_check": "Identity and ordinary relationships are not treated as harmful. Bobby's relationship with Rogue is kept separate from the analogy, no orientation is inferred, and the overall moral verdict is unchanged.",
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x2",
+        "https://www.bbfc.co.uk/release/x2-q29sbgvjdglvbjpwwc0zndm1mzg",
+        "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=144656",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=x2",
+        "https://clip.cafe/x2-x-men-united-2003/not-being-a-mutant/",
+        "https://filmfreakcentral.net/2005/02/the-heros-ambassador-ffc-interviews-dan-harris/",
+        "https://comicbookmovie.com/x_men/a-sequel-opportunity-talex2-a270",
+        "https://checkflicks.com/film/x2-parents-guide-age-rating/"
+      ],
+      "remaining_screening_input": "Synchronize the family sequence to the selected 133m24s theatrical master, compare the shorter home submissions, inspect complete background visuals, and obtain independent final clearance. Do not describe Bobby as LGBTQ without literal film evidence."
     }
   ]
 }
