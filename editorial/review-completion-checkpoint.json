@@ -30924,16 +30924,20 @@
       "movie_id": "catalog-1998-mulan",
       "path": "editorial/stage4-screening-evidence-catalog-1998-mulan.json",
       "blob": "4e2ce33bc75a0f1f58e2468e54de0e6395612d46",
-      "edition": "1998 Disney animated theatrical feature",
-      "observation": "Mulan takes her father’s place in the army and serves alongside Shang under a male disguise.",
-      "source_scope": "The military disguise is explicit. Reading attraction or gender identity into the disguise is interpretation.",
+      "edition": "1998 Disney animated theatrical feature; BBFC records a cut 87m41s cinema presentation and a later 87m46s cinema presentation.",
+      "observation": "Mulan takes her father's place in the army under a male disguise. BBFC records mild comic innuendo about the disguise; the disguise is a plot action and does not itself establish protected identity.",
+      "source_scope": "BBFC establishes the two cinema presentations and disguise-related innuendo; Kids-In-Mind supplies a detailed inventory of arranged marriage, gender-role dialogue and partial nudity. Exact-cut playback remains open.",
       "sources": [
         "https://intersections.anu.edu.au/issue2/Mulanreview.html",
-        "https://www.rogerebert.com/reviews/mulan-1998"
+        "https://www.rogerebert.com/reviews/mulan-1998",
+        "https://www.bbfc.co.uk/release/mulan-q29sbgvjdglvbjpwwc0zmjq0nde",
+        "https://kids-in-mind.com/m/mulan-parents-guide-movie-review-rating.htm"
       ],
-      "proposed_prominence": null,
-      "review_status": "scene_context_corroborated_film_wide_score_pending",
-      "next_action": "Check the training and homecoming sequences in the animated release for explicit dialogue before proposing a score."
+      "proposed_prominence": 0,
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Match the catalog asset to the cut 87m41s release or later 87m46s version, synchronize dialogue, inspect training/bathing/homecoming visuals and credits, and obtain independent final clearance.",
+      "checked_url": "https://www.bbfc.co.uk/release/mulan-q29sbgvjdglvbjpwwc0zmjq0nde",
+      "independent_source_check": "BBFC identifies Mulan's male military disguise and mild comic innuendo about it. Kids-In-Mind inventories arranged marriage, gender-role dialogue and partial nudity. A disguise used to protect her father is not itself identity evidence. BBFC records an 87m41s 1998 cinema version with cuts and an 87m46s 2016 cinema version; the exact catalog asset still needs cut matching."
     },
     {
       "movie_id": "catalog-2023-nimona",
@@ -32210,13 +32214,15 @@
         "https://tv.apple.com/us/movie/the-colors-within/umc.cmc.6cx21w7qvjjvblsntaa4gx2au",
         "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-colors-within",
         "https://www.commonsensemedia.org/movie-reviews/the-colors-within",
-        "https://store.gkids.com/products/the-colors-within"
+        "https://store.gkids.com/products/the-colors-within",
+        "https://www.bbfc.co.uk/release/the-colors-within-q29sbgvjdglvbjpwwc0xmdi1otax",
+        "https://www.alltheanime.com/products/the-colors-within-dvd"
       ],
-      "checked_url": "https://gkids.com/films/the-colors-within/",
-      "independent_source_check": "The indexed distributor synopsis describes Totsuko’s favorite color and the trio’s band. It leaves the particular nature of affection unspecified.",
+      "checked_url": "https://www.bbfc.co.uk/release/the-colors-within-q29sbgvjdglvbjpwwc0xmdi1otax",
+      "independent_source_check": "Common Sense Media identifies only gossip that Kimi may have had a boyfriend and explicitly describes the trio's bond as friendship with no overt romance or love triangle. BBFC records a 100m36s physical/VOD edition and 100m40s/101m09s cinema editions; Common Sense Media rounds the feature to 100 minutes.",
       "proposed_prominence": 0,
-      "review_status": "source_checked_provisional_score_recorded",
-      "next_action": "Identify the English track, compare the Japanese audio with subtitles and inspect gestures during rehearsals and the concert. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Match the catalog asset to the 100m36s home edition or cinema cut, synchronize the selected audio/subtitle track, inspect gestures and credits, and obtain independent final clearance.",
       "provisional_screening_batch": 54
     },
     {
@@ -33327,10 +33333,10 @@
         "https://transcripts.foreverdreaming.org/viewtopic.php?t=162901"
       ],
       "checked_url": "https://www.bbfc.co.uk/release/the-truman-show-q29sbgvjdglvbjpwwc0zmzq1mjq",
-      "independent_source_check": "The cited title-specific records support only the observations and edition limits stated in this note. No full-film or complete-caption screening was performed, and source silence is not treated as absence.",
+      "independent_source_check": "Kids-In-Mind inventories kissing and sexual innuendo; the film's central marriage and Sylvia attachment are already documented in the reconciliation note. BBFC records the 1998 theatrical presentation at 102m54s and a later home presentation at 98m39s; Kids-In-Mind states its review covers the theatrically released version.",
       "proposed_prominence": 0,
-      "review_status": "source_checked_provisional_score_recorded",
-      "next_action": "Inspect the beach scene, Meryl’s exit and control-room planning. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Identify whether the catalog asset is the 102m54s theatrical or 98m39s home presentation, synchronize dialogue, inspect crowd/control-room visuals and credits, and obtain independent final clearance.",
       "provisional_screening_batch": 54
     },
     {
@@ -33720,10 +33726,10 @@
         "https://www.springfieldspringfield.co.uk/movie_script.php?movie=mary-poppins"
       ],
       "checked_url": "https://www.bbfc.co.uk/release/mary-poppins-q29sbgvjdglvbjpwwc0ymzg1mju",
-      "independent_source_check": "The cited classification or platform record corroborates the edition limits, and the detailed film-specific guide supports only the stated scene observations. No complete-caption or full-film screening was performed; source silence is not treated as absence.",
+      "independent_source_check": "Common Sense Media inventories a married couple's kiss, Bert and Mary's flirting and hand-holding, and an animated penguin's cheek kiss. BBFC records the 1964 cinema presentation at 138m54s; Common Sense Media rounds the original feature to 140 minutes.",
       "proposed_prominence": 0,
-      "review_status": "source_checked_provisional_score_recorded",
-      "next_action": "Inspect the animated outing and family reunion on the identified theatrical version. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Synchronize the 138m54s presentation, inspect the animated sequence, family reunion, crowd visuals and credits, and obtain independent final clearance.",
       "provisional_screening_batch": 54
     },
     {
@@ -33735,13 +33741,14 @@
       "source_scope": "BBFC establishes the 78-minute feature and documents stereotyping. Common Sense Media describes the found-family story and ending attraction framing. Neither is a complete transcript, and no full-film screening was performed.",
       "sources": [
         "https://www.bbfc.co.uk/release/the-jungle-book-q29sbgvjdglvbjpwwc00otg1mda",
-        "https://www.commonsensemedia.org/movie-reviews/the-jungle-book-1967"
+        "https://www.commonsensemedia.org/movie-reviews/the-jungle-book-1967",
+        "https://tv.apple.com/us/movie/the-jungle-book/umc.cmc.5hv0dvpzmjgiqka0r66rn4cf4"
       ],
       "checked_url": "https://www.bbfc.co.uk/release/the-jungle-book-q29sbgvjdglvbjpwwc00otg1mda",
-      "independent_source_check": "The cited classification or platform record corroborates the edition limits, and the detailed film-specific guide supports only the stated scene observations. No complete-caption or full-film screening was performed; source silence is not treated as absence.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Review complete captions and the final village sequence in the 78-minute feature before assigning prominence."
+      "independent_source_check": "The film-specific guide and existing note identify Mowgli's found-family bonds and the ending attraction framing involving the village girl; external coding is not converted into identity evidence. BBFC and Apple identify the 1967 animated feature at 78 minutes; BBFC distinguishes later bonus material.",
+      "proposed_prominence": 0,
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Synchronize the 78-minute feature, inspect the final village sequence, crowd/animal visuals and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "catalog-1982-ettheextraterrestrial",
@@ -33892,13 +33899,14 @@
       "sources": [
         "https://movies.disney.com/the-rescuers-down-under",
         "https://www.commonsensemedia.org/movie-reviews/the-rescuers-down-under",
-        "https://www.imdb.com/title/tt0100477/parentalguide/"
+        "https://www.imdb.com/title/tt0100477/parentalguide/",
+        "https://tv.apple.com/us/movie/the-rescuers-down-under/umc.cmc.1glmlne4b62hcnp67d390kcxe"
       ],
-      "checked_url": "https://www.commonsensemedia.org/movie-reviews/the-rescuers-down-under",
-      "independent_source_check": "The official Disney record corroborates the title and 1990 release, and the detailed guide corroborates mild flirting and the budding Bernard/Bianca romance. The guide's 116-minute metadata conflicts with widely listed 77-minute metadata, so exact-edition and numerical prominence remain unresolved.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Resolve the 77-versus-116-minute metadata conflict against the actual catalog asset, then review complete captions for each proposal attempt, flirtation and final resolution."
+      "checked_url": "https://tv.apple.com/us/movie/the-rescuers-down-under/umc.cmc.1glmlne4b62hcnp67d390kcxe",
+      "independent_source_check": "Common Sense Media inventories mild flirting and the Bernard/Bianca romance; its narrative describes Bernard, Bianca and Jake. The relationship material is neutral and separate from the rescue plot. Apple identifies the 1990 feature at 1h14m; Common Sense Media's 116-minute metadata conflicts with that platform record and appears unreliable for runtime.",
+      "proposed_prominence": 0,
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Match the catalog asset to the 74-minute platform feature, synchronize captions, inspect proposal/flirting/restaurant scenes and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "catalog-2001-atlantisthelostempire",
@@ -33949,13 +33957,14 @@
         "https://movies.disney.com/meet-the-robinsons",
         "https://www.commonsensemedia.org/movie-reviews/meet-the-robinsons",
         "https://www.springfieldspringfield.co.uk/movie_script.php?movie=meet-the-robinsons",
-        "https://d23.com/a-to-z/meet-the-robinsons-film/"
+        "https://d23.com/a-to-z/meet-the-robinsons-film/",
+        "https://kids-in-mind.com/m/meettherobinsons.htm"
       ],
       "checked_url": "https://www.commonsensemedia.org/movie-reviews/meet-the-robinsons",
-      "independent_source_check": "The official Disney record and 102-minute detailed guide corroborate the title, flirtatious smiles and adoption/family context. The guide's category label does not supply a complete visual or dialogue inventory.",
+      "independent_source_check": "Common Sense Media reports no sex/romance/nudity; Kids-In-Mind inventories only a bikini image on a business card and a robot joke. Existing evidence separately identifies Lewis and Franny's brief flirtation/future family reveal. Kids-In-Mind identifies a 1h32m theatrically reviewed version, while Common Sense Media lists 102 minutes; the exact catalog cut remains unresolved.",
       "proposed_prominence": 0,
-      "review_status": "source_checked_provisional_score_recorded",
-      "next_action": "Check the family tree, invention fair and adoption montage against the 94-minute original. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Resolve the 92-versus-102-minute metadata against the catalog asset, synchronize the full dialogue, inspect family tree/adoption montage/background visuals and credits, and obtain independent final clearance.",
       "provisional_screening_batch": 54
     },
     {
@@ -34426,13 +34435,14 @@
         "https://www.commonsensemedia.org/movie-reviews/the-king-of-kings",
         "https://transcripts.foreverdreaming.org/viewtopic.php?t=204376",
         "https://www.bbfc.co.uk/release/the-king-of-kings-q29sbgvjdglvbjpwwc0xmdi4mjyx",
-        "https://raisingchildren.net.au/guides/movie-reviews/the-king-of-kings"
+        "https://raisingchildren.net.au/guides/movie-reviews/the-king-of-kings",
+        "https://support.angel.com/hc/en-us/articles/29669491745943-The-King-of-Kings-FAQ"
       ],
-      "checked_url": "https://www.bbfc.co.uk/release/the-king-of-kings-q29sbgvjdglvbjpwwc0xmdi2mdu2",
-      "independent_source_check": "The classification record and detailed guide support the edition differences, family frame, adultery reference and artwork description. Complete relationship coverage remains unresolved.",
+      "checked_url": "https://support.angel.com/hc/en-us/articles/29669491745943-The-King-of-Kings-FAQ",
+      "independent_source_check": "Common Sense Media inventories the adultery reference and shaded Adam-and-Eve artwork; the father-son and family framing is central. No ordinary family relationship is treated as harm. Angel lists 1h40m; Common Sense Media lists 101 minutes; BBFC records 101m24s and 103m37s submissions, so exact cut matching remains open.",
       "proposed_prominence": 0,
-      "review_status": "source_checked_provisional_score_recorded",
-      "next_action": "Check the betrayal scene, Dickens family scenes and the two releases’ differing lengths. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Identify the catalog cut among the 100m, 101m24s and 103m37s records, synchronize the full dialogue, inspect crowds/artwork/credits, and obtain independent final clearance.",
       "provisional_screening_batch": 54
     },
     {
@@ -36761,6 +36771,125 @@
         "https://www.commonsensemedia.org/movie-reviews/monster-mia"
       ],
       "remaining_screening_input": "Review complete captions and the 82m23s visual master to identify every flirting/affection beat, background pairing and end-credit visual before final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "film-the-colors-within-2025",
+      "result": "provisional_score_0_independently_corroborated_for_100m36s_home_edition_final_visual_clearance_open",
+      "version_check": "BBFC records a 100m36s physical/VOD edition and 100m40s/101m09s cinema editions; Common Sense Media rounds the feature to 100 minutes.",
+      "scene_evidence_check": "Common Sense Media identifies only gossip that Kimi may have had a boyfriend and explicitly describes the trio's bond as friendship with no overt romance or love triangle.",
+      "score_check": "Retain provisional descriptive score 0 within the detailed-guide and identified-release scope; final synchronized dialogue and visual review remains open.",
+      "neutrality_check": "Friendship, admiration, faith and possible boyfriend gossip are described without inferring identity or harm.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-colors-within-q29sbgvjdglvbjpwwc0xmdi1otax",
+        "https://www.commonsensemedia.org/movie-reviews/the-colors-within",
+        "https://www.alltheanime.com/products/the-colors-within-dvd"
+      ],
+      "remaining_screening_input": "Match the catalog asset to the 100m36s home edition or cinema cut, synchronize the selected audio/subtitle track, inspect gestures and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "catalog-1998-thetrumanshow",
+      "result": "provisional_score_0_independently_corroborated_for_102m54s_theatrical_relationship_scope_final_visual_clearance_open",
+      "version_check": "BBFC records the 1998 theatrical presentation at 102m54s and a later home presentation at 98m39s; Kids-In-Mind states its review covers the theatrically released version.",
+      "scene_evidence_check": "Kids-In-Mind inventories kissing and sexual innuendo; the film's central marriage and Sylvia attachment are already documented in the reconciliation note.",
+      "score_check": "Retain provisional descriptive score 0 for the 102m54s theatrical relationship inventory. The shorter home cut requires separate exact-asset matching.",
+      "neutrality_check": "Marriage, coercive production manipulation, kissing and genuine affection are kept distinct; identity is not treated as harm.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-truman-show-q29sbgvjdglvbjpwwc0zmzq1mjq",
+        "https://kids-in-mind.com/t/truman_show_1998__133.htm",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=162901"
+      ],
+      "remaining_screening_input": "Identify whether the catalog asset is the 102m54s theatrical or 98m39s home presentation, synchronize dialogue, inspect crowd/control-room visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "catalog-1998-mulan",
+      "result": "provisional_score_0_independently_corroborated_for_87m41s_animated_theatrical_scope_final_visual_clearance_open",
+      "version_check": "BBFC records an 87m41s 1998 cinema version with cuts and an 87m46s 2016 cinema version; the exact catalog asset still needs cut matching.",
+      "scene_evidence_check": "BBFC identifies Mulan's male military disguise and mild comic innuendo about it. Kids-In-Mind inventories arranged marriage, gender-role dialogue and partial nudity. A disguise used to protect her father is not itself identity evidence.",
+      "score_check": "Retain provisional descriptive score 0 within the classification and detailed-guide scope, while keeping exact-cut and full visual clearance open.",
+      "neutrality_check": "Military disguise, gender roles, attraction and protected identity are not conflated; no identity-based harm judgment is made.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/mulan-q29sbgvjdglvbjpwwc0zmjq0nde",
+        "https://kids-in-mind.com/m/mulan-parents-guide-movie-review-rating.htm"
+      ],
+      "remaining_screening_input": "Match the catalog asset to the cut 87m41s release or later 87m46s version, synchronize dialogue, inspect training/bathing/homecoming visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "catalog-1964-marypoppins",
+      "result": "provisional_score_0_independently_corroborated_for_138m54s_1964_theatrical_scope_final_visual_clearance_open",
+      "version_check": "BBFC records the 1964 cinema presentation at 138m54s; Common Sense Media rounds the original feature to 140 minutes.",
+      "scene_evidence_check": "Common Sense Media inventories a married couple's kiss, Bert and Mary's flirting and hand-holding, and an animated penguin's cheek kiss.",
+      "score_check": "Retain provisional descriptive score 0 within the original-feature guide scope; complete visual and credit inspection remains open.",
+      "neutrality_check": "Marriage, flirting, hand-holding and comic affection are described neutrally and are not treated as harmful.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/mary-poppins-q29sbgvjdglvbjpwwc0ymzg1mju",
+        "https://www.commonsensemedia.org/movie-reviews/mary-poppins",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=mary-poppins"
+      ],
+      "remaining_screening_input": "Synchronize the 138m54s presentation, inspect the animated sequence, family reunion, crowd visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "film-king-of-kings",
+      "result": "provisional_score_0_independently_corroborated_across_100m_to_103m37s_release_records_final_cut_clearance_open",
+      "version_check": "Angel lists 1h40m; Common Sense Media lists 101 minutes; BBFC records 101m24s and 103m37s submissions, so exact cut matching remains open.",
+      "scene_evidence_check": "Common Sense Media inventories the adultery reference and shaded Adam-and-Eve artwork; the father-son and family framing is central. No ordinary family relationship is treated as harm.",
+      "score_check": "Retain provisional descriptive score 0 across the corroborated guide scope, without collapsing the runtime variants into one exact edition.",
+      "neutrality_check": "Biblical adultery, nudity artwork, family bonds and protected identity are kept distinct.",
+      "sources": [
+        "https://support.angel.com/hc/en-us/articles/29669491745943-The-King-of-Kings-FAQ",
+        "https://www.bbfc.co.uk/release/the-king-of-kings-q29sbgvjdglvbjpwwc0xmdi4mjyx",
+        "https://www.commonsensemedia.org/movie-reviews/the-king-of-kings"
+      ],
+      "remaining_screening_input": "Identify the catalog cut among the 100m, 101m24s and 103m37s records, synchronize the full dialogue, inspect crowds/artwork/credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "catalog-1967-thejunglebook",
+      "result": "provisional_score_0_independently_corroborated_for_78m_1967_feature_final_visual_clearance_open",
+      "version_check": "BBFC and Apple identify the 1967 animated feature at 78 minutes; BBFC distinguishes later bonus material.",
+      "scene_evidence_check": "The film-specific guide and existing note identify Mowgli's found-family bonds and the ending attraction framing involving the village girl; external coding is not converted into identity evidence.",
+      "score_check": "Retain provisional descriptive score 0 for the 78-minute feature guide scope; final dialogue/visual clearance remains open.",
+      "neutrality_check": "Found family, attraction, stereotyping and protected identity are kept separate.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-jungle-book-q29sbgvjdglvbjpwwc00otg1mda",
+        "https://tv.apple.com/us/movie/the-jungle-book/umc.cmc.5hv0dvpzmjgiqka0r66rn4cf4",
+        "https://www.commonsensemedia.org/movie-reviews/the-jungle-book-1967"
+      ],
+      "remaining_screening_input": "Synchronize the 78-minute feature, inspect the final village sequence, crowd/animal visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "catalog-1990-therescuersdownunder",
+      "result": "provisional_score_0_independently_corroborated_for_74m_platform_feature_metadata_conflict_documented_final_visual_clearance_open",
+      "version_check": "Apple identifies the 1990 feature at 1h14m; Common Sense Media's 116-minute metadata conflicts with that platform record and appears unreliable for runtime.",
+      "scene_evidence_check": "Common Sense Media inventories mild flirting and the Bernard/Bianca romance; its narrative describes Bernard, Bianca and Jake. The relationship material is neutral and separate from the rescue plot.",
+      "score_check": "Retain provisional descriptive score 0 within the 74-minute platform and guide scene scope; do not use the guide's conflicting runtime as edition proof.",
+      "neutrality_check": "Romance, jealousy, rescue partnership and identity are kept separate and ordinary affection is not harmful.",
+      "sources": [
+        "https://tv.apple.com/us/movie/the-rescuers-down-under/umc.cmc.1glmlne4b62hcnp67d390kcxe",
+        "https://www.commonsensemedia.org/movie-reviews/the-rescuers-down-under",
+        "https://movies.disney.com/the-rescuers-down-under"
+      ],
+      "remaining_screening_input": "Match the catalog asset to the 74-minute platform feature, synchronize captions, inspect proposal/flirting/restaurant scenes and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "catalog-2007-meettherobinsons",
+      "result": "provisional_score_0_independently_corroborated_with_92m_to_102m_runtime_conflict_final_cut_clearance_open",
+      "version_check": "Kids-In-Mind identifies a 1h32m theatrically reviewed version, while Common Sense Media lists 102 minutes; the exact catalog cut remains unresolved.",
+      "scene_evidence_check": "Common Sense Media reports no sex/romance/nudity; Kids-In-Mind inventories only a bikini image on a business card and a robot joke. Existing evidence separately identifies Lewis and Franny's brief flirtation/future family reveal.",
+      "score_check": "Retain provisional descriptive score 0 within the combined guide scope, but do not claim exact-edition final clearance until the 92/102-minute conflict is resolved.",
+      "neutrality_check": "Adoption, future family, brief flirtation, images and identity are kept distinct.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/meet-the-robinsons",
+        "https://kids-in-mind.com/m/meettherobinsons.htm",
+        "https://movies.disney.com/meet-the-robinsons"
+      ],
+      "remaining_screening_input": "Resolve the 92-versus-102-minute metadata against the catalog asset, synchronize the full dialogue, inspect family tree/adoption montage/background visuals and credits, and obtain independent final clearance."
     }
   ]
 }
