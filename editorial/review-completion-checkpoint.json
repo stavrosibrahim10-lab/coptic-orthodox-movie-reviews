@@ -31462,13 +31462,16 @@
       "source_scope": "One described visual interaction in the Disney+ feature. The dance is documented; the creator comment is separate from spoken character identification.",
       "sources": [
         "https://www.thepinknews.com/2022/03/21/turning-red-priya-queer-lgbt/?a=nc",
-        "https://www.brianareviews.com/2022/07/turning-red-review-18.html"
+        "https://www.brianareviews.com/2022/07/turning-red-review-18.html",
+        "https://www.bbfc.co.uk/release/turning-red-q29sbgvjdglvbjpwwc01mzixody",
+        "https://kids-in-mind.com/t/turning-red-parents-guide-movie-review-rating.htm",
+        "https://pantograph-punch.com/posts/turning-red"
       ],
-      "checked_url": "https://www.thepinknews.com/2022/03/21/turning-red-priya-queer-lgbt/?a=nc",
-      "independent_source_check": "The party dance and friends’ response appear in the account. The cinematographer’s comment is production context.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Check the party sequence, reaction shots and any later appearances before estimating film-wide prominence."
+      "checked_url": "https://www.bbfc.co.uk/release/turning-red-q29sbgvjdglvbjpwwc01mzixody",
+      "independent_source_check": "An independent review describes Priya being swept into dancing with a fellow goth while friends exchange a knowing reaction. A separate report identifies the same girl-girl dance and keeps the cinematographer's production comment distinct from spoken character identification. BBFC records a 100m00s physical/VOD presentation and Kids-In-Mind reviews a 1h40m feature; BBFC also lists shorter submissions that must not be conflated.",
+      "proposed_prominence": "1",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Match the catalog asset to the 100m00s presentation, inspect the full party sequence and later appearances, synchronize dialogue, review backgrounds and credits, and obtain independent final prominence clearance."
     },
     {
       "movie_id": "catalog-2018-ralphbreakstheinternet",
@@ -32095,13 +32098,15 @@
       "source_scope": "Screenplay scene in Hannah’s bedroom and clip listing identify the context. A costume and play name do not establish a romantic relationship or identity.",
       "sources": [
         "https://8flix.com/assets/screenplays/t/tt0114709/Toy%20Story-1995-screenplay-by-Joss-Whedon-Andrew-Stanton-Joel-Cohen-and-Alec-Sokolow.pdf#page=82",
-        "https://www.youtube.com/watch?v=bULeOpzwErw"
+        "https://www.youtube.com/watch?v=bULeOpzwErw",
+        "https://www.bbfc.co.uk/release/toy-story-q29sbgvjdglvbjpwwc0zndq0mjc",
+        "https://www.imdb.com/title/tt0114709/parentalguide/certificates"
       ],
-      "checked_url": "https://www.youtube.com/watch?v=bULeOpzwErw",
-      "independent_source_check": "The indexed tea-party scene and clip description establish Hannah’s pretend game. The screenplay link redirected to a catalog page.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Review the 1995 feature, including Woody and Bo Peep’s interactions, to inventory actual relationships separately from pretend play."
+      "checked_url": "https://www.bbfc.co.uk/release/toy-story-q29sbgvjdglvbjpwwc0zndq0mjc",
+      "independent_source_check": "BBFC inventories Bo Peep asking Woody for a kiss and very mild flirtation. The Mrs. Nesbit tea-party sequence is a child's pretend role assignment to a toy; costume and naming alone do not establish protected identity. BBFC records an 80m58s 2014 cinema presentation of the 1995 feature and separates supplemental material.",
+      "proposed_prominence": "1",
+      "review_status": "independent_evidence_conflict_score_requires_owner_reconciliation",
+      "next_action": "Review the synchronized 80m58s feature visually and in dialogue, especially the tea party, Bo Peep scenes and Christmas ending; independently determine whether any protected-identity representation supports the existing 1."
     },
     {
       "movie_id": "batch1-2015-inside-out",
@@ -32129,13 +32134,16 @@
       "source_scope": "A film synopsis and a film-specific academic analysis describe the marriage plot. Declining the match does not establish orientation.",
       "sources": [
         "https://themoviespoiler.com/movies/encanto/",
-        "https://sistemas.intercom.org.br/pdf/link_aceite/nacional/11/marina-silva-jales.pdf#page=9"
+        "https://sistemas.intercom.org.br/pdf/link_aceite/nacional/11/marina-silva-jales.pdf#page=9",
+        "https://kids-in-mind.com/e/encanto-parents-guide-movie-review-rating.htm",
+        "https://www.commonsensemedia.org/movie-reviews/encanto",
+        "https://www.bbfc.co.uk/release/encanto-q29sbgvjdglvbjpwwc01mziwntc"
       ],
-      "checked_url": "https://themoviespoiler.com/movies/encanto/",
-      "independent_source_check": "Indexed scene accounts place Isabela’s objection in her conversation about meeting family expectations. The linked synopsis could not be opened directly.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Check the proposal sequence, sisters’ conversation and Dolores’s interaction with Mariano in the finale against the released film."
+      "checked_url": "https://kids-in-mind.com/e/encanto-parents-guide-movie-review-rating.htm",
+      "independent_source_check": "Kids-In-Mind inventories married couples kissing, a wedding kiss, pregnancy disclosure and the proposed Isabela-Mariano match. Common Sense Media separately describes married-couple affection. Kids-In-Mind and Common Sense Media identify a 99-minute feature; BBFC lists multiple submissions, including a 109-minute record, so exact catalog-asset matching remains open.",
+      "proposed_prominence": "0",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Identify the catalog asset among the 99-minute guide record and BBFC submissions, synchronize dialogue, inspect proposal/wedding/finale/background visuals and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "bbfc-2013-monsters-university",
@@ -32587,13 +32595,16 @@
       "source_scope": "A frame reproduced in a film study documents hand contact; the song analysis places the duet within their developing romance.",
       "sources": [
         "https://research-information.bris.ac.uk/ws/portalfiles/portal/196092124/Final_Copy_2019_01_23_Benhamou_PhD_Redacted.pdf#page=109",
-        "https://en.wikipedia.org/wiki/I_See_the_Light"
+        "https://en.wikipedia.org/wiki/I_See_the_Light",
+        "https://www.bbfc.co.uk/release/tangled-q29sbgvjdglvbjpwwc00mje1ndc",
+        "https://kids-in-mind.com/t/tangled.htm",
+        "https://www.commonsensemedia.org/movie-reviews/tangled"
       ],
-      "checked_url": "https://research-information.bris.ac.uk/ws/portalfiles/portal/196092124/Final_Copy_2019_01_23_Benhamou_PhD_Redacted.pdf#page=109",
-      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Review the lead-in and interruption on the boat and the later reunion in the animated feature. Exclude the stage adaptation."
+      "checked_url": "https://www.bbfc.co.uk/release/tangled-q29sbgvjdglvbjpwwc00mje1ndc",
+      "independent_source_check": "Kids-In-Mind inventories Rapunzel and Flynn holding hands, interrupted near-kissing, two kisses, affectionate looks, a cheek kiss and a group hug. BBFC records a 100m08s 2D presentation; Kids-In-Mind reviews a 1h40m feature.",
+      "proposed_prominence": "0",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Synchronize the 100m08s feature, inspect the lantern sequence, reunion, crowd visuals and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "batch1-2017-coco",
@@ -32955,12 +32966,15 @@
       "sources": [
         "https://www.commonsensemedia.org/movie-reviews/the-lord-of-the-rings-the-fellowship-of-the-ring",
         "https://tolkiengateway.net/wiki/The_Evenstar_%28The_Lord_of_the_Rings%3A_The_Fellowship_of_the_Ring_scene%29",
-        "https://raisingchildren.net.au/guides/movie-reviews/lord-of-the-rings-the-fellowship-of-the-ring"
+        "https://raisingchildren.net.au/guides/movie-reviews/lord-of-the-rings-the-fellowship-of-the-ring",
+        "https://www.bbfc.co.uk/release/the-lord-of-the-rings-the-fellowship-of-the-ring-q29sbgvjdglvbjpwwc0zntaxmda",
+        "https://kids-in-mind.com/l/lord_of_the_rings_2001.htm"
       ],
-      "checked_url": "https://www.commonsensemedia.org/movie-reviews/the-lord-of-the-rings-the-fellowship-of-the-ring",
-      "independent_source_check": "Indexed title-specific classification and/or parental-guide records support the limited category observations retained here. No complete-film or caption screening was performed in this reconciliation, and source silence is not treated as absence.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope"
+      "checked_url": "https://www.bbfc.co.uk/release/the-lord-of-the-rings-the-fellowship-of-the-ring-q29sbgvjdglvbjpwwc0zntaxmda",
+      "independent_source_check": "Kids-In-Mind inventories Aragorn and Arwen's tender kiss and celebration dancing. Existing evidence documents their Evenstar commitment while distinguishing theatrical and extended placement. BBFC records the 2001 theatrical presentation at 178m12s; Kids-In-Mind identifies a 2h58m theatrically reviewed version. The 208-minute extended edition remains separate.",
+      "proposed_prominence": "0",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Match the catalog asset to theatrical or extended, synchronize full dialogue, inspect Rivendell/crowd/background visuals and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "batch1-2005-the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe",
@@ -32970,12 +32984,17 @@
       "worker_observation": "The four Pevensie children are siblings separated from their mother during wartime. Their loyalty, conflict and reconciliation drive the story. The detailed guide labels its sex, romance and nudity category “not present.”",
       "source_scope": "Common Sense Media identifies the 143-minute film and central sibling relationships and makes an explicit category statement. No independent playback or caption review was completed, so the statement is not promoted to a release-wide absence finding.",
       "sources": [
-        "https://www.commonsensemedia.org/movie-reviews/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe"
+        "https://www.commonsensemedia.org/movie-reviews/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe",
+        "https://www.bbfc.co.uk/release/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe-q29sbgvjdglvbjpwwc00mdu5mja",
+        "https://www.bbfc.co.uk/release/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe-extended-version-q29sbgvjdglvbjpwwc0xmdi1mzu0",
+        "https://kids-in-mind.com/c/chroniclesofnarniathelionthewithandthewardrobe.htm",
+        "https://tv.apple.com/us/movie/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe/umc.cmc.74ylmvjgg8c0uzugsay5hkkdj"
       ],
-      "checked_url": "https://www.commonsensemedia.org/movie-reviews/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe",
-      "independent_source_check": "Indexed title-specific classification and/or parental-guide records support the limited category observations retained here. No complete-film or caption screening was performed in this reconciliation, and source silence is not treated as absence.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope"
+      "checked_url": "https://www.bbfc.co.uk/release/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe-q29sbgvjdglvbjpwwc00mdu5mja",
+      "independent_source_check": "Kids-In-Mind reports the White Witch behaving in an almost seductive manner toward Edmund; Common Sense Media labels sex/romance/nudity not present. The latter is treated as a guide category, not proof of frame-by-frame absence. BBFC records the theatrical feature at 140m02s and an extended version at 143m55s; Apple lists the theatrical feature at 2h20m.",
+      "proposed_prominence": "0",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Confirm theatrical versus extended catalog asset, synchronize captions, inspect the Witch/Edmund scene, crowd visuals and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "batch1-2016-moana",
@@ -32990,9 +33009,10 @@
         "https://kids-in-mind.com/m/moana.htm"
       ],
       "checked_url": "https://www.bbfc.co.uk/release/moana-q29sbgvjdglvbjpwwc00mzm1nze",
-      "independent_source_check": "Indexed title-specific classification and/or parental-guide records support the limited category observations retained here. No complete-film or caption screening was performed in this reconciliation, and source silence is not treated as absence.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope"
+      "independent_source_check": "Both detailed guides identify a young boy's flirtatious dance/wink and report no central romantic subplot; Kids-In-Mind inventories clothing and bodies separately from relationships. BBFC records a 113m29s 2D presentation; Kids-In-Mind and Common Sense Media identify a 113-minute feature.",
+      "proposed_prominence": "0",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Synchronize the 113m29s 2D master, inspect village/crowd/background visuals and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "film-paddington-peru",
@@ -33139,13 +33159,14 @@
       "sources": [
         "https://www.bbfc.co.uk/release/the-star-q29sbgvjdglvbjpwwc0zotcyode",
         "https://www.commonsensemedia.org/movie-reviews/the-star",
-        "https://kids-in-mind.com/s/star.htm"
+        "https://kids-in-mind.com/s/star.htm",
+        "https://www.pluggedin.com/movie-reviews/the-star-2017/"
       ],
       "checked_url": "https://www.bbfc.co.uk/release/the-star-q29sbgvjdglvbjpwwc0zotcyode",
-      "independent_source_check": "Classification and detailed guides corroborate the edition and limited family/relationship context; source silence is not treated as absence.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Review the 85m58s UK version or catalog US release and complete captions."
+      "independent_source_check": "Kids-In-Mind inventories Mary and Joseph holding hands while resting, pregnancy disclosure, an embrace and pregnancy visuals. Plugged In additionally records Joseph's forehead kiss and mild dove-pigeon flirting. BBFC records an 85m58s physical/VOD presentation; Kids-In-Mind and Common Sense Media list 86 minutes.",
+      "proposed_prominence": "0",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Synchronize the 85m58s master, inspect Mary/Joseph and animal-pairing scenes, backgrounds and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "batch1-2019-klaus",
@@ -36890,6 +36911,129 @@
         "https://movies.disney.com/meet-the-robinsons"
       ],
       "remaining_screening_input": "Resolve the 92-versus-102-minute metadata against the catalog asset, synchronize the full dialogue, inspect family tree/adoption montage/background visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "batch1-1995-toy-story",
+      "result": "existing_provisional_score_1_not_independently_substantiated_by_80m58s_release_sources_owner_reconciliation_required",
+      "version_check": "BBFC records an 80m58s 2014 cinema presentation of the 1995 feature and separates supplemental material.",
+      "scene_evidence_check": "BBFC inventories Bo Peep asking Woody for a kiss and very mild flirtation. The Mrs. Nesbit tea-party sequence is a child's pretend role assignment to a toy; costume and naming alone do not establish protected identity.",
+      "score_check": "Do not independently clear the existing provisional 1. The checked sources substantiate opposite-sex toy flirtation and pretend play, not protected-identity prominence. Preserve the score pending owner reconciliation rather than overwriting another worker.",
+      "neutrality_check": "Pretend play, clothing, flirtation and protected identity are kept distinct; no identity or harm is inferred.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/toy-story-q29sbgvjdglvbjpwwc0zndq0mjc",
+        "https://www.imdb.com/title/tt0114709/parentalguide/certificates"
+      ],
+      "remaining_screening_input": "Review the synchronized 80m58s feature visually and in dialogue, especially the tea party, Bo Peep scenes and Christmas ending; independently determine whether any protected-identity representation supports the existing 1."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "batch1-2001-the-lord-of-the-rings-the-fellowship-of-the-ring",
+      "result": "provisional_score_0_independently_corroborated_for_178m12s_theatrical_relationship_scope_extended_cut_separate",
+      "version_check": "BBFC records the 2001 theatrical presentation at 178m12s; Kids-In-Mind identifies a 2h58m theatrically reviewed version. The 208-minute extended edition remains separate.",
+      "scene_evidence_check": "Kids-In-Mind inventories Aragorn and Arwen's tender kiss and celebration dancing. Existing evidence documents their Evenstar commitment while distinguishing theatrical and extended placement.",
+      "score_check": "Retain provisional descriptive score 0 within the 178m12s theatrical guide scope. Do not apply that clearance to the extended edition.",
+      "neutrality_check": "Romantic commitment, friendship, fellowship and protected identity are kept distinct; ordinary affection is neutral.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-lord-of-the-rings-the-fellowship-of-the-ring-q29sbgvjdglvbjpwwc0zntaxmda",
+        "https://kids-in-mind.com/l/lord_of_the_rings_2001.htm",
+        "https://www.commonsensemedia.org/movie-reviews/the-lord-of-the-rings-the-fellowship-of-the-ring"
+      ],
+      "remaining_screening_input": "Match the catalog asset to theatrical or extended, synchronize full dialogue, inspect Rivendell/crowd/background visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "batch1-2005-the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe",
+      "result": "provisional_score_0_independently_corroborated_for_140m02s_theatrical_scope_143m55s_extended_separate",
+      "version_check": "BBFC records the theatrical feature at 140m02s and an extended version at 143m55s; Apple lists the theatrical feature at 2h20m.",
+      "scene_evidence_check": "Kids-In-Mind reports the White Witch behaving in an almost seductive manner toward Edmund; Common Sense Media labels sex/romance/nudity not present. The latter is treated as a guide category, not proof of frame-by-frame absence.",
+      "score_check": "Retain provisional descriptive score 0 for protected-identity prominence within the 140m02s theatrical guide scope; the extended version remains a separate review target.",
+      "neutrality_check": "Manipulation, sibling relationships, seductive behavior and protected identity are not conflated.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe-q29sbgvjdglvbjpwwc00mdu5mja",
+        "https://www.bbfc.co.uk/release/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe-extended-version-q29sbgvjdglvbjpwwc0xmdi1mzu0",
+        "https://kids-in-mind.com/c/chroniclesofnarniathelionthewithandthewardrobe.htm",
+        "https://www.commonsensemedia.org/movie-reviews/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe",
+        "https://tv.apple.com/us/movie/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe/umc.cmc.74ylmvjgg8c0uzugsay5hkkdj"
+      ],
+      "remaining_screening_input": "Confirm theatrical versus extended catalog asset, synchronize captions, inspect the Witch/Edmund scene, crowd visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "batch1-2010-tangled",
+      "result": "provisional_score_0_independently_corroborated_for_100m08s_theatrical_relationship_scope_final_visual_clearance_open",
+      "version_check": "BBFC records a 100m08s 2D presentation; Kids-In-Mind reviews a 1h40m feature.",
+      "scene_evidence_check": "Kids-In-Mind inventories Rapunzel and Flynn holding hands, interrupted near-kissing, two kisses, affectionate looks, a cheek kiss and a group hug.",
+      "score_check": "Retain provisional descriptive score 0 within the 100m08s guide scope. The relationship inventory is detailed but does not replace full visual clearance.",
+      "neutrality_check": "Romance, affection, coercive abuse and protected identity are kept separate; ordinary affection is neutral.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/tangled-q29sbgvjdglvbjpwwc00mje1ndc",
+        "https://kids-in-mind.com/t/tangled.htm",
+        "https://www.commonsensemedia.org/movie-reviews/tangled"
+      ],
+      "remaining_screening_input": "Synchronize the 100m08s feature, inspect the lantern sequence, reunion, crowd visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "batch1-2016-moana",
+      "result": "provisional_score_0_independently_corroborated_for_113m29s_2d_relationship_scope_final_visual_clearance_open",
+      "version_check": "BBFC records a 113m29s 2D presentation; Kids-In-Mind and Common Sense Media identify a 113-minute feature.",
+      "scene_evidence_check": "Both detailed guides identify a young boy's flirtatious dance/wink and report no central romantic subplot; Kids-In-Mind inventories clothing and bodies separately from relationships.",
+      "score_check": "Retain provisional descriptive score 0 within the 113m29s guide scope, without converting guide silence into final full-film absence.",
+      "neutrality_check": "Adventure partnership, family bonds, flirtation, bodies and protected identity are kept distinct.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/moana-q29sbgvjdglvbjpwwc00mzm1nze",
+        "https://kids-in-mind.com/m/moana.htm",
+        "https://www.commonsensemedia.org/movie-reviews/moana"
+      ],
+      "remaining_screening_input": "Synchronize the 113m29s 2D master, inspect village/crowd/background visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "batch1-2017-the-star",
+      "result": "provisional_score_0_independently_corroborated_for_85m58s_home_edition_relationship_scope_final_visual_clearance_open",
+      "version_check": "BBFC records an 85m58s physical/VOD presentation; Kids-In-Mind and Common Sense Media list 86 minutes.",
+      "scene_evidence_check": "Kids-In-Mind inventories Mary and Joseph holding hands while resting, pregnancy disclosure, an embrace and pregnancy visuals. Plugged In additionally records Joseph's forehead kiss and mild dove-pigeon flirting.",
+      "score_check": "Retain provisional descriptive score 0 within the 85m58s relationship inventory; final visual and dialogue clearance remains open.",
+      "neutrality_check": "Marriage, pregnancy, family affection and comic animal flirting are neutral context, not harm or identity inference.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-star-q29sbgvjdglvbjpwwc0zotcyode",
+        "https://kids-in-mind.com/s/star.htm",
+        "https://www.pluggedin.com/movie-reviews/the-star-2017/",
+        "https://www.commonsensemedia.org/movie-reviews/the-star"
+      ],
+      "remaining_screening_input": "Synchronize the 85m58s master, inspect Mary/Joseph and animal-pairing scenes, backgrounds and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "batch1-2021-encanto",
+      "result": "provisional_score_0_independently_corroborated_for_99m_guide_scope_bbfc_variant_matching_open",
+      "version_check": "Kids-In-Mind and Common Sense Media identify a 99-minute feature; BBFC lists multiple submissions, including a 109-minute record, so exact catalog-asset matching remains open.",
+      "scene_evidence_check": "Kids-In-Mind inventories married couples kissing, a wedding kiss, pregnancy disclosure and the proposed Isabela-Mariano match. Common Sense Media separately describes married-couple affection.",
+      "score_check": "Retain provisional descriptive score 0 within the 99-minute guide scope; do not claim exact-version clearance until the BBFC/platform runtime variant is reconciled.",
+      "neutrality_check": "Marriage, unwanted family pressure, attraction and protected identity are kept distinct; declining a match does not establish orientation.",
+      "sources": [
+        "https://kids-in-mind.com/e/encanto-parents-guide-movie-review-rating.htm",
+        "https://www.commonsensemedia.org/movie-reviews/encanto",
+        "https://www.bbfc.co.uk/release/encanto-q29sbgvjdglvbjpwwc01mziwntc"
+      ],
+      "remaining_screening_input": "Identify the catalog asset among the 99-minute guide record and BBFC submissions, synchronize dialogue, inspect proposal/wedding/finale/background visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "batch1-2022-turning-red",
+      "result": "provisional_score_1_independently_corroborated_for_brief_party_dance_in_100m_feature_final_prominence_clearance_open",
+      "version_check": "BBFC records a 100m00s physical/VOD presentation and Kids-In-Mind reviews a 1h40m feature; BBFC also lists shorter submissions that must not be conflated.",
+      "scene_evidence_check": "An independent review describes Priya being swept into dancing with a fellow goth while friends exchange a knowing reaction. A separate report identifies the same girl-girl dance and keeps the cinematographer's production comment distinct from spoken character identification.",
+      "score_check": "Retain provisional descriptive score 1 for the brief on-screen party interaction within the 100-minute feature scope. The scene does not establish a complete identity biography, and film-wide visual clearance remains open.",
+      "neutrality_check": "The dance, friends' reaction, creator commentary and character identity are distinguished; ordinary affection is not harmful and the moral verdict is unchanged.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/turning-red-q29sbgvjdglvbjpwwc01mzixody",
+        "https://kids-in-mind.com/t/turning-red-parents-guide-movie-review-rating.htm",
+        "https://pantograph-punch.com/posts/turning-red",
+        "https://www.thepinknews.com/2022/03/21/turning-red-priya-queer-lgbt/?a=nc"
+      ],
+      "remaining_screening_input": "Match the catalog asset to the 100m00s presentation, inspect the full party sequence and later appearances, synchronize dialogue, review backgrounds and credits, and obtain independent final prominence clearance."
     }
   ]
 }
