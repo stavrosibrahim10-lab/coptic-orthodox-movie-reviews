@@ -6214,6 +6214,400 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 54,
+      "date": "2026-12-15",
+      "stage4_batch": "English dialogue review with edition limits",
+      "films": [
+        {
+          "movie_id": "film-toy-story-5",
+          "title": "Toy Story 5",
+          "year": 2026,
+          "edition": "2026 animated feature, BBFC 2D 101m44s.",
+          "proposed_score": 0,
+          "observation": "Bonnie directs toy weddings and a mock rescue in which Buzz must revive Rex with a kiss. The closing vows involve Buzz and Jessie. The rescue is pretend play. A costume or casting choice does not establish a character’s identity.",
+          "rationale": "Provisional 0 for explicit representation in the reviewed text. A search of the dialogue for identity and relationship terms, with scene-context checks, did not establish an explicit LGBTQ identity or same-sex romance. No inference from appearance, friendship or ordinary affection. No film-wide absence claim.",
+          "source_scope": "Full available English transcript page searched for relevant terms, with targeted reading of dialogue and comparison with release and scene records. The first link is the text source. Transcript timing and completeness against the target master remain unverified. No playback or independent visual clearance.",
+          "sources": [
+            "https://transcripts.foreverdreaming.org/viewtopic.php?t=252959",
+            "https://www.bbfc.co.uk/release/toy-story-5-q29sbgvjdglvbjpwwc0xmdm0mtkz",
+            "https://movies.disney.com/toy-story-5",
+            "https://www.bbfc.co.uk/release/toy-story-5-q29sbgvjdglvbjpwwc0xmdi4ode0",
+            "https://www.commonsensemedia.org/movie-reviews/toy-story-5",
+            "https://www.pluggedin.com/movie-reviews/toy-story-5-2026/"
+          ],
+          "remaining_uncertainty": "Check the opening rescue, toy wedding pairings and closing vows against the 2D picture. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+          "verdict_effect": "None. Descriptive screening only.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "film-king-of-kings",
+          "title": "The King of Kings",
+          "year": 2025,
+          "edition": "2025 animated feature, 101m24s home version targeted. Exclude the 103m37s cinema submission.",
+          "proposed_score": 0,
+          "observation": "The Dickens family frames the retelling. The dialogue recounts an accusation of adultery and the betrayal of Jesus. The reported kiss signals betrayal, not courtship.",
+          "rationale": "Provisional 0 for explicit representation in the reviewed text. A search of the dialogue for identity and relationship terms, with scene-context checks, did not establish an explicit LGBTQ identity or same-sex romance. No inference from appearance, friendship or ordinary affection. No film-wide absence claim.",
+          "source_scope": "Full available English transcript page searched for relevant terms, with targeted reading of dialogue and comparison with release and scene records. The first link is the text source. Transcript timing and completeness against the target master remain unverified. No playback or independent visual clearance.",
+          "sources": [
+            "https://transcripts.foreverdreaming.org/viewtopic.php?t=204376",
+            "https://www.bbfc.co.uk/release/the-king-of-kings-q29sbgvjdglvbjpwwc0xmdi4mjyx",
+            "https://raisingchildren.net.au/guides/movie-reviews/the-king-of-kings",
+            "https://www.bbfc.co.uk/release/the-king-of-kings-q29sbgvjdglvbjpwwc0xmdi2mdu2",
+            "https://www.commonsensemedia.org/movie-reviews/the-king-of-kings"
+          ],
+          "remaining_uncertainty": "Check the betrayal scene, Dickens family scenes and the two releases’ differing lengths. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+          "verdict_effect": "None. Descriptive screening only.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "film-david-2025",
+          "title": "David",
+          "year": 2025,
+          "edition": "2025 animated David, Angel 1h49m stream and BBFC 109m13s target. The 112-minute press and 115-minute guide listings differ.",
+          "proposed_score": 0,
+          "observation": "David expresses love for his mother. The conflict over succession brings Jonathan and David together as allies, with a fraternal farewell. The guide explicitly reports no romance content.",
+          "rationale": "Provisional 0 for explicit representation in the reviewed text. A search of the dialogue for identity and relationship terms, with scene-context checks, did not establish an explicit LGBTQ identity or same-sex romance. No inference from appearance, friendship or ordinary affection. No film-wide absence claim.",
+          "source_scope": "Full available English transcript page searched for relevant terms, with targeted reading of dialogue and comparison with release and scene records. The first link is the text source. Transcript timing and completeness against the target master remain unverified. No playback or independent visual clearance.",
+          "sources": [
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=david-2025",
+            "https://www.bbfc.co.uk/release/david-q29sbgvjdglvbjpwwc0xmte4mze0",
+            "https://www.angel.com/watch/david",
+            "https://www.angel.com/movies/david",
+            "https://www.bbfc.co.uk/release/david-q29sbgvjdglvbjpwwc0xmdi4mji0",
+            "https://www.commonsensemedia.org/movie-reviews/david"
+          ],
+          "remaining_uncertainty": "Match the final song and opening to the Angel stream before applying any finding to a different runtime. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+          "verdict_effect": "None. Descriptive screening only.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "film-dora-and-the-search-for-sol-dorado-2025",
+          "title": "Dora and the Search for Sol Dorado",
+          "year": 2025,
+          "edition": "2025 live-action English film, Apple TV 1h36m, matching the 96-minute guide.",
+          "proposed_score": 0,
+          "observation": "Diego is identified as an ex-boyfriend and commitment is discussed. The guide describes a fall and a farewell cheek kiss. A bird echoes a question about flirting as a mimicry gag.",
+          "rationale": "Provisional 0 for explicit representation in the reviewed text. A search of the dialogue for identity and relationship terms, with scene-context checks, did not establish an explicit LGBTQ identity or same-sex romance. No inference from appearance, friendship or ordinary affection. No film-wide absence claim.",
+          "source_scope": "Full available English transcript page searched for relevant terms, with targeted reading of dialogue and comparison with release and scene records. The first link is the text source. Transcript timing and completeness against the target master remain unverified. No playback or independent visual clearance.",
+          "sources": [
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=dora-and-the-search-for-sol-dorado",
+            "https://tv.apple.com/us/movie/dora-and-the-search-for-sol-dorado/umc.cmc.76jgnyazgvrcads6jcyvm343h",
+            "https://www.commonsensemedia.org/movie-reviews/dora-and-the-search-for-sol-dorado"
+          ],
+          "remaining_uncertainty": "Inspect the reunion, goodbye and mimicry scenes on the 96-minute release. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+          "verdict_effect": "None. Descriptive screening only.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "film-pets-2025",
+          "title": "Pets",
+          "year": 2025,
+          "edition": "2025 Disney+ documentary, 79 minutes.",
+          "proposed_score": 0,
+          "observation": "An interview discusses dating with cats and the Tabby Dates app. The sailor describes raising a son with partner Ava. A widow recalls her husband and their dog Pom Pom. These are brief personal accounts within pet profiles.",
+          "rationale": "Provisional 0 for explicit representation in the reviewed text. A search of the dialogue for identity and relationship terms, with scene-context checks, did not establish an explicit LGBTQ identity or same-sex romance. No inference from appearance, friendship or ordinary affection. No film-wide absence claim.",
+          "source_scope": "Full available English transcript page searched for relevant terms, with targeted reading of dialogue and comparison with release and scene records. The first link is the text source. Transcript timing and completeness against the target master remain unverified. No playback or independent visual clearance.",
+          "sources": [
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=pets-2025",
+            "https://www.disneyplus.com/browse/entity-ce077b91-08cd-46e5-a6e6-0728046282ce",
+            "https://en.ara.cat/media/nirvana-the-barcelona-dog-that-hunts-whales-and-is-falling-in-love-with-disney_1_5345568.html",
+            "https://www.commonsensemedia.org/movie-reviews/pets-0"
+          ],
+          "remaining_uncertainty": "Check participant captions and family photographs, including the Barcelona segment. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+          "verdict_effect": "None. Descriptive screening only.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "film-the-colors-within-2025",
+          "title": "The Colors Within",
+          "year": 2025,
+          "edition": "The Colors Within, Japanese production (2024), GKIDS US release (2025), 100-minute guide and 101-minute disc listing. English transcript text only.",
+          "proposed_score": 0,
+          "observation": "Totsuko wants to express Kimi’s colors through music. Classmates speculate about a boyfriend. The guide describes the trio as friends. Admiration, rumor and possible romantic readings are distinct from an explicit declaration.",
+          "rationale": "Provisional 0 for explicit representation in the reviewed text. A search of the dialogue for identity and relationship terms, with scene-context checks, did not establish an explicit LGBTQ identity or same-sex romance. No inference from appearance, friendship or ordinary affection. No film-wide absence claim.",
+          "source_scope": "Full available English transcript page searched for relevant terms, with targeted reading of dialogue and comparison with release and scene records. The first link is the text source. Transcript timing and completeness against the target master remain unverified. No playback or independent visual clearance.",
+          "sources": [
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-colors-within",
+            "https://www.commonsensemedia.org/movie-reviews/the-colors-within",
+            "https://store.gkids.com/products/the-colors-within",
+            "https://gkids.com/films/the-colors-within/",
+            "https://tv.apple.com/us/movie/the-colors-within/umc.cmc.6cx21w7qvjjvblsntaa4gx2au"
+          ],
+          "remaining_uncertainty": "Identify the English track, compare the Japanese audio with subtitles and inspect gestures during rehearsals and the concert. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+          "verdict_effect": "None. Descriptive screening only.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "film-paw-patrol-the-dino-movie-2026",
+          "title": "PAW Patrol: The Dino Movie",
+          "year": 2026,
+          "edition": "PAW Patrol: The Dino Movie, English 2026 2D 88m22s. UK dubbed 88m28s tracked separately.",
+          "proposed_score": 0,
+          "observation": "Rex introduces Timmy and shows the team his work. Their interactions concern dinosaur care and rescue. The guide explicitly reports no sex or romance material.",
+          "rationale": "Provisional 0 for explicit representation in the reviewed text. A search of the dialogue for identity and relationship terms, with scene-context checks, did not establish an explicit LGBTQ identity or same-sex romance. No inference from appearance, friendship or ordinary affection. No film-wide absence claim.",
+          "source_scope": "Full available English transcript page searched for relevant terms, with targeted reading of dialogue and comparison with release and scene records. The first link is the text source. Transcript timing and completeness against the target master remain unverified. No playback or independent visual clearance.",
+          "sources": [
+            "https://transcripts.foreverdreaming.org/viewtopic.php?p=376952",
+            "https://www.bbfc.co.uk/release/paw-patrol-the-dino-movie-q29sbgvjdglvbjpwwc0xmdmynty4",
+            "https://www.paramountpictures.com/movies/paw-patrol-the-dino-movie",
+            "https://www.bbfc.co.uk/release/paw-patrol-the-dino-movie-q29sbgvjdglvbjpwwc0xmdi5mju0",
+            "https://www.commonsensemedia.org/movie-reviews/paw-patrol-the-dino-movie"
+          ],
+          "remaining_uncertainty": "Match the voice track and inspect the rescue, background groups and closing song. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+          "verdict_effect": "None. Descriptive screening only.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "film-minions-monsters-2026",
+          "title": "Minions & Monsters",
+          "year": 2026,
+          "edition": "2026 animated release, BBFC 89m59s 2D target. Other cuts excluded.",
+          "proposed_score": 0,
+          "observation": "Dort and Debbie date and discuss feeling heard. A robot boyfriend is mentioned. A viewer report describes a hula outfit and a credits costume change. Clothing alone establishes neither a relationship nor identity.",
+          "rationale": "Provisional 0 for explicit representation in the reviewed text. A search of the dialogue for identity and relationship terms, with scene-context checks, did not establish an explicit LGBTQ identity or same-sex romance. No inference from appearance, friendship or ordinary affection. No film-wide absence claim.",
+          "source_scope": "Full available English transcript page searched for relevant terms, with targeted reading of dialogue and comparison with release and scene records. The first link is the text source. Transcript timing and completeness against the target master remain unverified. No playback or independent visual clearance.",
+          "sources": [
+            "https://transcripts.foreverdreaming.org/viewtopic.php?t=252958",
+            "https://www.bbfc.co.uk/release/minions-monsters-q29sbgvjdglvbjpwwc0xmteyote3",
+            "https://www.doesthedogdie.com/media/1087255",
+            "https://www.classification.gov.au/titles/minions-monsters",
+            "https://www.commonsensemedia.org/movie-reviews/minions-monsters"
+          ],
+          "remaining_uncertainty": "Check the costume report visually, especially the credits, and reconcile the BBFC cuts. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+          "verdict_effect": "None. Descriptive screening only.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "film-not-my-dog-2026",
+          "title": "Not My Dog",
+          "year": 2026,
+          "edition": "Not My Dog (2026), English streaming feature. 81 minutes listed by Rotten Tomatoes, 82 by Common Sense Media.",
+          "proposed_score": 0,
+          "observation": "Bridget’s mother expresses affection as Bridget protests leaving home. A later conversation about falling in love refers to the idea of having a dog. The guide explicitly reports no romance material.",
+          "rationale": "Provisional 0 for explicit representation in the reviewed text. A search of the dialogue for identity and relationship terms, with scene-context checks, did not establish an explicit LGBTQ identity or same-sex romance. No inference from appearance, friendship or ordinary affection. No film-wide absence claim.",
+          "source_scope": "Full available English transcript page searched for relevant terms, with targeted reading of dialogue and comparison with release and scene records. The first link is the text source. Transcript timing and completeness against the target master remain unverified. No playback or independent visual clearance.",
+          "sources": [
+            "https://transcripts.foreverdreaming.org/viewtopic.php?t=267763",
+            "https://www.rottentomatoes.com/m/not_my_dog",
+            "https://www.commonsensemedia.org/movie-reviews/not-my-dog"
+          ],
+          "remaining_uncertainty": "Verify streaming duration and picture, especially family scenes and closing song. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+          "verdict_effect": "None. Descriptive screening only.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "review-thepolarexpress-2004",
+          "title": "The Polar Express",
+          "year": 2004,
+          "edition": "2004 original 2D cinema version, BBFC 99m50s. The 92-minute guide is secondary context only. Exclude the separate 3D editions.",
+          "proposed_score": 0,
+          "observation": "The opening family conversation and closing narration identify Sarah as the boy’s sister. The train journey centers on the children helping each other, and the bell’s meaning returns in the sibling epilogue. The guide marks romance absent.",
+          "rationale": "Provisional 0 for explicit representation in the reviewed text. A search of the dialogue for identity and relationship terms, with scene-context checks, did not establish an explicit LGBTQ identity or same-sex romance. No inference from appearance, friendship or ordinary affection. No film-wide absence claim.",
+          "source_scope": "Full available English transcript page searched for relevant terms, with targeted reading of dialogue and comparison with release and scene records. The first link is the text source. Transcript timing and completeness against the target master remain unverified. No playback or independent visual clearance.",
+          "sources": [
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=polar-express-the",
+            "https://www.bbfc.co.uk/release/the-polar-express-q29sbgvjdglvbjpwwc0znty5ode",
+            "https://www.commonsensemedia.org/movie-reviews/the-polar-express",
+            "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/the-polar-express/",
+            "https://tv.apple.com/us/movie/the-polar-express/umc.cmc.1uo8voy8hptp3q329p7o74cg5",
+            "https://play.google.com/store/movies/details/The_Polar_Express?id=F6vUof1FqUg.P"
+          ],
+          "remaining_uncertainty": "Check children on the train, the North Pole crowd and the bell scene against the 2D master. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+          "verdict_effect": "None. Descriptive screening only.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2026-thesheepdetectives",
+          "title": "The Sheep Detectives",
+          "year": 2026,
+          "edition": "2026 feature, 109m21s cinema target, distinct from the 108m55s home release.",
+          "proposed_score": 0,
+          "observation": "An officer awkwardly asks about a boyfriend during questioning. A later conversation distinguishes unreturned affection for George from his enduring love for his daughter’s mother. Cast identities do not establish character identities.",
+          "rationale": "Provisional 0 for explicit representation in the reviewed text. A search of the dialogue for identity and relationship terms, with scene-context checks, did not establish an explicit LGBTQ identity or same-sex romance. No inference from appearance, friendship or ordinary affection. No film-wide absence claim.",
+          "source_scope": "Full available English transcript page searched for relevant terms, with targeted reading of dialogue and comparison with release and scene records. The first link is the text source. Transcript timing and completeness against the target master remain unverified. No playback or independent visual clearance.",
+          "sources": [
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-sheep-detectives",
+            "https://www.bbfc.co.uk/release/the-sheep-detectives-q29sbgvjdglvbjpwwc0xmtezmjuz",
+            "https://www.commonsensemedia.org/movie-reviews/the-sheep-detectives"
+          ],
+          "remaining_uncertainty": "Check speakers in the interview and the conversation about George’s letters, then compare the home cut. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+          "verdict_effect": "None. Descriptive screening only.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2002-harrypotterandthechamberofsecrets",
+          "title": "Harry Potter and the Chamber of Secrets",
+          "year": 2002,
+          "edition": "2002 theatrical film, BBFC 160m45s 2D. Exclude the separate extended edit.",
+          "proposed_score": 0,
+          "observation": "Ron mentions Ginny talking about Harry over the summer. Draco teases Harry about having a girlfriend. These are brief remarks, even though the guide marks romance absent. The rescue and school reunion concern trust and friendship.",
+          "rationale": "Provisional 0 for explicit representation in the reviewed text. A search of the dialogue for identity and relationship terms, with scene-context checks, did not establish an explicit LGBTQ identity or same-sex romance. No inference from appearance, friendship or ordinary affection. No film-wide absence claim.",
+          "source_scope": "Full available English transcript page searched for relevant terms, with targeted reading of dialogue and comparison with release and scene records. The first link is the text source. Transcript timing and completeness against the target master remain unverified. No playback or independent visual clearance.",
+          "sources": [
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=harry-potter-and-the-chamber-of-secrets",
+            "https://www.bbfc.co.uk/release/harry-potter-and-the-chamber-of-secrets-q29sbgvjdglvbjpwwc00ntyxnzi",
+            "https://www.bbfc.co.uk/release/harry-potter-and-the-chamber-of-secrets-extended-version-q29sbgvjdglvbjpwwc0xmdiyotkw",
+            "https://www.commonsensemedia.org/movie-reviews/harry-potter-and-the-chamber-of-secrets"
+          ],
+          "remaining_uncertainty": "Check the bookshop exchange and Hermione’s reunion with her friends in the theatrical cut. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+          "verdict_effect": "None. Descriptive screening only.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1998-thetrumanshow",
+          "title": "The Truman Show",
+          "year": 1998,
+          "edition": "1998 theatrical feature, BBFC 102m54s.",
+          "proposed_score": 0,
+          "observation": "Truman’s marriage to Meryl is scripted by the production. His attachment to Sylvia and their beach kiss contrast with the producers’ plans to introduce another romantic interest. The production manipulates his intimate life.",
+          "rationale": "Provisional 0 for explicit representation in the reviewed text. A search of the dialogue for identity and relationship terms, with scene-context checks, did not establish an explicit LGBTQ identity or same-sex romance. No inference from appearance, friendship or ordinary affection. No film-wide absence claim.",
+          "source_scope": "Full available English transcript page searched for relevant terms, with targeted reading of dialogue and comparison with release and scene records. The first link is the text source. Transcript timing and completeness against the target master remain unverified. No playback or independent visual clearance.",
+          "sources": [
+            "https://transcripts.foreverdreaming.org/viewtopic.php?t=162901",
+            "https://www.bbfc.co.uk/release/the-truman-show-q29sbgvjdglvbjpwwc0zmzq1mjq",
+            "https://www.paramount.com/movies/the-truman-show",
+            "https://www.commonsensemedia.org/movie-reviews/the-truman-show",
+            "https://kids-in-mind.com/t/truman_show_1998__133.htm",
+            "https://www.imdb.com/title/tt0120382/parentalguide/"
+          ],
+          "remaining_uncertainty": "Inspect the beach scene, Meryl’s exit and control-room planning. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+          "verdict_effect": "None. Descriptive screening only.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2003-thelordoftheringsthereturnoftheking",
+          "title": "The Lord of the Rings: The Return of the King",
+          "year": 2003,
+          "edition": "2003 theatrical feature, BBFC 200m54s/201m. The subtitle source explicitly labels the theatrical edition. Exclude extended material.",
+          "proposed_score": 0,
+          "observation": "Sam recalls Rosie and the possibility of marriage on Mount Doom. Frodo’s farewell to Sam at the Grey Havens includes a forehead kiss in the scene record. Sam returns to his family. The farewell expresses close friendship and does not by itself establish a romance.",
+          "rationale": "Provisional 0 for explicit representation in the reviewed text. A search of the dialogue for identity and relationship terms, with scene-context checks, did not establish an explicit LGBTQ identity or same-sex romance. No inference from appearance, friendship or ordinary affection. No film-wide absence claim.",
+          "source_scope": "Full available English transcript page searched for relevant terms, with targeted reading of dialogue and comparison with release and scene records. The first link is the text source. Theatrical subtitle listing, excluding the extended script. No playback or independent visual clearance.",
+          "sources": [
+            "https://www.subtitlecat.com/subs/1311/The.Lord.of.the.Rings.The.Return.of.the.King.THEATRICAL.EDITION.2003.1080p.BrRip.x264.BOKUTOX.YIFY.html",
+            "https://www.bbfc.co.uk/release/the-lord-of-the-rings-the-return-of-the-king-q29sbgvjdglvbjpwwc00ntaymte",
+            "https://www.theonering.net/torwp/2003/12/29/25004-the-torn-rotk-geeky-observation-list-2/",
+            "https://assets.scriptslug.com/live/pdf/scripts/the-lord-of-the-rings-the-3-return-of-the-king-2003.pdf#page=151"
+          ],
+          "remaining_uncertainty": "Match theatrical subtitles to the cut, verify the farewell gesture, wedding and final family shot. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+          "verdict_effect": "None. Descriptive screening only.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1964-marypoppins",
+          "title": "Mary Poppins",
+          "year": 1964,
+          "edition": "1964 English Mary Poppins, BBFC 138m54s/138m57s theatrical records. Excludes the sequel.",
+          "proposed_score": 0,
+          "observation": "The children remark on Mr. Banks kissing Mrs. Banks. The guide also describes Bert and Mary flirting and holding hands and a penguin giving Mary a cheek kiss. Distinguish the animated gag from the parents’ reconciliation.",
+          "rationale": "Provisional 0 for explicit representation in the reviewed text. A search of the dialogue for identity and relationship terms, with scene-context checks, did not establish an explicit LGBTQ identity or same-sex romance. No inference from appearance, friendship or ordinary affection. No film-wide absence claim.",
+          "source_scope": "Full available English transcript page searched for relevant terms, with targeted reading of dialogue and comparison with release and scene records. The first link is the text source. Transcript timing and completeness against the target master remain unverified. No playback or independent visual clearance.",
+          "sources": [
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=mary-poppins",
+            "https://www.bbfc.co.uk/release/mary-poppins-q29sbgvjdglvbjpwwc0ymzg1mju",
+            "https://www.commonsensemedia.org/movie-reviews/mary-poppins"
+          ],
+          "remaining_uncertainty": "Inspect the animated outing and family reunion on the identified theatrical version. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+          "verdict_effect": "None. Descriptive screening only.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2001-atlantisthelostempire",
+          "title": "Atlantis: The Lost Empire",
+          "year": 2001,
+          "edition": "2001 Disney Atlantis: The Lost Empire, BBFC 95m52s 2D cinema target.",
+          "proposed_score": 0,
+          "observation": "Whitmore recounts promising Milo’s grandfather a kiss if he found the journal. This is a humorous wager, not a depicted romance. Milo and Kida’s growing affection is separate.",
+          "rationale": "Provisional 0 for explicit representation in the reviewed text. A search of the dialogue for identity and relationship terms, with scene-context checks, did not establish an explicit LGBTQ identity or same-sex romance. No inference from appearance, friendship or ordinary affection. No film-wide absence claim.",
+          "source_scope": "Full available English transcript page searched for relevant terms, with targeted reading of dialogue and comparison with release and scene records. The first link is the text source. Transcript timing and completeness against the target master remain unverified. No playback or independent visual clearance.",
+          "sources": [
+            "https://transcripts.foreverdreaming.org/viewtopic.php?t=144244",
+            "https://www.bbfc.co.uk/release/atlantis-q29sbgvjdglvbjpwwc0zndu1mdu",
+            "https://www.commonsensemedia.org/movie-reviews/atlantis-the-lost-empire",
+            "https://transcripts.foreverdreaming.org/viewtopic.php?t=39781"
+          ],
+          "remaining_uncertainty": "Inspect Whitmore’s account and the closing Milo and Kida sequence. Exclude shorter home transfers until matched. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+          "verdict_effect": "None. Descriptive screening only.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2007-meettherobinsons",
+          "title": "Meet the Robinsons",
+          "year": 2007,
+          "edition": "2007 Disney animated feature, D23 94 minutes. The guide’s 102 minutes conflicts, so its scene notes are secondary.",
+          "proposed_score": 0,
+          "observation": "The family explanation names Cornelius and Franny as spouses. The guide notes a flirtatious exchange of smiles between young Lewis and Franny. The time-travel revelation connects the two generations.",
+          "rationale": "Provisional 0 for explicit representation in the reviewed text. A search of the dialogue for identity and relationship terms, with scene-context checks, did not establish an explicit LGBTQ identity or same-sex romance. No inference from appearance, friendship or ordinary affection. No film-wide absence claim.",
+          "source_scope": "Full available English transcript page searched for relevant terms, with targeted reading of dialogue and comparison with release and scene records. The first link is the text source. Transcript timing and completeness against the target master remain unverified. No playback or independent visual clearance.",
+          "sources": [
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=meet-the-robinsons",
+            "https://d23.com/a-to-z/meet-the-robinsons-film/",
+            "https://movies.disney.com/meet-the-robinsons",
+            "https://www.commonsensemedia.org/movie-reviews/meet-the-robinsons"
+          ],
+          "remaining_uncertainty": "Check the family tree, invention fair and adoption montage against the 94-minute original. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+          "verdict_effect": "None. Descriptive screening only.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2020-hamilton",
+          "title": "Hamilton",
+          "year": 2020,
+          "edition": "Disney+ original Broadway cast recording released July 2020, Disney lists 2h41m. Excludes later theatrical bonus material.",
+          "proposed_score": 0,
+          "observation": "The tavern introductions include a teasing compliment about trousers and a friendly address to Laurens before plans for revolution. The lyrics depict Hamilton’s marriage to Eliza and affair with Maria Reynolds. The tavern banter alone does not establish a romance.",
+          "rationale": "Provisional 0 for explicit representation in the reviewed text. A search of the dialogue for identity and relationship terms, with scene-context checks, did not establish an explicit LGBTQ identity or same-sex romance. No inference from appearance, friendship or ordinary affection. No film-wide absence claim.",
+          "source_scope": "Full available English transcript page searched for relevant terms, with targeted reading of dialogue and comparison with release and scene records. The first link is the text source. Transcript timing and completeness against the target master remain unverified. No playback or independent visual clearance.",
+          "sources": [
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=hamilton",
+            "https://www.bbfc.co.uk/release/hamilton-q29sbgvjdglvbjpwwc0xmdmymzyw",
+            "https://movies.disney.com/hamilton",
+            "https://sambairdconsulting.com/ctwg-hamilton/",
+            "https://kids-in-mind.com/h/hamilton-parents-guide-movie-review-rating.htm"
+          ],
+          "remaining_uncertainty": "Verify tavern blocking, ensemble interactions, censored lyrics and intermission on the Disney+ presentation. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+          "verdict_effect": "None. Descriptive screening only.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
@@ -31639,13 +32033,17 @@
       "sources": [
         "https://sambairdconsulting.com/ctwg-hamilton/",
         "https://kids-in-mind.com/h/hamilton-parents-guide-movie-review-rating.htm",
-        "https://en.wikipedia.org/wiki/Hamilton_%282020_film%29"
+        "https://en.wikipedia.org/wiki/Hamilton_%282020_film%29",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=hamilton",
+        "https://www.bbfc.co.uk/release/hamilton-q29sbgvjdglvbjpwwc0xmdmymzyw",
+        "https://movies.disney.com/hamilton"
       ],
       "checked_url": "https://sambairdconsulting.com/ctwg-hamilton/",
       "independent_source_check": "The viewing guide times the affair number on its own Disney+ copy; timing remains source-reported.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Check the wedding toast, second-act number and ensemble staging in the 2020 recording; exclude later theatrical presentation timings."
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Verify tavern blocking, ensemble interactions, censored lyrics and intermission on the Disney+ presentation. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "provisional_screening_batch": 54
     },
     {
       "movie_id": "catalog-2020-thecroodsanewage",
@@ -31807,13 +32205,17 @@
       "source_scope": "GKIDS describes admiration, friendship and affection without assigning a romantic label to a specific pair. The US listing identifies the 2025, 101-minute release.",
       "sources": [
         "https://gkids.com/films/the-colors-within/",
-        "https://tv.apple.com/us/movie/the-colors-within/umc.cmc.6cx21w7qvjjvblsntaa4gx2au"
+        "https://tv.apple.com/us/movie/the-colors-within/umc.cmc.6cx21w7qvjjvblsntaa4gx2au",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-colors-within",
+        "https://www.commonsensemedia.org/movie-reviews/the-colors-within",
+        "https://store.gkids.com/products/the-colors-within"
       ],
       "checked_url": "https://gkids.com/films/the-colors-within/",
       "independent_source_check": "The indexed distributor synopsis describes Totsuko’s favorite color and the trio’s band. It leaves the particular nature of affection unspecified.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Compare the Japanese audio and authorized English subtitles or dub for expressions of affection, with a visual check of the performances."
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Identify the English track, compare the Japanese audio with subtitles and inspect gestures during rehearsals and the concert. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "provisional_screening_batch": 54
     },
     {
       "movie_id": "catalog-1996-thehunchbackofnotredame",
@@ -31842,13 +32244,16 @@
       "source_scope": "A December 2003 account identifies the farewell gesture. The screenplay describes the homecoming. A farewell kiss is an observable action; it does not by itself identify a romantic relationship.",
       "sources": [
         "https://www.theonering.net/torwp/2003/12/29/25004-the-torn-rotk-geeky-observation-list-2/",
-        "https://assets.scriptslug.com/live/pdf/scripts/the-lord-of-the-rings-the-3-return-of-the-king-2003.pdf#page=151"
+        "https://assets.scriptslug.com/live/pdf/scripts/the-lord-of-the-rings-the-3-return-of-the-king-2003.pdf#page=151",
+        "https://www.subtitlecat.com/subs/1311/The.Lord.of.the.Rings.The.Return.of.the.King.THEATRICAL.EDITION.2003.1080p.BrRip.x264.BOKUTOX.YIFY.html",
+        "https://www.bbfc.co.uk/release/the-lord-of-the-rings-the-return-of-the-king-q29sbgvjdglvbjpwwc00ntaymte"
       ],
       "checked_url": "https://www.theonering.net/torwp/2003/12/29/25004-the-torn-rotk-geeky-observation-list-2/",
       "independent_source_check": "A contemporary theatrical observation identifies the forehead kiss at the harbor farewell; it does not establish a romantic relationship.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Verify the harbor farewell, wedding and homecoming against the theatrical cut. Record any extended-edition material separately."
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Match theatrical subtitles to the cut, verify the farewell gesture, wedding and final family shot. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "provisional_screening_batch": 54
     },
     {
       "movie_id": "catalog-2015-shaunthesheepmovie",
@@ -32914,13 +33319,15 @@
         "https://www.paramount.com/movies/the-truman-show",
         "https://www.commonsensemedia.org/movie-reviews/the-truman-show",
         "https://kids-in-mind.com/t/truman_show_1998__133.htm",
-        "https://www.imdb.com/title/tt0120382/parentalguide/"
+        "https://www.imdb.com/title/tt0120382/parentalguide/",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=162901"
       ],
       "checked_url": "https://www.bbfc.co.uk/release/the-truman-show-q29sbgvjdglvbjpwwc0zmzq1mjq",
       "independent_source_check": "The cited title-specific records support only the observations and edition limits stated in this note. No full-film or complete-caption screening was performed, and source silence is not treated as absence.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Review the 102m54s feature or complete captions, distinguishing staged marital scenes from Truman's Sylvia relationship before scoring prominence."
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Inspect the beach scene, Meryl’s exit and control-room planning. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "provisional_screening_batch": 54
     },
     {
       "movie_id": "catalog-2006-akeelah-and-the-bee",
@@ -33248,13 +33655,16 @@
         "https://www.commonsensemedia.org/movie-reviews/the-polar-express",
         "https://www.classificationoffice.govt.nz/find-a-rating/quick-takes/the-polar-express/",
         "https://tv.apple.com/us/movie/the-polar-express/umc.cmc.1uo8voy8hptp3q329p7o74cg5",
-        "https://play.google.com/store/movies/details/The_Polar_Express?id=F6vUof1FqUg.P"
+        "https://play.google.com/store/movies/details/The_Polar_Express?id=F6vUof1FqUg.P",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=polar-express-the",
+        "https://www.bbfc.co.uk/release/the-polar-express-q29sbgvjdglvbjpwwc0znty5ode"
       ],
       "checked_url": "https://www.commonsensemedia.org/movie-reviews/the-polar-express",
       "independent_source_check": "The cited title-specific records support only the observations and edition limits stated in this note. No full-film or complete-caption screening was performed, and source silence is not treated as absence.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Identify the catalog platform cut, reconcile the 92/99/100-minute listings and search complete captions for all relationship references."
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Check children on the train, the North Pole crowd and the bell scene against the 2D master. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "provisional_screening_batch": 54
     },
     {
       "movie_id": "catalog-1940-pinocchio",
@@ -33299,13 +33709,15 @@
       "source_scope": "BBFC establishes the 1964 feature and 138m54s/138m57s editions. Common Sense Media documents the family and affection scenes but is not a complete transcript. No full-film screening was performed.",
       "sources": [
         "https://www.bbfc.co.uk/release/mary-poppins-q29sbgvjdglvbjpwwc0ymzg1mju",
-        "https://www.commonsensemedia.org/movie-reviews/mary-poppins"
+        "https://www.commonsensemedia.org/movie-reviews/mary-poppins",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=mary-poppins"
       ],
       "checked_url": "https://www.bbfc.co.uk/release/mary-poppins-q29sbgvjdglvbjpwwc0ymzg1mju",
       "independent_source_check": "The cited classification or platform record corroborates the edition limits, and the detailed film-specific guide supports only the stated scene observations. No complete-caption or full-film screening was performed; source silence is not treated as absence.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Review complete captions or the matched 138m54s feature to enumerate affection and relationship dialogue before scoring."
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Inspect the animated outing and family reunion on the identified theatrical version. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "provisional_screening_batch": 54
     },
     {
       "movie_id": "catalog-1967-thejunglebook",
@@ -33491,13 +33903,15 @@
       "sources": [
         "https://www.bbfc.co.uk/release/atlantis-q29sbgvjdglvbjpwwc0zndu1mdu",
         "https://www.commonsensemedia.org/movie-reviews/atlantis-the-lost-empire",
-        "https://transcripts.foreverdreaming.org/viewtopic.php?t=39781"
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=39781",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=144244"
       ],
       "checked_url": "https://www.bbfc.co.uk/release/atlantis-q29sbgvjdglvbjpwwc0zndu1mdu",
       "independent_source_check": "BBFC corroborates the 95m52s cinema version and multiple shorter home records. The detailed guide and transcript support only the recorded relationship, clothing and dialogue observations. Visual completeness and cut matching remain open.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Match the catalog asset to the 95m52s cinema or later home version and review complete captions plus the ending before assigning a score."
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Inspect Whitmore’s account and the closing Milo and Kida sequence. Exclude shorter home transfers until matched. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "provisional_screening_batch": 54
     },
     {
       "movie_id": "catalog-2002-treasureplanet",
@@ -33526,13 +33940,16 @@
       "source_scope": "Disney confirms the released feature. Common Sense Media identifies the 102-minute edition, the flirtatious exchange and the multi-generational family/adoption storyline. It is a detailed guide, not complete captions.",
       "sources": [
         "https://movies.disney.com/meet-the-robinsons",
-        "https://www.commonsensemedia.org/movie-reviews/meet-the-robinsons"
+        "https://www.commonsensemedia.org/movie-reviews/meet-the-robinsons",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=meet-the-robinsons",
+        "https://d23.com/a-to-z/meet-the-robinsons-film/"
       ],
       "checked_url": "https://www.commonsensemedia.org/movie-reviews/meet-the-robinsons",
       "independent_source_check": "The official Disney record and 102-minute detailed guide corroborate the title, flirtatious smiles and adoption/family context. The guide's category label does not supply a complete visual or dialogue inventory.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Review complete captions and the future-family reveal in the matched 102-minute feature before assigning numerical prominence."
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Check the family tree, invention fair and adoption montage against the 94-minute original. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "provisional_screening_batch": 54
     },
     {
       "movie_id": "catalog-2015-minions",
@@ -33633,13 +34050,15 @@
       "sources": [
         "https://www.bbfc.co.uk/release/harry-potter-and-the-chamber-of-secrets-q29sbgvjdglvbjpwwc00ntyxnzi",
         "https://www.bbfc.co.uk/release/harry-potter-and-the-chamber-of-secrets-extended-version-q29sbgvjdglvbjpwwc0xmdiyotkw",
-        "https://www.commonsensemedia.org/movie-reviews/harry-potter-and-the-chamber-of-secrets"
+        "https://www.commonsensemedia.org/movie-reviews/harry-potter-and-the-chamber-of-secrets",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=harry-potter-and-the-chamber-of-secrets"
       ],
       "checked_url": "https://www.bbfc.co.uk/release/harry-potter-and-the-chamber-of-secrets-q29sbgvjdglvbjpwwc00ntyxnzi",
       "independent_source_check": "The cited classification record and detailed film-specific guide support the stated edition limits and relationship observations. No complete-caption or full-film screening was performed; source silence is not treated as absence.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Review the 160m45s theatrical release or complete theatrical captions for all relationship references; then compare the 167m13s extended additions separately."
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Check the bookshop exchange and Hermione’s reunion with her friends in the theatrical cut. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "provisional_screening_batch": 54
     },
     {
       "movie_id": "catalog-2008-thechroniclesofnarniaprincecaspian",
@@ -33973,13 +34392,16 @@
         "https://movies.disney.com/toy-story-5",
         "https://www.bbfc.co.uk/release/toy-story-5-q29sbgvjdglvbjpwwc0xmdi4ode0",
         "https://www.commonsensemedia.org/movie-reviews/toy-story-5",
-        "https://www.pluggedin.com/movie-reviews/toy-story-5-2026/"
+        "https://www.pluggedin.com/movie-reviews/toy-story-5-2026/",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=252959",
+        "https://www.bbfc.co.uk/release/toy-story-5-q29sbgvjdglvbjpwwc0xmdm0mtkz"
       ],
       "checked_url": "https://movies.disney.com/toy-story-5",
       "independent_source_check": "Official and classification records support the edition, while two detailed guides independently support the reported wedding, kissing and proposal scenes. Prominence and any unreported relationship material remain unresolved.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Review complete exact-version captions and visuals to determine frequency, context and any additional relationship content before assigning prominence."
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Check the opening rescue, toy wedding pairings and closing vows against the 2D picture. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "provisional_screening_batch": 54
     },
     {
       "movie_id": "film-king-of-kings",
@@ -33990,13 +34412,17 @@
       "source_scope": "BBFC establishes the two submitted editions and the adultery reference; Common Sense Media describes the family frame and shaded artwork. Neither is a complete transcript.",
       "sources": [
         "https://www.bbfc.co.uk/release/the-king-of-kings-q29sbgvjdglvbjpwwc0xmdi2mdu2",
-        "https://www.commonsensemedia.org/movie-reviews/the-king-of-kings"
+        "https://www.commonsensemedia.org/movie-reviews/the-king-of-kings",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=204376",
+        "https://www.bbfc.co.uk/release/the-king-of-kings-q29sbgvjdglvbjpwwc0xmdi4mjyx",
+        "https://raisingchildren.net.au/guides/movie-reviews/the-king-of-kings"
       ],
       "checked_url": "https://www.bbfc.co.uk/release/the-king-of-kings-q29sbgvjdglvbjpwwc0xmdi2mdu2",
       "independent_source_check": "The classification record and detailed guide support the edition differences, family frame, adultery reference and artwork description. Complete relationship coverage remains unresolved.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Identify the catalog edition and review complete captions and visuals for all marital, family and relationship references."
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Check the betrayal scene, Dickens family scenes and the two releases’ differing lengths. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "provisional_screening_batch": 54
     },
     {
       "movie_id": "researched-dog-man",
@@ -34025,13 +34451,17 @@
       "sources": [
         "https://www.angel.com/movies/david",
         "https://www.bbfc.co.uk/release/david-q29sbgvjdglvbjpwwc0xmdi4mji0",
-        "https://www.commonsensemedia.org/movie-reviews/david"
+        "https://www.commonsensemedia.org/movie-reviews/david",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=david-2025",
+        "https://www.bbfc.co.uk/release/david-q29sbgvjdglvbjpwwc0xmte4mze0",
+        "https://www.angel.com/watch/david"
       ],
       "checked_url": "https://www.angel.com/movies/david",
       "independent_source_check": "The official, classification and detailed-guide records confirm a material runtime conflict and the guide-scoped no-content report. They do not justify inferring absence across the exact catalog cut.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Identify the catalog cut and review its complete captions and visuals before making any absence or prominence finding."
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Match the final song and opening to the Angel stream before applying any finding to a different runtime. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "provisional_screening_batch": 54
     },
     {
       "movie_id": "film-in-your-dreams-2025",
@@ -34077,13 +34507,16 @@
       "sources": [
         "https://www.paramountpictures.com/movies/paw-patrol-the-dino-movie",
         "https://www.bbfc.co.uk/release/paw-patrol-the-dino-movie-q29sbgvjdglvbjpwwc0xmdi5mju0",
-        "https://www.commonsensemedia.org/movie-reviews/paw-patrol-the-dino-movie"
+        "https://www.commonsensemedia.org/movie-reviews/paw-patrol-the-dino-movie",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?p=376952",
+        "https://www.bbfc.co.uk/release/paw-patrol-the-dino-movie-q29sbgvjdglvbjpwwc0xmdmynty4"
       ],
       "checked_url": "https://www.paramountpictures.com/movies/paw-patrol-the-dino-movie",
       "independent_source_check": "Official, classification and detailed-guide records support the edition and the guide-scoped no-content report, but do not justify a film-wide absence or prominence finding.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Review complete exact-version captions and visuals before making any absence or prominence finding."
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Match the voice track and inspect the rescue, background groups and closing song. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "provisional_screening_batch": 54
     },
     {
       "movie_id": "catalog-2025-thesmurfs",
@@ -34164,13 +34597,15 @@
       "source_scope": "BBFC establishes the cinema and home editions. Common Sense Media supplies the attraction and past-relationship observations. Neither source is a complete transcript, and the bereavement material does not by itself establish marital details.",
       "sources": [
         "https://www.bbfc.co.uk/release/the-sheep-detectives-q29sbgvjdglvbjpwwc0xmtezmjuz",
-        "https://www.commonsensemedia.org/movie-reviews/the-sheep-detectives"
+        "https://www.commonsensemedia.org/movie-reviews/the-sheep-detectives",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-sheep-detectives"
       ],
       "checked_url": "https://www.bbfc.co.uk/release/the-sheep-detectives-q29sbgvjdglvbjpwwc0xmtezmjuz",
       "independent_source_check": "The classification record and detailed guide support attraction and past-relationship references while leaving speakers, wording and cumulative duration unresolved.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Review complete captions and visuals for the 109-minute release, especially village, inn, investigation and resolution scenes, to identify speakers and determine prominence."
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Check speakers in the interview and the conversation about George’s letters, then compare the home cut. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "provisional_screening_batch": 54
     },
     {
       "movie_id": "film-arco-2025",
@@ -34337,13 +34772,16 @@
       "worker_observation": "Diego and his former girlfriend clearly retain feelings while discussing why they separated. She lands on him after a fall and kisses him on the cheek when saying goodbye. These mild relationship scenes are factual context and are not classified as harmful by identity.",
       "source_scope": "One detailed film-specific guide supplies the 96-minute release identity and scene-level former-relationship, fall and cheek-kiss observations. No classification record, transcript or independent full-feature viewing was available.",
       "sources": [
-        "https://www.commonsensemedia.org/movie-reviews/dora-and-the-search-for-sol-dorado"
+        "https://www.commonsensemedia.org/movie-reviews/dora-and-the-search-for-sol-dorado",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=dora-and-the-search-for-sol-dorado",
+        "https://tv.apple.com/us/movie/dora-and-the-search-for-sol-dorado/umc.cmc.76jgnyazgvrcads6jcyvm343h"
       ],
       "checked_url": "https://www.commonsensemedia.org/movie-reviews/dora-and-the-search-for-sol-dorado",
       "independent_source_check": "The detailed guide supports the former-relationship discussion, fall and farewell cheek kiss. The affection is recorded as relationship context rather than harm.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Review complete captions and visuals for the 96-minute release, especially Diego's conversations, the fall and farewell, before assigning prominence."
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Inspect the reunion, goodbye and mimicry scenes on the 96-minute release. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "provisional_screening_batch": 54
     },
     {
       "movie_id": "film-forgotten-island-2026",
@@ -34387,13 +34825,17 @@
       "source_scope": "Australian Classification corroborates undetailed cartoon buttocks and establishes the 90-minute release. Common Sense Media supplies the flirting, dating, near-kiss and additional nudity observations. Complete captions and visuals were not independently reviewed.",
       "sources": [
         "https://www.classification.gov.au/titles/minions-monsters",
-        "https://www.commonsensemedia.org/movie-reviews/minions-monsters"
+        "https://www.commonsensemedia.org/movie-reviews/minions-monsters",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=252958",
+        "https://www.bbfc.co.uk/release/minions-monsters-q29sbgvjdglvbjpwwc0xmteyote3",
+        "https://www.doesthedogdie.com/media/1087255"
       ],
       "checked_url": "https://www.classification.gov.au/titles/minions-monsters",
       "independent_source_check": "The classification record confirms the 90-minute release, while the detailed guide supports the dating, near-kiss and body-comedy observations. No identity is inferred beyond depicted attraction.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Review complete 90-minute captions and visuals, including Hollywood scenes, the Dort-Debbie thread, sauna, battle preparation and end credits, before assigning prominence."
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Check the costume report visually, especially the credits, and reconcile the BBFC cuts. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "provisional_screening_batch": 54
     },
     {
       "movie_id": "film-not-my-dog-2026",
@@ -34403,13 +34845,16 @@
       "worker_observation": "Common Sense Media reports no material in its sex, romance and nudity category. Its detailed review centers Bridget's friendship, responsibility and connection with a stray dog. This guide-scoped category result does not establish film-wide absence because complete captions and visuals were not reviewed.",
       "source_scope": "One detailed film-specific guide supplies the 82-minute identity, plot context and category result. No classification record, transcript or independent full-feature viewing was available.",
       "sources": [
-        "https://www.commonsensemedia.org/movie-reviews/not-my-dog"
+        "https://www.commonsensemedia.org/movie-reviews/not-my-dog",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=267763",
+        "https://www.rottentomatoes.com/m/not_my_dog"
       ],
       "checked_url": "https://www.commonsensemedia.org/movie-reviews/not-my-dog",
       "independent_source_check": "The detailed guide explicitly marks its sex, romance and nudity category as not present. That result remains guide-scoped and does not establish film-wide absence.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Obtain the exact 82-minute release and review complete captions and visuals, including neighborhood encounters and the ending, before assigning zero or any other prominence."
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Verify streaming duration and picture, especially family scenes and closing song. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "provisional_screening_batch": 54
     },
     {
       "movie_id": "film-pets-2025",
@@ -34420,13 +34865,16 @@
       "source_scope": "Disney+ establishes the exact 79-minute documentary edition. Common Sense Media supplies the dating-app observation and broad participant description. Neither source is a complete transcript or frame-by-frame relationship inventory.",
       "sources": [
         "https://www.disneyplus.com/browse/entity-ce077b91-08cd-46e5-a6e6-0728046282ce",
-        "https://www.commonsensemedia.org/movie-reviews/pets-0"
+        "https://www.commonsensemedia.org/movie-reviews/pets-0",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=pets-2025",
+        "https://en.ara.cat/media/nirvana-the-barcelona-dog-that-hunts-whales-and-is-falling-in-love-with-disney_1_5345568.html"
       ],
       "checked_url": "https://www.disneyplus.com/browse/entity-ce077b91-08cd-46e5-a6e6-0728046282ce",
       "independent_source_check": "Disney+ confirms the 79-minute documentary, and the detailed guide supports a dating-app reference. The guide's broad demographic description is not converted into a scene-level identity claim.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Review complete captions and visuals for the 79-minute Disney+ edition, including interview introductions and closing updates, before assigning prominence or any identity-related finding."
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Check participant captions and family photographs, including the Barcelona segment. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "provisional_screening_batch": 54
     },
     {
       "movie_id": "film-super-charlie-2026",

@@ -12,7 +12,7 @@ Snapshot refreshed December 15, 2026 on `editorial/stage-4-completion` for draft
 | Records passing the Studio draft validator | 315 |
 | Records with a source-linked entry in each of six content categories | 315 |
 | Records with one or more open content categories | 0 |
-| Entries without a numeric LGBTQ score in audited files | 29 |
+| Entries without a numeric LGBTQ score in audited files | 4 |
 | Entries with unresolved release screening | 315 |
 | Independently linked screening evidence notes | 315 |
 | Catalog titles without a separate screening evidence file | 0 |
@@ -143,3 +143,16 @@ The 1937 *Snow White and the Seven Dwarfs*, 1940 *Pinocchio*, 1950 *Cinderella*,
 Batch 52 adds provisional scores for *The Jungle Book* (1967), *The Rescuers Down Under* (1990) and *Mulan* (1998). [Towbin et al.](https://doi.org/10.1300/J086v15n04_02) list all three in Table 1 and report no same-sex relationships in the sample. The zeroes apply only to that measure. Page 34 separately discusses the camp joke in *Mulan*. Disney’s [D23 entry](https://d23.com/a-to-z/rescuers-down-under-the-film/) lists 74 minutes for the sequel, so its playback copy still needs identification. No verdict or final clearance changed.
 
 The regenerated ledger has 286 numeric entries and 29 unverified scores. The audit now reads both historical batch number fields, restoring 25 missing batch labels. Independent release review remains open for all 315 films.
+
+## December 15 — Dialogue screening and pending releases
+
+Batch 54 adds 18 provisional numerical assessments after searches of English dialogue and targeted scene checks. The first URL on each new record identifies the transcript or subtitle text. The score describes explicit representation found in that material. Transcript editions can differ from the catalog copy and dialogue cannot resolve background images. All 315 independent release checks remain open. No verdicts changed.
+
+There are 311 numerical records and 4 unverified titles. The [film ledger](review-completion.tsv) and both checkpoints agree.
+
+- **Guardians of the Galapagos** — Check the Disney+ behind-the-scenes documentary, including the couple’s introduction and interview captions. The Sea Lions feature is a different work.
+- **Monster Mia** — Identify the characters in the hand-holding and heart graphics, then match the English track to the 82–83 minute release.
+- **The Cat in the Hat** — Check the 2026 animated release, including the rejected kiss, the flashback and the finger-puppet scene. The 2003 adaptation and television episodes cannot supply this evidence.
+- **Before the Ice Melts** — Review the 75-minute feature and team and family interactions. The trailer and a guide’s romance category cannot establish the full dialogue.
+
+Regeneration restored the original Stage 4 content audit references on seven rows where the batch 53 screening number had replaced them. Their scores and supporting screening records are unchanged.
