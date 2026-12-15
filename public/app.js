@@ -118,11 +118,23 @@ function howToUse(){
   <article class="quickstart-step"><span>03</span><h3>Check the details and discuss</h3><p>Review age guidance, “Before you watch,” Bible connections, and family questions.</p></article></div></div></section>`;
 }
 
+function christmasReviewDirectory(now=new Date()){
+  // Seasonal navigation only: never turns a draft into an approved review.
+  if(now < new Date('2026-12-15T00:00:00Z') || now >= new Date('2027-01-09T00:00:00Z')) return '';
+  const titles=[['Klaus',2019],['The Polar Express',2004],['David',2025],['The King of Kings',2025],['The Best Christmas Pageant Ever',2024],['Home Alone',1990]];
+  const movies=allMovies();
+  const entries=titles.map(([title,year])=>movies.find(m=>m.title===title&&Number(m.year)===year)).filter(Boolean);
+  if(!entries.length)return '';
+  const status=m=>m.reviewType==='published'?'Published review':m.verdict?'Provisional review':'Research pending';
+  return `<section class="section" aria-labelledby="christmas-directory-title"><div class="container"><div class="section-header"><div><div class="eyebrow">Christmas season</div><h2 id="christmas-directory-title">Christmas film review directory</h2><p>Explore existing movie pages for the season. Review status is shown below; inclusion is not a recommendation or an assurance that screening is complete.</p></div></div><ul class="film-directory">${entries.map(m=>`<li><a href="${esc(moviePath(m))}">${esc(m.title)} (${esc(m.year)})</a> — ${esc(status(m))}</li>`).join('')}</ul></div></section>`;
+}
+
 function home(){
   const curated=curateHome(reviewedItems(),new Date(),homeCuration);
   const recent=curated.recent;
   const reviewed=curated.library;
   return `<section class="hero"><div class="hero-inner"><div class="eyebrow">✣ &nbsp; Faithful discernment for the whole family</div><h1>Stories shape us.<br><em>Choose them wisely.</em></h1><p class="hero-lede">The Orthodox Lens is an independent movie review site for families, written from a Coptic Orthodox Christian perspective. Each review helps parents explore a film’s content, reflect on Scripture, and start a conversation after watching.</p><div class="theme-verse"><span class="theme-verse-ref">PHILIPPIANS 4:8</span><span>${esc(scriptureQuotes["Philippians 4:8"])}</span><small><a href="${esc(scriptureUrl("Philippians 4:8"))}" target="_blank" rel="noopener noreferrer">King James Version (KJV)</a></small></div><form class="hero-search" id="heroSearch"><span class="search-ico">⌕</span><input id="heroInput" placeholder="Search movies, genres, and themes..." aria-label="Search movies" autocomplete="off"><button class="btn gold" type="submit">Explore movies →</button></form><div class="hero-note"><span class="dot"></span> Independent guidance for Christian families</div></div></section>
+  ${christmasReviewDirectory()}
   ${curatedSection('Featured family reviews','Thoughtfully selected approved reviews, refreshed daily.',curated.featured,'Start exploring')}
   ${curatedSection('Film of the week','An edifying selection for your family to explore together.',curated.weekly,'Weekly selection')}
   ${howToUse()}
