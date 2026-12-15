@@ -34499,18 +34499,18 @@
       "movie_id": "film-monster-mia-2026",
       "path": "editorial/stage4-screening-evidence-film-monster-mia-2026.json",
       "blob": "fafc342fb5ce540717a30582bfa385f0f1602338",
-      "edition": "2026 English-language animated feature; BBFC and Common Sense Media support an approximately 82-83 minute release.",
-      "worker_observation": "The detailed guide reports characters flirting, hugging and holding hands, with hearts appearing above heads. It does not identify the characters or establish their identities.",
-      "source_scope": "BBFC establishes the submitted runtime; Common Sense Media supplies the limited relationship observations. No complete transcript or full visual screening was available.",
+      "edition": "2026 English-language animated feature; BBFC records a released 82m23s 2D edition and Common Sense Media rounds the film to 83 minutes.",
+      "worker_observation": "The detailed guide reports flirting, hugging and hand-holding, sometimes with heart symbols. These are neutral relationship visuals; the sources do not establish protected identities, advocacy or harm.",
+      "source_scope": "BBFC supplies an exact released-edition runtime and content classification; Common Sense Media supplies a film-specific relationship-category inventory for the matching rounded runtime. Complete captions and frame-by-frame visual review remain unavailable.",
       "sources": [
-        "https://www.bbfc.co.uk/release/monster-mia-q29sbgvjdglvbjpwwc0xmdi5mzc1",
+        "https://www.bbfc.co.uk/release/monster-mia-q29sbgvjdglvbjpwwc0xmte2ndey",
         "https://www.commonsensemedia.org/movie-reviews/monster-mia"
       ],
-      "checked_url": "https://www.bbfc.co.uk/release/monster-mia-q29sbgvjdglvbjpwwc0xmdi5mzc1",
-      "independent_source_check": "The records support the edition and reported flirting, hugging, hand-holding and heart imagery, but not character identities, frequency or full-film coverage.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Review complete exact-version captions and visuals to identify characters, context, frequency and any additional relationship material."
+      "checked_url": "https://www.bbfc.co.uk/release/monster-mia-q29sbgvjdglvbjpwwc0xmte2ndey",
+      "independent_source_check": "BBFC's 82m23s release and the 83-minute detailed guide align. The guide identifies flirting, hugging, hand-holding and heart imagery but no explicit protected-identity representation; this supports only a scoped provisional descriptive score.",
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Review complete captions and the 82m23s visual master to identify every flirting/affection beat, background pairing and end-credit visual before final clearance."
     },
     {
       "movie_id": "film-paw-patrol-the-dino-movie-2026",
@@ -34819,17 +34819,19 @@
       "movie_id": "film-guardians-of-the-galapagos-2025",
       "path": "editorial/stage4-screening-evidence-film-guardians-of-the-galapagos-2025.json",
       "blob": "52863cc91a8896e2de821d04c1854c699cbd9416",
-      "edition": "2025 English-language documentary; Common Sense Media lists an unrated 73-minute release.",
-      "worker_observation": "A married couple shares a hug and a kiss. The documentary otherwise follows a filmmaking and conservation team. The marital affection is brief factual relationship context and is not treated as harmful.",
-      "source_scope": "One detailed film-specific guide supplies the 73-minute documentary identity and the married-couple hug and kiss. No classification record, complete captions or independent full-feature viewing was available.",
+      "edition": "2025 English-language Disney+ documentary; Disney+ and Apple list 1h12m, while Common Sense Media rounds to 73 minutes.",
+      "worker_observation": "The detailed film-specific guide identifies the relationship content as a married couple sharing a hug and kiss. The documentary otherwise follows the production and conservation team. Ordinary marital affection is neutral context, not harm.",
+      "source_scope": "Disney+ and Apple establish the released 72-minute platform edition; Common Sense Media reviews the 73-minute rounded edition and gives a category-specific relationship inventory. Complete captions and frame-by-frame visual review remain unavailable.",
       "sources": [
+        "https://www.disneyplus.com/browse/entity-e482ef46-c21b-4040-b840-4832f1607bf4",
+        "https://tv.apple.com/us/movie/guardians-of-the-galapagos/umc.cmc.tszh2lwtdnjqy8u105pu1mw4",
         "https://www.commonsensemedia.org/movie-reviews/guardians-of-the-galapagos"
       ],
-      "checked_url": "https://www.commonsensemedia.org/movie-reviews/guardians-of-the-galapagos",
-      "independent_source_check": "The detailed guide supports one married couple sharing a hug and kiss. Marital affection is recorded consistently as relationship context rather than harm.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Review complete captions and visuals for the 73-minute documentary, including crew introductions and closing material, before assigning prominence."
+      "checked_url": "https://www.disneyplus.com/browse/entity-e482ef46-c21b-4040-b840-4832f1607bf4",
+      "independent_source_check": "The platform records and detailed guide independently align on the same 2025 documentary. The guide's relationship category reports only a married couple's brief hug and kiss; this supports a scoped provisional descriptive score, not final full-film clearance.",
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Synchronize complete captions to the released 72-minute Disney+ master and independently inspect crew introductions, background visuals and closing credits before final clearance."
     },
     {
       "movie_id": "film-minions-monsters-2026",
@@ -36730,6 +36732,35 @@
         "https://www.doesthedogdie.com/media/1087255"
       ],
       "remaining_screening_input": "Inspect the 89m59s master visually, especially Dort-Debbie blocking, costumes, crowd scenes and end credits, reconcile alternate cuts, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "film-guardians-of-the-galapagos-2025",
+      "result": "provisional_score_0_supported_for_72m_disneyplus_documentary_guide_scope_final_visual_clearance_open",
+      "version_check": "Disney+ and Apple identify the 2025 documentary at 1h12m; Common Sense Media's 73-minute listing is consistent with rounded runtime.",
+      "scene_evidence_check": "Common Sense Media's film-specific Sex, Romance & Nudity section identifies a married couple sharing a hug and kiss. Disney+'s official synopsis establishes that the human material follows the filmmaking and conservation crew.",
+      "score_check": "Record provisional descriptive score 0 within the released-edition platform and detailed-guide scope. This is not an absence claim beyond that inventory and not final clearance.",
+      "neutrality_check": "The marital hug and kiss are described neutrally; ordinary affection and identity are not treated as harm and the moral verdict is unchanged.",
+      "sources": [
+        "https://www.disneyplus.com/browse/entity-e482ef46-c21b-4040-b840-4832f1607bf4",
+        "https://tv.apple.com/us/movie/guardians-of-the-galapagos/umc.cmc.tszh2lwtdnjqy8u105pu1mw4",
+        "https://www.commonsensemedia.org/movie-reviews/guardians-of-the-galapagos"
+      ],
+      "remaining_screening_input": "Synchronize complete captions to the released 72-minute Disney+ master and independently inspect crew introductions, background visuals and closing credits before final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "film-monster-mia-2026",
+      "result": "provisional_score_0_supported_for_82m23s_released_edition_guide_scope_final_visual_clearance_open",
+      "version_check": "BBFC records an 82m23s 2D release dated 16 October 2026; Common Sense Media lists the same feature at 83 minutes.",
+      "scene_evidence_check": "Common Sense Media's film-specific Sex, Romance & Nudity section reports characters flirting, hugging and holding hands, at times with heart symbols. BBFC does not add sexual-content findings.",
+      "score_check": "Record provisional descriptive score 0 for explicit protected-identity representation within the exact-edition classification and detailed-guide scope. Final dialogue and visual clearance remains open.",
+      "neutrality_check": "Flirting, affection, inclusion themes and identity are kept distinct. Ordinary affection is not harmful and no moral verdict changes.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/monster-mia-q29sbgvjdglvbjpwwc0xmte2ndey",
+        "https://www.commonsensemedia.org/movie-reviews/monster-mia"
+      ],
+      "remaining_screening_input": "Review complete captions and the 82m23s visual master to identify every flirting/affection beat, background pairing and end-credit visual before final clearance."
     }
   ]
 }
