@@ -6047,6 +6047,173 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 53,
+      "date": "2026-12-15",
+      "stage4_batch": "Seven released titles — exact-edition dialogue and relationship-source reconciliation",
+      "films": [
+        {
+          "movie_id": "batch1-2019-klaus",
+          "title": "Klaus",
+          "year": 2019,
+          "edition": "2019 Netflix English-language feature; Netflix identifies the title and English original audio/subtitles, Rotten Tomatoes lists 1h38m, and the Netflix WEB-DL subtitle record runs 01:38:03.",
+          "proposed_score": 0,
+          "observation": "Complete released dialogue and the detailed film-specific guides identify the depicted courtship/marriage between two young members of the feuding families, Jesper and Alva's developing relationship, and Klaus's grief for his late wife Lydia. No direct LGBTQ identity, same-sex romantic relationship, or related dialogue reference was located in that complete dialogue or the guides' relationship coverage.",
+          "rationale": "Provisional descriptive zero within the complete-dialogue and detailed-guide scope. This is not a claim that every background image has been independently cleared, does not infer identity from mannerisms or friendship, and does not change the moral verdict.",
+          "source_scope": "Netflix establishes the 2019 English original and subtitle availability; Rotten Tomatoes establishes the 98-minute release; the indexed Netflix WEB-DL subtitle record covers 01:38:03; the complete transcript and two detailed guides were reviewed for relationship dialogue and scene context. Independent frame-by-frame visual clearance remains open.",
+          "sources": [
+            "https://www.netflix.com/title/80183187",
+            "https://www.rottentomatoes.com/m/klaus",
+            "https://isubtitles.org/klaus/english-subtitles/1535627",
+            "https://transcripts.foreverdreaming.org/viewtopic.php?t=40671",
+            "https://www.commonsensemedia.org/movie-reviews/klaus",
+            "https://www.pluggedin.com/movie-reviews/klaus-2019/"
+          ],
+          "remaining_uncertainty": "Match the catalog copy to the 01:38:03 Netflix WEB-DL subtitle timing, inspect background visuals and credits, and obtain independent final clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "review-theprincessbride-1987",
+          "title": "The Princess Bride",
+          "year": 1987,
+          "edition": "Original 1987 English-language theatrical feature; BBFC records the 1987 2D cinema version at 98m06s. Later 98m39s cinema and 98m03s VOD submissions remain separate editions.",
+          "proposed_score": 0,
+          "observation": "The complete released dialogue and BBFC content advice cover Buttercup and Westley's romance and kisses, Humperdinck's planned marriage to Buttercup, the rushed ceremony, and the grandson's initial objection to kissing. No direct LGBTQ identity, same-sex romantic relationship, or related dialogue reference was located in the complete dialogue or the film-wide sexual-content guidance.",
+          "rationale": "Provisional descriptive zero for the 98m06s theatrical dialogue/content-advice scope. The grandson's reaction to kissing is not treated as an identity signal, and friendship or theatrical performance is not converted into orientation. The moral verdict is unchanged.",
+          "source_scope": "BBFC establishes the original 1987 2D cinema master and describes its sexual content as kissing plus a brief breasts reference. A 98-minute Blu-ray subtitle record and two complete transcript sources cover released dialogue. Background visuals and later edition differences remain outside final clearance.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/the-princess-bride-q29sbgvjdglvbjpwwc0yotq4nzi",
+            "https://isubtitles.org/the-princess-bride/english-subtitles/478936",
+            "https://transcripts.foreverdreaming.org/viewtopic.php?t=143288",
+            "https://imsdb.com/scripts/Princess-Bride%2C-The.html"
+          ],
+          "remaining_uncertainty": "Synchronize the subtitle/transcript dialogue to the 98m06s 1987 cinema master, inspect background visuals, and independently clear the edition before release.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2006-akeelah-and-the-bee",
+          "title": "Akeelah and the Bee",
+          "year": 2006,
+          "edition": "2006 English-language theatrical feature; BBFC records a 112m47s cinema submission and a separate 108m15s home submission. This proposal targets the 112m47s theatrical version.",
+          "proposed_score": 0,
+          "observation": "Complete released dialogue and multiple film-specific guides identify Javier's crush on Akeelah, his cheek kiss, and a joking sexual-harassment remark, while the main relationships concern Akeelah's family, coach, community, and fellow spellers. No direct LGBTQ identity, same-sex romantic relationship, or related dialogue reference was located in the complete dialogue or the guides' relationship coverage.",
+          "rationale": "Provisional descriptive zero within the 112m47s theatrical dialogue and guide scope. The youthful crush is described neutrally; no orientation is inferred for any character and the moral verdict is unchanged.",
+          "source_scope": "BBFC establishes the 112m47s theatrical and 108m15s home submissions. AFI and American Airlines corroborate the 112-minute released feature and English-subtitle availability; a complete transcript and three detailed film-specific guides cover dialogue and relationship scenes. Final visual/background clearance remains open.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/akeelah-and-the-bee-q29sbgvjdglvbjpwwc0znzi4nzg",
+            "https://watch.afi.com/movie/akeelah-and-the-bee",
+            "https://entertainment.aa.com/en/title/akeelah-and-the-bee-2006",
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=akeelah-and-the-bee",
+            "https://www.commonsensemedia.org/movie-reviews/akeelah-and-the-bee",
+            "https://www.pluggedin.com/movie-reviews/akeelahandthebee/",
+            "https://kids-in-mind.com/a/akeelahandthebee.htm"
+          ],
+          "remaining_uncertainty": "Synchronize the complete dialogue to the 112m47s cinema master, compare the 108m15s home version, inspect backgrounds, and obtain independent final clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2002-thelordoftheringsthetwotowers",
+          "title": "The Lord of the Rings: The Two Towers",
+          "year": 2002,
+          "edition": "Original 2002 English-language theatrical feature; BBFC records the 2D cinema version at 179m09s. The extended edition is explicitly excluded.",
+          "proposed_score": 0,
+          "observation": "The theatrical dialogue and film-specific guide identify Aragorn and Arwen's committed relationship, Arwen's choice concerning immortality, and Éowyn's attraction to Aragorn. No direct LGBTQ identity, same-sex romantic relationship, or related dialogue reference was located in the complete theatrical dialogue or the guide's relationship coverage.",
+          "rationale": "Provisional descriptive zero within the 179m09s theatrical dialogue/guide scope. Close friendship, loyalty, and physical care among members of the fellowship are not treated as orientation evidence. The moral verdict is unchanged.",
+          "source_scope": "BBFC fixes the 179m09s theatrical master. A theatrical-cut subtitle record, complete released-dialogue transcript, and detailed film-specific guide cover the relationship dialogue. Extended-edition scenes are excluded; final background visual clearance remains open.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/the-lord-of-the-rings-the-two-towers-q29sbgvjdglvbjpwwc0zndg0ota",
+            "https://www.subtitlecat.com/subs/911/The%20Lord%20of%20The%20Rings%20The%20Two%20Towers%20%282002%29%20Theatrical%20Cut%20%20%5B2160p%20x265%2010bit%20FS88%20Joy%5D.html",
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=lord-of-the-rings-the-two-towers-the",
+            "https://www.commonsensemedia.org/movie-reviews/the-lord-of-the-rings-the-two-towers"
+          ],
+          "remaining_uncertainty": "Synchronize the transcript/subtitles to the 179m09s theatrical master, inspect background visuals, and separately review any extended edition before transferring a score.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2001-monstersinc",
+          "title": "Monsters, Inc.",
+          "year": 2001,
+          "edition": "Original 2001 English-language animated feature; Disney's film page lists 1h35m and the current Disney+ presentation lists 1h33m. This proposal is scoped to the released dialogue common to those original-feature listings, not later shorts or prequels.",
+          "proposed_score": 0,
+          "observation": "Complete released dialogue and film-specific scene sources identify Mike and Celia as a dating couple, including affectionate nicknames, a birthday dinner, conflict, and reconciliation. No direct LGBTQ identity, same-sex romantic relationship, or related dialogue reference was located in the complete dialogue or the detailed relationship-scene sources.",
+          "rationale": "Provisional descriptive zero within the original-feature dialogue and guide scope. Mike and Sulley's friendship and co-parent-like care for Boo are not treated as orientation evidence. The moral verdict is unchanged.",
+          "source_scope": "Disney establishes the original 2001 feature and 1h35m runtime; Disney+ identifies a 1h33m subtitled presentation. A Blu-ray subtitle record runs 1:32:15, and complete transcripts plus title-specific scene sources cover released dialogue. The runtime variance and background visuals require final reconciliation.",
+          "sources": [
+            "https://movies.disney.com/monsters-inc",
+            "https://www.disneyplus.com/browse/entity-3c90b85f-ba5e-4351-be87-e625d5706952",
+            "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=90288",
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=monsters-inc",
+            "https://cdn.hswstatic.com/pdf/how-monsters-inc-works.pdf",
+            "https://iris.unito.it/bitstream/2318/1705174/1/DiNuovoGiacconeValenti_ItalianDubbing-SubtitlingMonstersInc1-6-3-18.pdf#page=9"
+          ],
+          "remaining_uncertainty": "Reconcile the 1h35m, 1h33m and 1:32:15 listings against the catalog master, synchronize captions, inspect background visuals, and obtain independent final clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-2020-overthemoon",
+          "title": "Over the Moon",
+          "year": 2020,
+          "edition": "2020 English-language Netflix animated feature; IFCO records a 95m33s submitted version and Netflix identifies English original audio and subtitles.",
+          "proposed_score": 0,
+          "observation": "Complete Netflix-release dialogue and the detailed guide identify Fei Fei's affectionate married parents, her father's planned remarriage to Mrs. Zhong, and Chang'e's enduring love for Houyi. No direct LGBTQ identity, same-sex romantic relationship, or related dialogue reference was located in the complete dialogue or the guide's relationship coverage.",
+          "rationale": "Provisional descriptive zero within the 95m33s Netflix dialogue/guide scope. Family affection, bereavement, remarriage, and friendship are described consistently without inferring orientation. The moral verdict is unchanged.",
+          "source_scope": "IFCO establishes the 95m33s submitted version; Netflix establishes the 2020 English original and subtitle availability. Netflix WEB-DL subtitle records, complete transcripts, a conformed screenplay, and a detailed film-specific guide cover released dialogue and relationship context. Final frame/background clearance remains open.",
+          "sources": [
+            "https://www.ifco.ie/en/ifco/pages/6D78B26C0044BB59",
+            "https://www.netflix.com/title/80214236",
+            "https://www.subtitlecat.com/subs/223/Over.the.Moon.2020.720p.NF.WEB-DL.DDP5.1.Atmos.x264-MZABI.html",
+            "https://transcripts.foreverdreaming.org/viewtopic.php?t=44421",
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=over-the-moon",
+            "https://thescriptsavant.com/movies/Over_The_Moon.pdf",
+            "https://www.commonsensemedia.org/movie-reviews/over-the-moon"
+          ],
+          "remaining_uncertainty": "Synchronize the transcript/subtitles to the 95m33s IFCO-listed master, inspect background visuals and credits, and obtain independent final clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1993-thesandlot",
+          "title": "The Sandlot",
+          "year": 1993,
+          "edition": "Original 1993 English-language feature; Disney+ lists a 1h41m subtitled presentation and the matching Blu-ray subtitle record lists 101 minutes.",
+          "proposed_score": 0,
+          "observation": "Complete released dialogue and detailed guides identify Squints's deceptive pool rescue and surprise kiss with Wendy, the closing narration that they later marry, and a rival-team insult using 'play ball like a girl.' No direct LGBTQ identity, same-sex romantic relationship, or related dialogue reference was located in the complete dialogue or the guides' relationship coverage.",
+          "rationale": "Provisional descriptive zero within the 101-minute dialogue/guide scope. The surprise kiss is recorded as a consent issue, and the gendered insult is recorded as a stereotype; neither establishes orientation. The moral verdict is unchanged.",
+          "source_scope": "Disney+ establishes a 1h41m subtitled presentation; the Blu-ray subtitle record also lists 101 minutes. A complete transcript, screenplay, AFI catalog entry, director interview, and detailed guide cover the released dialogue and the pool/closing scenes. Final frame/background clearance remains open.",
+          "sources": [
+            "https://www.disneyplus.com/browse/entity-470d2a85-e2df-44f7-87f2-303290b3d008",
+            "https://www.azsubtitles.com/the-sandlot/english-1221060",
+            "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sandlot-the",
+            "https://assets.scriptslug.com/live/pdf/scripts/the-sandlot-1993.pdf#page=63",
+            "https://catalog.afi.com/Catalog/MovieDetails/59650",
+            "https://bluray.highdefdigest.com/news/show/Luke_Hickman/Fun_Stuff/The_Sandlot/HDD_Interviews_The_Sandlot_WriterDirector_David_Mickey_Evans_and_Actor_Daniel_Zacapa/12225",
+            "https://kids-in-mind.com/s/sandlot_1993__112.htm"
+          ],
+          "remaining_uncertainty": "Synchronize the dialogue and ending narration to the 101-minute presentation, inspect background visuals and credits, and obtain independent final clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
@@ -12775,11 +12942,22 @@
             ]
           },
           "lgbtq_screening": {
-            "proposed_score": null,
-            "observation": "Reviewed scenes establish no film-wide prominence score.",
+            "proposed_score": 0,
+            "observation": "Complete released dialogue and the detailed film-specific guides identify the depicted courtship/marriage between two young members of the feuding families, Jesper and Alva's developing relationship, and Klaus's grief for his late wife Lydia. No direct LGBTQ identity, same-sex romantic relationship, or related dialogue reference was located in that complete dialogue or the guides' relationship coverage.",
+            "rationale": "Provisional descriptive zero within the complete-dialogue and detailed-guide scope. This is not a claim that every background image has been independently cleared, does not infer identity from mannerisms or friendship, and does not change the moral verdict.",
+            "edition": "2019 Netflix English-language feature; Netflix identifies the title and English original audio/subtitles, Rotten Tomatoes lists 1h38m, and the Netflix WEB-DL subtitle record runs 01:38:03.",
+            "source_scope": "Netflix establishes the 2019 English original and subtitle availability; Rotten Tomatoes establishes the 98-minute release; the indexed Netflix WEB-DL subtitle record covers 01:38:03; the complete transcript and two detailed guides were reviewed for relationship dialogue and scene context. Independent frame-by-frame visual clearance remains open.",
             "sources": [
+              "https://www.netflix.com/title/80183187",
+              "https://www.rottentomatoes.com/m/klaus",
+              "https://isubtitles.org/klaus/english-subtitles/1535627",
+              "https://transcripts.foreverdreaming.org/viewtopic.php?t=40671",
+              "https://www.commonsensemedia.org/movie-reviews/klaus",
               "https://www.pluggedin.com/movie-reviews/klaus-2019/"
-            ]
+            ],
+            "remaining_uncertainty": "Match the catalog copy to the 01:38:03 Netflix WEB-DL subtitle timing, inspect background visuals and credits, and obtain independent final clearance.",
+            "status": "provisional_source_supported",
+            "verdict_effect": "None; descriptive representation only, no moral verdict change."
           },
           "stage5_status": {
             "scripture": "Romans 12:21",
@@ -18391,12 +18569,22 @@
             ]
           },
           "lgbtq_screening": {
-            "proposed_score": null,
-            "observation": "The release scene guide describes the factory and rescue; it does not inventory dialogue or visual references throughout.",
-            "next_step": "Check dialogue and background visuals throughout the identified release and record scene locations.",
+            "proposed_score": 0,
+            "observation": "Complete released dialogue and film-specific scene sources identify Mike and Celia as a dating couple, including affectionate nicknames, a birthday dinner, conflict, and reconciliation. No direct LGBTQ identity, same-sex romantic relationship, or related dialogue reference was located in the complete dialogue or the detailed relationship-scene sources.",
+            "rationale": "Provisional descriptive zero within the original-feature dialogue and guide scope. Mike and Sulley's friendship and co-parent-like care for Boo are not treated as orientation evidence. The moral verdict is unchanged.",
+            "edition": "Original 2001 English-language animated feature; Disney's film page lists 1h35m and the current Disney+ presentation lists 1h33m. This proposal is scoped to the released dialogue common to those original-feature listings, not later shorts or prequels.",
+            "source_scope": "Disney establishes the original 2001 feature and 1h35m runtime; Disney+ identifies a 1h33m subtitled presentation. A Blu-ray subtitle record runs 1:32:15, and complete transcripts plus title-specific scene sources cover released dialogue. The runtime variance and background visuals require final reconciliation.",
             "sources": [
-              "https://cdn.hswstatic.com/pdf/how-monsters-inc-works.pdf"
-            ]
+              "https://movies.disney.com/monsters-inc",
+              "https://www.disneyplus.com/browse/entity-3c90b85f-ba5e-4351-be87-e625d5706952",
+              "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=90288",
+              "https://www.springfieldspringfield.co.uk/movie_script.php?movie=monsters-inc",
+              "https://cdn.hswstatic.com/pdf/how-monsters-inc-works.pdf",
+              "https://iris.unito.it/bitstream/2318/1705174/1/DiNuovoGiacconeValenti_ItalianDubbing-SubtitlingMonstersInc1-6-3-18.pdf#page=9"
+            ],
+            "remaining_uncertainty": "Reconcile the 1h35m, 1h33m and 1:32:15 listings against the catalog master, synchronize captions, inspect background visuals, and obtain independent final clearance.",
+            "status": "provisional_source_supported",
+            "verdict_effect": "None; descriptive representation only, no moral verdict change."
           },
           "other_open_fields": [],
           "studio_status": "repository_draft_validated_no_authenticated_studio_save"
@@ -19299,13 +19487,20 @@
             ]
           },
           "lgbtq_screening": {
-            "proposed_score": null,
-            "observation": "The cited scene and classification evidence does not establish film-wide prominence.",
-            "next_step": "Screen the 1987 feature in full, logging relevant dialogue, visual context and timecodes before scoring.",
+            "proposed_score": 0,
+            "observation": "The complete released dialogue and BBFC content advice cover Buttercup and Westley's romance and kisses, Humperdinck's planned marriage to Buttercup, the rushed ceremony, and the grandson's initial objection to kissing. No direct LGBTQ identity, same-sex romantic relationship, or related dialogue reference was located in the complete dialogue or the film-wide sexual-content guidance.",
+            "rationale": "Provisional descriptive zero for the 98m06s theatrical dialogue/content-advice scope. The grandson's reaction to kissing is not treated as an identity signal, and friendship or theatrical performance is not converted into orientation. The moral verdict is unchanged.",
+            "edition": "Original 1987 English-language theatrical feature; BBFC records the 1987 2D cinema version at 98m06s. Later 98m39s cinema and 98m03s VOD submissions remain separate editions.",
+            "source_scope": "BBFC establishes the original 1987 2D cinema master and describes its sexual content as kissing plus a brief breasts reference. A 98-minute Blu-ray subtitle record and two complete transcript sources cover released dialogue. Background visuals and later edition differences remain outside final clearance.",
             "sources": [
-              "https://en.wikipedia.org/wiki/The_Princess_Bride_(film)",
-              "https://www.bbfc.co.uk/release/the-princess-bride-q29sbgvjdglvbjpwwc0yotq4nzi"
-            ]
+              "https://www.bbfc.co.uk/release/the-princess-bride-q29sbgvjdglvbjpwwc0yotq4nzi",
+              "https://isubtitles.org/the-princess-bride/english-subtitles/478936",
+              "https://transcripts.foreverdreaming.org/viewtopic.php?t=143288",
+              "https://imsdb.com/scripts/Princess-Bride%2C-The.html"
+            ],
+            "remaining_uncertainty": "Synchronize the subtitle/transcript dialogue to the 98m06s 1987 cinema master, inspect background visuals, and independently clear the edition before release.",
+            "status": "provisional_source_supported",
+            "verdict_effect": "None; descriptive representation only, no moral verdict change."
           },
           "other_open_fields": [],
           "studio_status": "repository_draft_validated_no_authenticated_studio_save"
@@ -20679,12 +20874,23 @@
             ]
           },
           "lgbtq_screening": {
-            "proposed_score": null,
-            "observation": "Guide reviewed; no independent full-cut coverage established. No absence or identity inference.",
-            "next_step": "Verify exact release and full-film relationship content using the same standards for all relationships.",
+            "proposed_score": 0,
+            "observation": "Complete released dialogue and multiple film-specific guides identify Javier's crush on Akeelah, his cheek kiss, and a joking sexual-harassment remark, while the main relationships concern Akeelah's family, coach, community, and fellow spellers. No direct LGBTQ identity, same-sex romantic relationship, or related dialogue reference was located in the complete dialogue or the guides' relationship coverage.",
+            "rationale": "Provisional descriptive zero within the 112m47s theatrical dialogue and guide scope. The youthful crush is described neutrally; no orientation is inferred for any character and the moral verdict is unchanged.",
+            "edition": "2006 English-language theatrical feature; BBFC records a 112m47s cinema submission and a separate 108m15s home submission. This proposal targets the 112m47s theatrical version.",
+            "source_scope": "BBFC establishes the 112m47s theatrical and 108m15s home submissions. AFI and American Airlines corroborate the 112-minute released feature and English-subtitle availability; a complete transcript and three detailed film-specific guides cover dialogue and relationship scenes. Final visual/background clearance remains open.",
             "sources": [
-              "https://www.pluggedin.com/movie-reviews/akeelahandthebee/"
-            ]
+              "https://www.bbfc.co.uk/release/akeelah-and-the-bee-q29sbgvjdglvbjpwwc0znzi4nzg",
+              "https://watch.afi.com/movie/akeelah-and-the-bee",
+              "https://entertainment.aa.com/en/title/akeelah-and-the-bee-2006",
+              "https://www.springfieldspringfield.co.uk/movie_script.php?movie=akeelah-and-the-bee",
+              "https://www.commonsensemedia.org/movie-reviews/akeelah-and-the-bee",
+              "https://www.pluggedin.com/movie-reviews/akeelahandthebee/",
+              "https://kids-in-mind.com/a/akeelahandthebee.htm"
+            ],
+            "remaining_uncertainty": "Synchronize the complete dialogue to the 112m47s cinema master, compare the 108m15s home version, inspect backgrounds, and obtain independent final clearance.",
+            "status": "provisional_source_supported",
+            "verdict_effect": "None; descriptive representation only, no moral verdict change."
           },
           "other_open_fields": [
             "Full-cut verification and remaining theme/category checks; draft proposal is not editorial acceptance."
@@ -22522,8 +22728,23 @@
             ]
           },
           "lgbtq_screening": {
-            "recorded_score": null,
-            "scope": "Film-wide assessment pending exact-release coverage."
+            "proposed_score": 0,
+            "observation": "Complete released dialogue and detailed guides identify Squints's deceptive pool rescue and surprise kiss with Wendy, the closing narration that they later marry, and a rival-team insult using 'play ball like a girl.' No direct LGBTQ identity, same-sex romantic relationship, or related dialogue reference was located in the complete dialogue or the guides' relationship coverage.",
+            "rationale": "Provisional descriptive zero within the 101-minute dialogue/guide scope. The surprise kiss is recorded as a consent issue, and the gendered insult is recorded as a stereotype; neither establishes orientation. The moral verdict is unchanged.",
+            "edition": "Original 1993 English-language feature; Disney+ lists a 1h41m subtitled presentation and the matching Blu-ray subtitle record lists 101 minutes.",
+            "source_scope": "Disney+ establishes a 1h41m subtitled presentation; the Blu-ray subtitle record also lists 101 minutes. A complete transcript, screenplay, AFI catalog entry, director interview, and detailed guide cover the released dialogue and the pool/closing scenes. Final frame/background clearance remains open.",
+            "sources": [
+              "https://www.disneyplus.com/browse/entity-470d2a85-e2df-44f7-87f2-303290b3d008",
+              "https://www.azsubtitles.com/the-sandlot/english-1221060",
+              "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sandlot-the",
+              "https://assets.scriptslug.com/live/pdf/scripts/the-sandlot-1993.pdf#page=63",
+              "https://catalog.afi.com/Catalog/MovieDetails/59650",
+              "https://bluray.highdefdigest.com/news/show/Luke_Hickman/Fun_Stuff/The_Sandlot/HDD_Interviews_The_Sandlot_WriterDirector_David_Mickey_Evans_and_Actor_Daniel_Zacapa/12225",
+              "https://kids-in-mind.com/s/sandlot_1993__112.htm"
+            ],
+            "remaining_uncertainty": "Synchronize the dialogue and ending narration to the 101-minute presentation, inspect background visuals and credits, and obtain independent final clearance.",
+            "status": "provisional_source_supported",
+            "verdict_effect": "None; descriptive representation only, no moral verdict change."
           },
           "studio_status": "repository_proposal_only"
         },
@@ -23160,8 +23381,20 @@
             ]
           },
           "lgbtq_screening": {
-            "recorded_score": null,
-            "scope": "No film-wide conclusion established by the cited scene accounts."
+            "proposed_score": 0,
+            "observation": "The theatrical dialogue and film-specific guide identify Aragorn and Arwen's committed relationship, Arwen's choice concerning immortality, and Éowyn's attraction to Aragorn. No direct LGBTQ identity, same-sex romantic relationship, or related dialogue reference was located in the complete theatrical dialogue or the guide's relationship coverage.",
+            "rationale": "Provisional descriptive zero within the 179m09s theatrical dialogue/guide scope. Close friendship, loyalty, and physical care among members of the fellowship are not treated as orientation evidence. The moral verdict is unchanged.",
+            "edition": "Original 2002 English-language theatrical feature; BBFC records the 2D cinema version at 179m09s. The extended edition is explicitly excluded.",
+            "source_scope": "BBFC fixes the 179m09s theatrical master. A theatrical-cut subtitle record, complete released-dialogue transcript, and detailed film-specific guide cover the relationship dialogue. Extended-edition scenes are excluded; final background visual clearance remains open.",
+            "sources": [
+              "https://www.bbfc.co.uk/release/the-lord-of-the-rings-the-two-towers-q29sbgvjdglvbjpwwc0zndg0ota",
+              "https://www.subtitlecat.com/subs/911/The%20Lord%20of%20The%20Rings%20The%20Two%20Towers%20%282002%29%20Theatrical%20Cut%20%20%5B2160p%20x265%2010bit%20FS88%20Joy%5D.html",
+              "https://www.springfieldspringfield.co.uk/movie_script.php?movie=lord-of-the-rings-the-two-towers-the",
+              "https://www.commonsensemedia.org/movie-reviews/the-lord-of-the-rings-the-two-towers"
+            ],
+            "remaining_uncertainty": "Synchronize the transcript/subtitles to the 179m09s theatrical master, inspect background visuals, and separately review any extended edition before transferring a score.",
+            "status": "provisional_source_supported",
+            "verdict_effect": "None; descriptive representation only, no moral verdict change."
           },
           "studio_status": "repository_proposal_only"
         },
@@ -24787,8 +25020,23 @@
             ]
           },
           "lgbtq_screening": {
-            "recorded_score": null,
-            "scope": "Partial scene accounts only. See the separate screening record where available."
+            "proposed_score": 0,
+            "observation": "Complete Netflix-release dialogue and the detailed guide identify Fei Fei's affectionate married parents, her father's planned remarriage to Mrs. Zhong, and Chang'e's enduring love for Houyi. No direct LGBTQ identity, same-sex romantic relationship, or related dialogue reference was located in the complete dialogue or the guide's relationship coverage.",
+            "rationale": "Provisional descriptive zero within the 95m33s Netflix dialogue/guide scope. Family affection, bereavement, remarriage, and friendship are described consistently without inferring orientation. The moral verdict is unchanged.",
+            "edition": "2020 English-language Netflix animated feature; IFCO records a 95m33s submitted version and Netflix identifies English original audio and subtitles.",
+            "source_scope": "IFCO establishes the 95m33s submitted version; Netflix establishes the 2020 English original and subtitle availability. Netflix WEB-DL subtitle records, complete transcripts, a conformed screenplay, and a detailed film-specific guide cover released dialogue and relationship context. Final frame/background clearance remains open.",
+            "sources": [
+              "https://www.ifco.ie/en/ifco/pages/6D78B26C0044BB59",
+              "https://www.netflix.com/title/80214236",
+              "https://www.subtitlecat.com/subs/223/Over.the.Moon.2020.720p.NF.WEB-DL.DDP5.1.Atmos.x264-MZABI.html",
+              "https://transcripts.foreverdreaming.org/viewtopic.php?t=44421",
+              "https://www.springfieldspringfield.co.uk/movie_script.php?movie=over-the-moon",
+              "https://thescriptsavant.com/movies/Over_The_Moon.pdf",
+              "https://www.commonsensemedia.org/movie-reviews/over-the-moon"
+            ],
+            "remaining_uncertainty": "Synchronize the transcript/subtitles to the 95m33s IFCO-listed master, inspect background visuals and credits, and obtain independent final clearance.",
+            "status": "provisional_source_supported",
+            "verdict_effect": "None; descriptive representation only, no moral verdict change."
           },
           "studio_status": "repository_proposal_only"
         },
@@ -31115,13 +31363,16 @@
       "source_scope": "AFI documents the framing device and romantic resolution. BBFC’s guidance summarizes sexual content for listed UK editions; it does not inventory all background or relationship references.",
       "sources": [
         "https://catalog.afi.com/Film/57788-the-princessbride",
-        "https://www.bbfc.co.uk/release/the-princess-bride-q29sbgvjdglvbjpwwc0yotq4nzi"
+        "https://www.bbfc.co.uk/release/the-princess-bride-q29sbgvjdglvbjpwwc0yotq4nzi",
+        "https://isubtitles.org/the-princess-bride/english-subtitles/478936",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=143288",
+        "https://imsdb.com/scripts/Princess-Bride%2C-The.html"
       ],
       "checked_url": "https://catalog.afi.com/Film/57788-the-princessbride",
-      "independent_source_check": "AFI describes the kiss within a story read by a grandfather. The frame and the romantic encounter serve different purposes.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Match the screening copy to the BBFC edition record, then check other dialogue and background appearances outside the framing and wedding scenes."
+      "independent_source_check": "Provisional descriptive zero for the 98m06s theatrical dialogue/content-advice scope. The grandson's reaction to kissing is not treated as an identity signal, and friendship or theatrical performance is not converted into orientation. The moral verdict is unchanged.",
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Synchronize the subtitle/transcript dialogue to the 98m06s 1987 cinema master, inspect background visuals, and independently clear the edition before release."
     },
     {
       "movie_id": "batch1-2004-the-incredibles",
@@ -31223,13 +31474,18 @@
       "sources": [
         "https://www.highdefdigest.com/news/show/Luke_Hickman/Fun_Stuff/The_Sandlot/HDD_Interviews_The_Sandlot_WriterDirector_David_Mickey_Evans_and_Actor_Daniel_Zacapa/12225",
         "https://kids-in-mind.com/s/sandlot_1993__112.htm",
-        "https://assets.scriptslug.com/live/pdf/scripts/the-sandlot-1993.pdf#page=63"
+        "https://assets.scriptslug.com/live/pdf/scripts/the-sandlot-1993.pdf#page=63",
+        "https://www.disneyplus.com/browse/entity-470d2a85-e2df-44f7-87f2-303290b3d008",
+        "https://www.azsubtitles.com/the-sandlot/english-1221060",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sandlot-the",
+        "https://catalog.afi.com/Catalog/MovieDetails/59650",
+        "https://bluray.highdefdigest.com/news/show/Luke_Hickman/Fun_Stuff/The_Sandlot/HDD_Interviews_The_Sandlot_WriterDirector_David_Mickey_Evans_and_Actor_Daniel_Zacapa/12225"
       ],
       "checked_url": "https://bluray.highdefdigest.com/news/show/Luke_Hickman/Fun_Stuff/The_Sandlot/HDD_Interviews_The_Sandlot_WriterDirector_David_Mickey_Evans_and_Actor_Daniel_Zacapa/12225",
-      "independent_source_check": "The director interview identifies Squints’s feigned emergency as the setup for the surprise kiss. Consent is the relevant conduct question.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Check Wendy’s reaction, the closing narration and the full rival-team exchange in the original feature."
+      "independent_source_check": "Provisional descriptive zero within the 101-minute dialogue/guide scope. The surprise kiss is recorded as a consent issue, and the gendered insult is recorded as a stereotype; neither establishes orientation. The moral verdict is unchanged.",
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Synchronize the dialogue and ending narration to the 101-minute presentation, inspect background visuals and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "catalog-2015-thepeanutsmovie",
@@ -32072,13 +32328,18 @@
       "source_scope": "A scene guide identifies the date; a translation study reproduces their exchange in English and Italian. Neither source is a full visual screening.",
       "sources": [
         "https://cdn.hswstatic.com/pdf/how-monsters-inc-works.pdf#page=3",
-        "https://iris.unito.it/bitstream/2318/1705174/1/DiNuovoGiacconeValenti_ItalianDubbing-SubtitlingMonstersInc1-6-3-18.pdf#page=9"
+        "https://iris.unito.it/bitstream/2318/1705174/1/DiNuovoGiacconeValenti_ItalianDubbing-SubtitlingMonstersInc1-6-3-18.pdf#page=9",
+        "https://movies.disney.com/monsters-inc",
+        "https://www.disneyplus.com/browse/entity-3c90b85f-ba5e-4351-be87-e625d5706952",
+        "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=90288",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=monsters-inc",
+        "https://cdn.hswstatic.com/pdf/how-monsters-inc-works.pdf"
       ],
       "checked_url": "https://cdn.hswstatic.com/pdf/how-monsters-inc-works.pdf#page=3",
-      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Check the English restaurant sequence and distinguish the couple’s nicknames from other characters’ friendly forms of address."
+      "independent_source_check": "Provisional descriptive zero within the original-feature dialogue and guide scope. Mike and Sulley's friendship and co-parent-like care for Boo are not treated as orientation evidence. The moral verdict is unchanged.",
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Reconcile the 1h35m, 1h33m and 1:32:15 listings against the catalog master, synchronize captions, inspect background visuals, and obtain independent final clearance."
     },
     {
       "movie_id": "catalog-2017-the-emoji-movie",
@@ -32481,13 +32742,17 @@
       "source_scope": "Common Sense Media and Plugged In title-specific reviews; no full-film or caption screening.",
       "sources": [
         "https://www.commonsensemedia.org/movie-reviews/klaus",
-        "https://www.pluggedin.com/movie-reviews/klaus-2019/"
+        "https://www.pluggedin.com/movie-reviews/klaus-2019/",
+        "https://www.netflix.com/title/80183187",
+        "https://www.rottentomatoes.com/m/klaus",
+        "https://isubtitles.org/klaus/english-subtitles/1535627",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=40671"
       ],
       "checked_url": "https://www.commonsensemedia.org/movie-reviews/klaus",
-      "independent_source_check": "The guides support the cited courtship, marriage and bereavement context but not a complete screening or absence determination.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Screen the 98-minute Netflix release or complete captions before assigning prominence."
+      "independent_source_check": "Provisional descriptive zero within the complete-dialogue and detailed-guide scope. This is not a claim that every background image has been independently cleared, does not infer identity from mannerisms or friendship, and does not change the moral verdict.",
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Match the catalog copy to the 01:38:03 Netflix WEB-DL subtitle timing, inspect background visuals and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "batch1-2020-soul",
@@ -32668,13 +32933,16 @@
         "https://www.bbfc.co.uk/release/akeelah-and-the-bee-q29sbgvjdglvbjpwwc0znzi4nzg",
         "https://www.commonsensemedia.org/movie-reviews/akeelah-and-the-bee",
         "https://www.pluggedin.com/movie-reviews/akeelahandthebee/",
-        "https://kids-in-mind.com/a/akeelahandthebee.htm"
+        "https://kids-in-mind.com/a/akeelahandthebee.htm",
+        "https://watch.afi.com/movie/akeelah-and-the-bee",
+        "https://entertainment.aa.com/en/title/akeelah-and-the-bee-2006",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=akeelah-and-the-bee"
       ],
       "checked_url": "https://www.bbfc.co.uk/release/akeelah-and-the-bee-q29sbgvjdglvbjpwwc0znzi4nzg",
-      "independent_source_check": "The cited title-specific records support only the observations and edition limits stated in this note. No full-film or complete-caption screening was performed, and source silence is not treated as absence.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Review the 112m47s edition or captions around Javier's party and search the remaining dialogue before assigning prominence."
+      "independent_source_check": "Provisional descriptive zero within the 112m47s theatrical dialogue and guide scope. The youthful crush is described neutrally; no orientation is inferred for any character and the moral verdict is unchanged.",
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Synchronize the complete dialogue to the 112m47s cinema master, compare the 108m15s home version, inspect backgrounds, and obtain independent final clearance."
     },
     {
       "movie_id": "catalog-2010-thechroniclesofnarniathevoyageofthedawntreader",
@@ -33399,13 +33667,15 @@
       "source_scope": "BBFC establishes the 179m9s theatrical version. Common Sense Media identifies the Aragorn-Arwen commitment and a separate attraction between two characters. No extended-edition material, complete captions or full-film playback was reviewed.",
       "sources": [
         "https://www.bbfc.co.uk/release/the-lord-of-the-rings-the-two-towers-q29sbgvjdglvbjpwwc0zndg0ota",
-        "https://www.commonsensemedia.org/movie-reviews/the-lord-of-the-rings-the-two-towers"
+        "https://www.commonsensemedia.org/movie-reviews/the-lord-of-the-rings-the-two-towers",
+        "https://www.subtitlecat.com/subs/911/The%20Lord%20of%20The%20Rings%20The%20Two%20Towers%20%282002%29%20Theatrical%20Cut%20%20%5B2160p%20x265%2010bit%20FS88%20Joy%5D.html",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=lord-of-the-rings-the-two-towers-the"
       ],
       "checked_url": "https://www.bbfc.co.uk/release/the-lord-of-the-rings-the-two-towers-q29sbgvjdglvbjpwwc0zndg0ota",
-      "independent_source_check": "The cited classification record and detailed film-specific guide support the stated edition limits and relationship observations. No complete-caption or full-film screening was performed; source silence is not treated as absence.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Screen the 179m9s theatrical version or complete theatrical captions, count both relationship threads and keep extended-edition scenes separate."
+      "independent_source_check": "Provisional descriptive zero within the 179m09s theatrical dialogue/guide scope. Close friendship, loyalty, and physical care among members of the fellowship are not treated as orientation evidence. The moral verdict is unchanged.",
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Synchronize the transcript/subtitles to the 179m09s theatrical master, inspect background visuals, and separately review any extended edition before transferring a score."
     },
     {
       "movie_id": "catalog-2024-despicableme4",
@@ -33644,13 +33914,18 @@
       "sources": [
         "https://www.ifco.ie/en/ifco/pages/6D78B26C0044BB59",
         "https://www.filmratings.com/search-results/?cn=52610",
-        "https://www.commonsensemedia.org/movie-reviews/over-the-moon"
+        "https://www.commonsensemedia.org/movie-reviews/over-the-moon",
+        "https://www.netflix.com/title/80214236",
+        "https://www.subtitlecat.com/subs/223/Over.the.Moon.2020.720p.NF.WEB-DL.DDP5.1.Atmos.x264-MZABI.html",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=44421",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=over-the-moon",
+        "https://thescriptsavant.com/movies/Over_The_Moon.pdf"
       ],
       "checked_url": "https://www.ifco.ie/en/ifco/pages/6D78B26C0044BB59",
-      "independent_source_check": "The IFCO record and detailed guide support the 95m33s edition, parental affection, planned remarriage and Chang'e-Houyi story. No complete-caption or full-film screening was performed.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Review the complete 95m 33s release and captions for every family, marriage, courtship and attraction reference before assigning any numerical assessment."
+      "independent_source_check": "Provisional descriptive zero within the 95m33s Netflix dialogue/guide scope. Family affection, bereavement, remarriage, and friendship are described consistently without inferring orientation. The moral verdict is unchanged.",
+      "proposed_prominence": 0,
+      "review_status": "source_checked_provisional_score_recorded",
+      "next_action": "Synchronize the transcript/subtitles to the 95m33s IFCO-listed master, inspect background visuals and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "catalog-2019-abominable",
