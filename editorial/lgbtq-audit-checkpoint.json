@@ -5973,6 +5973,80 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 52,
+      "date": "2026-12-15",
+      "stage4_batch": "Original Disney animated features in Towbin et al. Table 1",
+      "films": [
+        {
+          "movie_id": "catalog-1967-thejunglebook",
+          "title": "The Jungle Book",
+          "year": 1967,
+          "edition": "Original animated film, 78 minutes per Disney D23. Excludes live-action adaptations.",
+          "proposed_score": 0,
+          "observation": "Mowgli’s relationships with Baloo and Bagheera involve protection and friendship. The girl at the village catches his attention in the final sequence.",
+          "rationale": "Provisional descriptive zero within the published study's observed relationship-representation scope, corroborated by the official original-feature identity and existing film-specific sources. This is not a claim that every identity reference, joke or background image has been ruled out, and does not assign harm to any identity or alter the moral verdict.",
+          "source_scope": "Towbin et al., Journal of Feminist Family Therapy 15(4), 19–44, DOI 10.1300/J086v15n04_02: Table 1, methods, and results section on same-sex relationships, printed pp. 26–27, 33–34. Researchers coded full movies for interactions, dialogue, songs and visual characterization, with peer review; no formal inter-rater reliability was calculated. PDF text checked; screenshot retrieval was unavailable. The precise playback master was not specified by the study. Official Disney title page and prior scoped evidence retained.",
+          "sources": [
+            "https://www.tandfonline.com/doi/pdf/10.1300/j086v15n04_02#page=9",
+            "https://www.tandfonline.com/doi/pdf/10.1300/j086v15n04_02#page=16",
+            "https://d23.com/a-to-z/jungle-book-the-film/",
+            "https://www.bbfc.co.uk/release/the-jungle-book-q29sbgvjdglvbjpwwc00otg1mda",
+            "https://www.commonsensemedia.org/movie-reviews/the-jungle-book-1967"
+          ],
+          "remaining_uncertainty": "Check dialogue, visual jokes and the village scene in the 78-minute original. Match the exact catalog master to the reviewed release, inspect complete synchronized dialogue and visuals independently, and resolve any other representations or ambiguous scenes before final release clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1990-therescuersdownunder",
+          "title": "The Rescuers Down Under",
+          "year": 1990,
+          "edition": "1990 animated sequel released November 16. D23 lists 74 minutes, conflicting with 77 and 116 in prior notes. No timecodes transferred.",
+          "proposed_score": 0,
+          "observation": "Bernard tries to propose to Bianca, while Jake’s flirting prompts jealousy. The restaurant scene involves a misplaced ring and a misunderstanding.",
+          "rationale": "Provisional descriptive zero within the published study's observed relationship-representation scope, corroborated by the official original-feature identity and existing film-specific sources. This is not a claim that every identity reference, joke or background image has been ruled out, and does not assign harm to any identity or alter the moral verdict.",
+          "source_scope": "Towbin et al., Journal of Feminist Family Therapy 15(4), 19–44, DOI 10.1300/J086v15n04_02: Table 1, methods, and results section on same-sex relationships, printed pp. 26–27, 33–34. Researchers coded full movies for interactions, dialogue, songs and visual characterization, with peer review; no formal inter-rater reliability was calculated. PDF text checked; screenshot retrieval was unavailable. The precise playback master was not specified by the study. Official Disney title page and prior scoped evidence retained.",
+          "sources": [
+            "https://www.tandfonline.com/doi/pdf/10.1300/j086v15n04_02#page=9",
+            "https://www.tandfonline.com/doi/pdf/10.1300/j086v15n04_02#page=16",
+            "https://d23.com/a-to-z/rescuers-down-under-the-film/",
+            "https://movies.disney.com/the-rescuers-down-under",
+            "https://www.commonsensemedia.org/movie-reviews/the-rescuers-down-under",
+            "https://www.imdb.com/title/tt0100477/parentalguide/"
+          ],
+          "remaining_uncertainty": "Identify the catalog file and reconcile its duration against D23 and the guides. Check all proposal scenes and background interactions. Match the exact catalog master to the reviewed release, inspect complete synchronized dialogue and visuals independently, and resolve any other representations or ambiguous scenes before final release clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "catalog-1998-mulan",
+          "title": "Mulan",
+          "year": 1998,
+          "edition": "Disney animated original, June 19, 1998, 87 minutes. Excludes the live-action remake.",
+          "proposed_score": 0,
+          "observation": "Mulan disguises herself to serve in place of her father. Towbin et al. (p. 34) describe her slapping another soldier on the rear and his angry response. Record the unwanted contact and the joke separately. Neither the disguise nor the response establishes a romantic relationship or identity.",
+          "rationale": "Provisional descriptive zero within the published study's observed relationship-representation scope, corroborated by the official original-feature identity and existing film-specific sources. This is not a claim that every identity reference, joke or background image has been ruled out, and does not assign harm to any identity or alter the moral verdict.",
+          "source_scope": "Towbin et al., Journal of Feminist Family Therapy 15(4), 19–44, DOI 10.1300/J086v15n04_02: Table 1, methods, and results section on same-sex relationships, printed pp. 26–27, 33–34. Researchers coded full movies for interactions, dialogue, songs and visual characterization, with peer review; no formal inter-rater reliability was calculated. PDF text checked; screenshot retrieval was unavailable. The precise playback master was not specified by the study. Official Disney title page and prior scoped evidence retained.",
+          "sources": [
+            "https://www.tandfonline.com/doi/pdf/10.1300/j086v15n04_02#page=9",
+            "https://www.tandfonline.com/doi/pdf/10.1300/j086v15n04_02#page=16",
+            "https://movies.disney.com/mulan",
+            "https://intersections.anu.edu.au/issue2/Mulanreview.html",
+            "https://www.rogerebert.com/reviews/mulan-1998"
+          ],
+          "remaining_uncertainty": "Review the camp gag, Shang’s dialogue and the homecoming for any explicit references beyond the study’s relationship measure. Match the exact catalog master to the reviewed release, inspect complete synchronized dialogue and visuals independently, and resolve any other representations or ambiguous scenes before final release clearance.",
+          "verdict_effect": "None; descriptive representation only, no moral verdict change.",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [

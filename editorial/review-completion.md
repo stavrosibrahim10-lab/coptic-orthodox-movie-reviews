@@ -1,6 +1,6 @@
 # Review completion audit
 
-Snapshot refreshed December 14, 2026 on `editorial/stage-4-completion` for draft PR #25.
+Snapshot refreshed December 15, 2026 on `editorial/stage-4-completion` for draft PR #25.
 
 | Check | Films |
 | --- | ---: |
@@ -12,7 +12,7 @@ Snapshot refreshed December 14, 2026 on `editorial/stage-4-completion` for draft
 | Records passing the Studio draft validator | 315 |
 | Records with a source-linked entry in each of six content categories | 315 |
 | Records with one or more open content categories | 0 |
-| Entries without a numeric LGBTQ score in audited files | 32 |
+| Entries without a numeric LGBTQ score in audited files | 29 |
 | Entries with unresolved release screening | 315 |
 | Independently linked screening evidence notes | 315 |
 | Catalog titles without a separate screening evidence file | 0 |
@@ -32,7 +32,7 @@ Canonical reconciliation counts linked evidence records. All 315 have an initial
 
 The Studio draft validator checks required fields and rubric constraints. The content columns show whether the repository links an observation or an explicitly scoped absence in the six categories. They do not certify that reviewers watched every scene. All 315 release-screening entries remain unresolved; linked notes are limited-scope evidence unless exact full-release coverage is separately established.
 
-The numeric-score column distinguishes the new draft, the prior Studio snapshots in PRs [#13](https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/13) and [#14](https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/14), and the [rolling audit](https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/blob/editorial/lgbtq-audit-rolling/editorial/lgbtq-audit-checkpoint.json). Open scores stay open. Earlier Studio saves were recorded by those audits and did not constitute editorial approval.
+The numeric-score column distinguishes the new draft, the prior Studio snapshots in PRs [#13](https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/13) and [#14](https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/14), and the [rolling audit](https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/blob/editorial/stage-4-completion/editorial/lgbtq-audit-checkpoint.json). Open scores stay open. Earlier Studio saves were recorded by those audits and did not constitute editorial approval.
 
 December 11 eighth direct Marvel batch: *Ghost Rider: Spirit of Vengeance* and *Morbius* received provisional 0/5 descriptive prominence assessments. GLAAD's systematic 2012 and 2022 Sony theatrical surveys cover the complete qualifying slates and account for the inclusive titles; these two releases are outside those sets. Existing rear nudity, an implied heterosexual pickup attempt, a Michael/Martine kiss, shirtless presentation and a song lyric remain factual content without identity inference. Coverage moves 158 → 160/315, leaving 155 open; Marvel coverage moves 62 → 64/113, leaving 49 open. All 315 final release-screening entries remain unresolved.
 
@@ -137,3 +137,9 @@ The generated ledger moves from 34/315 recorded and 281 open to 41/315 recorded 
 ## December 14 — five classic Disney provisional assessments
 
 The 1937 *Snow White and the Seven Dwarfs*, 1940 *Pinocchio*, 1950 *Cinderella*, 1995 *Pocahontas*, and 1999 *Tarzan* are expressly included in Towbin et al.'s [published whole-feature thematic analysis](https://doi.org/10.1300/J086v15n04_02). The researchers' methods and aggregate results provide affirmative observational evidence within their relationship-representation scope. The official Disney pages identify the original films. Provisional descriptive assessments are recorded in both synchronized checkpoints; exact-master and independent visual verification remain open. No identity or ordinary affection is classified as harmful, and no moral verdict changes. Numerical coverage: 278 → 283 of 315; 32 remain unverified; all 315 final release checks remain open. PDF text reviewed; screenshot retrieval unavailable. TSV changes follow the generator's rolling-proposal logic; the full generator has not been executed in this environment.
+
+## December 15 — Disney originals and audit reconciliation
+
+Batch 52 adds provisional scores for *The Jungle Book* (1967), *The Rescuers Down Under* (1990) and *Mulan* (1998). [Towbin et al.](https://doi.org/10.1300/J086v15n04_02) list all three in Table 1 and report no same-sex relationships in the sample. The zeroes apply only to that measure. Page 34 separately discusses the camp joke in *Mulan*. Disney’s [D23 entry](https://d23.com/a-to-z/rescuers-down-under-the-film/) lists 74 minutes for the sequel, so its playback copy still needs identification. No verdict or final clearance changed.
+
+The regenerated ledger has 286 numeric entries and 29 unverified scores. The audit now reads both historical batch number fields, restoring 25 missing batch labels. Independent release review remains open for all 315 films.

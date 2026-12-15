@@ -47,8 +47,10 @@ const rollingArg = process.argv.find(arg => arg.startsWith('--rolling='));
     screeningNotes.set(note.movie_id, note);
   }
   for (const batch of rolling.stage4_batches ?? []) {
+    const number = batch.number ?? batch.batch;
+    if (!Number.isInteger(number) || number < 1) throw new Error('Missing or invalid Stage 4 batch number');
     for (const film of batch.films) {
-      stage4.set(film.movie_id, `batch ${batch.number}: ${film.status}`);
+      stage4.set(film.movie_id, `batch ${number}: ${film.status}`);
       if (film.content_categories) {
         stage4Content.set(film.movie_id, {...stage4Content.get(film.movie_id), ...film.content_categories});
       }
