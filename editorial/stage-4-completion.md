@@ -939,3 +939,13 @@ Before requesting Stage 4 acceptance, account for every original queue ID and au
 - Neutrality: ordinary affection, friendship, family bonds, and protected identity are not treated as harmful. No identity or orientation is inferred, and no moral verdict changes.
 - Release gate: these are provisional numerical proposals, not independent final clearance. Background visual review, master synchronization, and owner approval remain open.
 - Still blocked in this worker queue: `film-guardians-of-the-galapagos-2025` needs complete 72-minute captions/visual review; `film-monster-mia-2026` needs character identification plus complete 82m23s captions/visuals; `film-minions-monsters-2026` needs complete 90-minute captions/visuals including the Dort–Debbie thread and credits.
+
+## December 15 independent corroboration — ten provisional numerical records
+
+- Independently checked IDs: `film-david-2025`, `review-thepolarexpress-2004`, `batch1-2019-klaus`, `review-theprincessbride-1987`, `catalog-2006-akeelah-and-the-bee`, `catalog-2002-thelordoftheringsthetwotowers`, `catalog-2001-monstersinc`, `catalog-2020-overthemoon`, `catalog-1993-thesandlot`, `film-minions-monsters-2026`.
+- Numerical changes: **none**; each existing provisional score remained 0.
+- Added evidence: exact-edition classification/platform records, independent theatrical or film-specific visual guides, released dialogue/subtitle records, and—where available—official or trade descriptions of relationship context.
+- David: Angel’s official compilation describes David and Jonathan as friendship, loyalty and brotherhood; the 109/112/115-minute runtime conflict remains open.
+- The Polar Express: BBFC’s 99m50s 2D theatrical record and a theatrical-version independent guide corroborate the provisional dialogue-scope result; 3D and shorter home editions remain separate.
+- Cross-checks: Klaus, The Princess Bride, Akeelah and the Bee, The Two Towers, Monsters, Inc., Over the Moon, The Sandlot, and Minions & Monsters received independent source corroboration without duplicate score writes.
+- Release gate: no record was marked finally cleared. Exact-master synchronization, complete visual/background and credits review, and independent final approval remain open.

@@ -31760,13 +31760,14 @@
         "https://www.bbfc.co.uk/release/the-princess-bride-q29sbgvjdglvbjpwwc0yotq4nzi",
         "https://isubtitles.org/the-princess-bride/english-subtitles/478936",
         "https://transcripts.foreverdreaming.org/viewtopic.php?t=143288",
-        "https://imsdb.com/scripts/Princess-Bride%2C-The.html"
+        "https://imsdb.com/scripts/Princess-Bride%2C-The.html",
+        "https://www.criterion.com/films/29368-the-princess-bride"
       ],
       "checked_url": "https://catalog.afi.com/Film/57788-the-princessbride",
-      "independent_source_check": "Provisional descriptive zero for the 98m06s theatrical dialogue/content-advice scope. The grandson's reaction to kissing is not treated as an identity signal, and friendship or theatrical performance is not converted into orientation. The moral verdict is unchanged.",
+      "independent_source_check": "BBFC's film-specific advice limits sexual content to kissing and a brief breasts reference. AFI and Criterion describe the Buttercup-Westley romance, Humperdinck's intended marriage and the grandfather-grandson frame. Complete dialogue sources reproduce the wedding and kiss discussions. Retain provisional descriptive score 0 for explicit representation in the original theatrical dialogue/content-advice scope. The grandson's dislike of kissing is not treated as identity evidence.",
       "proposed_prominence": 0,
-      "review_status": "source_checked_provisional_score_recorded",
-      "next_action": "Synchronize the subtitle/transcript dialogue to the 98m06s 1987 cinema master, inspect background visuals, and independently clear the edition before release."
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Synchronize the complete dialogue to the 98m06s cinema master, inspect wedding, crowd and background visuals and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "batch1-2004-the-incredibles",
@@ -31873,13 +31874,14 @@
         "https://www.azsubtitles.com/the-sandlot/english-1221060",
         "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sandlot-the",
         "https://catalog.afi.com/Catalog/MovieDetails/59650",
-        "https://bluray.highdefdigest.com/news/show/Luke_Hickman/Fun_Stuff/The_Sandlot/HDD_Interviews_The_Sandlot_WriterDirector_David_Mickey_Evans_and_Actor_Daniel_Zacapa/12225"
+        "https://bluray.highdefdigest.com/news/show/Luke_Hickman/Fun_Stuff/The_Sandlot/HDD_Interviews_The_Sandlot_WriterDirector_David_Mickey_Evans_and_Actor_Daniel_Zacapa/12225",
+        "https://www.bbfc.co.uk/release/the-sandlot-kids-q29sbgvjdglvbjpwwc0yotmynzq"
       ],
       "checked_url": "https://bluray.highdefdigest.com/news/show/Luke_Hickman/Fun_Stuff/The_Sandlot/HDD_Interviews_The_Sandlot_WriterDirector_David_Mickey_Evans_and_Actor_Daniel_Zacapa/12225",
-      "independent_source_check": "Provisional descriptive zero within the 101-minute dialogue/guide scope. The surprise kiss is recorded as a consent issue, and the gendered insult is recorded as a stereotype; neither establishes orientation. The moral verdict is unchanged.",
+      "independent_source_check": "BBFC and Kids-In-Mind independently describe the boys staring at the lifeguard and Squints faking drowning to obtain mouth-to-mouth contact that becomes a kiss. Other sources identify Wendy and Squints's later marriage. The gendered rival-team insult remains a stereotype, not orientation evidence. Retain provisional descriptive score 0 within the 101-minute dialogue and independent visual-guide scope. The deceptive kiss remains a consent issue and does not support identity inference.",
       "proposed_prominence": 0,
-      "review_status": "source_checked_provisional_score_recorded",
-      "next_action": "Synchronize the dialogue and ending narration to the 101-minute presentation, inspect background visuals and credits, and obtain independent final clearance."
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Synchronize the dialogue and ending narration to the 100m59s presentation, inspect pool/background visuals and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "catalog-2015-thepeanutsmovie",
@@ -32738,13 +32740,14 @@
         "https://www.disneyplus.com/browse/entity-3c90b85f-ba5e-4351-be87-e625d5706952",
         "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=90288",
         "https://www.springfieldspringfield.co.uk/movie_script.php?movie=monsters-inc",
-        "https://cdn.hswstatic.com/pdf/how-monsters-inc-works.pdf"
+        "https://cdn.hswstatic.com/pdf/how-monsters-inc-works.pdf",
+        "https://kids-in-mind.com/m/monsters_inc_2001.htm"
       ],
       "checked_url": "https://cdn.hswstatic.com/pdf/how-monsters-inc-works.pdf#page=3",
-      "independent_source_check": "Provisional descriptive zero within the original-feature dialogue and guide scope. Mike and Sulley's friendship and co-parent-like care for Boo are not treated as orientation evidence. The moral verdict is unchanged.",
+      "independent_source_check": "Kids-In-Mind inventories a male and female monster flirting and kissing, repeated affectionate contact, and Mike's plans with his girlfriend. Complete dialogue sources cover Mike and Celia's date and reconciliation. Mike and Sulley's friendship is not treated as romance. Retain provisional descriptive score 0 within the original-feature dialogue and independent visual-guide scope, while preserving the runtime mismatch and final visual review as open.",
       "proposed_prominence": 0,
-      "review_status": "source_checked_provisional_score_recorded",
-      "next_action": "Reconcile the 1h35m, 1h33m and 1:32:15 listings against the catalog master, synchronize captions, inspect background visuals, and obtain independent final clearance."
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Match the catalog master among the 1h35m/1h33m/1h32m records, synchronize captions, inspect backgrounds and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "catalog-2017-the-emoji-movie",
@@ -33151,13 +33154,14 @@
         "https://www.netflix.com/title/80183187",
         "https://www.rottentomatoes.com/m/klaus",
         "https://isubtitles.org/klaus/english-subtitles/1535627",
-        "https://transcripts.foreverdreaming.org/viewtopic.php?t=40671"
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=40671",
+        "https://www.findtowatch.com/parents-guide/klaus/"
       ],
       "checked_url": "https://www.commonsensemedia.org/movie-reviews/klaus",
-      "independent_source_check": "Provisional descriptive zero within the complete-dialogue and detailed-guide scope. This is not a claim that every background image has been independently cleared, does not infer identity from mannerisms or friendship, and does not change the moral verdict.",
+      "independent_source_check": "Two independent detailed guides inventory two male-female courtship/marriage threads, Jesper and Alva's kiss, Klaus's late wife, bathtub nudity and the clock gag. The released transcript covers the dialogue. No direct LGBTQ identity or same-sex romance is established in that reviewed scope. Retain provisional descriptive score 0 within the 98-minute dialogue and detailed scene-guide scope. This is not a claim about every background frame.",
       "proposed_prominence": 0,
-      "review_status": "source_checked_provisional_score_recorded",
-      "next_action": "Match the catalog copy to the 01:38:03 Netflix WEB-DL subtitle timing, inspect background visuals and credits, and obtain independent final clearance."
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Match the catalog copy to 01:38:03, inspect all background characters, wedding scenes, clock imagery and credits, and obtain independent final visual clearance."
     },
     {
       "movie_id": "batch1-2020-soul",
@@ -33346,10 +33350,10 @@
         "https://www.springfieldspringfield.co.uk/movie_script.php?movie=akeelah-and-the-bee"
       ],
       "checked_url": "https://www.bbfc.co.uk/release/akeelah-and-the-bee-q29sbgvjdglvbjpwwc0znzi4nzg",
-      "independent_source_check": "Provisional descriptive zero within the 112m47s theatrical dialogue and guide scope. The youthful crush is described neutrally; no orientation is inferred for any character and the moral verdict is unchanged.",
+      "independent_source_check": "Kids-In-Mind inventories a boy kissing a girl on the cheek, a girl kissing a boy on the cheek, a 'hot' comment and clothing context. Common Sense Media independently describes the cheek kisses and sexual-harassment joke. The complete dialogue covers Javier's crush and the broader family/coaching story. Retain provisional descriptive score 0 for explicit representation within the 112m47s theatrical dialogue and independent visual-guide scope. The shorter home edition remains separate.",
       "proposed_prominence": 0,
-      "review_status": "source_checked_provisional_score_recorded",
-      "next_action": "Synchronize the complete dialogue to the 112m47s cinema master, compare the 108m15s home version, inspect backgrounds, and obtain independent final clearance."
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Synchronize complete dialogue to the 112m47s cinema master, compare the 108m15s home submission, inspect backgrounds and credits, and obtain final independent clearance."
     },
     {
       "movie_id": "catalog-2010-thechroniclesofnarniathevoyageofthedawntreader",
@@ -33657,13 +33661,16 @@
         "https://tv.apple.com/us/movie/the-polar-express/umc.cmc.1uo8voy8hptp3q329p7o74cg5",
         "https://play.google.com/store/movies/details/The_Polar_Express?id=F6vUof1FqUg.P",
         "https://www.springfieldspringfield.co.uk/movie_script.php?movie=polar-express-the",
-        "https://www.bbfc.co.uk/release/the-polar-express-q29sbgvjdglvbjpwwc0znty5ode"
+        "https://www.bbfc.co.uk/release/the-polar-express-q29sbgvjdglvbjpwwc0znty5ode",
+        "https://kids-in-mind.com/p/polarexpress.htm",
+        "https://raisingchildren.net.au/guides/movie-reviews/polar-express",
+        "https://www.subtitlecat.com/subs/65/The%20Polar%20Express%20%282004%29.html"
       ],
       "checked_url": "https://www.commonsensemedia.org/movie-reviews/the-polar-express",
-      "independent_source_check": "The cited title-specific records support only the observations and edition limits stated in this note. No full-film or complete-caption screening was performed, and source silence is not treated as absence.",
+      "independent_source_check": "Kids-In-Mind assigns sexual-content level 0 for the theatrical version; Common Sense Media and Raising Children Network independently report no romance or sexual references. A complete subtitle record and transcript cover the sibling framing, train journey and North Pole dialogue. Retain provisional descriptive score 0 for explicit representation in the 99m50s theatrical dialogue and independent guide scope. The review is not promoted to frame-by-frame clearance.",
       "proposed_prominence": 0,
-      "review_status": "source_checked_provisional_score_recorded",
-      "next_action": "Check children on the train, the North Pole crowd and the bell scene against the 2D master. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Synchronize complete captions to the 99m50s 2D cinema master, inspect the train children, North Pole crowd, backgrounds and credits, and independently clear the exact edition.",
       "provisional_screening_batch": 54
     },
     {
@@ -34088,13 +34095,14 @@
         "https://www.bbfc.co.uk/release/the-lord-of-the-rings-the-two-towers-q29sbgvjdglvbjpwwc0zndg0ota",
         "https://www.commonsensemedia.org/movie-reviews/the-lord-of-the-rings-the-two-towers",
         "https://www.subtitlecat.com/subs/911/The%20Lord%20of%20The%20Rings%20The%20Two%20Towers%20%282002%29%20Theatrical%20Cut%20%20%5B2160p%20x265%2010bit%20FS88%20Joy%5D.html",
-        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=lord-of-the-rings-the-two-towers-the"
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=lord-of-the-rings-the-two-towers-the",
+        "https://kids-in-mind.com/l/lordoftheringsthetwotowers.htm"
       ],
       "checked_url": "https://www.bbfc.co.uk/release/the-lord-of-the-rings-the-two-towers-q29sbgvjdglvbjpwwc0zndg0ota",
-      "independent_source_check": "Provisional descriptive zero within the 179m09s theatrical dialogue/guide scope. Close friendship, loyalty, and physical care among members of the fellowship are not treated as orientation evidence. The moral verdict is unchanged.",
+      "independent_source_check": "Kids-In-Mind inventories male-female kissing and romantic scenes; Common Sense Media identifies Aragorn-Arwen's committed relationship and Éowyn's attraction. Complete theatrical dialogue sources cover those threads. Fellowship, loyalty and caregiving are not converted into romance. Retain provisional descriptive score 0 within the 179m09s theatrical dialogue and independent guide scope. Do not transfer it to the extended edition.",
       "proposed_prominence": 0,
-      "review_status": "source_checked_provisional_score_recorded",
-      "next_action": "Synchronize the transcript/subtitles to the 179m09s theatrical master, inspect background visuals, and separately review any extended edition before transferring a score."
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Synchronize the theatrical subtitles to 179m09s, inspect crowd/background visuals and credits, and separately review the extended edition before any score transfer."
     },
     {
       "movie_id": "catalog-2024-despicableme4",
@@ -34338,13 +34346,16 @@
         "https://www.subtitlecat.com/subs/223/Over.the.Moon.2020.720p.NF.WEB-DL.DDP5.1.Atmos.x264-MZABI.html",
         "https://transcripts.foreverdreaming.org/viewtopic.php?t=44421",
         "https://www.springfieldspringfield.co.uk/movie_script.php?movie=over-the-moon",
-        "https://thescriptsavant.com/movies/Over_The_Moon.pdf"
+        "https://thescriptsavant.com/movies/Over_The_Moon.pdf",
+        "https://kids-in-mind.com/o/over-the-moon-parents-guide-movie-review-rating.htm",
+        "https://childrenandmedia.org.au/movie-reviews/movies/over-the-moon",
+        "https://raisingchildren.net.au/guides/movie-reviews/over-the-moon"
       ],
       "checked_url": "https://www.ifco.ie/en/ifco/pages/6D78B26C0044BB59",
-      "independent_source_check": "Provisional descriptive zero within the 95m33s Netflix dialogue/guide scope. Family affection, bereavement, remarriage, and friendship are described consistently without inferring orientation. The moral verdict is unchanged.",
+      "independent_source_check": "Kids-In-Mind, the Australian Council on Children and the Media, and Raising Children Network independently describe Fei Fei's parents, her father's new relationship, and Chang'e's lost male love Houyi. Complete Netflix dialogue sources cover those relationships. Retain provisional descriptive score 0 within the 95m33s dialogue and independent visual-guide scope. The guides do not replace frame-by-frame clearance.",
       "proposed_prominence": 0,
-      "review_status": "source_checked_provisional_score_recorded",
-      "next_action": "Synchronize the transcript/subtitles to the 95m33s IFCO-listed master, inspect background visuals and credits, and obtain independent final clearance."
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Synchronize complete Netflix dialogue to the 95m33s master, inspect Lunaria crowds, background couples and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "catalog-2019-abominable",
@@ -34454,13 +34465,17 @@
         "https://www.commonsensemedia.org/movie-reviews/david",
         "https://www.springfieldspringfield.co.uk/movie_script.php?movie=david-2025",
         "https://www.bbfc.co.uk/release/david-q29sbgvjdglvbjpwwc0xmte4mze0",
-        "https://www.angel.com/watch/david"
+        "https://www.angel.com/watch/david",
+        "https://support.angel.com/hc/en-us/articles/35521571422487-DAVID-FAQ",
+        "https://www.angel.com/press/david",
+        "https://www.youtube.com/watch?v=qQJW_GBOhkY",
+        "https://kids-in-mind.com/d/david-parents-guide-movie-review-rating.htm"
       ],
       "checked_url": "https://www.angel.com/movies/david",
-      "independent_source_check": "The official, classification and detailed-guide records confirm a material runtime conflict and the guide-scoped no-content report. They do not justify inferring absence across the exact catalog cut.",
+      "independent_source_check": "Angel's official David-and-Jonathan compilation describes the bond as friendship, loyalty, selfless love and brotherhood. Kids-In-Mind records a man and young man embracing while others look alarmed, but does not describe romance. The released dialogue identifies alliance and farewell without an explicit LGBTQ identity or same-sex romance. Retain provisional descriptive score 0 for explicit representation within the released dialogue and independent scene-guide scope. The embrace is not converted into orientation or romance, and the runtime conflict prevents final release clearance.",
       "proposed_prominence": 0,
-      "review_status": "source_checked_provisional_score_recorded",
-      "next_action": "Match the final song and opening to the Angel stream before applying any finding to a different runtime. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Identify the catalog master among the conflicting 109/112/115-minute records, synchronize complete captions, inspect the embrace, opening, final song, backgrounds and credits, and obtain independent final visual clearance.",
       "provisional_screening_batch": 54
     },
     {
@@ -34828,13 +34843,15 @@
         "https://www.commonsensemedia.org/movie-reviews/minions-monsters",
         "https://transcripts.foreverdreaming.org/viewtopic.php?t=252958",
         "https://www.bbfc.co.uk/release/minions-monsters-q29sbgvjdglvbjpwwc0xmteyote3",
-        "https://www.doesthedogdie.com/media/1087255"
+        "https://www.doesthedogdie.com/media/1087255",
+        "https://www.subtitlecat.com/subs/1631/Minions.and.Monsters.2026.1080p.MA.WEB-DL.DDP5.1.Atmos.H.264-BYNDR.eng.html",
+        "https://au.variety.com/2026/film/reviews/minions-and-monsters-film-review-37874/"
       ],
       "checked_url": "https://www.classification.gov.au/titles/minions-monsters",
-      "independent_source_check": "The classification record confirms the 90-minute release, while the detailed guide supports the dating, near-kiss and body-comedy observations. No identity is inferred beyond depicted attraction.",
+      "independent_source_check": "The complete transcript and released WEB-DL subtitle records cover Dort and Debbie dating and Debbie explicitly comparing Dort with other men. Variety independently calls it a romantic subplot pairing Dort with Debbie. A costume/credits report remains visually unverified and is not converted into identity evidence. Retain provisional descriptive score 0 for explicit representation within the 89m59s released-dialogue and independent review scope. Final score clearance remains open because costume, crowd and credit visuals have not been independently reviewed.",
       "proposed_prominence": 0,
-      "review_status": "source_checked_provisional_score_recorded",
-      "next_action": "Check the costume report visually, especially the credits, and reconcile the BBFC cuts. Verify the complete synchronized soundtrack, visuals and credits independently before release.",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Inspect the 89m59s master visually, especially Dort-Debbie blocking, costumes, crowd scenes and end credits, reconcile alternate cuts, and obtain independent final clearance.",
       "provisional_screening_batch": 54
     },
     {
@@ -36541,6 +36558,178 @@
         "https://checkflicks.com/film/x2-parents-guide-age-rating/"
       ],
       "remaining_screening_input": "Synchronize the family sequence to the selected 133m24s theatrical master, compare the shorter home submissions, inspect complete background visuals, and obtain independent final clearance. Do not describe Bobby as LGBTQ without literal film evidence."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "film-david-2025",
+      "result": "provisional_score_0_independently_corroborated_runtime_conflict_and_final_visual_clearance_open",
+      "version_check": "Angel's title page lists 1h49m, its FAQ lists 1h55m, its press page lists 112 minutes, and BBFC records a 109m13s target. The score must remain edition-scoped until the catalog master is matched.",
+      "scene_evidence_check": "Angel's official David-and-Jonathan compilation describes the bond as friendship, loyalty, selfless love and brotherhood. Kids-In-Mind records a man and young man embracing while others look alarmed, but does not describe romance. The released dialogue identifies alliance and farewell without an explicit LGBTQ identity or same-sex romance.",
+      "score_check": "Retain provisional descriptive score 0 for explicit representation within the released dialogue and independent scene-guide scope. The embrace is not converted into orientation or romance, and the runtime conflict prevents final release clearance.",
+      "neutrality_check": "Friendship, loyalty, selfless love and ordinary affection are assessed neutrally. No protected identity is treated as harmful and the moral verdict is unchanged.",
+      "sources": [
+        "https://www.angel.com/movies/david",
+        "https://support.angel.com/hc/en-us/articles/35521571422487-DAVID-FAQ",
+        "https://www.angel.com/press/david",
+        "https://www.bbfc.co.uk/release/david-q29sbgvjdglvbjpwwc0xmte4mze0",
+        "https://www.youtube.com/watch?v=qQJW_GBOhkY",
+        "https://kids-in-mind.com/d/david-parents-guide-movie-review-rating.htm",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=david-2025"
+      ],
+      "remaining_screening_input": "Identify the catalog master among the conflicting 109/112/115-minute records, synchronize complete captions, inspect the embrace, opening, final song, backgrounds and credits, and obtain independent final visual clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "review-thepolarexpress-2004",
+      "result": "provisional_score_0_independently_corroborated_for_99m50s_2d_theatrical_scope_final_visual_clearance_open",
+      "version_check": "BBFC identifies the original 2004 2D cinema version at 99m50s and distinguishes 3D and shorter home versions. Kids-In-Mind states that its review covers the theatrically released version.",
+      "scene_evidence_check": "Kids-In-Mind assigns sexual-content level 0 for the theatrical version; Common Sense Media and Raising Children Network independently report no romance or sexual references. A complete subtitle record and transcript cover the sibling framing, train journey and North Pole dialogue.",
+      "score_check": "Retain provisional descriptive score 0 for explicit representation in the 99m50s theatrical dialogue and independent guide scope. The review is not promoted to frame-by-frame clearance.",
+      "neutrality_check": "Child friendship, family affection and non-romantic hugs are described without identity inference or harm judgment. The moral verdict is unchanged.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-polar-express-q29sbgvjdglvbjpwwc0znty5ode",
+        "https://kids-in-mind.com/p/polarexpress.htm",
+        "https://www.commonsensemedia.org/movie-reviews/the-polar-express",
+        "https://raisingchildren.net.au/guides/movie-reviews/polar-express",
+        "https://www.subtitlecat.com/subs/65/The%20Polar%20Express%20%282004%29.html",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=polar-express-the"
+      ],
+      "remaining_screening_input": "Synchronize complete captions to the 99m50s 2D cinema master, inspect the train children, North Pole crowd, backgrounds and credits, and independently clear the exact edition."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "batch1-2019-klaus",
+      "result": "provisional_score_0_independently_corroborated_for_98_minute_netflix_feature_final_visual_clearance_open",
+      "version_check": "Netflix identifies the 2019 English original; Common Sense Media lists 98 minutes and the Netflix WEB-DL subtitle record runs 01:38:03.",
+      "scene_evidence_check": "Two independent detailed guides inventory two male-female courtship/marriage threads, Jesper and Alva's kiss, Klaus's late wife, bathtub nudity and the clock gag. The released transcript covers the dialogue. No direct LGBTQ identity or same-sex romance is established in that reviewed scope.",
+      "score_check": "Retain provisional descriptive score 0 within the 98-minute dialogue and detailed scene-guide scope. This is not a claim about every background frame.",
+      "neutrality_check": "Marriage, grief, friendship and ordinary affection are described consistently without identity inference. The moral verdict is unchanged.",
+      "sources": [
+        "https://www.netflix.com/title/80183187",
+        "https://www.commonsensemedia.org/movie-reviews/klaus",
+        "https://www.findtowatch.com/parents-guide/klaus/",
+        "https://isubtitles.org/klaus/english-subtitles/1535627",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=40671"
+      ],
+      "remaining_screening_input": "Match the catalog copy to 01:38:03, inspect all background characters, wedding scenes, clock imagery and credits, and obtain independent final visual clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "review-theprincessbride-1987",
+      "result": "provisional_score_0_independently_corroborated_for_98m06s_1987_theatrical_scope_final_visual_clearance_open",
+      "version_check": "BBFC records the original 1987 2D cinema version at 98m06s; Criterion and AFI identify the 1987 feature at 98 minutes.",
+      "scene_evidence_check": "BBFC's film-specific advice limits sexual content to kissing and a brief breasts reference. AFI and Criterion describe the Buttercup-Westley romance, Humperdinck's intended marriage and the grandfather-grandson frame. Complete dialogue sources reproduce the wedding and kiss discussions.",
+      "score_check": "Retain provisional descriptive score 0 for explicit representation in the original theatrical dialogue/content-advice scope. The grandson's dislike of kissing is not treated as identity evidence.",
+      "neutrality_check": "Romance, friendship and family interaction are described without protected-identity inference or harm judgment. The moral verdict is unchanged.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-princess-bride-q29sbgvjdglvbjpwwc0yotq4nzi",
+        "https://www.criterion.com/films/29368-the-princess-bride",
+        "https://catalog.afi.com/Film/57788-the-princessbride",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=143288",
+        "https://imsdb.com/scripts/Princess-Bride%2C-The.html"
+      ],
+      "remaining_screening_input": "Synchronize the complete dialogue to the 98m06s cinema master, inspect wedding, crowd and background visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "catalog-2006-akeelah-and-the-bee",
+      "result": "provisional_score_0_independently_corroborated_for_112m47s_theatrical_scope_final_visual_clearance_open",
+      "version_check": "BBFC records a 112m47s cinema submission and a separate 108m15s home submission. Kids-In-Mind identifies the reviewed feature at 1h52m.",
+      "scene_evidence_check": "Kids-In-Mind inventories a boy kissing a girl on the cheek, a girl kissing a boy on the cheek, a 'hot' comment and clothing context. Common Sense Media independently describes the cheek kisses and sexual-harassment joke. The complete dialogue covers Javier's crush and the broader family/coaching story.",
+      "score_check": "Retain provisional descriptive score 0 for explicit representation within the 112m47s theatrical dialogue and independent visual-guide scope. The shorter home edition remains separate.",
+      "neutrality_check": "Youthful affection and friendship are described consistently without orientation inference or moral-verdict change.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/akeelah-and-the-bee-q29sbgvjdglvbjpwwc0znzi4nzg",
+        "https://kids-in-mind.com/a/akeelahandthebee.htm",
+        "https://www.commonsensemedia.org/movie-reviews/akeelah-and-the-bee",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=akeelah-and-the-bee"
+      ],
+      "remaining_screening_input": "Synchronize complete dialogue to the 112m47s cinema master, compare the 108m15s home submission, inspect backgrounds and credits, and obtain final independent clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "catalog-2002-thelordoftheringsthetwotowers",
+      "result": "provisional_score_0_independently_corroborated_for_179m09s_theatrical_scope_extended_edition_excluded",
+      "version_check": "BBFC records the 2002 theatrical 2D cinema version at 179m09s. The extended edition remains explicitly excluded.",
+      "scene_evidence_check": "Kids-In-Mind inventories male-female kissing and romantic scenes; Common Sense Media identifies Aragorn-Arwen's committed relationship and Éowyn's attraction. Complete theatrical dialogue sources cover those threads. Fellowship, loyalty and caregiving are not converted into romance.",
+      "score_check": "Retain provisional descriptive score 0 within the 179m09s theatrical dialogue and independent guide scope. Do not transfer it to the extended edition.",
+      "neutrality_check": "Romance and close friendship are assessed by the same descriptive standards, without identity inference or harm judgment. The moral verdict is unchanged.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-lord-of-the-rings-the-two-towers-q29sbgvjdglvbjpwwc0zndg0ota",
+        "https://kids-in-mind.com/l/lordoftheringsthetwotowers.htm",
+        "https://www.commonsensemedia.org/movie-reviews/the-lord-of-the-rings-the-two-towers",
+        "https://www.subtitlecat.com/subs/911/The%20Lord%20of%20The%20Rings%20The%20Two%20Towers%20%282002%29%20Theatrical%20Cut%20%20%5B2160p%20x265%2010bit%20FS88%20Joy%5D.html"
+      ],
+      "remaining_screening_input": "Synchronize the theatrical subtitles to 179m09s, inspect crowd/background visuals and credits, and separately review the extended edition before any score transfer."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "catalog-2001-monstersinc",
+      "result": "provisional_score_0_independently_corroborated_for_original_feature_dialogue_scope_runtime_variance_open",
+      "version_check": "Disney lists the original feature at 1h35m, Disney+ at 1h33m, and Kids-In-Mind at 1h32m. The runtime variance remains unresolved.",
+      "scene_evidence_check": "Kids-In-Mind inventories a male and female monster flirting and kissing, repeated affectionate contact, and Mike's plans with his girlfriend. Complete dialogue sources cover Mike and Celia's date and reconciliation. Mike and Sulley's friendship is not treated as romance.",
+      "score_check": "Retain provisional descriptive score 0 within the original-feature dialogue and independent visual-guide scope, while preserving the runtime mismatch and final visual review as open.",
+      "neutrality_check": "Dating, friendship and caregiving are described consistently without orientation inference or moral-verdict change.",
+      "sources": [
+        "https://movies.disney.com/monsters-inc",
+        "https://www.disneyplus.com/browse/entity-3c90b85f-ba5e-4351-be87-e625d5706952",
+        "https://kids-in-mind.com/m/monsters_inc_2001.htm",
+        "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=90288",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=monsters-inc"
+      ],
+      "remaining_screening_input": "Match the catalog master among the 1h35m/1h33m/1h32m records, synchronize captions, inspect backgrounds and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "catalog-2020-overthemoon",
+      "result": "provisional_score_0_independently_corroborated_for_95m33s_netflix_feature_final_visual_clearance_open",
+      "version_check": "IFCO records a 95m33s submitted version; Netflix and Apple identify the 2020 English-language feature at approximately 95 minutes.",
+      "scene_evidence_check": "Kids-In-Mind, the Australian Council on Children and the Media, and Raising Children Network independently describe Fei Fei's parents, her father's new relationship, and Chang'e's lost male love Houyi. Complete Netflix dialogue sources cover those relationships.",
+      "score_check": "Retain provisional descriptive score 0 within the 95m33s dialogue and independent visual-guide scope. The guides do not replace frame-by-frame clearance.",
+      "neutrality_check": "Marriage, bereavement, remarriage and ordinary affection are described neutrally without identity inference or moral-verdict change.",
+      "sources": [
+        "https://www.ifco.ie/en/ifco/pages/6D78B26C0044BB59",
+        "https://www.netflix.com/title/80214236",
+        "https://kids-in-mind.com/o/over-the-moon-parents-guide-movie-review-rating.htm",
+        "https://childrenandmedia.org.au/movie-reviews/movies/over-the-moon",
+        "https://raisingchildren.net.au/guides/movie-reviews/over-the-moon",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=44421"
+      ],
+      "remaining_screening_input": "Synchronize complete Netflix dialogue to the 95m33s master, inspect Lunaria crowds, background couples and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "catalog-1993-thesandlot",
+      "result": "provisional_score_0_independently_corroborated_for_100m59s_theatrical_scope_final_visual_clearance_open",
+      "version_check": "BBFC records a 100m59s 2D presentation; Disney+ and the subtitle record list 1h41m/101 minutes.",
+      "scene_evidence_check": "BBFC and Kids-In-Mind independently describe the boys staring at the lifeguard and Squints faking drowning to obtain mouth-to-mouth contact that becomes a kiss. Other sources identify Wendy and Squints's later marriage. The gendered rival-team insult remains a stereotype, not orientation evidence.",
+      "score_check": "Retain provisional descriptive score 0 within the 101-minute dialogue and independent visual-guide scope. The deceptive kiss remains a consent issue and does not support identity inference.",
+      "neutrality_check": "Attraction, consent, friendship and stereotypes are kept distinct. No protected identity is treated as harmful and the moral verdict is unchanged.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-sandlot-kids-q29sbgvjdglvbjpwwc0yotmynzq",
+        "https://kids-in-mind.com/s/sandlot_1993__112.htm",
+        "https://www.disneyplus.com/browse/entity-470d2a85-e2df-44f7-87f2-303290b3d008",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sandlot-the"
+      ],
+      "remaining_screening_input": "Synchronize the dialogue and ending narration to the 100m59s presentation, inspect pool/background visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "film-minions-monsters-2026",
+      "result": "provisional_score_0_independently_corroborated_for_89m59s_2d_dialogue_scope_costume_and_credits_visual_check_open",
+      "version_check": "BBFC records an 89m59s 2D presentation; Australian Classification and Common Sense Media round the release to 90 minutes.",
+      "scene_evidence_check": "The complete transcript and released WEB-DL subtitle records cover Dort and Debbie dating and Debbie explicitly comparing Dort with other men. Variety independently calls it a romantic subplot pairing Dort with Debbie. A costume/credits report remains visually unverified and is not converted into identity evidence.",
+      "score_check": "Retain provisional descriptive score 0 for explicit representation within the 89m59s released-dialogue and independent review scope. Final score clearance remains open because costume, crowd and credit visuals have not been independently reviewed.",
+      "neutrality_check": "Dating, costume, body comedy and identity are kept separate. Clothing alone does not establish identity, ordinary affection is not harmful, and the moral verdict is unchanged.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/minions-monsters-q29sbgvjdglvbjpwwc0xmteyote3",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=252958",
+        "https://www.subtitlecat.com/subs/1631/Minions.and.Monsters.2026.1080p.MA.WEB-DL.DDP5.1.Atmos.H.264-BYNDR.eng.html",
+        "https://au.variety.com/2026/film/reviews/minions-and-monsters-film-review-37874/",
+        "https://www.commonsensemedia.org/movie-reviews/minions-monsters",
+        "https://www.doesthedogdie.com/media/1087255"
+      ],
+      "remaining_screening_input": "Inspect the 89m59s master visually, especially Dort-Debbie blocking, costumes, crowd scenes and end credits, reconcile alternate cuts, and obtain independent final clearance."
     }
   ]
 }
