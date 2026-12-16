@@ -7,10 +7,15 @@ function hash(s){let h=2166136261;for(const c of s){h=Math.imul(h^c.charCodeAt(0
 export function eligible(m){return m.reviewType==='published'&&m.editorialStatus==='published'&&m.theologicalApproval==='approved'&&['edifying','neutral','destructive'].includes(m.verdict)}
 function easternDay(now){const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now);const get=k=>Number(parts.find(p=>p.type===k).value);return Date.UTC(get('year'),get('month')-1,get('day'))/dayMs}
 function orthodoxEaster(y){const a=y%4,b=y%7,c=y%19,d=(19*c+15)%30,e=(2*a+4*b-d+34)%7;const n=d+e+114;return Date.UTC(y,Math.floor(n/31)-1,n%31+1+13)/dayMs}
+// The Christmas directory and Browse promotion share the same Eastern cutoff.
+export function showChristmasPromotion(now=new Date()){
+ const day=easternDay(now);
+ return day<=Date.UTC(2027,0,10)/dayMs && now>=new Date('2026-12-15T00:00:00Z');
+}
 export function seasonFor(now=new Date()){
  const day=easternDay(now),y=new Date(day*dayMs).getUTCFullYear(),date=(m,d)=>Date.UTC(y,m-1,d)/dayMs,easter=orthodoxEaster(y);
  if(day>=date(11,25)||day<date(1,7))return {title:'Stories for the Nativity Fast',themes:/humility|generosity|incarnation|charity|giving|hope/i};
- if(day>=date(1,7)&&day<=date(1,19))return {title:'Stories of Nativity and hope',themes:/hope|joy|family|faith/i};
+ if(day>=date(1,7)&&day<=date(1,10))return {title:'Stories of Nativity and hope',themes:/hope|joy|family|faith/i};
  if(day>=easter-7&&day<easter)return {title:'Stories for Holy Week',themes:/sacrifice|love|redemption|forgiveness/i};
  if(day>=easter-55&&day<easter-7)return {title:'Stories for Great Lent',themes:/repentance|forgiveness|self.control|humility/i};
  if(day>=easter&&day<easter+50)return {title:'Stories for the Holy Fifty Days',themes:/resurrection|hope|new life|joy/i};
