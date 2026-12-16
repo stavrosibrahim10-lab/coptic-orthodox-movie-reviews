@@ -6,8 +6,8 @@ import {isChristmasMovie,withChristmasReading} from '../public/christmas.js';
 import {scriptureQuotes,isCatenaUrl} from '../public/scripture-quotes.js';
 const library=vm.runInNewContext(readFileSync(new URL('../public/seed-reviews.js',import.meta.url),'utf8')+'\n;seedReviews');
 const films=library.filter(isChristmasMovie);
-test('eight Christmas reviews have distinct sourced scenes, Scripture and Catena readings',()=>{
-  assert.equal(films.length,8);
+test('ten Christmas reviews have distinct sourced scenes, Scripture and Catena readings',()=>{
+  assert.equal(films.length,10);
   const titles=new Set();
   for(const film of films){
     const next=withChristmasReading(film,library);
@@ -20,7 +20,7 @@ test('eight Christmas reviews have distinct sourced scenes, Scripture and Catena
     assert.equal(next.verdict,film.verdict);
     assert.equal(next.age,film.age);
   }
-  assert.equal(titles.size,8);
+  assert.equal(titles.size,10);
 });
 test('preserve edits, intentional removals and published movie IDs',()=>{
   const id=films[0].id;
@@ -31,4 +31,17 @@ test('preserve edits, intentional removals and published movie IDs',()=>{
   assert.deepEqual(withChristmasReading(removed,library),removed);
   const unrelated={id:'other'};
   assert.equal(withChristmasReading(unrelated,library),unrelated);
+});
+
+test('both seasonal additions have a family question and the correct film source',()=>{
+  for(const [id,ref,slug] of [
+    ['film-david-2025','1 Samuel 16:7','david-2025'],
+    ['film-king-of-kings','Luke 2:7','king-of-kings-2025']
+  ]){
+    const film=films.find(m=>m.id===id);
+    const [reading]=withChristmasReading(film,library).biblicalParallels;
+    assert.equal(reading.scriptureReference,ref);
+    assert.match(reading.reflection,/\?$/);
+    assert.equal(reading.sourceUrl,'https://www.pluggedin.com/movie-reviews/'+slug+'/');
+  }
 });
