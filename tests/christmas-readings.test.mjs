@@ -1,0 +1,34 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import {readFileSync} from 'node:fs';
+import vm from 'node:vm';
+import {isChristmasMovie,withChristmasReading} from '../public/christmas.js';
+import {scriptureQuotes,isCatenaUrl} from '../public/scripture-quotes.js';
+const library=vm.runInNewContext(readFileSync(new URL('../public/seed-reviews.js',import.meta.url),'utf8')+'\n;seedReviews');
+const films=library.filter(isChristmasMovie);
+test('eight Christmas reviews have distinct sourced scenes, Scripture and Catena readings',()=>{
+  assert.equal(films.length,8);
+  const titles=new Set();
+  for(const film of films){
+    const next=withChristmasReading(film,library);
+    const [p]=next.biblicalParallels;
+    titles.add(p.title);
+    assert.ok(scriptureQuotes[p.scriptureReference.replaceAll('–','-')],film.title);
+    assert.ok(isCatenaUrl(next.patristic.url),film.title);
+    assert.ok(p.filmMoment.length>15 && p.reflection.length>100);
+    assert.equal(new URL(p.sourceUrl).protocol,'https:');
+    assert.equal(next.verdict,film.verdict);
+    assert.equal(next.age,film.age);
+  }
+  assert.equal(titles.size,8);
+});
+test('preserve edits, intentional removals and published movie IDs',()=>{
+  const id=films[0].id;
+  const edited={id:'legacy',contentEvidenceId:id,biblicalParallels:[{title:'Editor text'}],patristic:null};
+  assert.ok(isChristmasMovie(edited));
+  assert.deepEqual(withChristmasReading(edited,library),edited);
+  const removed={...edited,biblicalParallels:[]};
+  assert.deepEqual(withChristmasReading(removed,library),removed);
+  const unrelated={id:'other'};
+  assert.equal(withChristmasReading(unrelated,library),unrelated);
+});

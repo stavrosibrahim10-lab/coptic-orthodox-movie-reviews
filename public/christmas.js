@@ -1,0 +1,49 @@
+// Each source documents the film scene. The reflection is editorial commentary.
+const entries = [
+  ['batch1-2017-the-star','the-star-2017','An unlikely witness','Luke 2:1–20',
+    'Bo and his animal friends try to protect Mary on the road to Bethlehem.',
+    'Luke gives the shepherds a task that children can share. They hear the news, go to the manger and tell others what they have seen. Read the passage aloud and let a child tell it again from a shepherd’s point of view. Which details belong to Luke, and which did the filmmakers imagine?'],
+  ['catalog-2023-thejourneytobethlehem','journey-to-bethlehem-2023','Joseph’s quiet obedience','Matthew 1:18–25',
+    'The musical imagines Joseph as an aspiring inventor whose plans change when he learns that Mary is expecting a child.',
+    'Matthew records no speech from Joseph here. We learn what he believes by watching what he does when he wakes up. He takes Mary into his home and gives the Child the name Jesus. What could someone learn about our faith by watching how we care for the people in our home?'],
+  ['review-thebestchristmaspageantever-2024','best-christmas-pageant-ever-2024','Who gets to play Mary?','James 2:1–4',
+    'Imogene Herdman takes the role of Mary, a part the other children have come to expect Alice to play.',
+    'St. James asks us to notice where we seat a stranger. A parish can do something similar when the same children always get the parts and newcomers have to watch. Who might want to help with the Nativity celebration this year? Think of a way to invite them that gives them a real choice.',
+    'Homily 79 on Matthew'],
+  ['batch1-2019-klaus','klaus-2019','A gift no one sees','Matthew 6:3–4',
+    'Jesper needs children to send letters to meet his quota. As he delivers toys with Klaus, he starts to care about the children receiving them.',
+    'Jesper could count every letter. He could never count what a gift meant to a child. Christ asks us to give in secret, where only our Father sees the whole story. Choose one kindness your family can do quietly this week. Can you leave the thank-you out of the plan?',
+    'Homily 49 on Matthew'],
+  ['catalog-2018-thegrinch','dr-seuss-the-grinch-2018','What remains when the gifts are gone?','Luke 12:15',
+    'The Grinch takes the presents and decorations, yet the Whos still gather to sing on Christmas morning.',
+    'Christ warns that possessions cannot measure a life. The voices the Grinch hears give him a chance to discover what his neighbors treasure. If our presents disappeared tonight, what would we still come together to celebrate at the Nativity Liturgy?',
+    'Homily 49 on Matthew'],
+  ['review-thepolarexpress-2004','polarexpress','What the shepherds heard','Luke 2:11',
+    'A boy boards a train for the North Pole with a question about whether Santa is real.',
+    'The boy wants to know whether a story he has heard is true. In Bethlehem the angel gives the shepherds a particular piece of news and a place to look. Read the next verse together. Why might the Lord of all choose a feeding trough as the sign by which people would recognize Him?'],
+  ['catalog-1990-homealone','home-alone-1990','Listening past a rumor','John 7:24',
+    'Kevin has heard frightening stories about his neighbor Marley. In church he finally sits beside him and listens to him.',
+    'Kevin has been looking at Marley through someone else’s story. In the quiet of the church, the man can speak for himself. Christ calls us to judge rightly. When a classmate repeats an unkind story, what could we say that would give the person being discussed a fair hearing?',
+    'Homily 79 on Matthew'],
+  ['catalog-1992-homealone2lostinnewyork','home-alone-2-lost-in-new-york-1992','Who helped whom?','Luke 10:33–37',
+    'The woman Kevin fears in Central Park frees his trapped foot. Later, Kevin listens as she tells him how hard it has become to trust anyone.',
+    'At the end of the parable, Jesus asks which traveler became a neighbor. Look at who stops first in the park. The woman gives Kevin help when he needs it, and he offers her his attention. When we bring a gift to someone at Christmas, how can we make time to receive what they have to give?',
+    'Homily 79 on Matthew']
+];
+const collection=new Map(entries.map(([id,slug,title,scriptureReference,scene,reflection,work])=>[
+  id,{work,parallel:{title,filmMoment:scene,scriptureReference,reflection,sourceUrl:'https://www.pluggedin.com/movie-reviews/'+slug+'/'}}
+]));
+const entryFor = movie=>collection.get(movie.contentEvidenceId)||collection.get(movie.id);
+export const isChristmasMovie=movie=>!!entryFor(movie);
+export function withChristmasReading(movie,library){
+  const entry=entryFor(movie);
+  if(!entry)return movie;
+  const next={...movie};
+  // An empty array is an explicit editorial choice to remove the suggested reading.
+  if(movie.biblicalParallels===undefined)next.biblicalParallels=[{...entry.parallel}];
+  if(entry.work && movie.patristic===undefined){
+    const source=library.find(r=>r.patristic?.work===entry.work);
+    if(source)next.patristic={...source.patristic};
+  }
+  return next;
+}

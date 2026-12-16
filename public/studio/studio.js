@@ -1,3 +1,4 @@
+import {withChristmasReading} from '../christmas.js';
 import {marvelReviews, marvelEvidenceById} from '../marvel-reviews.js';
 import {badges,verificationLevel} from '../verification.js';
 import {movieOpportunities,audienceSignals} from './overview-insights.js';
@@ -281,6 +282,7 @@ async function openFilm(id){
   if(!id)return;try{
     let data;if(S.demo){const r=studioSeedReviews.find(x=>x.id===id);if(!r)throw Error('Movie missing from preview data');data={row:{movie_id:r.id,title:r.title,release_year:r.year,revision:1,workflow:'draft',draft:JSON.parse(JSON.stringify(r)),published:null},issues:issues(id),history:[]};}
     else data=await api('item',{id});
+    if(data.row.draft)data.row.draft=withChristmasReading(data.row.draft,seedReviews);
     S.selected=data;S.tab='review';S.notice=null;render();
   }catch(e){note(e.message,'bad')}
 }
