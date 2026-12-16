@@ -1,3 +1,5 @@
+import {verificationOverrides,setVerification} from './_shared/verification.mjs';
+import {verificationLevel} from '../../public/verification.js';
 import {readSettings,saveSettings,trendingIds} from './_shared/home-curation.mjs';
 import {newsletterSnapshot} from './_shared/newsletter-dashboard.mjs';
 import {catalogFilmKey, marvelCatalog} from '../../public/marvel-catalog.js';
@@ -105,7 +107,7 @@ function ensureDraftIdentity(b,row){
   if(!r||r.id!==row.movie_id||r.title!==row.title||Number(r.year)!==row.release_year)throw new ApiError('Movie title, year and canonical ID cannot be changed here');
   return validateReview(r);
 }
-async function getItem(id){const row=await movie(id);const [issues,history]=await Promise.all([issuesFor(id),rows('studio_revisions',{where:{movie_id:'eq.'+id},select:'id,revision,action,actor_id,created_at',order:'created_at.desc',limit:40})]);return {row,issues,history};}
+async function getItem(id){const row=await movie(id);const [overrides,issues,history]=await Promise.all([verificationOverrides(id).catch(()=>null),issuesFor(id),rows('studio_revisions',{where:{movie_id:'eq.'+id},select:'id,revision,action,actor_id,created_at',order:'created_at.desc',limit:40})]);return {row,issues,history,verification:overrides===null?null:verificationLevel(id,overrides)};}
 async function actionReview(action,b,actor,role){
   const id=normalizeId(b.movie_id);if(!id)throw new ApiError('Movie id required');
   const row=await movie(id);const expected=Number(b.revision);
@@ -257,6 +259,13 @@ export default async function handler(req){
     }
     if(method!=='POST')throw new ApiError('Unknown API action',404);
     if(['save','approve_facts','approve_age','approve_spiritual','publish','rollback'].includes(action))return reply(await actionReview(action,b,actor,role));
+    if(action==='set_verification'){
+      if(role!=='owner')throw new ApiError('Only the owner can change public badges',403);
+      const id=normalizeId(b.movie_id);
+      if(!id || id!==b.movie_id)throw new ApiError('Invalid movie ID');
+      await movie(id);
+      return reply(await setVerification(id,b.level,actor));
+    }
     if(action==='issue')return reply(await changeIssue(b,actor,role));
     if(action==='lgbtq_initialize')return reply(await initializeLgbtqBatch(b,actor,role));
     if(action==='ai'){assertMember(role,'save');return reply(await aiDraft(b));}
