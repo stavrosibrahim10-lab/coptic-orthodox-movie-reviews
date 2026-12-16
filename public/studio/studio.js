@@ -1,3 +1,4 @@
+import {badges,verificationLevel} from '../verification.js';
 import {movieOpportunities,audienceSignals} from './overview-insights.js';
 let overviewSequence=0;
 import {marvelCatalog} from '../marvel-catalog.js';
@@ -181,6 +182,25 @@ function parallelEditor(p={},i=0,canWrite=true){
  ${field('Film-specific supporting source URL (HTTPS)','parallelSource'+i,p.sourceUrl,'text','parallel-source')}
  </article>`;
 }
+function verificationPanel(selected){
+  const level=S.demo?verificationLevel(selected.row.movie_id):selected.verification;
+  const writable=!S.demo && S.role==='owner' && level!=null;
+  const options={none:'No public badge',...badges};
+  return `<section class="box" style="margin-bottom:18px">
+    <div class="title-row"><h2>Public verification badge</h2>
+      <span id="badgeStatus" role="status" class="muted tiny">${level==null?'Unavailable · reopen to retry':h(options[level])}</span>
+    </div>
+    <p class="note">Choose Independently Verified after an independent evidence check, or Personally Screened after watching the full film. This badge is separate from the verdict and publication status.</p>
+    <div class="title-row" style="gap:12px;flex-wrap:wrap">
+      <label for="verificationLevel">Movie badge</label>
+      <select id="verificationLevel" class="control" style="width:auto;max-width:100%" ${writable?'':'disabled'}>
+        ${Object.entries(options).map(([key,name])=>`<option value="${key}" ${key===level?'selected':''}>${h(name)}</option>`).join('')}
+      </select>
+      ${writable?smallBtn('Save badge','save-badge','','primary'):''}
+    </div>
+    <p class="muted tiny">${writable?'Saving updates the public badge immediately. Draft text and approvals stay unchanged.':'Only the owner can change public badges.'}</p>
+  </section>`;
+}
 function reviewEditor(){
  const selected=S.selected;if(!selected)return overview();
  const r=withLgbtqTheme(selected.workingDraft||selected.row.draft||{});const meta=selected.row;const issuesList=selected.issues||[];
@@ -191,6 +211,7 @@ function reviewEditor(){
  return header('Review: '+h(meta.title),`${meta.release_year} · ${h(meta.movie_id)} · Revision ${meta.revision}`,
      `${smallBtn('← Back to queue','nav','data-tab="queue"')}${smallBtn('Open public page','public-review',`data-id="${h(meta.movie_id)}"`)}`)+
  `<div class="stats-grid" style="margin-bottom:18px">${stat('Approval checkpoints',`${approvedCount} / 3`,'Facts · Age · Spiritual')}${stat('Open issues',issuesList.filter(i=>i.state==='open').length,'Each requires resolution or waiver')}${stat('Draft revision',meta.revision,`Updated ${meta.updated_at?new Date(meta.updated_at).toLocaleDateString():'on import'}`)}${stat('Public version',meta.published?'Exists':'Not yet published',meta.published_at?new Date(meta.published_at).toLocaleDateString():'Current site still shows provisional seed')}</div>
+ ${verificationPanel(selected)}
  <div class="review-layout"><div><section class="box"><div class="title-row"><h2>Edit review</h2>${stateChip(meta.workflow)}</div><div class="callout" style="margin-bottom:20px">Edits invalidate all three earlier approvals. Save first, then review and approve the updated text. Movie identity is locked to keep the Stage 3 content guide attached to the correct title.</div>
  <div class="review-fields"><div class="field"><label>Spiritual verdict</label><select id="fVerdict" class="control" ${canWrite?'':'disabled'}>${!r.verdict?'<option value="" selected disabled>Choose a verdict</option>':''}${[['edifying','Edifying'],['neutral','Neutral'],['destructive','Destructive to Spiritual Wellness']].map(([x,label])=>`<option value="${x}" ${r.verdict===x?'selected':''}>${label}</option>`).join('')}</select></div><div class="field"><label>Suggested viewing age (independent)</label><select id="fAge" class="control" ${canWrite?'':'disabled'}>${!r.age?'<option value="" selected disabled>Choose an age recommendation</option>':''}${options(['All Ages','7+','10+','13+','16+','18+','Not Recommended'],r.age)}</select></div>
  ${field('Why this spiritual verdict?','fVerdictReason',r.verdictRationale,'textarea','full')}${field('Why this age? Explain violence, language, sexual content, fear, maturity.','fAgeReason',r.ageRationale,'textarea','full')}${field('Spiritual reflection','fReflection',r.reflection,'textarea','full')}${field('Scripture references (one per line)','fScripture',(r.scripture||[]).join('\n'),'textarea','full')}${field('Five family discussion questions (one per line)','fQuestions',(r.questions||[]).join('\n'),'textarea','full')}</div>
@@ -289,6 +310,22 @@ async function reloadAfterUpdate(id){await bootstrap();await openFilm(id);note('
 async function post(action,data){return api(action,data,'POST')}
 function saveFile(filename,value){const blob=new Blob([JSON.stringify(value,null,2)],{type:'application/json'});const a=document.createElement('a');const url=URL.createObjectURL(blob);a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000)}
 async function handle(action,node){
+  if(action==='save-badge'){
+    const selected=S.selected;
+    const field=document.getElementById('verificationLevel');
+    const status=document.getElementById('badgeStatus');
+    field.disabled=true;
+    status.textContent='Saving…';
+    try{
+      const result=await post('set_verification',{movie_id:selected.row.movie_id,level:field.value});
+      selected.verification=result.level;
+      status.textContent='Saved · '+(badges[result.level]||'No public badge');
+    }catch(error){
+      field.value=selected.verification;
+      status.textContent='Save failed · '+error.message;
+    }finally{field.disabled=false}
+    return;
+  }
   if(action==='forgot-password'){
     const email=document.getElementById('loginEmail')?.value||prompt('Enter your account email address:');
     if(!email)return;

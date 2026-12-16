@@ -1,3 +1,4 @@
+import {badges,verificationLevel} from './verification.js';
 import {curateHome} from './home-curation.js';
 import {trackAudience} from "./audience.js";
 import {movieSearchMatches,movieSlug,moviePath,publicSynopsis,reviewStatus,warningCategories,warningFinding,inCollection,guidanceKey,faithPrompts,newsletter,shareLinks} from './discovery.js';
@@ -86,6 +87,20 @@ function renderCover(r,{large=false}={}){
   </div>`;
 }
 
+let verificationOverrides={};
+function verificationBadge(movie,detail=false){
+  const level=verificationLevel(movie.id,verificationOverrides);
+  if(level==='none')return '';
+  const description=level==='personal'
+    ? 'A reviewer watched the full film.'
+    : 'An independent reviewer checked the supporting evidence.';
+  const mark=level==='personal'
+    ? '<path d="M3 12s3-6 9-6 9 6 9 6-3 6-9 6-9-6-9-6Z"/><circle cx="12" cy="12" r="2.6"/>'
+    : '<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>';
+  const badge=`<span class="verification-tag verification-${level}" title="${description}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${mark}</svg>${badges[level]}</span>`;
+  return detail?`<div class="verification-detail">${badge}<small>${description}</small></div>`:badge;
+}
+
 function card(r){
   const reviewed=!!r.verdict;
   return `<a class="movie-card" href="${routeLink(r)}">
@@ -94,6 +109,7 @@ function card(r){
       ${reviewed?'<div class="card-topline">'+pill(r.verdict)+(r.age?'<span class="age-chip">'+esc(r.age)+'</span>':'')+'</div>':''}
       <h3>${esc(r.title)}</h3>
       <p>${esc(r.year)} · ${esc(r.genre||'Film')}</p>
+      ${verificationBadge(r)}
     </div>
   </a>`;
 }
@@ -126,7 +142,7 @@ function christmasReviewDirectory(now=new Date()){
   const entries=titles.map(([title,year])=>movies.find(m=>m.title===title&&Number(m.year)===year)).filter(Boolean);
   if(!entries.length)return '';
   const status=m=>m.reviewType==='published'?'Published review':m.verdict?'Provisional review':'Research pending';
-  return `<section class="section" aria-labelledby="christmas-directory-title"><div class="container"><div class="section-header"><div><div class="eyebrow">Christmas season</div><h2 id="christmas-directory-title">Christmas film review directory</h2><p>Explore existing movie pages for the season. Review status is shown below; inclusion is not a recommendation or an assurance that screening is complete.</p></div></div><ul class="film-directory">${entries.map(m=>`<li><a href="${esc(moviePath(m))}">${esc(m.title)} (${esc(m.year)})</a> — ${esc(status(m))}</li>`).join('')}</ul></div></section>`;
+  return `<section class="section" aria-labelledby="christmas-directory-title"><div class="container"><div class="section-header"><div><div class="eyebrow">Christmas season</div><h2 id="christmas-directory-title">Christmas film review directory</h2><p>Explore existing movie pages for the season. Review status is shown below; inclusion is not a recommendation or an assurance that screening is complete.</p></div></div><ul class="film-directory">${entries.map(m=>`<li><a href="${esc(moviePath(m))}">${esc(m.title)} (${esc(m.year)})</a> — ${esc(status(m))} ${verificationBadge(m)}</li>`).join('')}</ul></div></section>`;
 }
 
 function home(){
@@ -294,6 +310,7 @@ function reviewBanner(r){
     <div class="review-title-row"><h1>${esc(r.title)}</h1>${shareLinks(r)}</div>
     <p class="meta">${metadata.map(esc).join(' · ')}</p>
     ${r.verdict?`<div class="review-badges">${pill(r.verdict)}${r.age?`<span class="tag">Suggested age: ${esc(r.age)}</span>`:''}</div>`:`<p class="review-status">${esc(reviewStatus(r))}</p>`}
+    ${verificationBadge(r,true)}
     ${synopsis?`<p class="movie-synopsis">${esc(synopsis)}</p>`:''}
   </div></div>${r.verdict ? themeRatingPreview(r) : ''}</div>`;
 }
@@ -581,8 +598,9 @@ async function refreshPublished(){
  try{
   const data=await api('/api/reviews');
   homeCuration=data.curation||{};
+  verificationOverrides=data.verification===undefined?{}:data.verification;
   published=(data.reviews||[]).map((r,i)=>({...r,posterClass:coverClass(r,i),sourceLinks:r.sourceLinks||sourceSearchLinks(r)}));
- }catch(e){published=[];console.warn('Published reviews unavailable',e.message);}
+ }catch(e){verificationOverrides=null;published=[];console.warn('Published reviews unavailable',e.message);}
 }
 let metricTimer;
 function trackPublicEvent(evt){trackAudience(evt);}
@@ -744,4 +762,4 @@ await refreshPublished();
 render();
 }
 export {allMovies,home,reviewedDetail,pendingDetail};
-export function setPublishedForBuild(reviews,curation={}){published=reviews||[];homeCuration=curation;}
+export function setPublishedForBuild(reviews,curation={},overrides={}){verificationOverrides=overrides;published=reviews||[];homeCuration=curation;}
