@@ -3,11 +3,15 @@ const entries = [
   ['film-david-2025','david-2025','The boy still in the fields','1 Samuel 16:7',
     'Samuel comes to Jesse’s home to anoint Israel’s next king. The boy God has chosen spends his days tending sheep.',
     'Read on to verse 13. How many sons has Samuel seen when he asks Jesse if anyone is missing? It takes humility for the prophet to let God correct his first impression. At the Nativity we hear Bethlehem called the city of David. Who might we overlook in our own parish, and what could we learn by spending time with them?',
-    'Homily 49 on Matthew'],
+    {author:'St. Gregory the Theologian',work:'Commentary on 1 Samuel 16:7',type:'verified_quote',
+      text:'For humans look on the outward appearance, but the Lord looks on the heart.',
+      url:'https://catenabible.com/commentary/032cd2e3ffe2ea1ed0938730598f50e2d47a4865e9bd8a612f4c57996f57cda1/22?p=53d7c3ec9f2bc66cb848989626def119899861642737c79b32ac47cfbbaf1b94'}],
   ['film-king-of-kings','king-of-kings-2025','A door opens','Luke 2:7',
     'Charles Dickens tells Walter about Mary and Joseph looking for lodging in Bethlehem. By the end of the film, Charles takes the “Do Not Disturb” sign off his study door.',
     'St. Luke tells us where the Mother of God laid her Son when there was no room for them. The film gives the father telling that story a small decision of his own. What changes for Walter when the sign comes down? When someone at home needs our attention, what could we put aside for ten minutes?',
-    'Homily 79 on Matthew'],
+    {author:'St. Athanasius of Alexandria',work:'On the Incarnation',section:'18.1',type:'verified_quote',
+      text:'the actual body which ate, was born, and suffered, belonged to none other but to the Lord',
+      url:'https://catenabible.com/commentary/f5adf3bae2e389d608ac097936aef1a7888b22d88ea6f8812a93f2e142c0817a/19'}],
   ['batch1-2017-the-star','the-star-2017','An unlikely witness','Luke 2:1–20',
     'Bo and his animal friends try to protect Mary on the road to Bethlehem.',
     'Luke gives the shepherds a task that children can share. They hear the news, go to the manger and tell others what they have seen. Read the passage aloud and let a child tell it again from a shepherd’s point of view. Which details belong to Luke, and which did the filmmakers imagine?'],
@@ -50,8 +54,10 @@ export function withChristmasReading(movie,library){
   // An empty array is an explicit editorial choice to remove the suggested reading.
   if(movie.biblicalParallels===undefined)next.biblicalParallels=[{...entry.parallel}];
   if(entry.work && movie.patristic===undefined){
-    const source=library.find(r=>r.patristic?.work===entry.work);
-    if(source)next.patristic={...source.patristic};
+    const reading=typeof entry.work==='string'
+      ? library.find(r=>r.patristic?.work===entry.work)?.patristic
+      : entry.work;
+    if(reading)next.patristic={...reading};
   }
   return next;
 }
