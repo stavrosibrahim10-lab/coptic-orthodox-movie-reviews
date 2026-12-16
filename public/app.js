@@ -1,3 +1,4 @@
+import {withFamilyReading,hasFamilyReading} from './family-readings.js';
 import {isChristmasMovie,withChristmasReading} from './christmas.js';
 import {marvelReviews, marvelEvidenceById} from './marvel-reviews.js';
 import {badges,verificationLevel} from './verification.js';
@@ -62,7 +63,7 @@ function reviewedItems(){
   const seeded=provisionalReviews
     .filter(r=>!pub.some(p=>filmKey(p)===filmKey(r)))
     .map((r,i)=>({...r,posterClass:coverClass(r,i),sourceLinks:r.sourceLinks||sourceSearchLinks(r),reviewType:'seed'}));
-  return [...pub,...seeded].map(movie=>withChristmasReading(movie,seedReviews));
+  return [...pub,...seeded].map(movie=>withFamilyReading(withChristmasReading(movie,seedReviews)));
 }
 
 function filmKey(movie) {
@@ -404,7 +405,7 @@ function renderBiblicalParallels(r){
   const items=material.map(p=>`<article class="gospel-parallel"><h3>${esc(p.title)}</h3>
     ${p.filmMoment?`<p><strong>In the story:</strong> ${esc(p.filmMoment)}</p>`:''}
     <p><strong>Biblical connection:</strong> <a href="${esc(scriptureUrl(p.scriptureReference))}" target="_blank" rel="noopener noreferrer">${esc(p.scriptureReference)}</a></p>
-    ${isChristmasMovie(r)&&p.scriptureReference===r.themeScripture?.reference?'':scriptureQuotation(p.scriptureReference)}<p>${esc(p.reflection)}</p>${/^https:\/\//i.test(p.sourceUrl||'')?`<small><a href="${esc(p.sourceUrl)}" target="_blank" rel="noopener noreferrer">Film-specific supporting source</a></small>`:''}
+    ${(isChristmasMovie(r)||hasFamilyReading(r))&&p.scriptureReference===r.themeScripture?.reference?'':scriptureQuotation(p.scriptureReference)}<p>${esc(p.reflection)}</p>${/^https:\/\//i.test(p.sourceUrl||'')?`<small><a href="${esc(p.sourceUrl)}" target="_blank" rel="noopener noreferrer">Film-specific supporting source</a></small>`:''}
   </article>`).join('');
   if(!items)return '';
   return `<section id="gospel-parallels" class="paper-panel detail-section gospel-parallels review-target" tabindex="-1" aria-labelledby="gospel-parallels-title"><h2 id="gospel-parallels-title">Biblical Parallels &amp; Gospel Reflections</h2><p class="muted">These are editorial comparisons for family discussion, not claims that the filmmakers intended to teach the Gospel. Read passages in context.</p>
