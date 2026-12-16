@@ -1,3 +1,4 @@
+import {marvelReviews, marvelEvidenceById} from '../marvel-reviews.js';
 import {badges,verificationLevel} from '../verification.js';
 import {movieOpportunities,audienceSignals} from './overview-insights.js';
 let overviewSequence=0;
@@ -6,7 +7,7 @@ import {marvelCatalog} from '../marvel-catalog.js';
 import {applyFamilyReviewRecommendation, supplementalReviews, supplementalContentEvidenceById} from '../family-review-ratings.js';
 import {LGBTQ_THEME_NAME,withLgbtqTheme,lgbtqImpact,LGBTQ_SCORING_GUIDE} from '../lgbtq-audit.js';
 
-const studioSeedReviews = [...seedReviews, ...supplementalReviews].map(applyFamilyReviewRecommendation).map(r=>withLgbtqTheme(r,{proposeVerdict:true}));
+const studioSeedReviews = [...seedReviews, ...supplementalReviews, ...marvelReviews].map(applyFamilyReviewRecommendation).map(r=>withLgbtqTheme(r,{proposeVerdict:true}));
 const studioSeedIds=new Set(studioSeedReviews.map(review=>review.id));
 studioSeedReviews.push(...marvelCatalog.filter(film=>!studioSeedIds.has(film.id)).map(film=>withLgbtqTheme({...film,themes:[],warnings:[],questions:[]})));
 const el=document.getElementById('studio-root');
@@ -65,7 +66,7 @@ const statusText=r=>r.workflow==='published'?'Published':r.workflow==='ready'?'R
 function cleanTitle(t){return String(t||'').toLowerCase()}
 function stage3(review){
   const id = review?.movie_id || review?.id;
-  return supplementalContentEvidenceById[id] || (typeof contentEvidenceById!=='undefined'?contentEvidenceById[id]:null);
+  return marvelEvidenceById[id] || supplementalContentEvidenceById[id] || (typeof contentEvidenceById!=='undefined'?contentEvidenceById[id]:null);
 }
 function countBy(k){return S.data.reviews.filter(r=>r.workflow===k).length}
 function countOpen(kind){return S.data.issues.filter(i=>i.state==='open'&&(!kind||i.kind===kind)).length}

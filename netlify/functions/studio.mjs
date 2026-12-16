@@ -1,3 +1,5 @@
+import {isDeepStrictEqual} from 'node:util';
+import {marvelReviews} from '../../public/marvel-reviews.js';
 import {verificationOverrides,setVerification} from './_shared/verification.mjs';
 import {verificationLevel} from '../../public/verification.js';
 import {readSettings,saveSettings,trendingIds} from './_shared/home-curation.mjs';
@@ -7,25 +9,39 @@ import {environment,ApiError,reply,safeError,originAllowed,jsonBody,supabase,row
 import {applyFamilyReviewRecommendation,supplementalReviews} from '../../public/family-review-ratings.js';
 import {withLgbtqTheme,getLgbtqTheme} from '../../public/lgbtq-audit.js';
 export const config={path:'/api/studio'};
-const recentCols='movie_id,title,release_year,verdict,suggested_age,workflow,revision,facts_by,age_by,spiritual_by,published_at,updated_at,published';
+const recentCols='movie_id,title,release_year,verdict,suggested_age,workflow,revision,facts_by,age_by,spiritual_by,published_at,updated_at,published,updated_by,draft';
 const normalizeId=id=>str(id,120).replace(/[^a-zA-Z0-9_-]/g,'');
 const roleAllows=(role,action)=>action==='approve_spiritual'?canSpiritual(role):action==='publish'?canPublish(role):canEdit(role);
-async function movie(movie_id){const r=await rows('studio_reviews',{where:{movie_id:'eq.'+movie_id},limit:1});if(!r[0])throw new ApiError('Movie not found',404);return r[0];}
+async function movie(movie_id){const r=await rows('studio_reviews',{where:{movie_id:'eq.'+movie_id},limit:1});if(!r[0])throw new ApiError('Movie not found',404);return withReleaseDraft(r[0]);}
 async function issuesFor(id){return rows('studio_issues',{where:{movie_id:'eq.'+id},order:'created_at.asc',limit:100});}
 async function record(actor,action,movie_id,detail=''){await insert('studio_activity',{actor_id:actor,action,movie_id,detail:str(detail,700)});}
 async function snapshot(row,actor,action){await insert('studio_revisions',{movie_id:row.movie_id,revision:row.revision,action,snapshot:row.draft,actor_id:actor});}
-function rowSummary(r){return {...r,has_live_version:!!r.published,published:undefined}}
+function rowSummary(r){return {...r,has_live_version:!!r.published,published:undefined,draft:undefined,updated_by:undefined}}
 async function dashboardReviews(){
   const list=[];
   for(let offset=0;;offset+=500){
     const q=new URLSearchParams({select:recentCols,order:'movie_id.asc',limit:'500',offset:String(offset)});
     const page=await supabase('/rest/v1/studio_reviews',{query:'?'+q});
     if(!Array.isArray(page))throw new ApiError('Movie records unavailable',502);
-    list.push(...page);
+    list.push(...page.map(withReleaseDraft));
     if(page.length<500)break;
   }
   return list.sort((a,b)=>String(b.updated_at||'').localeCompare(String(a.updated_at||'')));
 }
+const releasedMarvel=new Map(marvelReviews.map(review=>[review.id,review]));
+const placeholder=film=>withLgbtqTheme({...film,themes:[],warnings:[],questions:[]});
+
+// Read through only the exact untouched placeholder. The first save or sign-off
+// persists the release through the normal revision-checked update.
+export function withReleaseDraft(row){
+  const draft=releasedMarvel.get(row.movie_id);
+  if(!draft || row.revision!==1 || row.workflow!=='draft' || row.updated_by || row.published ||
+     row.facts_by || row.age_by || row.spiritual_by || row.verdict || row.suggested_age)return row;
+  const film=marvelCatalog.find(f=>f.id===row.movie_id);
+  if(!film || row.title!==film.title || row.release_year!==film.year || !isDeepStrictEqual(row.draft,placeholder(film)))return row;
+  return {...row,draft,verdict:draft.verdict,suggested_age:draft.age};
+}
+
 async function registerReleaseDrafts(list){
   const existingIds=new Set(list.map(row=>row.movie_id));
   const existingFilms=new Set(list.map(row=>catalogFilmKey({title:row.title,year:row.release_year})));
@@ -46,8 +62,10 @@ async function registerReleaseDrafts(list){
     };
   });
   for(const film of missingMarvel){
-    drafts.push({movie_id:film.id,title:film.title,release_year:film.year,verdict:null,suggested_age:null,
-      draft:withLgbtqTheme({...film,themes:[],warnings:[],questions:[]}),workflow:'draft',revision:1});
+    const review=releasedMarvel.get(film.id);
+    const draft=review?validateReview(review):placeholder(film);
+    drafts.push({movie_id:film.id,title:film.title,release_year:film.year,verdict:draft.verdict??null,suggested_age:draft.age??null,
+      draft,workflow:'draft',revision:1});
   }
   // Only released files supply new drafts. A concurrent import preserves the saved copy.
   await insert('studio_reviews',drafts,{ignore:true});
@@ -120,7 +138,7 @@ async function actionReview(action,b,actor,role){
   }
   if(action==='approve_facts'||action==='approve_age'||action==='approve_spiritual'){
     assertMember(role,action);validateReview(row.draft);requireLgbtqVerification(row.draft);
-    const updates={updated_by:actor};const now=new Date().toISOString();
+    const updates={updated_by:actor,draft:row.draft,verdict:row.draft.verdict,suggested_age:row.draft.age};const now=new Date().toISOString();
     if(action==='approve_facts'){updates.facts_by=actor;updates.facts_at=now;}
     if(action==='approve_age'){updates.age_by=actor;updates.age_at=now;}
     if(action==='approve_spiritual'){updates.spiritual_by=actor;updates.spiritual_at=now;}
@@ -255,7 +273,7 @@ export default async function handler(req){
     }
     if(method==='GET'&&action==='export'){
       if(role!=='owner')throw new ApiError('Only the owner may export all editorial content',403);
-      const all=await rows('studio_reviews',{limit:1000});return reply({exported_at:new Date().toISOString(),reviews:all});
+      const all=await rows('studio_reviews',{limit:1000});return reply({exported_at:new Date().toISOString(),reviews:all.map(withReleaseDraft)});
     }
     if(method!=='POST')throw new ApiError('Unknown API action',404);
     if(['save','approve_facts','approve_age','approve_spiritual','publish','rollback'].includes(action))return reply(await actionReview(action,b,actor,role));

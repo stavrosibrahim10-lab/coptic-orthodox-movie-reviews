@@ -1,0 +1,42 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import {readFileSync} from 'node:fs';
+import vm from 'node:vm';
+import {marvelCatalog,catalogFilmKey} from '../public/marvel-catalog.js';
+
+// Use the same browser globals and rendering path as the static site build.
+for(const [file,names] of [
+  ['seed-reviews','seedReviews'],['movie-catalog','movieCatalog'],
+  ['poster-manifest','posterManifest'],['content-evidence','contentEvidenceById'],
+  ['family-advisories','familyAdvisoryLabels,getFamilyAdvisories']
+]){
+  const code=readFileSync(new URL('../public/'+file+'.js',import.meta.url),'utf8');
+  vm.runInThisContext(code+'\n;Object.assign(globalThis,{'+names+'});',{filename:file});
+}
+const {allMovies,reviewedDetail,setPublishedForBuild}=await import('../public/app.js');
+
+test('each Marvel film has one complete public review and one detail badge',()=>{
+  const movies=allMovies();
+  for(const film of marvelCatalog){
+    const matches=movies.filter(m=>catalogFilmKey(m)===catalogFilmKey(film));
+    assert.equal(matches.length,1,film.id);
+    const [review]=matches;
+    assert.ok(review.verdict && review.age && review.reflection && review.questions.length,film.id);
+    const html=reviewedDetail(review);
+    assert.match(html,/Content findings/);
+    assert.equal(html.split('verification-tag').length-1,1,film.id);
+    assert.doesNotMatch(html,/Research pending|\[object Object\]|\bundefined\b/);
+  }
+});
+
+test('a Studio publication with a legacy ID replaces its matching seed and keeps its own edits',t=>{
+  const iron=allMovies().find(m=>m.id==='marvel-2008-iron-man');
+  t.after(()=>setPublishedForBuild([]));
+  setPublishedForBuild([{...iron,id:'legacy-iron-man',reflection:'Edited Studio reflection'}],{}, {'legacy-iron-man':'personal'});
+  const matches=allMovies().filter(m=>catalogFilmKey(m)===catalogFilmKey(iron));
+  assert.equal(matches.length,1);
+  const html=reviewedDetail(matches[0]);
+  assert.match(html,/Edited Studio reflection/);
+  assert.match(html,/Personally Screened/);
+  assert.match(html,/Content findings/);
+});

@@ -1,3 +1,4 @@
+import {marvelReviews, marvelEvidenceById} from './marvel-reviews.js';
 import {badges,verificationLevel} from './verification.js';
 import {curateHome} from './home-curation.js';
 import {trackAudience} from "./audience.js";
@@ -7,7 +8,7 @@ import {scriptureQuotes,scriptureUrl,isCatenaUrl} from './scripture-quotes.js';
 import {applyFamilyReviewRecommendation, supplementalReviews, supplementalContentEvidenceById} from './family-review-ratings.js';
 import {LGBTQ_THEME_NAME,withLgbtqTheme,lgbtqImpact,starterLgbtqTheme,getLgbtqTheme,isLgbtqRelatedAdvisory} from './lgbtq-audit.js';
 
-const provisionalReviews = [...seedReviews, ...supplementalReviews].map(applyFamilyReviewRecommendation).map(r=>withLgbtqTheme(r,{proposeVerdict:true}));
+const provisionalReviews = [...seedReviews, ...supplementalReviews, ...marvelReviews].map(applyFamilyReviewRecommendation).map(r=>withLgbtqTheme(r,{proposeVerdict:true}));
 const catalogEntries=[...movieCatalog, ...marvelCatalog];
 const marvelKeys=new Set(marvelCatalog.map(catalogFilmKey));
 let published=[];
@@ -178,7 +179,7 @@ function matchesFilters(r){
   const isMarvel=marvelKeys.has(filmKey(r));
   if(!inCollection(r,currentCollection))return false;
   if(currentTheme!=='all'&&!(r.themes||[]).some(t=>t.name===currentTheme&&t.type==='positive'&&t.score>0))return false;
-  if(currentWarning!=='all'&&!warningFinding(r,currentWarning,supplementalContentEvidenceById[r.contentEvidenceId||r.id]||contentEvidenceById[r.contentEvidenceId||r.id]))return false;
+  if(currentWarning!=='all'&&!warningFinding(r,currentWarning,marvelEvidenceById[r.contentEvidenceId||r.id]||supplementalContentEvidenceById[r.contentEvidenceId||r.id]||contentEvidenceById[r.contentEvidenceId||r.id]))return false;
   if(currentSearch && !movieSearchMatches(hay,currentSearch)) return false;
   if(currentVerdict==='pending' && r.verdict) return false;
   if(currentVerdict!=='all' && currentVerdict!=='pending' && r.verdict!==currentVerdict) return false;
@@ -268,14 +269,15 @@ function reviewGuidance(review){
     return `<div class="evidence-category"><strong>${esc(label)}</strong>${renderAdvisoryText(note,label)}</div>`;
   }).join('');
   const {details:evidence, highlights}=renderContentEvidence(review);
-  const warnings = review.reviewType === 'published' && Array.isArray(review.warnings)
+  const showWarnings = review.reviewType === 'published' || !!marvelEvidenceById[review.id];
+  const warnings = showWarnings && Array.isArray(review.warnings)
     ? review.warnings.filter(warning => warning?.name).map(warning => `
       <div class="warning-item">
         <div class="warning-name"><span>${esc(warning.name)}</span><span>${esc(warning.severity)}</span></div>
         ${warning.details ? `<p>${esc(warning.details)}</p>` : ''}
       </div>`).join('')
     : '';
-  const warningHighlights=(review.reviewType==='published'?review.warnings||[]:[])
+  const warningHighlights=(showWarnings?review.warnings||[]:[])
     .filter(warning=>warning?.name).slice(0,3).map(warning=>({
       label:warning.name, finding:warning.details||warning.severity
     }));
@@ -358,7 +360,7 @@ function faithReferences(r){
 
 function renderContentEvidence(r){
   const id = r.contentEvidenceId || r.id;
-  const rec = supplementalContentEvidenceById[id] || contentEvidenceById[id];
+  const rec = marvelEvidenceById[id] || supplementalContentEvidenceById[id] || contentEvidenceById[id];
   if(!rec)return {details:'',highlights:[]};
   const labels={sexual_content:'Sexual content',language:'Language & blasphemy',violence:'Violence & peril',spiritual_material:'Occult / spiritual material',substance_use:'Alcohol, drugs & smoking',moral_themes:'Moral themes'};
   const renderSources = (sources = []) => [...new Map(sources
