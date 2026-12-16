@@ -1,5 +1,13 @@
 // Each source documents the film scene. The reflection is editorial commentary.
 const entries = [
+  ['film-david-2025','david-2025','The boy still in the fields','1 Samuel 16:7',
+    'Samuel comes to Jesse’s home to anoint Israel’s next king. The boy God has chosen spends his days tending sheep.',
+    'Read on to verse 13. How many sons has Samuel seen when he asks Jesse if anyone is missing? It takes humility for the prophet to let God correct his first impression. At the Nativity we hear Bethlehem called the city of David. Who might we overlook in our own parish, and what could we learn by spending time with them?',
+    'Homily 49 on Matthew'],
+  ['film-king-of-kings','king-of-kings-2025','A door opens','Luke 2:7',
+    'Charles Dickens tells Walter about Mary and Joseph looking for lodging in Bethlehem. By the end of the film, Charles takes the “Do Not Disturb” sign off his study door.',
+    'St. Luke tells us where the Mother of God laid her Son when there was no room for them. The film gives the father telling that story a small decision of his own. What changes for Walter when the sign comes down? When someone at home needs our attention, what could we put aside for ten minutes?',
+    'Homily 79 on Matthew'],
   ['batch1-2017-the-star','the-star-2017','An unlikely witness','Luke 2:1–20',
     'Bo and his animal friends try to protect Mary on the road to Bethlehem.',
     'Luke gives the shepherds a task that children can share. They hear the news, go to the manger and tell others what they have seen. Read the passage aloud and let a child tell it again from a shepherd’s point of view. Which details belong to Luke, and which did the filmmakers imagine?'],
