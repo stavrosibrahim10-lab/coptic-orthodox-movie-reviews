@@ -32010,13 +32010,15 @@
       "source_scope": "This is a discrete mistaken-identity gag. Script directions do not establish the length of the released shot.",
       "sources": [
         "https://assets.scriptslug.com/live/pdf/scripts/the-goonies-1985.pdf#page=102",
-        "https://www.imdb.com/title/tt0089218/parentalguide/"
+        "https://www.imdb.com/title/tt0089218/parentalguide/",
+        "https://www.bbfc.co.uk/release/the-goonies-q29sbgvjdglvbjpwwc0zmza4mzc",
+        "https://www.commonsensemedia.org/movie-reviews/the-goonies"
       ],
-      "checked_url": "https://assets.scriptslug.com/live/pdf/scripts/the-goonies-1985.pdf?v=1729115019#page=102",
-      "independent_source_check": "The screenplay explicitly identifies the mistaken kiss in the tunnel.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Check the tunnel kiss and subsequent braces dialogue in the theatrical cut, then review other jokes independently."
+      "checked_url": "https://www.bbfc.co.uk/release/the-goonies-q29sbgvjdglvbjpwwc0zmza4mzc",
+      "independent_source_check": "The screenplay and existing note identify Andy kissing Mikey in darkness while believing he is Brand. Common Sense Media and IMDb inventory teen kissing and additional sex-related jokes. The mistaken kiss is an on-screen act but does not establish either character's identity. BBFC records a 113m30s 1985 presentation and a cut 107m57s 2019 presentation; Common Sense Media rounds the original feature to 114 minutes.",
+      "proposed_prominence": "1",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Match the catalog asset to the 113m30s/original 114-minute or cut 107m57s presentation, inspect the tunnel kiss and all later reaction dialogue, backgrounds and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "catalog-1989-thelittlemermaid",
@@ -32695,13 +32697,15 @@
       "source_scope": "Disney’s release synopsis distinguishes caregiving from the prince’s kiss. The two Disney descriptions repeat the same account.",
       "sources": [
         "https://movies.disney.com/Sleeping-Beauty",
-        "https://www.disneyanimation.com/films/sleeping-beauty/"
+        "https://www.disneyanimation.com/films/sleeping-beauty/",
+        "https://www.bbfc.co.uk/release/sleeping-beauty-q29sbgvjdglvbjpwwc0ymjgynjy",
+        "https://www.commonsensemedia.org/movie-reviews/sleeping-beauty"
       ],
-      "checked_url": "https://movies.disney.com/Sleeping-Beauty",
-      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Check the forest meeting and awakening against the English-language animated feature; log the kiss and its context separately."
+      "checked_url": "https://www.bbfc.co.uk/release/sleeping-beauty-q29sbgvjdglvbjpwwc0ymjgynjy",
+      "independent_source_check": "Common Sense Media documents Aurora and Phillip falling in love and the awakening kiss, while the official Disney synopsis distinguishes the fairies' caregiving relationship from the romance. BBFC records the 1959 animated feature at 74m55s; Common Sense Media rounds it to 75 minutes.",
+      "proposed_prominence": "0",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Synchronize the 74m55s feature, inspect forest/betrothal/awakening/background visuals and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "catalog-1995-pocahontas",
@@ -33721,13 +33725,14 @@
       "source_scope": "BBFC identifies the 87m41s release and Common Sense Media describes the 88-minute feature and the isolated statue gag. Neither source is a complete transcript, and no full-film screening was performed.",
       "sources": [
         "https://www.bbfc.co.uk/release/pinocchio-q29sbgvjdglvbjpwwc0ynzewntm",
-        "https://www.commonsensemedia.org/movie-reviews/pinocchio"
+        "https://www.commonsensemedia.org/movie-reviews/pinocchio",
+        "https://www.imdb.com/title/tt0032910/parentalguide/"
       ],
       "checked_url": "https://www.bbfc.co.uk/release/pinocchio-q29sbgvjdglvbjpwwc0ynzewntm",
-      "independent_source_check": "The cited classification or platform record corroborates the edition limits, and the detailed film-specific guide supports only the stated scene observations. No complete-caption or full-film screening was performed; source silence is not treated as absence.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Review complete captions or the matched 87m41s feature before assigning a prominence score or making an absence finding."
+      "independent_source_check": "Common Sense Media inventories Jiminy accidentally touching a female statue and immediately apologizing. IMDb's detailed guide additionally inventories female marionette dancing, underwear, bare-bottom gags and workshop figures; these are visual-content observations, not identity evidence. BBFC records the 1940 animated feature at 87m41s; Common Sense Media rounds it to 88 minutes.",
+      "proposed_prominence": "0",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Synchronize the 87m41s feature, inspect workshop/Pleasure Island/performance/background visuals and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "catalog-1951-aliceinwonderland",
@@ -33792,13 +33797,14 @@
       "source_scope": "BBFC identifies a 114m26s cinema version and Common Sense Media describes the 115-minute feature's friendship and parent-child themes. No complete captions, cut comparison or full-film screening was performed.",
       "sources": [
         "https://www.bbfc.co.uk/release/e-t-the-extra-terrestrial-q29sbgvjdglvbjpwwc0zmdgynjy",
-        "https://www.commonsensemedia.org/movie-reviews/et-the-extra-terrestrial"
+        "https://www.commonsensemedia.org/movie-reviews/et-the-extra-terrestrial",
+        "https://kids-in-mind.com/e/et.htm"
       ],
       "checked_url": "https://www.bbfc.co.uk/release/e-t-the-extra-terrestrial-q29sbgvjdglvbjpwwc0zmdgynjy",
-      "independent_source_check": "The cited classification or platform record corroborates the edition limits, and the detailed film-specific guide supports only the stated scene observations. No complete-caption or full-film screening was performed; source silence is not treated as absence.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Match the catalog edition to the 114m26s restoration and review complete captions, including family and peer dialogue."
+      "independent_source_check": "Kids-In-Mind inventories a boy-girl kiss, a man-woman kiss within a television film, a bath shared by Elliott and E.T., and a brief buttocks-reaching gag. These are described without inferring identity from friendship or physical comedy. Kids-In-Mind reviews a 1h55m feature and explicitly distinguishes the 1982 version's firearms from the digitally altered 2002 edition; BBFC lists multiple historical presentations, so the catalog asset must be matched.",
+      "proposed_prominence": "0",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Identify the catalog cut, synchronize the complete dialogue, inspect the school/television/bath/background visuals and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "catalog-1984-thekaratekid",
@@ -37109,6 +37115,66 @@
         "https://www.commonsensemedia.org/movie-reviews/the-little-mermaid-2023"
       ],
       "remaining_screening_input": "Match the catalog asset to the 135m04s live-action edition or its platform equivalent, synchronize dialogue, inspect courtship/crowd/background visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "catalog-1940-pinocchio",
+      "result": "provisional_score_0_independently_corroborated_for_87m41s_1940_feature_visual_gags_documented_final_clearance_open",
+      "version_check": "BBFC records the 1940 animated feature at 87m41s; Common Sense Media rounds it to 88 minutes.",
+      "scene_evidence_check": "Common Sense Media inventories Jiminy accidentally touching a female statue and immediately apologizing. IMDb's detailed guide additionally inventories female marionette dancing, underwear, bare-bottom gags and workshop figures; these are visual-content observations, not identity evidence.",
+      "score_check": "Retain provisional descriptive score 0 within the 87m41s guide scope. The guides do not replace full visual and credit inspection.",
+      "neutrality_check": "Visual gags, bodies, family affection and protected identity are kept separate.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/pinocchio-q29sbgvjdglvbjpwwc0ynzewntm",
+        "https://www.commonsensemedia.org/movie-reviews/pinocchio",
+        "https://www.imdb.com/title/tt0032910/parentalguide/"
+      ],
+      "remaining_screening_input": "Synchronize the 87m41s feature, inspect workshop/Pleasure Island/performance/background visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "catalog-1959-sleepingbeauty",
+      "result": "provisional_score_0_independently_corroborated_for_74m55s_1959_feature_romance_scope_final_visual_clearance_open",
+      "version_check": "BBFC records the 1959 animated feature at 74m55s; Common Sense Media rounds it to 75 minutes.",
+      "scene_evidence_check": "Common Sense Media documents Aurora and Phillip falling in love and the awakening kiss, while the official Disney synopsis distinguishes the fairies' caregiving relationship from the romance.",
+      "score_check": "Retain provisional descriptive score 0 within the 74m55s relationship-guide scope; complete synchronized visual clearance remains open.",
+      "neutrality_check": "Caregiving, betrothal, romance, a kiss and protected identity are kept distinct; ordinary affection is neutral.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/sleeping-beauty-q29sbgvjdglvbjpwwc0ymjgynjy",
+        "https://www.commonsensemedia.org/movie-reviews/sleeping-beauty",
+        "https://movies.disney.com/Sleeping-Beauty"
+      ],
+      "remaining_screening_input": "Synchronize the 74m55s feature, inspect forest/betrothal/awakening/background visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "catalog-1982-ettheextraterrestrial",
+      "result": "provisional_score_0_independently_corroborated_with_1982_and_2002_cut_distinction_final_asset_matching_open",
+      "version_check": "Kids-In-Mind reviews a 1h55m feature and explicitly distinguishes the 1982 version's firearms from the digitally altered 2002 edition; BBFC lists multiple historical presentations, so the catalog asset must be matched.",
+      "scene_evidence_check": "Kids-In-Mind inventories a boy-girl kiss, a man-woman kiss within a television film, a bath shared by Elliott and E.T., and a brief buttocks-reaching gag. These are described without inferring identity from friendship or physical comedy.",
+      "score_check": "Retain provisional descriptive score 0 within the detailed theatrical-guide scope, pending confirmation of the catalog's 1982/restoration/2002 cut.",
+      "neutrality_check": "Child friendship, family strain, kisses, bathing context, physical comedy and protected identity are kept distinct.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/e-t-the-extra-terrestrial-q29sbgvjdglvbjpwwc0zmdgynjy",
+        "https://kids-in-mind.com/e/et.htm",
+        "https://www.commonsensemedia.org/movie-reviews/et-the-extra-terrestrial"
+      ],
+      "remaining_screening_input": "Identify the catalog cut, synchronize the complete dialogue, inspect the school/television/bath/background visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "catalog-1985-thegoonies",
+      "result": "provisional_score_1_independently_corroborated_for_mistaken_identity_tunnel_kiss_in_114m_feature_cut_matching_open",
+      "version_check": "BBFC records a 113m30s 1985 presentation and a cut 107m57s 2019 presentation; Common Sense Media rounds the original feature to 114 minutes.",
+      "scene_evidence_check": "The screenplay and existing note identify Andy kissing Mikey in darkness while believing he is Brand. Common Sense Media and IMDb inventory teen kissing and additional sex-related jokes. The mistaken kiss is an on-screen act but does not establish either character's identity.",
+      "score_check": "Retain provisional descriptive score 1 for the brief mistaken-identity interaction within the original-feature scope. Cut matching and full visual prominence review remain open.",
+      "neutrality_check": "On-screen action, mistaken identity, character identity and moral interpretation are explicitly separated; the interaction is not classified as harmful because of identity.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-goonies-q29sbgvjdglvbjpwwc0zmza4mzc",
+        "https://www.commonsensemedia.org/movie-reviews/the-goonies",
+        "https://www.imdb.com/title/tt0089218/parentalguide/"
+      ],
+      "remaining_screening_input": "Match the catalog asset to the 113m30s/original 114-minute or cut 107m57s presentation, inspect the tunnel kiss and all later reaction dialogue, backgrounds and credits, and obtain independent final clearance."
     }
   ]
 }
