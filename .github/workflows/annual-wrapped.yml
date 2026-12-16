@@ -52,6 +52,17 @@ jobs:
           git commit -m "$TITLE"
           git fetch origin "$BRANCH" || true
           git push --force-with-lease origin "$BRANCH"
-          if ! gh pr view "$BRANCH" --json state --jq '.state' 2>/dev/null | grep -qx OPEN; then
-            gh pr create --base main --head "$BRANCH" --title "$TITLE" --body "Source-backed evidence or annual draft. Verify metrics and editorial presentation before publication."
+          # A pushed branch remains reviewable when Actions cannot open PRs.
+          existing=$(gh pr list --base main --head "$BRANCH" --state open --json url --jq '.[0].url // empty')
+          if [ -n "$existing" ]; then
+            echo "Updated [Wrapped pull request]($existing)." >> "$GITHUB_STEP_SUMMARY"
+          elif result=$(gh pr create --base main --head "$BRANCH" --title "$TITLE" --body "Source-backed evidence or annual draft. Verify metrics and editorial presentation before publication." 2>&1); then
+            echo "Opened [Wrapped pull request]($result)." >> "$GITHUB_STEP_SUMMARY"
+          elif [[ "$result" == *"GitHub Actions is not permitted to create or approve pull requests"* ]]; then
+            link="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$BRANCH?expand=1"
+            echo "::warning::Saved $BRANCH. Repository policy requires a person to open the review PR. $link"
+            echo "Saved evidence on **$BRANCH**. [Open a review PR]($link) to review and merge it." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "$result" >&2
+            exit 1
           fi
