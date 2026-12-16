@@ -30541,15 +30541,19 @@
       "blob": "7e7b580391bb8b8bec12b178b22b2c736e973309",
       "edition": "2023 feature covered by linked film review; exact cut not independently played",
       "source_scope": "published film-specific review; no independent full-film playback",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Verify exact release and context. Do not infer identity, romance or film-wide absence from the limited source.",
+      "proposed_prominence": "0",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Match the catalog asset to the 135m04s live-action edition or its platform equivalent, synchronize dialogue, inspect courtship/crowd/background visuals and credits, and obtain independent final clearance.",
       "worker_observation": "The reviewer explicitly reports not noticing LGBTQ content in the film. This is a single reviewer's scoped observation, not independently verified film-wide absence.",
       "sources": [
-        "https://www.pluggedin.com/movie-reviews/little-mermaid-2023/"
+        "https://www.pluggedin.com/movie-reviews/little-mermaid-2023/",
+        "https://www.bbfc.co.uk/release/the-little-mermaid-q29sbgvjdglvbjpwwc0xmda3ndk4",
+        "https://kids-in-mind.com/l/little-mermaid-parents-guide-movie-review-rating.htm",
+        "https://childrenandmedia.org.au/movie-reviews/movies/little-mermaid-the-2023",
+        "https://www.commonsensemedia.org/movie-reviews/the-little-mermaid-2023"
       ],
-      "checked_url": "https://www.pluggedin.com/movie-reviews/little-mermaid-2023/",
-      "independent_source_check": "Reviewer explicitly reports no observed LGBT content; Common Sense Media describes Ariel/Eric flirting and final kiss. Neither provides exhaustive coverage.",
+      "checked_url": "https://www.bbfc.co.uk/release/the-little-mermaid-q29sbgvjdglvbjpwwc0xmda3ndk4",
+      "independent_source_check": "Kids-In-Mind inventories Ariel and Eric's tender kiss, interrupted kiss attempts, courtship prompts, romantic song and eventual marriage. ACCM independently describes Sebastian and Flounder encouraging their kiss. BBFC identifies the Halle Bailey live-action 2023 IMAX presentation at 135m04s; this is distinct from a separate 98m09s animated 2023 title with the same name.",
       "source_checked_at": "2026-12-05"
     },
     {
@@ -32153,13 +32157,16 @@
       "worker_observation": "Don embraces Ms. Squibbles and tells Scott that he is marrying Scott’s mother. His confusing explanation also calls Scott his fraternity brother.",
       "source_scope": "The final conform screenplay, printed p. 147, distinguishes the intended marriage from the fraternity joke. This is a late scene, with no verified whole-film count.",
       "sources": [
-        "https://noamkroll.com/wp-content/uploads/2013/11/monsters-university-screenplay.pdf#page=148"
+        "https://noamkroll.com/wp-content/uploads/2013/11/monsters-university-screenplay.pdf#page=148",
+        "https://www.bbfc.co.uk/release/monsters-university-q29sbgvjdglvbjpwwc00mjk0njg",
+        "https://kids-in-mind.com/m/monstersuniversity.htm",
+        "https://www.commonsensemedia.org/movie-reviews/monsters-university"
       ],
-      "checked_url": "https://noamkroll.com/wp-content/uploads/2013/11/monsters-university-screenplay.pdf#page=148",
-      "independent_source_check": "The final conform script identifies Don’s intended marriage to Scott’s mother in the fraternity farewell.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Compare the exchange and any earlier courtship scenes with the released 2013 film."
+      "checked_url": "https://www.bbfc.co.uk/release/monsters-university-q29sbgvjdglvbjpwwc00mjk0njg",
+      "independent_source_check": "Kids-In-Mind inventories Don and Ms. Squibbles' engagement, brief kiss and the fraternity-brother/family-wordplay joke; Common Sense Media independently reports their interest and engagement. BBFC lists both 99m27s and 110m26s 2013 presentations; Kids-In-Mind reviews a 1h50m version, matching the longer submission.",
+      "proposed_prominence": "0",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Match the catalog asset to 99m27s or 110m26s, synchronize dialogue, inspect the engagement/farewell and campus-background visuals and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "catalog-1940-fantasia",
@@ -32632,13 +32639,17 @@
       "source_scope": "The guide and dialogue transcription cover a single excursion. Their scene numbering and duration are not verified against a playback copy.",
       "sources": [
         "https://www.screenwritersnetwork.org/wp-content/uploads/2021/08/Cars-2006.pdf#page=42",
-        "https://cdn.hswstatic.com/pdf/how-cars-works.pdf#page=3"
+        "https://cdn.hswstatic.com/pdf/how-cars-works.pdf#page=3",
+        "https://www.bbfc.co.uk/release/cars-q29sbgvjdglvbjpwwc00mtc2mjc",
+        "https://movies.disney.com/cars",
+        "https://kids-in-mind.com/c/cars.htm",
+        "https://www.commonsensemedia.org/movie-reviews/cars"
       ],
-      "checked_url": "https://www.screenwritersnetwork.org/wp-content/uploads/2021/08/Cars-2006.pdf#page=42",
-      "independent_source_check": "Title-specific indexed source review supports the limited scene category recorded by the worker. No complete-film or caption screening was performed in this reconciliation.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Check the invitation, the conversation at Wheel Well and later interactions in the 2006 feature."
+      "checked_url": "https://www.bbfc.co.uk/release/cars-q29sbgvjdglvbjpwwc00mtc2mjc",
+      "independent_source_check": "Kids-In-Mind inventories Lightning and Sally flirting and driving together, other opposite-sex car flirtation, a cheek kiss, dating references and car-themed innuendo. Common Sense Media independently summarizes flirting, crushes, dates and affectionate cheek-rubbing. BBFC records a 116m24s 2026 cinema reissue; Kids-In-Mind reviews a 1h56m feature, while Disney lists 1h58m. The catalog asset must be matched rather than treating these as identical.",
+      "proposed_prominence": "0",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Identify whether the catalog asset matches 116m24s, 116 minutes or Disney's 118-minute listing; synchronize dialogue, inspect Radiator Springs/crowd/credits visuals, and obtain independent final clearance."
     },
     {
       "movie_id": "bbfc-2018-incredibles-2",
@@ -33236,13 +33247,14 @@
         "https://www.bbfc.co.uk/release/the-secret-life-of-pets-q29sbgvjdglvbjpwwc00mzuwmdy",
         "https://www.commonsensemedia.org/movie-reviews/the-secret-life-of-pets",
         "https://raisingchildren.net.au/guides/movie-reviews/secret-life-of-pets-the",
-        "https://www.universalpicturesathome.com/movies/the-secret-life-of-pets"
+        "https://www.universalpicturesathome.com/movies/the-secret-life-of-pets",
+        "https://childrenandmedia.org.au/movie-reviews/movies/secret-life-of-pets"
       ],
       "checked_url": "https://www.bbfc.co.uk/release/the-secret-life-of-pets-q29sbgvjdglvbjpwwc00mzuwmdy",
-      "independent_source_check": "Multiple title-specific records support the edition and limited attraction observation; none replace a complete screen.",
-      "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Screen the 90m44s version or catalog edition and complete captions."
+      "independent_source_check": "The Australian Council on Children and the Media records Gidget's love for Max and repeated descriptions of him as good-looking. Other detailed guides identify the same rescue-party context; the attraction is ordinary narrative relationship material. BBFC records the 2016 2D cinema presentation at 90m44s; other guides identify the same 2016 feature but do not replace exact asset matching.",
+      "proposed_prominence": "0",
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Synchronize the 90m44s master, inspect Gidget/Max scenes, animal-party/background visuals and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "film-despicable-me-2010",
@@ -37034,6 +37046,69 @@
         "https://www.thepinknews.com/2022/03/21/turning-red-priya-queer-lgbt/?a=nc"
       ],
       "remaining_screening_input": "Match the catalog asset to the 100m00s presentation, inspect the full party sequence and later appearances, synchronize dialogue, review backgrounds and credits, and obtain independent final prominence clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "bbfc-2006-cars",
+      "result": "provisional_score_0_independently_corroborated_with_116m24s_to_118m_runtime_conflict_final_asset_matching_open",
+      "version_check": "BBFC records a 116m24s 2026 cinema reissue; Kids-In-Mind reviews a 1h56m feature, while Disney lists 1h58m. The catalog asset must be matched rather than treating these as identical.",
+      "scene_evidence_check": "Kids-In-Mind inventories Lightning and Sally flirting and driving together, other opposite-sex car flirtation, a cheek kiss, dating references and car-themed innuendo. Common Sense Media independently summarizes flirting, crushes, dates and affectionate cheek-rubbing.",
+      "score_check": "Retain provisional descriptive score 0 within the detailed relationship-guide scope. Runtime conflict and complete visual review remain open.",
+      "neutrality_check": "Flirting, dates, jokes, affection and protected identity are kept distinct; ordinary affection is neutral.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/cars-q29sbgvjdglvbjpwwc00mtc2mjc",
+        "https://movies.disney.com/cars",
+        "https://kids-in-mind.com/c/cars.htm",
+        "https://www.commonsensemedia.org/movie-reviews/cars"
+      ],
+      "remaining_screening_input": "Identify whether the catalog asset matches 116m24s, 116 minutes or Disney's 118-minute listing; synchronize dialogue, inspect Radiator Springs/crowd/credits visuals, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "bbfc-2013-monsters-university",
+      "result": "provisional_score_0_independently_corroborated_across_99m27s_and_110m26s_bbfc_records_final_cut_matching_open",
+      "version_check": "BBFC lists both 99m27s and 110m26s 2013 presentations; Kids-In-Mind reviews a 1h50m version, matching the longer submission.",
+      "scene_evidence_check": "Kids-In-Mind inventories Don and Ms. Squibbles' engagement, brief kiss and the fraternity-brother/family-wordplay joke; Common Sense Media independently reports their interest and engagement.",
+      "score_check": "Retain provisional descriptive score 0 within the longer 110-minute relationship-guide scope. The shorter cut requires separate exact-asset confirmation.",
+      "neutrality_check": "Engagement, kissing, family wordplay, fraternity bonds and protected identity are kept separate.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/monsters-university-q29sbgvjdglvbjpwwc00mjk0njg",
+        "https://kids-in-mind.com/m/monstersuniversity.htm",
+        "https://www.commonsensemedia.org/movie-reviews/monsters-university"
+      ],
+      "remaining_screening_input": "Match the catalog asset to 99m27s or 110m26s, synchronize dialogue, inspect the engagement/farewell and campus-background visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "bbfc-2016-the-secret-life-of-pets",
+      "result": "provisional_score_0_independently_corroborated_for_90m44s_2d_relationship_scope_final_visual_clearance_open",
+      "version_check": "BBFC records the 2016 2D cinema presentation at 90m44s; other guides identify the same 2016 feature but do not replace exact asset matching.",
+      "scene_evidence_check": "The Australian Council on Children and the Media records Gidget's love for Max and repeated descriptions of him as good-looking. Other detailed guides identify the same rescue-party context; the attraction is ordinary narrative relationship material.",
+      "score_check": "Retain provisional descriptive score 0 within the 90m44s classification and relationship-guide scope. Complete captions and visuals remain open.",
+      "neutrality_check": "Animal-character crushes, friendship, rescue partnership and protected identity are kept distinct.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-secret-life-of-pets-q29sbgvjdglvbjpwwc00mzuwmdy",
+        "https://childrenandmedia.org.au/movie-reviews/movies/secret-life-of-pets",
+        "https://raisingchildren.net.au/guides/movie-reviews/secret-life-of-pets-the",
+        "https://www.commonsensemedia.org/movie-reviews/the-secret-life-of-pets"
+      ],
+      "remaining_screening_input": "Synchronize the 90m44s master, inspect Gidget/Max scenes, animal-party/background visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "checked_at": "2026-12-15",
+      "movie_id": "bbfc-2023-the-little-mermaid",
+      "result": "provisional_score_0_independently_corroborated_for_135m04s_imax_live_action_relationship_scope_final_visual_clearance_open",
+      "version_check": "BBFC identifies the Halle Bailey live-action 2023 IMAX presentation at 135m04s; this is distinct from a separate 98m09s animated 2023 title with the same name.",
+      "scene_evidence_check": "Kids-In-Mind inventories Ariel and Eric's tender kiss, interrupted kiss attempts, courtship prompts, romantic song and eventual marriage. ACCM independently describes Sebastian and Flounder encouraging their kiss.",
+      "score_check": "Retain provisional descriptive score 0 within the 135m04s live-action relationship-guide scope. The separate animated title is explicitly excluded.",
+      "neutrality_check": "Courtship, kissing, marriage, clothing and protected identity are kept distinct; ordinary affection is not harmful.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-little-mermaid-q29sbgvjdglvbjpwwc0xmda3ndk4",
+        "https://kids-in-mind.com/l/little-mermaid-parents-guide-movie-review-rating.htm",
+        "https://childrenandmedia.org.au/movie-reviews/movies/little-mermaid-the-2023",
+        "https://www.commonsensemedia.org/movie-reviews/the-little-mermaid-2023"
+      ],
+      "remaining_screening_input": "Match the catalog asset to the 135m04s live-action edition or its platform equivalent, synchronize dialogue, inspect courtship/crowd/background visuals and credits, and obtain independent final clearance."
     }
   ]
 }
