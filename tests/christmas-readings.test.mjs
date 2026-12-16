@@ -39,7 +39,10 @@ test('both seasonal additions have a family question and the correct film source
     ['film-king-of-kings','Luke 2:7','king-of-kings-2025']
   ]){
     const film=films.find(m=>m.id===id);
-    const [reading]=withChristmasReading(film,library).biblicalParallels;
+    const {biblicalParallels:[reading],patristic}=withChristmasReading(film,library);
+    assert.equal(patristic.type,'verified_quote');
+    assert.match(patristic.author,id==='film-david-2025'?/Gregory/:/Athanasius/);
+    assert.equal(withChristmasReading({...film,patristic:null},library).patristic,null);
     assert.equal(reading.scriptureReference,ref);
     assert.match(reading.reflection,/\?$/);
     assert.equal(reading.sourceUrl,'https://www.pluggedin.com/movie-reviews/'+slug+'/');
