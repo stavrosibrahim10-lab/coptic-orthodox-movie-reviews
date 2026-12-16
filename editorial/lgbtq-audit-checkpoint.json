@@ -31479,13 +31479,15 @@
       "sources": [
         "https://movies.disney.com/finding-nemo",
         "https://www.pixar.com/finding-nemo",
-        "https://assets.scriptslug.com/live/pdf/scripts/finding-nemo-2003.pdf#page=4"
+        "https://assets.scriptslug.com/live/pdf/scripts/finding-nemo-2003.pdf#page=4",
+        "https://www.bbfc.co.uk/release/finding-nemo-q29sbgvjdglvbjpwwc0znjmwndm",
+        "https://childrenandmedia.org.au/movie-reviews/movies/finding-nemo-3d"
       ],
-      "checked_url": "https://www.pixar.com/finding-nemo",
-      "independent_source_check": "Pixar identifies Coral as Marlin’s partner and Nemo’s mother.",
+      "checked_url": "https://www.bbfc.co.uk/release/finding-nemo-q29sbgvjdglvbjpwwc0znjmwndm",
+      "independent_source_check": "ACCM identifies Marlin and Coral as Nemo's parents and Marlin and Dory as search partners and friends. Its category inventory notes no sexual references or nudity in the 3D review, but that scoped guide statement is not treated as full-film absence evidence.",
       "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Screen the reef and aquarium sequences visually and check the feature dialogue. Exclude Finding Dory and its separately reported scenes."
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Identify the 104m03s cinema, 96m22s home/VOD or 100-minute 3D catalog presentation, synchronize complete dialogue, inspect reef/aquarium/background visuals and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "batch1-2019-frozen-ii",
@@ -32023,13 +32025,15 @@
       "sources": [
         "https://d23.com/a-to-z/beauty-and-the-beast-film/",
         "https://www.cbsnews.com/news/beauty-and-the-beast-9-ways-the-new-movie-is-different/",
-        "https://time.com/4702119/beauty-and-the-beast-differences-original-version/"
+        "https://time.com/4702119/beauty-and-the-beast-differences-original-version/",
+        "https://www.bbfc.co.uk/release/beauty-and-the-beast-q29sbgvjdglvbjpwwc0zmta1njk",
+        "https://childrenandmedia.org.au/movie-reviews/movies/beauty-and-the-beast-3d"
       ],
-      "checked_url": "https://www.cbsnews.com/news/beauty-and-the-beast-director-confirms-openly-gay-character-in-the-live-action-remake/",
-      "independent_source_check": "The ballroom moment reported for the 2017 remake cannot establish a finding in the 1991 animation.",
+      "checked_url": "https://www.bbfc.co.uk/release/beauty-and-the-beast-q29sbgvjdglvbjpwwc0zmta1njk",
+      "independent_source_check": "ACCM inventories Belle rejecting Gaston's marriage pursuit, women attracting men's attention, and Belle and the Prince kissing at the end. This distinguishes the 1991 animation's documented courtship from material added to the 2017 remake.",
       "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Check the tavern and final ballroom in the original animated theatrical cut."
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Identify the catalog's 84m16s 2D or 84m49s/85-minute 3D presentation, synchronize complete dialogue, inspect tavern/ballroom/background visuals and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "batch1-1994-the-lion-king",
@@ -33012,12 +33016,15 @@
       "sources": [
         "https://www.commonsensemedia.org/movie-reviews/the-prince-of-egypt",
         "https://iicanada.org/sites/default/files/Prince%20of%20Egypt%20Note%20Home.pdf#page=2",
-        "https://kids-in-mind.com/p/prince_of_egypt_the_1998__141.htm"
+        "https://kids-in-mind.com/p/prince_of_egypt_the_1998__141.htm",
+        "https://www.bbfc.co.uk/release/the-prince-of-egypt-q29sbgvjdglvbjpwwc0zmjq3mdq",
+        "https://www.imdb.com/title/tt0120794/parentalguide/"
       ],
-      "checked_url": "https://www.commonsensemedia.org/movie-reviews/the-prince-of-egypt",
-      "independent_source_check": "Indexed title-specific classification and/or parental-guide records support the limited category observations retained here. No complete-film or caption screening was performed in this reconciliation, and source silence is not treated as absence.",
+      "checked_url": "https://www.bbfc.co.uk/release/the-prince-of-egypt-q29sbgvjdglvbjpwwc0zmjq3mdq",
+      "independent_source_check": "Kids-In-Mind inventories a cheek kiss, male loincloths and Moses being washed before covering himself with a towel. The existing title-specific guide additionally documents the clothed post-wedding scene in which Moses kisses Tzipporah and says he loves her.",
       "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope"
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Match the catalog asset to the 98m52s theatrical or 94m40s home/VOD cut, synchronize the complete dialogue, inspect wedding/household/crowd/background visuals and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "batch1-2001-the-lord-of-the-rings-the-fellowship-of-the-ring",
@@ -33204,13 +33211,15 @@
       "source_scope": "Common Sense Media and IMDb certification records; no full-film or caption screening.",
       "sources": [
         "https://www.commonsensemedia.org/movie-reviews/kung-fu-panda",
-        "https://www.imdb.com/title/tt0441773/parentalguide/certificates"
+        "https://www.imdb.com/title/tt0441773/parentalguide/certificates",
+        "https://www.bbfc.co.uk/release/kung-fu-panda-q29sbgvjdglvbjpwwc00nje2mja",
+        "https://childrenandmedia.org.au/movie-reviews/movies/kung-fu-panda"
       ],
-      "checked_url": "https://www.commonsensemedia.org/movie-reviews/kung-fu-panda",
-      "independent_source_check": "The title-specific guide supports the limited observations and runtime. No absence finding is made beyond its scope.",
+      "checked_url": "https://www.bbfc.co.uk/release/kung-fu-panda-q29sbgvjdglvbjpwwc00nje2mja",
+      "independent_source_check": "ACCM's structured review describes Po's family, training and team relationships and marks sexual references and nudity/sexual activity as none of concern. That inventory corroborates the provisional score only within its 88-minute guide scope and cannot establish complete absence.",
       "proposed_prominence": null,
-      "review_status": "source_checked_limited_scope",
-      "next_action": "Check the 88-minute release and captions for the cited jokes and otherwise unlisted relationship dialogue."
+      "review_status": "independent_source_corroborated_provisional_score_final_visual_clearance_open",
+      "next_action": "Match the catalog asset to the 91m55s cinema, 92m47s IMAX or 88m09s home presentation, synchronize complete dialogue, inspect village/training/background visuals and credits, and obtain independent final clearance."
     },
     {
       "movie_id": "batch1-2017-the-star",
@@ -37265,6 +37274,67 @@
         "https://sede.mcu.gob.es/CatalogoICAA/en-us/Peliculas/Detalle?pelicula=246426"
       ],
       "remaining_screening_input": "Use the 107-minute animated feature. For the 113m29s package, identify the first feature frame and separate the short before matching full captions, checking the puppet roles, flashback, fish reaction and credits."
+    },
+    {
+      "movie_id": "batch1-1991-beauty-and-the-beast",
+      "checked_at": "2026-12-15",
+      "result": "provisional_score_0_independently_corroborated_across_84m16s_2d_and_85m_3d_relationship_scope_asset_matching_open",
+      "version_check": "BBFC records the 1991 animated feature as an 84m16s 2D cinema presentation and an 84m49s 3D original-theatrical-version presentation. ACCM reviews an 85-minute 3D remaster and notes new material and improved animation, so the catalog asset still must be matched.",
+      "scene_evidence_check": "ACCM inventories Belle rejecting Gaston's marriage pursuit, women attracting men's attention, and Belle and the Prince kissing at the end. This distinguishes the 1991 animation's documented courtship from material added to the 2017 remake.",
+      "score_check": "Retain provisional descriptive score 0 within the 1991/2012 relationship-guide scope; do not use guide silence to claim complete absence.",
+      "neutrality_check": "Courtship, a kiss, admiration, appearance, protected identity and remake-only material are kept distinct; ordinary affection is neutral.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/beauty-and-the-beast-q29sbgvjdglvbjpwwc0zmta1njk",
+        "https://childrenandmedia.org.au/movie-reviews/movies/beauty-and-the-beast-3d",
+        "https://d23.com/a-to-z/beauty-and-the-beast-film/"
+      ],
+      "remaining_screening_input": "Identify the catalog's 84m16s 2D or 84m49s/85-minute 3D presentation, synchronize complete dialogue, inspect tavern/ballroom/background visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "movie_id": "batch1-1998-the-prince-of-egypt",
+      "checked_at": "2026-12-15",
+      "result": "provisional_score_0_independently_corroborated_with_98m52s_theatrical_and_94m40s_home_cut_distinction_final_visual_clearance_open",
+      "version_check": "BBFC records a 98m52s 1998 cinema presentation and a 94m40s physical-media/VOD presentation. Kids-In-Mind states its review covers the theatrically released version; the catalog cut is not yet identified.",
+      "scene_evidence_check": "Kids-In-Mind inventories a cheek kiss, male loincloths and Moses being washed before covering himself with a towel. The existing title-specific guide additionally documents the clothed post-wedding scene in which Moses kisses Tzipporah and says he loves her.",
+      "score_check": "Retain provisional descriptive score 0 within the detailed theatrical-guide scope. Cut matching and synchronized dialogue/visual review remain open.",
+      "neutrality_check": "Marriage, kisses, bathing/modesty, family bonds and protected identity are kept distinct; ordinary affection is neutral.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-prince-of-egypt-q29sbgvjdglvbjpwwc0zmjq3mdq",
+        "https://kids-in-mind.com/p/prince_of_egypt_the_1998__141.htm",
+        "https://www.imdb.com/title/tt0120794/parentalguide/",
+        "https://www.commonsensemedia.org/movie-reviews/the-prince-of-egypt"
+      ],
+      "remaining_screening_input": "Match the catalog asset to the 98m52s theatrical or 94m40s home/VOD cut, synchronize the complete dialogue, inspect wedding/household/crowd/background visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "movie_id": "batch1-2003-finding-nemo",
+      "checked_at": "2026-12-15",
+      "result": "provisional_score_0_independently_corroborated_with_104m03s_cinema_96m22s_home_and_100m_3d_scope_final_visual_clearance_open",
+      "version_check": "BBFC records a 104m03s 2003 cinema presentation and a 96m22s physical-media/VOD presentation. ACCM reviews a 100-minute 3D re-release, so the catalog edition must be identified.",
+      "scene_evidence_check": "ACCM identifies Marlin and Coral as Nemo's parents and Marlin and Dory as search partners and friends. Its category inventory notes no sexual references or nudity in the 3D review, but that scoped guide statement is not treated as full-film absence evidence.",
+      "score_check": "Retain provisional descriptive score 0 within the family/friendship and 3D-guide scope. Exact cut, captions, visuals and credits remain open.",
+      "neutrality_check": "Parenthood, friendship, rescue partnership, voice casting and protected identity are kept distinct.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/finding-nemo-q29sbgvjdglvbjpwwc0znjmwndm",
+        "https://childrenandmedia.org.au/movie-reviews/movies/finding-nemo-3d",
+        "https://www.pixar.com/finding-nemo"
+      ],
+      "remaining_screening_input": "Identify the 104m03s cinema, 96m22s home/VOD or 100-minute 3D catalog presentation, synchronize complete dialogue, inspect reef/aquarium/background visuals and credits, and obtain independent final clearance."
+    },
+    {
+      "movie_id": "batch1-2008-kung-fu-panda",
+      "checked_at": "2026-12-15",
+      "result": "provisional_score_0_independently_corroborated_with_91m55s_cinema_and_88m09s_home_cut_distinction_final_visual_clearance_open",
+      "version_check": "BBFC records a 91m55s 2008 2D cinema presentation, a 92m47s IMAX presentation and an 88m09s physical-media presentation. ACCM reviews an 88-minute feature, consistent with the home runtime.",
+      "scene_evidence_check": "ACCM's structured review describes Po's family, training and team relationships and marks sexual references and nudity/sexual activity as none of concern. That inventory corroborates the provisional score only within its 88-minute guide scope and cannot establish complete absence.",
+      "score_check": "Retain provisional descriptive score 0 within the 88-minute relationship-guide scope. The catalog cut and full synchronized visual review remain open.",
+      "neutrality_check": "Adoptive family, mentorship, team friendship, physical comedy and protected identity are kept distinct.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/kung-fu-panda-q29sbgvjdglvbjpwwc00nje2mja",
+        "https://childrenandmedia.org.au/movie-reviews/movies/kung-fu-panda",
+        "https://www.commonsensemedia.org/movie-reviews/kung-fu-panda"
+      ],
+      "remaining_screening_input": "Match the catalog asset to the 91m55s cinema, 92m47s IMAX or 88m09s home presentation, synchronize complete dialogue, inspect village/training/background visuals and credits, and obtain independent final clearance."
     }
   ]
 }
