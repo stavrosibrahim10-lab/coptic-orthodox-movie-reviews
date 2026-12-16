@@ -88,7 +88,7 @@ function renderCover(r,{large=false}={}){
 }
 
 let verificationOverrides={};
-function verificationBadge(movie,detail=false){
+function verificationBadge(movie){
   const level=verificationLevel(movie.id,verificationOverrides);
   if(level==='none')return '';
   const description=level==='personal'
@@ -97,8 +97,7 @@ function verificationBadge(movie,detail=false){
   const mark=level==='personal'
     ? '<path d="M3 12s3-6 9-6 9 6 9 6-3 6-9 6-9-6-9-6Z"/><circle cx="12" cy="12" r="2.6"/>'
     : '<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>';
-  const badge=`<span class="verification-tag verification-${level}" title="${description}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${mark}</svg>${badges[level]}</span>`;
-  return detail?`<div class="verification-detail">${badge}<small>${description}</small></div>`:badge;
+  return `<span class="verification-tag verification-${level}" title="${description}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${mark}</svg>${badges[level]}</span>`;
 }
 
 function card(r){
@@ -109,7 +108,6 @@ function card(r){
       ${reviewed?'<div class="card-topline">'+pill(r.verdict)+(r.age?'<span class="age-chip">'+esc(r.age)+'</span>':'')+'</div>':''}
       <h3>${esc(r.title)}</h3>
       <p>${esc(r.year)} · ${esc(r.genre||'Film')}</p>
-      ${verificationBadge(r)}
     </div>
   </a>`;
 }
@@ -142,7 +140,7 @@ function christmasReviewDirectory(now=new Date()){
   const entries=titles.map(([title,year])=>movies.find(m=>m.title===title&&Number(m.year)===year)).filter(Boolean);
   if(!entries.length)return '';
   const status=m=>m.reviewType==='published'?'Published review':m.verdict?'Provisional review':'Research pending';
-  return `<section class="section" aria-labelledby="christmas-directory-title"><div class="container"><div class="section-header"><div><div class="eyebrow">Christmas season</div><h2 id="christmas-directory-title">Christmas film review directory</h2><p>Explore existing movie pages for the season. Review status is shown below; inclusion is not a recommendation or an assurance that screening is complete.</p></div></div><ul class="film-directory">${entries.map(m=>`<li><a href="${esc(moviePath(m))}">${esc(m.title)} (${esc(m.year)})</a> — ${esc(status(m))} ${verificationBadge(m)}</li>`).join('')}</ul></div></section>`;
+  return `<section class="section" aria-labelledby="christmas-directory-title"><div class="container"><div class="section-header"><div><div class="eyebrow">Christmas season</div><h2 id="christmas-directory-title">Christmas film review directory</h2><p>Explore existing movie pages for the season. Review status is shown below; inclusion is not a recommendation or an assurance that screening is complete.</p></div></div><ul class="film-directory">${entries.map(m=>`<li><a href="${esc(moviePath(m))}">${esc(m.title)} (${esc(m.year)})</a> — ${esc(status(m))}</li>`).join('')}</ul></div></section>`;
 }
 
 function home(){
@@ -308,9 +306,8 @@ function reviewBanner(r){
   const synopsis=publicSynopsis(r);
   return `<div class="paper-panel"><div class="review-banner">${renderCover(r,{large:true})}<div class="review-banner-info">
     <div class="review-title-row"><h1>${esc(r.title)}</h1>${shareLinks(r)}</div>
-    <p class="meta">${metadata.map(esc).join(' · ')}</p>
+    <p class="meta">${metadata.map(esc).join(' · ')} ${verificationBadge(r)}</p>
     ${r.verdict?`<div class="review-badges">${pill(r.verdict)}${r.age?`<span class="tag">Suggested age: ${esc(r.age)}</span>`:''}</div>`:`<p class="review-status">${esc(reviewStatus(r))}</p>`}
-    ${verificationBadge(r,true)}
     ${synopsis?`<p class="movie-synopsis">${esc(synopsis)}</p>`:''}
   </div></div>${r.verdict ? themeRatingPreview(r) : ''}</div>`;
 }
