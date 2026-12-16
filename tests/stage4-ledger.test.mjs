@@ -15,7 +15,7 @@ test('Stage 4 checkpoints agree', () => {
 });
 
 test('Every saved Stage 4 row is reproducible from the audit', () => {
-  const generated = execFileSync(process.execPath, [audit], {encoding:'utf8'}).trimEnd().split('\n');
+  const generated = execFileSync(process.execPath, [audit, '--stage4'], {encoding:'utf8'}).trimEnd().split('\n');
   assert.equal(ledger.length, generated.length);
   assert.equal(new Set(ledger.slice(1).map(line => line.split('\t')[0])).size, 315);
   for (const [index, line] of generated.entries()) {
@@ -23,7 +23,7 @@ test('Every saved Stage 4 row is reproducible from the audit', () => {
   }
 });
 
-test('Published audit counts match the saved ledger', () => {
+test('Stage 4 audit counts match the saved ledger', () => {
   const [header, ...lines] = ledger;
   const keys = header.split('\t');
   const rows = lines.map(line => Object.fromEntries(line.split('\t').map((value, i) => [keys[i], value])));

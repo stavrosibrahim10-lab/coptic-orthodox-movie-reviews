@@ -137,6 +137,17 @@ for (const id of proposals.keys()) if (!films.has(id)) throw new Error('Proposal
 
 for (const id of screeningNotes.keys()) if (!films.has(id)) throw new Error(`Unknown screening note ${id}`);
 
+// The original Stage 4 cohort is defined by its reconciled screening notes.
+// Keep the default audit catalog-wide, including titles added to main since then.
+const outsideStage4 = rows.filter(row => !screeningNotes.has(row.id));
+if (process.argv.includes('--stage4')) {
+  if (screeningNotes.size !== 315) throw new Error('Expected 315 Stage 4 screening notes');
+  for (const row of outsideStage4) {
+    console.error('Outside Stage 4: ' + row.id + ' (' + row.year + ')');
+  }
+  rows.splice(0, rows.length, ...rows.filter(row => screeningNotes.has(row.id)));
+}
+
 const counts = {
   linkedScreeningNotes: screeningNotes.size,
   catalog: rows.length,

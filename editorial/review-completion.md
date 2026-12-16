@@ -1,5 +1,9 @@
 # Review completion audit
 
+Run `node scripts/audit-review-completion.mjs --stage4` to reproduce the fixed ledger. The command checks membership against 315 screening notes and reports additional IDs on standard error. Run `node scripts/audit-review-completion.mjs --summary` for the entire catalog.
+
+The simulated merge at `df9792a` includes two later additions outside this cohort. *The Cat in the Hat* (2003, `film-the-cat-in-the-hat-2003`) and *Zero A.D.: The Birth of Christ* (2026, `film-zero-ad-the-birth-of-christ-2026`) both have open scores and independent checks. The combined catalog has 317 entries, four unverified scores and 317 open release checks. The 2026 animated Cat feature is a separate record inside Stage 4.
+
 Snapshot refreshed December 15, 2026 on `editorial/stage-4-completion` for draft PR #25.
 
 | Check | Films |
