@@ -12,7 +12,7 @@ Snapshot refreshed December 15, 2026 on `editorial/stage-4-completion` for draft
 | Records passing the Studio draft validator | 315 |
 | Records with a source-linked entry in each of six content categories | 315 |
 | Records with one or more open content categories | 0 |
-| Entries without a numeric LGBTQ score in audited files | 4 |
+| Entries without a numeric LGBTQ score in audited files | 2 |
 | Entries with unresolved release screening | 315 |
 | Independently linked screening evidence notes | 315 |
 | Catalog titles without a separate screening evidence file | 0 |
@@ -148,11 +148,20 @@ The regenerated ledger has 286 numeric entries and 29 unverified scores. The aud
 
 Batch 54 adds 18 provisional numerical assessments after searches of English dialogue and targeted scene checks. The first URL on each new record identifies the transcript or subtitle text. The score describes explicit representation found in that material. Transcript editions can differ from the catalog copy and dialogue cannot resolve background images. All 315 independent release checks remain open. No verdicts changed.
 
-There are 311 numerical records and 4 unverified titles. The [film ledger](review-completion.tsv) and both checkpoints agree.
+Batch 54 brought the numerical count to 311. The four titles below were pending at that point.
 
 - **Guardians of the Galapagos** — Check the Disney+ behind-the-scenes documentary, including the couple’s introduction and interview captions. The Sea Lions feature is a different work.
-- **Monster Mia** — Identify the characters in the hand-holding and heart graphics, then match the English track to the 82–83 minute release.
+- **Monster Mia** — Verify the characters in the hand-holding and heart graphics, then match the English track to the 82–83 minute release.
 - **The Cat in the Hat** — Check the 2026 animated release, including the rejected kiss, the flashback and the finger-puppet scene. The 2003 adaptation and television episodes cannot supply this evidence.
 - **Before the Ice Melts** — Review the 75-minute feature and team and family interactions. The trailer and a guide’s romance category cannot establish the full dialogue.
 
 Regeneration restored the original Stage 4 content audit references on seven rows where the batch 53 screening number had replaced them. Their scores and supporting screening records are unchanged.
+
+## December 15 — Screening reconciliation
+
+The [ledger](review-completion.tsv) reproduces 313 provisional or previously recorded scores. Batch 55 links two existing guide-only proposals to the generator. For *Monster Mia*, [Playerweb](https://www.playerweb.de/kino/monster_mia) and [LA Youth](https://www.layouth.com/monster-mia-movie-review/) describe a classroom crush and a background rat–bat romance. For *Guardians of the Galapagos*, [the guide](https://www.commonsensemedia.org/movie-reviews/guardians-of-the-galapagos) reports a married couple embracing and kissing without identifying them. Neither guide establishes an absence across the feature. All 315 independent screenings remain open.
+
+Two scores remain unverified.
+
+- **The Cat in the Hat (2026)** — [IFCO](https://www.ifco.ie/en/ifco/pages/35ECC21D00502359) includes *Daffy Season* in its 113m29s classification. [ICAA](https://sede.mcu.gob.es/CatalogoICAA/en-us/Peliculas/Detalle?pelicula=246426) lists the short at six minutes. Match the [107-minute feature](https://www.classification.gov.au/titles/cat-hat-4) separately before assessing dialogue and visuals.
+- **Before the Ice Melts (2026)** — [Vision Films](https://visionfilms.net/film-detail?id=6b71603b-f9b1-f111-82ae-0e4a64f8a357) and [Apple TV US](https://tv.apple.com/us/movie/before-the-ice-melts/umc.cmc.14f94160mbopozx3lo963fk39) identify the 75-minute version. The listed English captions still need review alongside the picture.

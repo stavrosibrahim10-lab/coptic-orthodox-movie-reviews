@@ -6608,6 +6608,54 @@
           "release_reconciled": false
         }
       ]
+    },
+    {
+      "number": 55,
+      "date": "2026-12-15",
+      "stage4_batch": "Reconcile two existing guide-only proposals with the generated ledger",
+      "films": [
+        {
+          "movie_id": "film-monster-mia-2026",
+          "title": "Monster Mia",
+          "year": 2026,
+          "edition": "2026 English-language animated feature; BBFC records a released 82m23s 2D edition and Common Sense Media rounds the film to 83 minutes.",
+          "proposed_score": 0,
+          "observation": "Two reviews give additional context. Mia has a crush on a vampire classmate, and her rat Quentin is drawn to a bat in a background story. These reports do not map every heart graphic to a specific pair. Verify the English localization.",
+          "rationale": "Record provisional descriptive score 0 for explicit protected-identity representation within the exact-edition classification and detailed-guide scope. Final dialogue and visual clearance remains open.",
+          "source_scope": "Existing guide-only proposal carried over from stage4_quality_rechecks. The value counts explicit findings in the cited guide inventory only. Neither runtime proximity nor an unidentified couple establishes film-wide absence. The exact playback copy, full dialogue and visuals remain unverified.",
+          "sources": [
+            "https://www.bbfc.co.uk/release/monster-mia-q29sbgvjdglvbjpwwc0xmte2ndey",
+            "https://www.commonsensemedia.org/movie-reviews/monster-mia",
+            "https://www.playerweb.de/kino/monster_mia",
+            "https://www.layouth.com/monster-mia-movie-review/"
+          ],
+          "remaining_uncertainty": "Review complete captions and the 82m23s visual master to identify every flirting/affection beat, background pairing and end-credit visual before final clearance.",
+          "verdict_effect": "None",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        },
+        {
+          "movie_id": "film-guardians-of-the-galapagos-2025",
+          "title": "Guardians of the Galapagos",
+          "year": 2025,
+          "edition": "2025 English-language Disney+ documentary; Disney+ and Apple list 1h12m, while Common Sense Media rounds to 73 minutes.",
+          "proposed_score": 0,
+          "observation": "The guide identifies a brief embrace and kiss between spouses. It does not identify the couple in that entry. The documentary follows the film crew, separately from the Sea Lions feature.",
+          "rationale": "Record provisional descriptive score 0 within the released-edition platform and detailed-guide scope. This is not an absence claim beyond that inventory and not final clearance.",
+          "source_scope": "Existing guide-only proposal carried over from stage4_quality_rechecks. The value counts explicit findings in the cited guide inventory only. Neither runtime proximity nor an unidentified couple establishes film-wide absence. The exact playback copy, full dialogue and visuals remain unverified.",
+          "sources": [
+            "https://www.disneyplus.com/browse/entity-e482ef46-c21b-4040-b840-4832f1607bf4",
+            "https://tv.apple.com/us/movie/guardians-of-the-galapagos/umc.cmc.tszh2lwtdnjqy8u105pu1mw4",
+            "https://www.commonsensemedia.org/movie-reviews/guardians-of-the-galapagos"
+          ],
+          "remaining_uncertainty": "Synchronize complete captions to the released 72-minute Disney+ master and independently inspect crew introductions, background visuals and closing credits before final clearance.",
+          "verdict_effect": "None",
+          "studio_status": "repository_proposal_only",
+          "status": "provisional_source_supported",
+          "release_reconciled": false
+        }
+      ]
     }
   ],
   "review_completion_batches": [
@@ -34553,13 +34601,16 @@
       "source_scope": "BBFC supplies an exact released-edition runtime and content classification; Common Sense Media supplies a film-specific relationship-category inventory for the matching rounded runtime. Complete captions and frame-by-frame visual review remain unavailable.",
       "sources": [
         "https://www.bbfc.co.uk/release/monster-mia-q29sbgvjdglvbjpwwc0xmte2ndey",
-        "https://www.commonsensemedia.org/movie-reviews/monster-mia"
+        "https://www.commonsensemedia.org/movie-reviews/monster-mia",
+        "https://www.playerweb.de/kino/monster_mia",
+        "https://www.layouth.com/monster-mia-movie-review/"
       ],
       "checked_url": "https://www.bbfc.co.uk/release/monster-mia-q29sbgvjdglvbjpwwc0xmte2ndey",
       "independent_source_check": "BBFC's 82m23s release and the 83-minute detailed guide align. The guide identifies flirting, hugging, hand-holding and heart imagery but no explicit protected-identity representation; this supports only a scoped provisional descriptive score.",
       "proposed_prominence": 0,
       "review_status": "source_checked_provisional_score_recorded",
-      "next_action": "Review complete captions and the 82m23s visual master to identify every flirting/affection beat, background pairing and end-credit visual before final clearance."
+      "next_action": "Check the classroom crush and the rat and bat subplot against the English track. Review complete captions and the 82m23s visual master to identify every flirting/affection beat, background pairing and end-credit visual before final clearance.",
+      "provisional_screening_batch": 55
     },
     {
       "movie_id": "film-paw-patrol-the-dino-movie-2026",
@@ -34820,13 +34871,16 @@
       "worker_observation": "Common Sense Media reports no material in its sex, romance and nudity category. The guide focuses on Nora's hockey ambition, family support, gender stereotypes in sport and draft-day pressure. Advocacy for equal opportunity in sport is not an identity or relationship finding. The guide result does not establish film-wide absence.",
       "source_scope": "One detailed film-specific guide supplies the release identity, plot context and category result. No classification record, complete captions or independent full-feature playback was available.",
       "sources": [
-        "https://www.commonsensemedia.org/movie-reviews/before-the-ice-melts"
+        "https://www.commonsensemedia.org/movie-reviews/before-the-ice-melts",
+        "https://visionfilms.net/film-detail?id=6b71603b-f9b1-f111-82ae-0e4a64f8a357",
+        "https://tv.apple.com/us/movie/before-the-ice-melts/umc.cmc.14f94160mbopozx3lo963fk39",
+        "https://www.kidsfirst.org/format/FeatureFilm.html"
       ],
       "checked_url": "https://www.commonsensemedia.org/movie-reviews/before-the-ice-melts",
       "independent_source_check": "The detailed guide explicitly marks its sex, romance and nudity category as not present. That result remains guide-scoped and does not establish film-wide absence.",
       "proposed_prominence": null,
       "review_status": "source_checked_limited_scope",
-      "next_action": "Obtain the exact 75-minute release and review complete captions and visuals, including family conversations, rink scenes and the resolution, before assigning zero or any other prominence."
+      "next_action": "Review the Apple TV US 75-minute English CC track with picture. Check Nora and Evan’s conversations, rink interactions, family scenes, draft outcome and credits."
     },
     {
       "movie_id": "film-dora-and-the-search-for-sol-dorado-2025",
@@ -34880,7 +34934,8 @@
       "independent_source_check": "The platform records and detailed guide independently align on the same 2025 documentary. The guide's relationship category reports only a married couple's brief hug and kiss; this supports a scoped provisional descriptive score, not final full-film clearance.",
       "proposed_prominence": 0,
       "review_status": "source_checked_provisional_score_recorded",
-      "next_action": "Synchronize complete captions to the released 72-minute Disney+ master and independently inspect crew introductions, background visuals and closing credits before final clearance."
+      "next_action": "Synchronize complete captions to the released 72-minute Disney+ master and independently inspect crew introductions, background visuals and closing credits before final clearance.",
+      "provisional_screening_batch": 55
     },
     {
       "movie_id": "film-minions-monsters-2026",
@@ -34971,13 +35026,15 @@
       "sources": [
         "https://www.bbfc.co.uk/release/the-cat-in-the-hat-q29sbgvjdglvbjpwwc0xmdmxmtq5",
         "https://www.classification.gov.au/titles/cat-hat-4",
-        "https://www.pluggedin.com/movie-reviews/cat-in-the-hat-2026/"
+        "https://www.pluggedin.com/movie-reviews/cat-in-the-hat-2026/",
+        "https://www.ifco.ie/en/ifco/pages/35ECC21D00502359",
+        "https://sede.mcu.gob.es/CatalogoICAA/en-us/Peliculas/Detalle?pelicula=246426"
       ],
       "checked_url": "https://www.bbfc.co.uk/release/the-cat-in-the-hat-q29sbgvjdglvbjpwwc0xmdmxmtq5",
       "independent_source_check": "BBFC and Australian Classification confirm materially different 113m29s and 107-minute releases. The detailed review supports the kissing, refused comic kiss and body-humor observations; no performer-based identity inference is accepted.",
       "proposed_prominence": null,
       "review_status": "source_checked_limited_scope",
-      "next_action": "Resolve the 107- versus 113m29s edition difference and review complete captions and visuals, especially the puppet play, flashback, fish interaction and ending, before assigning prominence."
+      "next_action": "Use the 107-minute animated feature. For the 113m29s package, identify the first feature frame and separate the short before matching full captions, checking the puppet roles, flashback, fish reaction and credits."
     },
     {
       "movie_id": "film-tom-and-jerry-forbidden-compass-2026",
@@ -37175,6 +37232,39 @@
         "https://www.imdb.com/title/tt0089218/parentalguide/"
       ],
       "remaining_screening_input": "Match the catalog asset to the 113m30s/original 114-minute or cut 107m57s presentation, inspect the tunnel kiss and all later reaction dialogue, backgrounds and credits, and obtain independent final clearance."
+    },
+    {
+      "movie_id": "film-before-the-ice-melts-2026",
+      "checked_at": "2026-12-15",
+      "neutrality_check": "No identity inferred from affection, appearance, voice casting or friendship. No moral verdict change.",
+      "result": "75m_english_caption_track_identified_playback_open",
+      "version_check": "Vision Films and Apple TV US agree on the 75-minute 2026 hockey drama. Apple lists English original audio and English CC. Availability of a track does not mean it was retrieved.",
+      "scene_evidence_check": "KIDS FIRST describes Evan as Nora’s best friend who encourages her during draft-day doubts. Common Sense Media marks its romance category absent. Neither sports stereotypes nor friendship establish identity.",
+      "score_check": "Unverified. The category inventory alone cannot rule out other dialogue or background relationships.",
+      "sources": [
+        "https://www.commonsensemedia.org/movie-reviews/before-the-ice-melts",
+        "https://visionfilms.net/film-detail?id=6b71603b-f9b1-f111-82ae-0e4a64f8a357",
+        "https://tv.apple.com/us/movie/before-the-ice-melts/umc.cmc.14f94160mbopozx3lo963fk39",
+        "https://www.kidsfirst.org/format/FeatureFilm.html"
+      ],
+      "remaining_screening_input": "Review the Apple TV US 75-minute English CC track with picture. Check Nora and Evan’s conversations, rink interactions, family scenes, draft outcome and credits."
+    },
+    {
+      "movie_id": "film-the-cat-in-the-hat-2026",
+      "checked_at": "2026-12-15",
+      "neutrality_check": "No identity inferred from affection, appearance, voice casting or friendship. No moral verdict change.",
+      "result": "feature_and_short_package_distinguished_dialogue_open",
+      "version_check": "IFCO explicitly includes Daffy Season in its 113m29s classification, identical in length to the BBFC presentation. Spain’s ICAA separately lists the short at six minutes. Australian Classification lists the feature at 107 minutes. This supports a package explanation, without proving identical edits or an exact offset.",
+      "scene_evidence_check": "The Cat stages a melodramatic puppet kiss. A couple kisses in flashback. The fish rejects an attempted kiss, which is a distinct comic beat. Do not transfer material from the accompanying short to the feature.",
+      "score_check": "Unverified. Selected scenes do not establish prominence across the feature.",
+      "sources": [
+        "https://www.bbfc.co.uk/release/the-cat-in-the-hat-q29sbgvjdglvbjpwwc0xmdmxmtq5",
+        "https://www.classification.gov.au/titles/cat-hat-4",
+        "https://www.pluggedin.com/movie-reviews/cat-in-the-hat-2026/",
+        "https://www.ifco.ie/en/ifco/pages/35ECC21D00502359",
+        "https://sede.mcu.gob.es/CatalogoICAA/en-us/Peliculas/Detalle?pelicula=246426"
+      ],
+      "remaining_screening_input": "Use the 107-minute animated feature. For the 113m29s package, identify the first feature frame and separate the short before matching full captions, checking the puppet roles, flashback, fish reaction and credits."
     }
   ]
 }
