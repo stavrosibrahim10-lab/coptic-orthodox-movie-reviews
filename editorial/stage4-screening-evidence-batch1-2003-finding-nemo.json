@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-2003-finding-nemo",
+  "title": "Finding Nemo",
+  "year": 2003,
+  "version": "2003 Finding Nemo English-language feature; original feature release targeted, playback edition unverified",
+  "checked_at": "2026-12-02",
+  "observation": "Coral and Marlin discuss their eggs and what to name the offspring. Marlin later searches for Nemo with Dory.",
+  "source_scope": "Pixar identifies Coral as Nemo’s mother, and Disney describes Dory helping Marlin. This establishes the opening family situation and the search partnership.",
+  "sources": [
+    "https://movies.disney.com/finding-nemo",
+    "https://www.pixar.com/finding-nemo",
+    "https://assets.scriptslug.com/live/pdf/scripts/finding-nemo-2003.pdf#page=4"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Screen the reef and aquarium sequences visually and check the feature dialogue. Exclude Finding Dory and its separately reported scenes."
+}

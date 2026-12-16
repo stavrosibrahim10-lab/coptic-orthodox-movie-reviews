@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1959-sleepingbeauty",
+  "title": "Sleeping Beauty",
+  "year": 1959,
+  "version": "1959 animated feature, original English theatrical edition targeted; playback copy unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "The three fairies raise Aurora as their daughter. Prince Phillip later breaks the sleeping spell with a kiss.",
+  "source_scope": "Disney’s release synopsis distinguishes caregiving from the prince’s kiss. The two Disney descriptions repeat the same account.",
+  "sources": [
+    "https://movies.disney.com/Sleeping-Beauty",
+    "https://www.disneyanimation.com/films/sleeping-beauty/"
+  ],
+  "next_step": "Check the forest meeting and awakening against the English-language animated feature; log the kiss and its context separately.",
+  "proposed_score": null,
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review"
+}

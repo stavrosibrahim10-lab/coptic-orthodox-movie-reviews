@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-1989-the-punisher",
+  "title": "The Punisher",
+  "year": 1989,
+  "version": "1989 Dolph Lundgren feature; theatrical/home cut unresolved",
+  "checked_at": "2026-12-05",
+  "observation": "Film-specific plot summaries identify Castle's murdered wife and children as his motivation. IMDb parental guide exists; BBFC retrieved entry includes a short submission, not sufficient to establish feature coverage.",
+  "source_scope": "Retrieved public search excerpts from named film-specific sources; full pages, complete dialogue and visuals not independently reviewed. Plot summaries cannot establish exhaustive screening.",
+  "sources": [
+    "https://www.comicmoviedb.com/movies/the-punisher-1989/",
+    "https://www.imdb.com/title/tt0098141/parentalguide/",
+    "https://www.bbfc.co.uk/release/the-punisher-q29sbgvjdglvbjpwwc0zmtazntq"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": false,
+    "detailed_film_specific_guide": false,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; no film-wide absence claim.",
+  "next_step": "Confirm exact edition and review complete accessible dialogue and visuals; independently corroborate observations before canonical acceptance."
+}

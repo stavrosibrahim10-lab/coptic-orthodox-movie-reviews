@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "bbfc-2001-shrek",
+  "title": "Shrek",
+  "year": 2001,
+  "version": "2001 English-language feature, Shrek; original release targeted, no independently played copy",
+  "checked_at": "2026-12-02",
+  "observation": "When Shrek opens his bed curtains at the swamp, the Big Bad Wolf is in the bed wearing a pink nightgown and cap.",
+  "source_scope": "A published shot analysis identifies a fairy-tale costume in a brief sight gag. The separate dialogue calling the wolf gender-confused is documented in Shrek 2.",
+  "sources": [
+    "https://zooscope.group.shef.ac.uk/shrek-dir-andrew-adamson-vicky-jenson-dreamworks-pictures-2001/",
+    "https://f004.backblazeb2.com/file/screenplays/posts/shrek-2001/scripts/Shrek%20-%20Scriptment.pdf#page=13",
+    "https://www.scripts.com/script-pdf-body.php?id=18070#page=15"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the wolf’s other appearances in the original English feature. Do not import the sequel’s line or assign an identity from clothing."
+}

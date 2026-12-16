@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2008-punisher-war-zone",
+  "title": "Punisher: War Zone",
+  "year": 2008,
+  "version": "Original 2008 feature; Common Sense Media lists 100 minutes, while the AFI catalog lists 107 minutes. The exact catalog master is therefore unresolved.",
+  "checked_at": "2026-12-04",
+  "observation": "Dialogue contains a brief reference to 'screwing hookers.' The available guide does not document a visual sex scene, but its silence is not treated as proof of film-wide absence.",
+  "source_scope": "AFI provides a catalog record and a 107-minute runtime. Common Sense Media provides a film-specific 100-minute listing and the dialogue observation. Neither source is a complete caption transcript or full visual inventory.",
+  "sources": [
+    "https://catalog.afi.com/Catalog/moviedetails/64728",
+    "https://www.commonsensemedia.org/movie-reviews/punisher-war-zone"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "The cited dialogue appears brief, but prominence and any absence finding remain unresolved because the runtime mismatch is material and source coverage is incomplete.",
+  "next_step": "Resolve the 100-versus-107-minute runtime mismatch, identify the catalog master and review complete captions and visuals before assigning prominence."
+}

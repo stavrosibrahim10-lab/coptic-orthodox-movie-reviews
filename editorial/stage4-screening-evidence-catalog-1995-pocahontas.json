@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1995-pocahontas",
+  "title": "Pocahontas",
+  "year": 1995,
+  "version": "1995 animated feature, original English theatrical edition targeted; playback copy unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Pocahontas and John Smith embrace and kiss while Kocoum and Thomas look on.",
+  "source_scope": "The transcription documents a particular encounter. A home-video edition restores a separate song omitted from the original theatrical narrative, so edition affects estimates of the romance’s prominence.",
+  "sources": [
+    "https://movies.fandom.com/wiki/Pocahontas_%281995%29/Transcript",
+    "https://www.andyfilm.com/5-10-05.html"
+  ],
+  "next_step": "Check the kiss in the 1995 theatrical version. Record the restored duet separately if a home-video cut is reviewed.",
+  "proposed_score": null,
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review"
+}

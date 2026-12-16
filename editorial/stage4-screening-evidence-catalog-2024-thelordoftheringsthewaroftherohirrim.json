@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2024-thelordoftheringsthewaroftherohirrim",
+  "title": "The Lord of the Rings: The War of the Rohirrim",
+  "year": 2024,
+  "version": "2024 English-language animated theatrical feature; BBFC lists 2D versions at approximately 134m5s and 134m16s. A 172-minute guide listing conflicts with the classification records and is not adopted.",
+  "checked_at": "2026-12-03",
+  "observation": "Marriage is discussed, and Héra states that she does not plan to marry a man. Near the end, Héra's longtime female friend joins her travels; the detailed guide states that the film gives no indication of romantic feelings, so this record does not infer a relationship or identity.",
+  "source_scope": "BBFC establishes approximately 134-minute 2D versions. Plugged In describes Héra's marriage statement and the final companionship without inferring romance. Common Sense Media corroborates talk of marriage but contains a runtime discrepancy.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/the-lord-of-the-rings-the-war-of-the-rohirrim-q29sbgvjdglvbjpwwc0xmdizntq4",
+    "https://www.pluggedin.com/movie-reviews/lord-of-the-rings-war-of-the-rohirrim-2024/",
+    "https://www.commonsensemedia.org/movie-reviews/the-lord-of-the-rings-the-war-of-the-rohirrim"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Marriage pressure is part of Héra's character conflict; the female friend's final companionship is brief. No romantic or identity conclusion is supported.",
+  "next_step": "Review the approximately 134-minute 2D release or complete captions for all marriage dialogue and the final departure; resolve the 5s/16s version difference."
+}

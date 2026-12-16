@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-2005-the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe",
+  "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+  "year": 2005,
+  "version": "2005 English-language theatrical feature; Common Sense Media lists 143 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "The four Pevensie children are siblings separated from their mother during wartime. Their loyalty, conflict and reconciliation drive the story. The detailed guide labels its sex, romance and nudity category “not present.”",
+  "source_scope": "Common Sense Media identifies the 143-minute film and central sibling relationships and makes an explicit category statement. No independent playback or caption review was completed, so the statement is not promoted to a release-wide absence finding.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Sibling and family bonds are central. Romantic or sexual prominence remains unscored pending independent screening.",
+  "next_step": "Review the 143-minute theatrical release or captions for all relationship dialogue, including material outside the guide’s highlighted scenes."
+}

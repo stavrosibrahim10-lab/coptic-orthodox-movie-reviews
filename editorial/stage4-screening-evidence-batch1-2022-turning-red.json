@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-2022-turning-red",
+  "title": "Turning Red",
+  "year": 2022,
+  "version": "2022 Turning Red English-language feature; Disney+ release targeted, playback edition unverified",
+  "checked_at": "2026-12-02",
+  "observation": "At a party Priya dances with another girl while friends cheer. A Pixar cinematographer described the moment as representation in a comment made outside the film.",
+  "source_scope": "One described visual interaction in the Disney+ feature. The dance is documented; the creator comment is separate from spoken character identification.",
+  "sources": [
+    "https://www.thepinknews.com/2022/03/21/turning-red-priya-queer-lgbt/?a=nc",
+    "https://www.brianareviews.com/2022/07/turning-red-review-18.html"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the party sequence, reaction shots and any later appearances before estimating film-wide prominence."
+}

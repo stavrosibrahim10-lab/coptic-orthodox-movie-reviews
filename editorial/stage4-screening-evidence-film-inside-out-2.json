@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-inside-out-2",
+  "title": "Inside Out 2",
+  "year": 2024,
+  "version": "US 2024 theatrical release",
+  "checked_at": "2026-12-01",
+  "observation": "GLAAD’s theatrical survey reports that Riley’s sexuality is never established or explored in the released sequel. It distinguishes audience readings and reports of creative discussions from the finished film.",
+  "classification": "external_review_scoped_absence",
+  "parental_content_note": "GLAAD’s theatrical survey reports that Riley’s sexuality is never established or explored in the released sequel. It distinguishes audience readings and reports of creative discussions from the finished film.",
+  "sources": [
+    "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=74"
+  ],
+  "source_scope": "Published film-specific accounts and dialogue where cited. Edition is the review target; no independent full-film playback.",
+  "context": "A specialist review makes an explicit scoped finding. It provides no timestamped full-cut screening record for this project.",
+  "proposed_score": null,
+  "score_status": "undetermined",
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Verify the US release with captions and visual review before proposing a film-wide zero."
+}

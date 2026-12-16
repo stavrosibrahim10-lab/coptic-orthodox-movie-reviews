@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2026-thesheepdetectives",
+  "title": "The Sheep Detectives",
+  "year": 2026,
+  "version": "2026 English-language feature; BBFC records 109m21s cinema and 108m55s home submissions, and Common Sense Media lists 109 minutes.",
+  "checked_at": "2026-12-04",
+  "observation": "One character is clearly smitten with another, and dialogue refers to past romantic relationships. The guide also frames shepherd George through grief for lost loved ones. The accessible descriptions do not identify every character in the romantic references or establish their duration.",
+  "source_scope": "BBFC establishes the cinema and home editions. Common Sense Media supplies the attraction and past-relationship observations. Neither source is a complete transcript, and the bereavement material does not by itself establish marital details.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/the-sheep-detectives-q29sbgvjdglvbjpwwc0xmtezmjuz",
+    "https://www.commonsensemedia.org/movie-reviews/the-sheep-detectives"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "A brief attraction and references to prior relationships are documented. Character identities, dialogue wording, frequency and background content remain unverified.",
+  "next_step": "Review complete captions and visuals for the 109-minute release, especially village, inn, investigation and resolution scenes, to identify speakers and determine prominence."
+}

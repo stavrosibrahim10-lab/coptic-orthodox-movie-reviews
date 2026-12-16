@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2006-x-men-the-last-stand",
+  "title": "X-Men: The Last Stand",
+  "year": 2006,
+  "version": "2006 X-Men: The Last Stand, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Warren Worthington’s son has wings. His father finances a treatment to suppress mutant traits and campaigns for its use.",
+  "source_scope": "The treatment concerns fictional mutation. Critics discuss analogies to prejudice. A critical analogy does not identify the son’s sexual orientation or establish a romantic relationship.",
+  "sources": [
+    "https://www.rogerebert.com/reviews/x-men-the-last-stand-2006",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710712/"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check Warren’s clinic encounter, the dialogue surrounding the treatment and the separate relationship storylines in the 2006 release."
+}

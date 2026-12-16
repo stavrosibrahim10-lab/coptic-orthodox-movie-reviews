@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2013-the-wolverine",
+  "title": "The Wolverine",
+  "year": 2013,
+  "version": "Original classified 2013 feature; BBFC records a 120m54s 3D version. Findings do not extend to a separately distributed extended or unrated cut.",
+  "checked_at": "2026-12-04",
+  "observation": "Characters kiss and flirt. A couple is shown under covers after an implied sexual encounter. A man and two women appear in underwear while kissing at a private rendezvous. A revealingly dressed villain sometimes attacks men with a passionate kiss that becomes dangerous. These are relationship, sexual-situation and threat-context observations; no identity or advocacy inference is made.",
+  "source_scope": "BBFC establishes the 2013 classified feature and 120m54s 3D record. Common Sense Media supplies the detailed kissing, flirting, implied-sex, underwear and dangerous-kiss observations. No complete captions or full-feature visual inventory was reviewed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/the-wolverine-q29sbgvjdglvbjpwwc00nzeymjc",
+    "https://www.commonsensemedia.org/movie-reviews/the-wolverine"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Several romantic or sexual situations and a recurring dangerous-kiss device are documented; exact frequency, duration and extended-cut differences remain unverified.",
+  "next_step": "Pin the catalog theatrical or extended master and review complete captions and visuals for every Logan-Mariko, rendezvous and Viper interaction before assigning prominence."
+}

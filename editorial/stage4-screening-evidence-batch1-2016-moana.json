@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-2016-moana",
+  "title": "Moana",
+  "year": 2016,
+  "version": "2016 English-language animated feature; BBFC UK 2D version 113m 29s.",
+  "checked_at": "2026-12-03",
+  "observation": "A young boy dances and winks flirtatiously at Moana. The detailed guide explicitly describes Moana’s journey as having no romantic subplot or marriage discussion; her relationship with Maui is presented as an adventure partnership.",
+  "source_scope": "BBFC identifies the UK 2D runtime. Common Sense Media and Kids-In-Mind explicitly describe the flirtatious dance moment and report no central romance. These are source-scoped statements, not independent proof that no other pertinent frame or dialogue exists.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/moana-q29sbgvjdglvbjpwwc00mzm1nze",
+    "https://www.commonsensemedia.org/movie-reviews/moana",
+    "https://kids-in-mind.com/m/moana.htm"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "One brief flirtatious child gesture is documented; the main adventure has no romantic subplot according to the guides. No numerical score is proposed.",
+  "next_step": "Review the 113m29 cut or complete captions, including village dance scenes and all Moana-Maui dialogue, before any release-wide conclusion."
+}

@@ -1,0 +1,456 @@
+[
+  {
+    "id": "marvel-1980-dracula-sovereign-of-the-damned",
+    "title": "Dracula: Sovereign of the Damned",
+    "year": 1980,
+    "edition": "1980 Toei television special; English Harmony Gold dub described by the film critic, exact full cut not screened.",
+    "verdict": "destructive",
+    "age": "18+",
+    "synopsis": "A vampire takes a woman from a cult ritual and starts a family, but the death of their child and his loss of powers set him on a course of vengeance.",
+    "verdictRationale": "The depiction of attachment to a family offers moments of restraint, but the narrative centers occult rituals, vampirism, revenge and a fictional blending of supernatural and Christian imagery. These elements and the child's death make it poorly suited to family entertainment.",
+    "ageRationale": "The violent death of a child, vampire conflict and cult imagery warrant adult-only guidance, pending full-cut screening.",
+    "sources": [
+      {
+        "url": "https://johnnyalucard.com/2021/01/04/your-daily-dracula-yami-no-teio-kyuketsuki-dracula-dracula-sovereign-of-the-damned-1980/",
+        "label": "Kim Newman film criticism"
+      },
+      {
+        "url": "https://anilist.org/anime/special/2879-yami-no-teio-kyuuketsuki-dracula",
+        "label": "Anime release and synopsis"
+      }
+    ],
+    "questions": [
+      "What motivates Dracula to protect Dolores?",
+      "Does an act of restraint erase earlier wrongdoing?",
+      "How does the loss of Janus change his choices?",
+      "Why is vengeance not a Christian response to grief?",
+      "How should viewers distinguish fantasy resurrection from the Christian understanding of resurrection?"
+    ],
+    "genre": "Marvel · Animated horror",
+    "reflection": "The depiction of attachment to a family offers moments of restraint, but the narrative centers occult rituals, vampirism, revenge and a fictional blending of supernatural and Christian imagery. These elements and the child's death make it poorly suited to family entertainment. Consider how Christian love and accountability offer an alternative to revenge and despair.",
+    "themes": [
+      {
+        "name": "Family attachment",
+        "score": 3,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "Dracula's relationship with Dolores and their child introduces an emotional bond distinct from his predatory behavior.",
+        "references": [
+          {
+            "url": "https://johnnyalucard.com/2021/01/04/your-daily-dracula-yami-no-teio-kyuketsuki-dracula-dracula-sovereign-of-the-damned-1980/",
+            "label": "Kim Newman film criticism"
+          },
+          {
+            "url": "https://anilist.org/anime/special/2879-yami-no-teio-kyuuketsuki-dracula",
+            "label": "Anime release and synopsis"
+          }
+        ]
+      },
+      {
+        "name": "Restraint",
+        "score": 2,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "The synopsis describes Dracula refraining from drinking Dolores's blood.",
+        "references": [
+          {
+            "url": "https://johnnyalucard.com/2021/01/04/your-daily-dracula-yami-no-teio-kyuketsuki-dracula-dracula-sovereign-of-the-damned-1980/",
+            "label": "Kim Newman film criticism"
+          },
+          {
+            "url": "https://anilist.org/anime/special/2879-yami-no-teio-kyuuketsuki-dracula",
+            "label": "Anime release and synopsis"
+          }
+        ]
+      },
+      {
+        "name": "Vengeance",
+        "score": 4,
+        "type": "harmful",
+        "portrayal": "mixed",
+        "evidence": "His child's death becomes a motive for pursuing revenge.",
+        "references": [
+          {
+            "url": "https://johnnyalucard.com/2021/01/04/your-daily-dracula-yami-no-teio-kyuketsuki-dracula-dracula-sovereign-of-the-damned-1980/",
+            "label": "Kim Newman film criticism"
+          },
+          {
+            "url": "https://anilist.org/anime/special/2879-yami-no-teio-kyuuketsuki-dracula",
+            "label": "Anime release and synopsis"
+          }
+        ]
+      },
+      {
+        "name": "Occult and supernatural fantasy",
+        "score": 5,
+        "type": "context",
+        "portrayal": "descriptive",
+        "evidence": "The opening cult ritual and fictional transformations form a central element of the story.",
+        "references": [
+          {
+            "url": "https://johnnyalucard.com/2021/01/04/your-daily-dracula-yami-no-teio-kyuketsuki-dracula-dracula-sovereign-of-the-damned-1980/",
+            "label": "Kim Newman film criticism"
+          },
+          {
+            "url": "https://anilist.org/anime/special/2879-yami-no-teio-kyuuketsuki-dracula",
+            "label": "Anime release and synopsis"
+          }
+        ]
+      },
+      {
+        "name": "LGBTQ Themes & Messaging",
+        "score": null,
+        "type": "context",
+        "portrayal": "unverified",
+        "evidence": "Exact release not independently screened; no absence or prominence claim is made.",
+        "references": [
+          {
+            "url": "https://johnnyalucard.com/2021/01/04/your-daily-dracula-yami-no-teio-kyuketsuki-dracula-dracula-sovereign-of-the-damned-1980/",
+            "label": "Kim Newman film criticism"
+          },
+          {
+            "url": "https://anilist.org/anime/special/2879-yami-no-teio-kyuuketsuki-dracula",
+            "label": "Anime release and synopsis"
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      {
+        "name": "violence",
+        "details": "The child Janus is killed and vampire hunters confront Dracula.",
+        "severity": "Strong",
+        "sourceUrl": "https://johnnyalucard.com/2021/01/04/your-daily-dracula-yami-no-teio-kyuketsuki-dracula-dracula-sovereign-of-the-damned-1980/"
+      },
+      {
+        "name": "spiritual_material",
+        "details": "The film depicts a satanic cult ritual, vampire powers and a fictional angelic resurrection.",
+        "severity": "Strong",
+        "sourceUrl": "https://johnnyalucard.com/2021/01/04/your-daily-dracula-yami-no-teio-kyuketsuki-dracula-dracula-sovereign-of-the-damned-1980/"
+      }
+    ],
+    "contentEvidence": {
+      "content_categories": {
+        "sexual_content": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Dracula takes away a bride intended for Lucifer and subsequently has a wife and child. The English-dub review establishes the relationship narrative, not the extent of sexual imagery."
+          ],
+          "evidence": [
+            {
+              "provider": "Grimoire of Horror",
+              "url": "https://www.grimoireofhorror.com/the-yurei/dracula-sovereign-of-the-damned-1980-anime-review/",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
+        },
+        "language": {
+          "status": "unverified",
+          "findings": [],
+          "evidence": [],
+          "absence_verified": false,
+          "next_step": "Screen the exact English cut for this category."
+        },
+        "violence": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The child Janus is killed and vampire hunters confront Dracula."
+          ],
+          "evidence": [
+            {
+              "provider": "Film-specific secondary source",
+              "url": "https://johnnyalucard.com/2021/01/04/your-daily-dracula-yami-no-teio-kyuketsuki-dracula-dracula-sovereign-of-the-damned-1980/",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "spiritual_material": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The film depicts a satanic cult ritual, vampire powers and a fictional angelic resurrection."
+          ],
+          "evidence": [
+            {
+              "provider": "Film-specific secondary source",
+              "url": "https://johnnyalucard.com/2021/01/04/your-daily-dracula-yami-no-teio-kyuketsuki-dracula-dracula-sovereign-of-the-damned-1980/",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "substance_use": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "A scene-by-scene retrospective describes a sequence connecting alcohol and drug use to Satan worship. The account is satirical and does not establish frequency or exact substances."
+          ],
+          "evidence": [
+            {
+              "provider": "ComicsAlliance film retrospective",
+              "url": "https://comicsalliance.com/dracula-sovereign-damned-anime/",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
+        },
+        "moral_themes": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Family attachment is juxtaposed with Dracula's pursuit of vengeance."
+          ],
+          "evidence": [
+            {
+              "provider": "Film-specific secondary source",
+              "url": "https://johnnyalucard.com/2021/01/04/your-daily-dracula-yami-no-teio-kyuketsuki-dracula-dracula-sovereign-of-the-damned-1980/",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        }
+      }
+    },
+    "editorialStatus": "draft",
+    "theologicalApproval": "pending"
+  },
+  {
+    "id": "marvel-1981-the-monster-of-frankenstein",
+    "title": "The Monster of Frankenstein",
+    "year": 1981,
+    "edition": "1981 Toei animated television film; English-dubbed release is described by secondary reviews, runtime/cut needs confirmation.",
+    "verdict": "neutral",
+    "age": "18+",
+    "synopsis": "Victor Frankenstein abandons a creature he has brought to life. His daughter Emily and her grandfather encounter the creature while the consequences of Victor's experiment spread through the community.",
+    "verdictRationale": "Emily's willingness to befriend the creature illustrates compassion and the film exposes the consequences of abandoning responsibility. Its bleak horror, fatal violence and troubling ending require mature discernment.",
+    "ageRationale": "Deaths, frightening imagery and suicide in the tragic ending make this adult-oriented animation unsuitable for children. The English cut needs independent screening.",
+    "sources": [
+      {
+        "url": "https://www.denofgeek.com/movies/its-alive-13-forgotten-frankenstein-movies/",
+        "label": "Den of Geek film retrospective"
+      },
+      {
+        "url": "https://eofftvreview.wordpress.com/2017/03/26/kyofu-densetsu-kaiki-furankenshutain-1981/",
+        "label": "EOFFTV film review"
+      },
+      {
+        "url": "https://anilist.org/anime/movie/4088-monster-of-frankenstein",
+        "label": "Anime release and synopsis"
+      }
+    ],
+    "questions": [
+      "What responsibility does Victor have for his actions?",
+      "Why does Emily respond differently from those who fear the creature?",
+      "How can fear undermine compassion?",
+      "When should ambition be limited by moral responsibility?",
+      "How might someone respond to despair by seeking support rather than giving up?"
+    ],
+    "genre": "Marvel · Animated horror",
+    "reflection": "Emily's willingness to befriend the creature illustrates compassion and the film exposes the consequences of abandoning responsibility. Its bleak horror, fatal violence and troubling ending require mature discernment. Consider how Christian love and accountability offer an alternative to revenge and despair.",
+    "themes": [
+      {
+        "name": "Compassion",
+        "score": 4,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "Emily and her blind grandfather provide companionship to the rejected creature.",
+        "references": [
+          {
+            "url": "https://www.denofgeek.com/movies/its-alive-13-forgotten-frankenstein-movies/",
+            "label": "Den of Geek film retrospective"
+          },
+          {
+            "url": "https://eofftvreview.wordpress.com/2017/03/26/kyofu-densetsu-kaiki-furankenshutain-1981/",
+            "label": "EOFFTV film review"
+          },
+          {
+            "url": "https://anilist.org/anime/movie/4088-monster-of-frankenstein",
+            "label": "Anime release and synopsis"
+          }
+        ]
+      },
+      {
+        "name": "Accountability",
+        "score": 4,
+        "type": "positive",
+        "portrayal": "affirmed",
+        "evidence": "The consequences of Victor's experiment follow him after he abandons his creation.",
+        "references": [
+          {
+            "url": "https://www.denofgeek.com/movies/its-alive-13-forgotten-frankenstein-movies/",
+            "label": "Den of Geek film retrospective"
+          },
+          {
+            "url": "https://eofftvreview.wordpress.com/2017/03/26/kyofu-densetsu-kaiki-furankenshutain-1981/",
+            "label": "EOFFTV film review"
+          },
+          {
+            "url": "https://anilist.org/anime/movie/4088-monster-of-frankenstein",
+            "label": "Anime release and synopsis"
+          }
+        ]
+      },
+      {
+        "name": "Irresponsible ambition",
+        "score": 4,
+        "type": "harmful",
+        "portrayal": "condemned",
+        "evidence": "Victor conducts his experiment and leaves another person to dispose of the resulting creature.",
+        "references": [
+          {
+            "url": "https://www.denofgeek.com/movies/its-alive-13-forgotten-frankenstein-movies/",
+            "label": "Den of Geek film retrospective"
+          },
+          {
+            "url": "https://eofftvreview.wordpress.com/2017/03/26/kyofu-densetsu-kaiki-furankenshutain-1981/",
+            "label": "EOFFTV film review"
+          },
+          {
+            "url": "https://anilist.org/anime/movie/4088-monster-of-frankenstein",
+            "label": "Anime release and synopsis"
+          }
+        ]
+      },
+      {
+        "name": "Fatal violence",
+        "score": 4,
+        "type": "harmful",
+        "portrayal": "condemned",
+        "evidence": "The tragedy includes the loss of several characters and Victor's suicide.",
+        "references": [
+          {
+            "url": "https://www.denofgeek.com/movies/its-alive-13-forgotten-frankenstein-movies/",
+            "label": "Den of Geek film retrospective"
+          },
+          {
+            "url": "https://eofftvreview.wordpress.com/2017/03/26/kyofu-densetsu-kaiki-furankenshutain-1981/",
+            "label": "EOFFTV film review"
+          },
+          {
+            "url": "https://anilist.org/anime/movie/4088-monster-of-frankenstein",
+            "label": "Anime release and synopsis"
+          }
+        ]
+      },
+      {
+        "name": "LGBTQ Themes & Messaging",
+        "score": null,
+        "type": "context",
+        "portrayal": "unverified",
+        "evidence": "Exact release not independently screened; no absence or prominence claim is made.",
+        "references": [
+          {
+            "url": "https://www.denofgeek.com/movies/its-alive-13-forgotten-frankenstein-movies/",
+            "label": "Den of Geek film retrospective"
+          },
+          {
+            "url": "https://eofftvreview.wordpress.com/2017/03/26/kyofu-densetsu-kaiki-furankenshutain-1981/",
+            "label": "EOFFTV film review"
+          },
+          {
+            "url": "https://anilist.org/anime/movie/4088-monster-of-frankenstein",
+            "label": "Anime release and synopsis"
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      {
+        "name": "violence",
+        "details": "The film review describes multiple fatalities and suicide in the ending.",
+        "severity": "Strong",
+        "sourceUrl": "https://eofftvreview.wordpress.com/2017/03/26/kyofu-densetsu-kaiki-furankenshutain-1981/"
+      },
+      {
+        "name": "spiritual_material",
+        "details": "The premise concerns fictional reanimation of human remains; additional explicit religious imagery requires screening.",
+        "severity": "Strong",
+        "sourceUrl": "https://www.denofgeek.com/movies/its-alive-13-forgotten-frankenstein-movies/"
+      }
+    ],
+    "contentEvidence": {
+      "content_categories": {
+        "sexual_content": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The English-dub retrospective identifies the young heroine's boyfriend and his death. This establishes romantic context but does not establish any physical intimacy or nudity."
+          ],
+          "evidence": [
+            {
+              "provider": "EOFFTV Review",
+              "url": "https://eofftvreview.wordpress.com/2017/03/26/kyofu-densetsu-kaiki-furankenshutain-1981/",
+              "scope": "external_guide",
+              "checked_at": "2026-12-08"
+            }
+          ],
+          "absence_verified": false
+        },
+        "language": {
+          "status": "unverified",
+          "findings": [],
+          "evidence": [],
+          "absence_verified": false,
+          "next_step": "Screen the exact English cut for this category."
+        },
+        "violence": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The film review describes multiple fatalities and suicide in the ending."
+          ],
+          "evidence": [
+            {
+              "provider": "Film-specific secondary source",
+              "url": "https://eofftvreview.wordpress.com/2017/03/26/kyofu-densetsu-kaiki-furankenshutain-1981/",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "spiritual_material": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The premise concerns fictional reanimation of human remains; additional explicit religious imagery requires screening."
+          ],
+          "evidence": [
+            {
+              "provider": "Film-specific secondary source",
+              "url": "https://anilist.org/anime/movie/4088-monster-of-frankenstein",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        },
+        "substance_use": {
+          "status": "unverified",
+          "findings": [],
+          "evidence": [],
+          "absence_verified": false,
+          "next_step": "Screen the exact English cut for this category."
+        },
+        "moral_themes": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Emily and her grandfather show compassion toward the creature while Victor avoids responsibility."
+          ],
+          "evidence": [
+            {
+              "provider": "Film-specific secondary source",
+              "url": "https://www.denofgeek.com/movies/its-alive-13-forgotten-frankenstein-movies/",
+              "scope": "external_guide",
+              "checked_at": "2026-11-30"
+            }
+          ],
+          "absence_verified": false
+        }
+      }
+    },
+    "editorialStatus": "draft",
+    "theologicalApproval": "pending"
+  }
+]

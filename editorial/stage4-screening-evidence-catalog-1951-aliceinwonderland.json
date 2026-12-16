@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1951-aliceinwonderland",
+  "title": "Alice in Wonderland",
+  "year": 1951,
+  "version": "Original 1951 English-language animated feature; BBFC lists 75m14s and Common Sense Media rounds to 75 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Alice's encounters are primarily adversarial or absurd social interactions rather than sustained family or romantic relationships. The guide records no specific romance scene but is not a complete transcript; the Caterpillar repeatedly smokes a hookah and the Queen makes repeated execution threats.",
+  "source_scope": "BBFC identifies the 75m14s feature. Common Sense Media provides detailed content categories and story context but cannot establish film-wide absence without complete captions or playback.",
+  "sources": ["https://www.bbfc.co.uk/release/alice-in-wonderland-q29sbgvjdglvbjpwwc0ynta4nzu", "https://www.commonsensemedia.org/movie-reviews/alice-in-wonderland"],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "No relationship prominence estimate is proposed; the guide's category silence is not converted into an absence finding.",
+  "next_step": "Review complete captions or the 75m14s feature for all relationship and identity references before assigning any score."
+}

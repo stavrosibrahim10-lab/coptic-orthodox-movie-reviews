@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2011-thor",
+  "title": "Thor",
+  "year": 2011,
+  "version": "Original 2011 theatrical feature; BBFC classifies 2D/3D cinema and home versions with differing runtimes.",
+  "checked_at": "2026-12-04",
+  "observation": "Thor and Jane share kisses. Characters make mild comments about physical attractiveness and physiques. These are ordinary relationship and body-presentation observations and are not classified as harmful by identity.",
+  "source_scope": "BBFC establishes the classified feature versions. Common Sense Media supplies the kissing and physique-comment observations. Neither source provides complete captions or a frame-by-frame relationship inventory.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/thor-q29sbgvjdglvbjpwwc0zodi2ndq",
+    "https://www.commonsensemedia.org/movie-reviews/thor"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "A developing heterosexual romance with kissing and mild physique comments is established; exact frequency, duration and edition differences are unverified.",
+  "next_step": "Pin the exact catalog 2D/3D and cinema/home master and review complete captions and visuals for all Thor-Jane interactions before assigning prominence."
+}

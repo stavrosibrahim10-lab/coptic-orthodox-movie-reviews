@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-2021-encanto",
+  "title": "Encanto",
+  "year": 2021,
+  "version": "2021 catalog feature; linked feature-specific materials; exact cut not independently played",
+  "checked_at": "2026-12-02",
+  "observation": "Isabela tells Mirabel that she was going along with the planned marriage to Mariano for her family. Her objection concerns that marriage and the pressure she feels.",
+  "source_scope": "A film synopsis and a film-specific academic analysis describe the marriage plot. Declining the match does not establish orientation.",
+  "sources": [
+    "https://themoviespoiler.com/movies/encanto/",
+    "https://sistemas.intercom.org.br/pdf/link_aceite/nacional/11/marina-silva-jales.pdf#page=9"
+  ],
+  "proposed_score": null,
+  "prominence": "Whole-film prominence unresolved.",
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check the proposal sequence, sisters’ conversation and Dolores’s interaction with Mariano in the finale against the released film."
+}

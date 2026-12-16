@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "movie_id": "bbfc-2013-monsters-university",
+  "title": "Monsters University",
+  "year": 2013,
+  "version": "2013 catalog feature; linked feature-specific materials; exact cut not independently played",
+  "checked_at": "2026-12-02",
+  "observation": "Don embraces Ms. Squibbles and tells Scott that he is marrying Scott’s mother. His confusing explanation also calls Scott his fraternity brother.",
+  "source_scope": "The final conform screenplay, printed p. 147, distinguishes the intended marriage from the fraternity joke. This is a late scene, with no verified whole-film count.",
+  "sources": [
+    "https://noamkroll.com/wp-content/uploads/2013/11/monsters-university-screenplay.pdf#page=148"
+  ],
+  "proposed_score": null,
+  "prominence": "Whole-film prominence unresolved.",
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Compare the exchange and any earlier courtship scenes with the released 2013 film."
+}

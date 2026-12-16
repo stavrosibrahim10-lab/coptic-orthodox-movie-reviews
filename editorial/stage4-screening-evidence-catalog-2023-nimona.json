@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2023-nimona",
+  "title": "Nimona",
+  "year": 2023,
+  "version": "2023 Netflix animated feature",
+  "checked_at": "2026-12-02",
+  "observation": "Ballister and Ambrosius begin the film as partners and kiss at the end after events have tested their trust.",
+  "source_scope": "The two main characters’ established bond shapes choices throughout the plot. The directors describe this dramatic function in their interview.",
+  "sources": [
+    "https://ew.com/movies/nimona-kiss-ballister-ambrosius-riz-ahmed-eugene-lee-yang/",
+    "https://www.pluggedin.com/movie-reviews/nimona-2023/"
+  ],
+  "prior_ledger_score": 4,
+  "proposed_score": 4,
+  "score_status": "evidence_supported_prominence_estimate_pending_independent_review",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Independently check the opening, conflict and reunion against the film before reconciling the existing 4."
+}

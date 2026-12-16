@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2016-kuboandthetwostrings",
+  "title": "Kubo and the Two Strings",
+  "year": 2016,
+  "version": "2016 animated feature. BBFC records 102m4s 2D and 3D cinema versions; Common Sense Media lists 101 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Kubo's mother recounts meeting and falling in love with his father. Monkey and Beetle bicker, flirt and share affectionate moments including a soothing massage; their relationship is later understood in the context of Kubo's parents. The film's dominant relational material is Kubo's love for and grief over his family.",
+  "source_scope": "BBFC identifies the exact 102m4s cinema versions and their fantasy-threat content. Common Sense Media describes the past love story, flirting and massage, while a second detailed guide corroborates light affection. No complete captions or matched feature were reviewed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/kubo-and-the-two-strings-q29sbgvjdglvbjpwwc0zodu4mdy",
+    "https://www.commonsensemedia.org/movie-reviews/kubo-and-the-two-strings",
+    "https://www.familymoviedb.com/movies/kubo-and-the-two-strings-2016"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "The parents' love and family sacrifice are narratively important; flirting is light and secondary. Numerical prominence remains unassigned.",
+  "next_step": "Review the matched 102m4s 2D cinema version or complete captions for the flashbacks, massage and relationship reveal before scoring."
+}

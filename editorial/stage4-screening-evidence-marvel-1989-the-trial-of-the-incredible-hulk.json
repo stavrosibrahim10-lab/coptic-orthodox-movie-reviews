@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-1989-the-trial-of-the-incredible-hulk",
+  "title": "The Trial of the Incredible Hulk",
+  "year": 1989,
+  "version": "1989 television film",
+  "checked_at": "2026-12-05",
+  "observation": "TV Guide describes Banner intervening when two men attack a woman on a subway. The retrieved description does not establish a sexual motive, and no such inference is made.",
+  "source_scope": "Retrieved public search excerpts from named film-specific sources; full pages, complete dialogue and visuals not independently reviewed. Plot summaries cannot establish exhaustive screening.",
+  "sources": [
+    "https://www.tvguide.com/movies/the-trial-of-the-incredible-hulk/2030344665/",
+    "https://www.imdb.com/title/tt0098512/parentalguide/"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": false,
+    "detailed_film_specific_guide": false,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; no film-wide absence claim.",
+  "next_step": "Confirm exact edition and review complete accessible dialogue and visuals; independently corroborate observations before canonical acceptance."
+}

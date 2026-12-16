@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1999-tarzan",
+  "title": "Tarzan",
+  "year": 1999,
+  "version": "1999 animated feature, original English theatrical edition targeted; playback copy unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Professor Porter encourages Jane to stay. She hugs her father and returns to Tarzan; the romance culminates in a kiss.",
+  "source_scope": "The dialogue listing distinguishes the family farewell from the reunion. The age guide separately identifies the kiss.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/tarzan",
+    "https://www.imdb.com/title/tt0120855/characters/nm0000378/"
+  ],
+  "next_step": "Check the boat departure and reunion in the 1999 animated film, including the sequence of gestures.",
+  "proposed_score": null,
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review"
+}

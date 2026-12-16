@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "review-orionandthedark-2024",
+  "title": "Orion and the Dark",
+  "year": 2024,
+  "version": "2024 English-language animated feature; BBFC records a 92m 46s UK 2D VOD/streaming version and Common Sense Media lists 92 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "The film presents Orion's childhood story as a tale he tells his daughter. A film-specific guide records childhood crushes and affection between adults but does not name or describe each occurrence.",
+  "source_scope": "BBFC establishes the Netflix streaming edition and runtime. Common Sense Media describes Orion as a father telling the story to his daughter, notes that children have crushes and adults express affection, and provides detailed peril context. It does not supply complete captions or scene-by-scene relationship detail.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/orion-and-the-dark-q29sbgvjdglvbjpwwc0xmde5mtu5",
+    "https://www.commonsensemedia.org/movie-reviews/orion-and-the-dark"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "The father-daughter storytelling frame is established; crushes and adult affection are reported without enough scene detail to estimate frequency or prominence.",
+  "next_step": "Review the complete 92m 46s streaming captions and visuals to identify the people, context and duration of each crush or affectionate interaction."
+}

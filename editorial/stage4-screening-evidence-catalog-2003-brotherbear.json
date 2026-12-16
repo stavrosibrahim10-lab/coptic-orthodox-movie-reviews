@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2003-brotherbear",
+  "title": "Brother Bear",
+  "year": 2003,
+  "version": "Original 2003 English-language animated feature; Apple TV and Common Sense Media list 85 minutes, while Disney+ lists 1h33m. The platform discrepancy is unresolved.",
+  "checked_at": "2026-12-03",
+  "observation": "Brotherhood is central: Sitka dies protecting Kenai and Denahi, Kenai kills Koda's mother, and Kenai and Koda form a new brotherly/found-family bond through confession and sacrifice. The film also depicts Great Spirits and transformation; guides do not provide a complete relationship or identity inventory.",
+  "source_scope": "Apple TV and Common Sense Media support an 85-minute release; Disney and Disney+ identify the feature and central brotherhood story, with Disney+ displaying 93 minutes. No platform comparison, complete captions or full-film screening was performed.",
+  "sources": ["https://tv.apple.com/us/movie/brother-bear/umc.cmc.1th1pfxoyjs4tqnzgmhqs3j6v", "https://www.commonsensemedia.org/movie-reviews/brother-bear", "https://movies.disney.com/brother-bear", "https://www.disneyplus.com/browse/entity-b463d937-ca30-40fe-ac95-72e232d06872"],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Biological and chosen brotherhood are central. Other relationship and identity references remain unmeasured.",
+  "next_step": "Resolve the 85/93-minute platform discrepancy and review matched complete captions before assigning a screening score."
+}

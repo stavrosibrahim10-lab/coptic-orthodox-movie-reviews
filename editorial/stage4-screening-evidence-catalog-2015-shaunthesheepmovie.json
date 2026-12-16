@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2015-shaunthesheepmovie",
+  "title": "Shaun the Sheep Movie",
+  "year": 2015,
+  "version": "2015 Aardman feature; city disguise sequence.",
+  "checked_at": "2026-12-02",
+  "observation": "Two sheep share a disguise that makes them look like a woman. Trumper flirts with the figure while the flock is trying to pass as human and avoid capture.",
+  "source_scope": "A detailed scene synopsis describes the flirtation. The licensed clip listing confirms the escape disguise. The joke depends on what Trumper thinks he sees.",
+  "prominence": "A documented visual gag. The count of later callbacks is open.",
+  "sources": [
+    "https://www.imdb.com/title/tt2872750/plotsummary/",
+    "https://www.youtube.com/watch?v=ToYnzCPHN8o"
+  ],
+  "proposed_score": null,
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "View the clothing-store exit and subsequent Trumper scenes; visual playback is needed for this largely wordless film."
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2019-avengers-endgame",
+  "title": "Avengers: Endgame",
+  "year": 2019,
+  "version": "2019 original theatrical feature",
+  "checked_at": "2026-12-02",
+  "observation": "At Steve Rogers’s grief group a man describes a date with another man. Both cried as they spoke about their losses.",
+  "source_scope": "The date is reported in one conversation about grief. The other man is described in dialogue.",
+  "sources": [
+    "https://comicbook.com/marvel/news/avengers-endgame-joe-russo-cameo/",
+    "https://www.imdb.com/title/tt4154796/characters/nm0751648/"
+  ],
+  "prior_ledger_score": 1,
+  "proposed_score": 1,
+  "score_status": "evidence_supported_prominence_estimate_pending_independent_review",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Compare the support-group scene against the original release and confirm the scope of the existing 1."
+}

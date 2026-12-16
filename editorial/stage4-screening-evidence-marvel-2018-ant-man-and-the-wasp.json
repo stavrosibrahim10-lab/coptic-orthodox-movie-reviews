@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2018-ant-man-and-the-wasp",
+  "title": "Ant-Man and the Wasp",
+  "year": 2018,
+  "version": "Ant-Man and the Wasp (2018), original English-language feature; released scene accounts, exact playback copy unverified",
+  "checked_at": "2026-12-02",
+  "observation": "Janet communicates with her husband Hank and daughter Hope through Scott. Scott speaks to Hope using Janet’s pet name for her. A separate montage in Luis’s retelling depicts Hope and Scott kissing.",
+  "source_scope": "The performer interview explains who is speaking through Scott. The Blu-ray guide identifies the kiss as part of Luis’s exaggerated account.",
+  "prominence": "Two scenes with different speakers and narrative contexts.",
+  "sources": [
+    "https://comicbook.com/marvel/news/ant-man-and-the-wasp-scott-lang-as-janet-scene-paul-rudd/",
+    "https://www.imdb.com/title/tt5095030/quotes/?item=qt4973802",
+    "https://justlovemovies.wordpress.com/2018/10/29/ant-man-and-the-wasp-blu-ray-review/"
+  ],
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Review the original reunion, the montage and Scott and Hope’s subsequent interactions in the 2018 feature."
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-forgotten-island-2026",
+  "title": "Forgotten Island",
+  "year": 2026,
+  "version": "2026 English-language animated feature; BBFC records finished PG submissions around 108m44-50s after stronger material was removed, and Common Sense Media lists 108 minutes.",
+  "checked_at": "2026-12-04",
+  "observation": "Jo and Raissa are repeatedly described as lifelong best friends facing separation when Raissa leaves for college; promotional review language calling them soulmates does not by itself establish romance or identity. A Mermahn character is described as combining masculine and feminine styling, including mascara, a fishnet top and pink starfish over the chest; presentation alone does not establish identity. Body content includes a nipple-ring joke, rear-end focus, groin jokes and brief buttock nudity.",
+  "source_scope": "BBFC establishes the cut PG editions and documents attraction references and buttock nudity. Common Sense Media supplies the friendship context, character styling and body-humor observations. No complete captions or frame-by-frame review was available.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/forgotten-island-q29sbgvjdglvbjpwwc0xmteynzmz",
+    "https://www.commonsensemedia.org/movie-reviews/forgotten-island"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Central best-friendship, one gender-nonconforming visual presentation and recurring body humor are documented. No romantic relationship involving the friends is established; full frequency and exact dialogue remain unverified.",
+  "next_step": "Review complete captions and visuals for the finished PG catalog cut, including the goodbye party, Mermahn scenes and resolution, and compare the exact catalog edition before assigning prominence."
+}

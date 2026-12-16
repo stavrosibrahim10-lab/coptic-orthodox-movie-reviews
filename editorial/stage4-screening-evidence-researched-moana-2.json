@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "researched-moana-2",
+  "title": "Moana 2",
+  "year": 2024,
+  "version": "2024 Disney animated theatrical sequel; English-language screenplay and production accounts.",
+  "checked_at": "2026-12-02",
+  "observation": "Moni draws himself and Maui together. The filmmakers describe his excitement at meeting the hero he admires.",
+  "source_scope": "The screenplay describes the drawing; Disney’s production notes and D23 explain the fan context. An interpretation of the artwork alone cannot establish a romantic relationship.",
+  "prominence": "Admiration appears in the drawing and meeting. Total recurrence unmeasured.",
+  "sources": [
+    "https://www.thinkmovies.it/wp-content/uploads/2024/12/moana-2-read-the-screenplay.pdf#page=46",
+    "https://lumiere-a.akamaihd.net/v1/documents/moana_2_production_notes_final_11-18-24_c0d3a1c0.pdf#page=13",
+    "https://d23.com/behind-the-animation-of-moana-2-characters-challenges-and-creativity/"
+  ],
+  "proposed_score": null,
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the drawings, first meeting and later interactions in the released feature against the screenplay."
+}

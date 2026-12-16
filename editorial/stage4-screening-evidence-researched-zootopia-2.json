@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "researched-zootopia-2",
+  "title": "Zootopia 2",
+  "year": 2025,
+  "version": "2025 feature described by linked sources; exact cut not independently played",
+  "checked_at": "2026-11-30",
+  "observation": "The review notes the two antelope neighbors arguing through a shared wall and cites the earlier director confirmation of their relationship. It does not identify explicit romantic dialogue.",
+  "classification": "offscreen_confirmation_distinct_from_onscreen",
+  "parental_content_note": "The review notes the two antelope neighbors arguing through a shared wall and cites the earlier director confirmation of their relationship. It does not identify explicit romantic dialogue.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/zootopia-2-2025/"
+  ],
+  "source_scope": "published film-specific reviews and classification records where listed; no full-film playback",
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Review the sequel's actual neighbor scenes independently of the original film."
+}

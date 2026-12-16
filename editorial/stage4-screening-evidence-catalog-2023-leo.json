@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2023-leo",
+  "title": "Leo",
+  "year": 2023,
+  "version": "2023 English-language Netflix animated feature; BBFC lists a 101m49s version while Common Sense Media lists 106 minutes. The catalog cut has not been reconciled.",
+  "checked_at": "2026-12-03",
+  "observation": "Ms. Malkin has a crush on the school gym teacher. Two men appear together at a parent-teacher meeting; the detailed guide says they could be friends or a couple, so this record makes no relationship or identity inference. Other sexual/relationship material consists of reproduction questions, mating jokes and Leo's display toward a female lizard.",
+  "source_scope": "BBFC provides a 101m49s classification record. Plugged In supplies the ambiguous parent-teacher observation and other relationship jokes; Common Sense Media corroborates the reproduction discussion and provides a conflicting runtime. No complete captions or full-film screening was completed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/leo-q29sbgvjdglvbjpwwc0xmde1otu3",
+    "https://www.pluggedin.com/movie-reviews/leo-2023/",
+    "https://www.commonsensemedia.org/movie-reviews/leo",
+    "https://kids-in-mind.com/l/leo-parents-guide-movie-review-rating.htm"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Relationship and mating references are recurring secondary jokes; the two-men meeting shot is brief and ambiguous. Exact frequency remains uncounted.",
+  "next_step": "Identify the catalog cut, reconcile 101m49s versus 106 minutes, and review complete captions plus the parent-teacher scene without inferring identity."
+}

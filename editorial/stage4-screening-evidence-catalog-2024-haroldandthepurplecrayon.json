@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2024-haroldandthepurplecrayon",
+  "title": "Harold and the Purple Crayon",
+  "year": 2024,
+  "version": "2024 English-language live-action/animated theatrical feature; BBFC lists the 2D cinema version at 90m14s. Common Sense Media lists 92 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Gary has an obsessive, unhealthy crush on the widowed Terry. Other characters make suggestive comments that mistakenly frame innocent, childlike Harold as romantically interested in Terry. A pride flag appears very briefly on an apartment balcony in the background; its presence is recorded without treating identity as harm or inferring advocacy.",
+  "source_scope": "BBFC establishes the 90m14s 2D cinema version and notes innuendo. Plugged In details Gary's crush, the Harold-Terry misunderstanding and the brief background flag. Common Sense Media corroborates the dating misunderstanding. No complete-caption or full-film pass was completed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/harold-and-the-purple-crayon-q29sbgvjdglvbjpwwc0xmdiwmjy4",
+    "https://www.pluggedin.com/movie-reviews/harold-and-the-purple-crayon-2024/",
+    "https://www.commonsensemedia.org/movie-reviews/harold-and-the-purple-crayon"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Gary's crush and the mistaken dating comments are secondary recurring jokes. The background flag is momentary; exact timestamp and visibility remain unverified.",
+  "next_step": "Screen the 90m14s 2D release or complete captions, timestamp the flag, and count the Gary/Terry and mistaken Harold/Terry relationship references."
+}

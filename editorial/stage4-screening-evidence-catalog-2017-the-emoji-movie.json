@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2017-the-emoji-movie",
+  "title": "The Emoji Movie",
+  "year": 2017,
+  "version": "The Emoji Movie (2017), English-language theatrical feature targeted. Exact playback copy unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Gene’s parents Mary and Mel speak about their passion and love for one another and kiss.",
+  "source_scope": "Children and Media Australia names the spouses and describes their dialogue and kiss. The IMDb guide also reports a kiss but does not identify the couple in its summary. No creator biography is used to classify Gene.",
+  "sources": [
+    "https://childrenandmedia.org.au/movie-reviews/movies/emoji-movie-the",
+    "https://www.imdb.com/title/tt4877122/parentalguide/"
+  ],
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check the parents’ reunion, Gene and Jailbreak’s exchanges, and the phone user’s messages as separate scenes in the 2017 feature."
+}

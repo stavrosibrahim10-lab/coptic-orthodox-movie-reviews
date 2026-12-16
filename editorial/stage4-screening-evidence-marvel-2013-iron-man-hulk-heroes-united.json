@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2013-iron-man-hulk-heroes-united",
+  "title": "Iron Man & Hulk: Heroes United",
+  "year": 2013,
+  "version": "2013 animated video",
+  "checked_at": "2026-12-05",
+  "observation": "IMDb parental-guide listing located, but no specific relationship-content observation verified from available excerpt.",
+  "source_scope": "Public web results and accessible guide sections only; observations attributed to sources, not independent viewing. Exact edition and comprehensive relationship coverage remain unverified.",
+  "sources": [
+    "https://www.imdb.com/title/tt3221698/parentalguide/"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": false,
+    "detailed_film_specific_guide": false,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; source silence is not evidence of absence.",
+  "next_step": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
+}

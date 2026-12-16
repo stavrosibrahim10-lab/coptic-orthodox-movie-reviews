@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2024-venom-the-last-dance",
+  "title": "Venom: The Last Dance",
+  "year": 2024,
+  "version": "2024 English-language feature, Venom: The Last Dance; original release targeted, no independently played copy",
+  "checked_at": "2026-12-02",
+  "observation": "In Las Vegas Mrs. Chen requests a dance and Venom participates despite Eddie’s reluctance. Eddie and the symbiote also discuss visiting the Statue of Liberty together.",
+  "source_scope": "The guide and dialogue locate distinct scenes concerning a dance and the companions’ shared plans. The director’s love-story framing is production commentary and does not identify an on-screen sexual orientation.",
+  "sources": [
+    "https://thedirect.com/article/venom-3-the-last-dance-spoilers-plot-summary",
+    "https://www.springfieldspringfield.co.uk/movie_script.php?movie=venom-the-last-dance",
+    "https://www.denofgeek.com/movies/venom-3-finale-about-love-lost-between-eddie-and-symbiote/"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Review the farewell, ending montage and credits of this third film. Keep events from the 2018 feature and Let There Be Carnage attached to their own editions."
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-guardians-of-the-galapagos-2025",
+  "title": "Guardians of the Galapagos",
+  "year": 2025,
+  "version": "2025 English-language documentary; Common Sense Media lists an unrated 73-minute release.",
+  "checked_at": "2026-12-04",
+  "observation": "A married couple shares a hug and a kiss. The documentary otherwise follows a filmmaking and conservation team. The marital affection is brief factual relationship context and is not treated as harmful.",
+  "source_scope": "One detailed film-specific guide supplies the 73-minute documentary identity and the married-couple hug and kiss. No classification record, complete captions or independent full-feature viewing was available.",
+  "sources": ["https://www.commonsensemedia.org/movie-reviews/guardians-of-the-galapagos"],
+  "coverage": {"classification_or_runtime_record": false, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "One brief instance of marital affection is documented. Any other relationship dialogue, background imagery and cumulative duration remain unverified.",
+  "next_step": "Review complete captions and visuals for the 73-minute documentary, including crew introductions and closing material, before assigning prominence."
+}

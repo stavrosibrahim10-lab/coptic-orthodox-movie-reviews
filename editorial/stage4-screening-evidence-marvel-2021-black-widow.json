@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2021-black-widow",
+  "title": "Black Widow",
+  "year": 2021,
+  "version": "Black Widow (2021), original English-language feature; released scene accounts, exact playback copy unverified",
+  "checked_at": "2026-12-02",
+  "observation": "Yelena and Natasha discuss the pockets in Yelena’s vest. When they part, Yelena gives the vest to Natasha.",
+  "source_scope": "A release-period review and a later film analysis describe the bond as that of surrogate sisters. A character description from a comic cannot establish dialogue or identity in this feature.",
+  "prominence": "Two linked story beats concern the sisters.",
+  "sources": [
+    "https://eprints.whiterose.ac.uk/id/eprint/234036/1/Beyond%20the%20Red%20Room%20%20Cold%20War%20II%20%20Genre%20and%20Feminism%20in%20Marvel%20Studios%20%20Black%20Widow.pdf#page=20",
+    "https://www.salon.com/2021/07/19/black-widow-yelena-vest/"
+  ],
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check the family dinner and parting dialogue in the 2021 feature for any explicit references beyond the sister relationship."
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2010-kick-ass",
+  "title": "Kick-Ass",
+  "year": 2010,
+  "version": "2010 original theatrical feature",
+  "checked_at": "2026-12-02",
+  "observation": "A rumor that Dave is gay shapes Katie’s decision to befriend him. Dave lets the misunderstanding persist before telling her the truth.",
+  "source_scope": "The recurring misunderstanding affects their courtship; the rumor does not establish Dave’s orientation.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kick-Ass_%28film%29",
+    "https://thescriptsavant.com/movies/Kickass.pdf#page=46",
+    "https://thescriptsavant.com/movies/Kickass.pdf#page=81"
+  ],
+  "prior_ledger_score": 2,
+  "proposed_score": 2,
+  "score_status": "tentative_prominence_for_independent_review",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the initial rumor and eventual disclosure against the theatrical release, including any wording differences from the draft screenplay."
+}

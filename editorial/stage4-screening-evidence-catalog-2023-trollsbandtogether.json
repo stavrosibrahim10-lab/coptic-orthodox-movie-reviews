@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2023-trollsbandtogether",
+  "title": "Trolls Band Together",
+  "year": 2023,
+  "version": "2023 Trolls Band Together English-language feature; original feature release targeted, playback edition unverified",
+  "checked_at": "2026-12-02",
+  "observation": "Bridget and King Gristle celebrate their marriage. When restrained, Bridget makes a honeymoon double entendre. Poppy and Branch are a couple; Floyd is Branch’s brother.",
+  "source_scope": "The guide documents a verbal gag; the distributor identifies the romantic and sibling relationships. These passages do not establish additional relationships.",
+  "sources": [
+    "https://childrenandmedia.org.au/movie-reviews/movies/trolls-band-together",
+    "https://www.dreamworks.com/movies/trolls-band-together"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Review the wedding guests, performance sequences and credited ending for other visual or spoken references."
+}

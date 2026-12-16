@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "review-spidermanintothespiderverse-2018",
+  "title": "Spider-Man: Into the Spider-Verse",
+  "year": 2018,
+  "version": "Spider-Man: Into the Spider-Verse (2018), English-language theatrical feature targeted. Exact playback copy unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "The screenplay has Aaron coach Miles on a shoulder-touch greeting. At the farewell Miles asks Gwen about being friends.",
+  "source_scope": "These are two separate exchanges in the December 3, 2018 conform screenplay. The second copy is the same screenplay, not independent corroboration.",
+  "sources": [
+    "https://origin-flash.sonypictures.com/ist/awards_screenplays/SV_screenplay.pdf",
+    "https://bluecatscreenplay.com/wp-content/uploads/2024/03/Spider-Man-Into-the-Spider-Verse-Script.pdf#page=16",
+    "https://f004.backblazeb2.com/file/screenplays/posts/spider-man-into-the-spider-verse-2018/scripts/Spider-Man%20Into%20The%20Spider-Verse%20-%20Release.pdf#page=118"
+  ],
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Compare the advice, school encounter and farewell to the English theatrical release; keep sequel dialogue separate."
+}

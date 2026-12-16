@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2020-thecroodsanewage",
+  "title": "The Croods: A New Age",
+  "year": 2020,
+  "version": "2020 The Croods: A New Age, original US English theatrical release targeted. Playback edition unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Eep and Guy kiss. Eep befriends Dawn after meeting the Bettermans. The director discusses the choice to develop the girls’ friendship.",
+  "source_scope": "The parental guide describes the couple’s affection. The director’s account distinguishes the friendship from a hypothetical love triangle.",
+  "sources": [
+    "https://kids-in-mind.com/c/croods-a-new-age-parents-guide-movie-review-rating.htm",
+    "https://www.animationscoop.com/interview-director-joel-crawford-on-the-croods-a-new-age/",
+    "https://raisingchildren.net.au/guides/movie-reviews/croods%2C-the-a-new-age"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the girls’ outing, parental matchmaking and closing scenes in the 2020 feature."
+}

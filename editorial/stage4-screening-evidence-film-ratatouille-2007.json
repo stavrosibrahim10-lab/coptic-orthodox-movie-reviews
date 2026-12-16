@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-ratatouille-2007",
+  "title": "Ratatouille",
+  "year": 2007,
+  "version": "2007 animated feature, original English theatrical edition targeted; playback copy unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "When Linguini reaches toward his hat, Remy pulls his hair; Linguini moves forward and kisses Colette.",
+  "source_scope": "The screenplay attributes the initial movement to Remy. Its account distinguishes who causes the movement from the two people who kiss.",
+  "sources": [
+    "https://f004.backblazeb2.com/file/screenplays/posts/ratatouille-2007/scripts/Ratatouille%20-%20Release.pdf#page=76",
+    "https://movies.disney.com/ratatouille"
+  ],
+  "next_step": "Check Colette’s reaction and subsequent displays of affection against the finished animation.",
+  "proposed_score": null,
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2018-black-panther",
+  "title": "Black Panther",
+  "year": 2018,
+  "version": "2018 theatrical feature; early preview material excluded",
+  "checked_at": "2026-12-02",
+  "observation": "A description of Okoye and Ayo exchanging a look while moving in formation derives from preview footage. Reporting describes the flirtatious exchange as absent from the theatrical release.",
+  "source_scope": "Production evidence only for the reported exchange. It cannot establish a relationship on screen or a film-wide absence.",
+  "sources": [
+    "https://www.yahoo.com/entertainment/black-panther-actor-says-her-232603574.html",
+    "https://www.metroweekly.com/2018/02/black-panther-screenwriter-discusses-rumored-lesbian-scene/"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_scope_for_film_wide_score",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Compare the released Dora Milaje sequence with the preview account. Check other scenes independently of the later sequel."
+}

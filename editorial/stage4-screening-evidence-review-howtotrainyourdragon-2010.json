@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "movie_id": "review-howtotrainyourdragon-2010",
+  "title": "How to Train Your Dragon",
+  "year": 2010,
+  "version": "2010 English-language animated theatrical feature; BBFC lists a 97m49s 2D version and a 98m47s IMAX version, which are not collapsed.",
+  "checked_at": "2026-12-03",
+  "observation": "Hiccup and Astrid develop mutual affection; a detailed guide records Astrid kissing Hiccup on the cheek and later on the lips. Hiccup's strained father-son relationship with Stoick and his friendship with Toothless are central.",
+  "source_scope": "BBFC supplies version-specific runtimes. Common Sense Media, DreamWorks and a film-specific guide describe the family, friendship and Hiccup–Astrid relationship. No full-film or caption inventory was completed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/how-to-train-your-dragon-q29sbgvjdglvbjpwwc00mjmzndc",
+    "https://www.commonsensemedia.org/movie-reviews/how-to-train-your-dragon",
+    "https://www.dreamworks.com/movies/how-to-train-your-dragon",
+    "https://findtowatch.com/parents-guide/how-to-train-your-dragon/"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Hiccup–Astrid affection is a recurring secondary relationship; father-son conflict and Hiccup's friendship with Toothless are more central. Exact frequency remains uncounted.",
+  "next_step": "Review the catalog's 97m49s 2D cut or complete captions and count all Hiccup–Astrid relationship beats."
+}

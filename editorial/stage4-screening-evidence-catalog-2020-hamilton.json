@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2020-hamilton",
+  "title": "Hamilton",
+  "year": 2020,
+  "version": "2020 Hamilton, original US English streaming release targeted. Playback edition unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "A second-act musical number depicts Hamilton’s affair with Maria Reynolds. Eliza subsequently burns letters after the affair becomes public.",
+  "source_scope": "A guide to the 2020 Disney+ film places the affair number at 1:29:21–1:33:17. These are reported timestamps. Historical correspondence and touring performances are separate evidence.",
+  "sources": [
+    "https://sambairdconsulting.com/ctwg-hamilton/",
+    "https://kids-in-mind.com/h/hamilton-parents-guide-movie-review-rating.htm",
+    "https://en.wikipedia.org/wiki/Hamilton_%282020_film%29"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the wedding toast, second-act number and ensemble staging in the 2020 recording; exclude later theatrical presentation timings."
+}

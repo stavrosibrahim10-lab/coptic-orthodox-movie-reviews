@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "review-thesupermariogalaxymovie-2026",
+  "title": "The Super Mario Galaxy Movie",
+  "year": 2026,
+  "version": "2026 English-language animated feature; BBFC records 98m07s 2D and 98m06s ScreenX cinema submissions, and Common Sense Media lists 98 minutes.",
+  "checked_at": "2026-12-04",
+  "observation": "Mario's friends tease him about his crush on Peach, and a kiss on the cheek occurs. A scene-level guide independently describes the cheek kiss and teasing about a man's feelings for a woman. No identity or relationship status beyond the depicted affection is inferred.",
+  "source_scope": "BBFC establishes the classified theatrical editions. Common Sense Media and Kids-In-Mind independently describe the crush teasing and cheek kiss. Complete captions and a frame-by-frame relationship inventory were not available.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/the-super-mario-galaxy-movie-q29sbgvjdglvbjpwwc0xmdmzndy5",
+    "https://www.commonsensemedia.org/movie-reviews/the-super-mario-galaxy-movie",
+    "https://kids-in-mind.com/s/super-mario-galaxy-movie-parents-guide-movie-review-rating.htm"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "A crush reference and one cheek kiss are documented as brief. Remaining dialogue, background imagery and cumulative duration are unverified.",
+  "next_step": "Review complete captions and visuals for the 98-minute release, including Mushroom Kingdom, travel and resolution scenes, before assigning prominence."
+}

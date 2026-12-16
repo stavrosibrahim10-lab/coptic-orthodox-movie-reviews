@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2012-men-in-black-3",
+  "title": "Men in Black 3",
+  "year": 2012,
+  "version": "Original 2012 feature; BBFC records 105m41s 2D/3D cinema submissions, a 105m45s 3D home version and a 101m25s 2D home version.",
+  "checked_at": "2026-12-04",
+  "observation": "An alien-disguised man and a woman share an exaggerated long-tongue kiss. A male and female agent flirt. A correctional officer jokes about conjugal visits and asks whether a scantily clad visitor is 'clean.' BBFC separately records mild innuendo about aliens called 'Viagrans' and a pill. These are factual relationship and sexual-reference observations; no identity inference is made.",
+  "source_scope": "BBFC establishes the distinct 2D/3D cinema and home versions and the pill innuendo. Common Sense Media supplies the kiss, flirting, conjugal-visit and visitor-dialogue observations. Neither source is a complete caption transcript or full visual inventory.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/men-in-black-3-q29sbgvjdglvbjpwwc00mjgwmze",
+    "https://www.commonsensemedia.org/movie-reviews/men-in-black-iii"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "One conspicuous kiss plus flirting and several sexual jokes are corroborated; exact duration, background content and cut-specific differences remain unknown.",
+  "next_step": "Pin the catalog 2D/3D cinema or home master and review complete captions and visuals for the prison visit, kiss, flirting and innuendo before assigning prominence."
+}

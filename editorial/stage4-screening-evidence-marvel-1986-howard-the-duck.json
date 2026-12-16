@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-1986-howard-the-duck",
+  "title": "Howard the Duck",
+  "year": 1986,
+  "version": "1986 feature; Common Sense lists 111 minutes; cut not confirmed",
+  "checked_at": "2026-12-05",
+  "observation": "Common Sense describes sexual innuendo and a near-sexual encounter between Beverly and Howard, a fictional anthropomorphic duck. This does not establish sexual orientation or film-wide relationship coverage.",
+  "source_scope": "Public classification, distributor or film-specific parental-guide search excerpts; complete source pages, captions and visuals not independently reviewed in this pass.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/howard-the-duck",
+    "https://www.universalpicturesathome.com/movies/howard-the-duck"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": false,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; no film-wide absence or prominence claim.",
+  "next_step": "Read complete linked guides, confirm exact release and review complete dialogue and visuals before canonical acceptance."
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2021-shang-chi-and-the-legend-of-the-ten-rings",
+  "title": "Shang-Chi and the Legend of the Ten Rings",
+  "year": 2021,
+  "version": "2021 English-language feature, Shang-Chi and the Legend of the Ten Rings; original release targeted, no independently played copy",
+  "checked_at": "2026-12-02",
+  "observation": "Katy’s grandmother asks when Katy and Shang-Chi will marry. Shang-Chi describes them as friends.",
+  "source_scope": "One explicit marriage question, answered in a family conversation. Later possibilities discussed by actors do not change this exchange.",
+  "sources": [
+    "https://comicbook.com/marvel/news/shang-chi-and-katy-relationship-teased-simu-liu-awkwafina/",
+    "https://reactormag.com/superhero-movie-rewatch-shang-chi-and-the-legend-of-the-ten-rings/"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the friends’ later conversations, the Ta Lo sequences and the credits in the 2021 feature for independent evidence."
+}

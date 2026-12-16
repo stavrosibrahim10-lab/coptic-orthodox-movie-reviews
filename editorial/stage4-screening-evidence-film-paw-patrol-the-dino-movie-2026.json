@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-paw-patrol-the-dino-movie-2026",
+  "title": "PAW Patrol: The Dino Movie",
+  "year": 2026,
+  "version": "2026 English-language animated feature; Common Sense Media lists 88 minutes and BBFC records approximately 88-minute physical-media/VOD submissions.",
+  "checked_at": "2026-12-03",
+  "observation": "The principal relationships described by the guide are friendship and rescue-team bonds: Marshall befriends the dinosaur Rhubarb, the pups support Marshall after mistakes, and a family is rescued from a burning boat. Common Sense Media explicitly marks sex/romance/nudity as not present in its reviewed version. This source-level category entry is not treated as proof of film-wide absence.",
+  "source_scope": "Paramount's official synopsis and BBFC establish the released feature and rescue context. Common Sense Media supplies a detailed guide and explicit category-level 'not present' entry. No complete captions or full-film playback were reviewed here.",
+  "sources": [
+    "https://www.paramount.com/movies/paw-patrol-3-the-dino-movie",
+    "https://www.bbfc.co.uk/release/paw-patrol-the-dino-movie-q29sbgvjdglvbjpwwc0xmdmynty4",
+    "https://www.commonsensemedia.org/movie-reviews/paw-patrol-the-dino-movie"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Friendship, teamwork and family rescue are prominent. The guide reports no sex/romance/nudity in its reviewed version, but complete film-wide relationship coverage remains unresolved.",
+  "next_step": "Review the exact 88-minute catalog release or complete captions and visuals for all family, attraction and relationship material before making an absence or numerical prominence determination."
+}

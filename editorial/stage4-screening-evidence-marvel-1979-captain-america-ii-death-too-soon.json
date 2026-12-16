@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-1979-captain-america-ii-death-too-soon",
+  "title": "Captain America II: Death Too Soon",
+  "year": 1979,
+  "version": "1979 Reb Brown television sequel; Tubi lists 95 minutes",
+  "checked_at": "2026-12-05",
+  "observation": "A published review describes a romantic subplot for Steve, without detailed scene inventory in the retrieved excerpt.",
+  "source_scope": "Retrieved public search excerpts from named film-specific sources; full pages, complete dialogue and visuals not independently reviewed. Plot summaries cannot establish exhaustive screening.",
+  "sources": [
+    "https://thecraggus.com/2026/02/16/captain-america-ii-death-too-soon-1979-review/",
+    "https://www.universalpicturesathome.com/movies/captain-america-ii-death-too-soon",
+    "https://tubitv.com/movies/593340/captain-america-ii-death-too-soon"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": false,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; no film-wide absence claim.",
+  "next_step": "Confirm exact edition and review complete accessible dialogue and visuals; independently corroborate observations before canonical acceptance."
+}

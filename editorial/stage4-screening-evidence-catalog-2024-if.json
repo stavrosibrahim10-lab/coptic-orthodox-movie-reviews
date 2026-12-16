@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2024-if",
+  "title": "IF",
+  "year": 2024,
+  "version": "Original 2024 English-language theatrical feature; BBFC lists the feature at 103m59s, matching 104-minute platform listings.",
+  "checked_at": "2026-12-03",
+  "observation": "The documented relationship focus is Bea's bond with her father, grief over her mother, and the connections between imaginary friends and the children who created them. Family loss, memory, and reconnection drive the story. Available guides do not supply a complete romance- or identity-dialogue inventory, so silence in those categories is not treated as proof of absence.",
+  "source_scope": "BBFC, Apple TV, and Australian classification records identify the exact 2024 feature and runtime. Common Sense Media and Raising Children Network describe family and imaginary-friend relationships; no full-film or complete-caption screening was performed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/if-q29sbgvjdglvbjpwwc0xmde4mzqx",
+    "https://www.commonsensemedia.org/movie-reviews/if",
+    "https://raisingchildren.net.au/guides/movie-reviews/if",
+    "https://www.classification.gov.au/titles/if-3",
+    "https://tv.apple.com/us/movie/if/umc.cmc.1xsck9wsk9kb4dt26q1s1fpxv"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Parent-child, bereavement, and friendship bonds are central; romance and identity-related content remain unmeasured rather than verified absent.",
+  "next_step": "Review complete captions or the 103m59s feature for a full relationship and identity-reference inventory."
+}

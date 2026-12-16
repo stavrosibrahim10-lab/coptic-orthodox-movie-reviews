@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2017-spider-man-homecoming",
+  "title": "Spider-Man: Homecoming",
+  "year": 2017,
+  "version": "Spider-Man: Homecoming (2017), original English-language feature; released scene accounts, exact playback copy unverified",
+  "checked_at": "2026-12-02",
+  "observation": "During a game naming Avengers as hypothetical partners, Seymour asks the group about Spider-Man. He does not state his own choice in the exchange documented by GLAAD.",
+  "source_scope": "TheWrap describes how the role was cast. GLAAD’s scene analysis distinguishes the prompt from the character expressing personal attraction. Casting commentary is external context.",
+  "prominence": "One brief group conversation.",
+  "sources": [
+    "https://media.glaad.org/wp-content/uploads/2018/05/25203349/2018-GLAAD-Studio-Responsibility-Index-11f.pdf#page=22",
+    "https://www.thewrap.com/spider-man-homecoming-lgbt-character-jj-totah/"
+  ],
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check the English gym-class exchange and Seymour’s other appearances for any explicit statement in the released 2017 feature."
+}

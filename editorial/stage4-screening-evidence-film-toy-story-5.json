@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-toy-story-5",
+  "title": "Toy Story 5",
+  "year": 2026,
+  "version": "2026 English-language feature; Disney and Common Sense Media list 102 minutes, and BBFC records 101m44s 2D and ScreenX submissions.",
+  "checked_at": "2026-12-03",
+  "observation": "Forky and Karen Beverly marry and share a brief newlywed kiss. A second toy couple kisses during another wedding ceremony. An earlier checkpoint note reports that Buzz proposes to Jessie and that Bonnie stages toy weddings; it also records pretend play in which Bonnie casts Rex in a rescue role and asks Buzz to revive Rex with a kiss. The cited description does not establish a Buzz-Rex romance or either character's identity.",
+  "source_scope": "Disney and BBFC establish the released feature and runtime. Common Sense Media describes the two wedding kisses. The earlier Plugged In-based checkpoint note supplies additional pretend-play context. These sources do not provide complete captions or a frame-by-frame relationship inventory.",
+  "sources": [
+    "https://movies.disney.com/Toy-Story-5",
+    "https://www.bbfc.co.uk/release/toy-story-5-q29sbgvjdglvbjpwwc0xmdm0mtkz",
+    "https://www.commonsensemedia.org/movie-reviews/toy-story-5",
+    "https://www.pluggedin.com/movie-reviews/toy-story-5-2026/"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Two brief toy wedding/kiss scenes and additional child-directed pretend play are documented. Their combined screen time and any other relationship material remain unverified.",
+  "next_step": "Review the 101m44s/102-minute released feature or complete captions around both weddings, the Buzz-Jessie proposal and the Rex rescue game; search the remaining dialogue and visuals before assigning prominence."
+}

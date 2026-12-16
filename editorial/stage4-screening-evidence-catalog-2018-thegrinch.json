@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2018-thegrinch",
+  "title": "The Grinch",
+  "year": 2018,
+  "version": "2018 English-language animated feature; BBFC records a cut 89m 55s UK 3D cinema submission, an 85m 57s 3D home version and a cut 82m 23s 2D physical-media version. The catalog cut is not yet reconciled.",
+  "checked_at": "2026-12-03",
+  "observation": "Cindy-Lou and her hard-working single mother Donna have a close parent-child relationship. Cindy-Lou's concern for her mother and kindness toward the isolated Grinch contribute to the film's family and community themes.",
+  "source_scope": "BBFC establishes materially different cinema and home submissions, including cuts made for a U classification, and documents slapstick, language and an implied drug reference. Common Sense Media identifies Donna as Cindy-Lou's single mother and describes their relationship. Neither source is a complete relationship transcript.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/the-grinch-q29sbgvjdglvbjpwwc00odgymtq",
+    "https://www.commonsensemedia.org/movie-reviews/dr-seuss-the-grinch"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "The single-parent household and Cindy-Lou's care for Donna are substantial. Other relationship content and cut-specific prominence remain unknown.",
+  "next_step": "Identify the catalog cut, reconcile the 82-, 86- and 90-minute submissions and review complete captions and visuals for all family, attraction and relationship material."
+}

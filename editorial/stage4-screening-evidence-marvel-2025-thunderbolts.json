@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2025-thunderbolts",
+  "title": "Thunderbolts*",
+  "year": 2025,
+  "version": "Original 2025 theatrical feature; BBFC records 126m40s for 2D cinema and 126m41s for ScreenX. Common Sense Media lists 126 minutes.",
+  "checked_at": "2026-12-04",
+  "observation": "The detailed guide marks its sex, romance and nudity category as not present. That category result is preserved only as the guide's scoped finding and is not treated as proof of film-wide absence because complete captions and visuals were not reviewed.",
+  "source_scope": "BBFC establishes the 2D and ScreenX theatrical runtimes. Common Sense Media supplies a film-specific category review and runtime. Neither source provides complete captions or a full visual inventory.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/thunderbolts-q29sbgvjdglvbjpwwc0xmdi0njqz",
+    "https://www.commonsensemedia.org/movie-reviews/thunderbolts"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "No relationship-content prominence estimate is supportable from the available sources; the guide's category result is non-exhaustive.",
+  "next_step": "Review complete captions and visuals for the 126m40s 2D theatrical master, or document the exact catalog edition, before making any absence or prominence finding."
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2022-doctor-strange-in-the-multiverse-of-madness",
+  "title": "Doctor Strange in the Multiverse of Madness",
+  "year": 2022,
+  "version": "2022 US theatrical feature",
+  "checked_at": "2026-12-02",
+  "observation": "A memory display shows America as a child with her two mothers. Her jacket also bears rainbow imagery.",
+  "source_scope": "The family memory is a discrete scene. The recurring costume detail has a different duration and does not establish additional relationship scenes.",
+  "sources": [
+    "https://ew.com/movies/doctor-strange-in-the-multiverse-of-madness-xochitl-gomez-america-chavez/",
+    "https://www.scripts.com/script-pdf-body.php?id=27333#page=27"
+  ],
+  "prior_ledger_score": 1,
+  "proposed_score": null,
+  "score_status": "insufficient_scope_for_film_wide_score",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the memory and jacket appearances separately before adjudicating the existing 1."
+}

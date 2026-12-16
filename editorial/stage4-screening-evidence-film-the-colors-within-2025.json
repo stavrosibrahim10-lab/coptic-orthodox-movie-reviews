@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-the-colors-within-2025",
+  "title": "The Colors Within",
+  "year": 2025,
+  "version": "2025 catalog feature; US distribution listing; exact cut not independently played",
+  "checked_at": "2026-12-02",
+  "observation": "Totsuko admires Kimi’s color. She joins Kimi and Rui in a band that rehearses in an old church.",
+  "source_scope": "GKIDS describes admiration, friendship and affection without assigning a romantic label to a specific pair. The US listing identifies the 2025, 101-minute release.",
+  "sources": [
+    "https://gkids.com/films/the-colors-within/",
+    "https://tv.apple.com/us/movie/the-colors-within/umc.cmc.6cx21w7qvjjvblsntaa4gx2au"
+  ],
+  "proposed_score": null,
+  "prominence": "Whole-film prominence unresolved.",
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Compare the Japanese audio and authorized English subtitles or dub for expressions of affection, with a visual check of the performances."
+}

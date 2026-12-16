@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2017-logan",
+  "title": "Logan",
+  "year": 2017,
+  "version": "Logan (2017), original English-language feature; released scene accounts, exact playback copy unverified",
+  "checked_at": "2026-12-02",
+  "observation": "A passenger briefly exposes her breasts to a driver. In the farewell scene Laura calls the dying Logan her father.",
+  "source_scope": "The BBFC confirms brief nudity, the parental guide supplies the driver context, and a cinematographer interview identifies Laura’s family address. The exposure and the farewell are unrelated scenes.",
+  "prominence": "One reported exposure; the family address occurs in the climax.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/logan-q29sbgvjdglvbjpwwc0zotuynzy",
+    "https://www.imdb.com/title/tt3315342/parentalguide/nudity",
+    "https://comicbook.com/marvel/news/logan-ending/"
+  ],
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Identify theatrical color playback and review the other encounters and dialogue. The BBFC lists several home-media versions."
+}

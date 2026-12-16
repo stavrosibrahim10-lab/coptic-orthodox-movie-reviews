@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2023-ant-man-and-the-wasp-quantumania",
+  "title": "Ant-Man and the Wasp: Quantumania",
+  "year": 2023,
+  "version": "Ant-Man and the Wasp: Quantumania (2023), English-language theatrical feature targeted. Exact playback copy unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Loki appears in the final credits sequence with Mobius watching Victor Timely. GLAAD attributes its inclusion of Loki to a disclosure in the television series.",
+  "source_scope": "Brief credits appearance. The cited feature scene concerns Timely. A separate report attributes a request to remove San Francisco rainbow flags for some territories to an unnamed source. No regional comparison was made.",
+  "sources": [
+    "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=78",
+    "https://www.gamesradar.com/quantumania-post-credits-loki-season-2-scene-victor-timely/",
+    "https://www.newyorker.com/magazine/2023/06/12/how-the-marvel-cinematic-universe-swallowed-hollywood"
+  ],
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check the US theatrical street sequence, the end tag and regional variants separately. Record visible flags and any spoken relationship references independently."
+}

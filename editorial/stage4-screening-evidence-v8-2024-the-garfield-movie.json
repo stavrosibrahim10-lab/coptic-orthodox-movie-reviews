@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "v8-2024-the-garfield-movie",
+  "title": "The Garfield Movie",
+  "year": 2024,
+  "version": "2024 feature covered by linked film review; exact cut not independently played",
+  "checked_at": "2026-11-30",
+  "observation": "Two male dogs briefly perform a dance lift, and two men pose together at a tourist attraction. Neither described interaction establishes a romantic relationship.",
+  "classification": "ambiguous_no_identity_inference",
+  "parental_content_note": "Two male dogs briefly perform a dance lift, and two men pose together at a tourist attraction. Neither described interaction establishes a romantic relationship.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/garfield-movie-2024/"
+  ],
+  "source_scope": "published film-specific review; no independent full-film playback",
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Verify exact release and context. Do not infer identity, romance or film-wide absence from the limited source."
+}

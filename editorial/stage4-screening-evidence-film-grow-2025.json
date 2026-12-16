@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-grow-2025",
+  "title": "Grow",
+  "year": 2025,
+  "version": "2025 John McPhail feature; BBFC 107m08s; Common Sense lists 147m, discrepancy unresolved",
+  "checked_at": "2026-12-05",
+  "observation": "Plugged In describes a possible romantic connection between Gregory and his male assistant Kevin; the reviewer frames this as a suggestion rather than an explicit confirmation. Verify dialogue and visual context before characterizing the relationship.",
+  "source_scope": "Public classification, distributor or film-specific parental-guide search excerpts; complete source pages, captions and visuals not independently reviewed in this pass.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/grow-q29sbgvjdglvbjpwwc0xmdmxnza1",
+    "https://www.pluggedin.com/movie-reviews/grow-2025/",
+    "https://www.commonsensemedia.org/movie-reviews/grow"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": false,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; no film-wide absence or prominence claim.",
+  "next_step": "Read complete linked guides, confirm exact release and review complete dialogue and visuals before canonical acceptance."
+}

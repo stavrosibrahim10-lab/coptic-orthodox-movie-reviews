@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "researched-dog-man",
+  "title": "Dog Man",
+  "year": 2025,
+  "version": "2025 English-language animated feature; Common Sense Media lists 89 minutes and BBFC records an 89m26s ScreenX submission.",
+  "checked_at": "2026-12-03",
+  "observation": "Two supporting adult characters state their feelings and briefly embrace. Dog Man is upset that his former owner/girlfriend has moved away with a new boyfriend and dog. The central relationships otherwise described by the guide are Dog Man's found-family bonds and Petey's relationship with his young clone/child.",
+  "source_scope": "BBFC establishes a released version and runtime. Common Sense Media provides the relationship and romance observations. The guide is detailed but not a complete transcript or frame-by-frame screening.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/dog-man-q29sbgvjdglvbjpwwc0xmdi0mjix",
+    "https://www.commonsensemedia.org/movie-reviews/dog-man"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "A brief supporting-character romantic exchange and a comic former-girlfriend reference are documented. Found family and parent-child-like bonds are more substantial in the guide. Total film-wide prominence remains unknown.",
+  "next_step": "Review the 89m26s released version or complete captions for the supporting couple, the former-girlfriend references and all other attraction or relationship dialogue before assigning prominence."
+}

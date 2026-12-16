@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2022-minionstheriseofgru",
+  "title": "Minions: The Rise of Gru",
+  "year": 2022,
+  "version": "2022 English-language animated feature; BBFC records 87m 0s 2D and 87m 26s 3D UK cinema versions and an 83m 46s 2D physical-media/VOD version. The catalog cut is not yet reconciled.",
+  "checked_at": "2026-12-03",
+  "observation": "Three Minions remain loyal to young Gru and work to rescue him. A guide records brief comic body exposure and innuendo, including a Minion asking Master Chow whether kung fu lessons can be exchanged for 'smoochie smoochie'; this is not documented as an ongoing relationship.",
+  "source_scope": "BBFC establishes the differing cinema and home runtimes and documents comic violence, peril, rude humour and nudity. Common Sense Media provides the Minions' rescue context and the isolated flirtatious line. Neither source is a complete dialogue review.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/minions-the-rise-of-gru-q29sbgvjdglvbjpwwc0xmdaznzkz",
+    "https://www.commonsensemedia.org/movie-reviews/minions-the-rise-of-gru"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Gru's bond with the Minions and their loyalty drive the rescue plot. The reported flirtatious line is brief; film-wide relationship prominence remains unverified.",
+  "next_step": "Identify the catalog cut, reconcile the roughly 84- and 87-minute versions, and review complete captions and visuals for all attraction, innuendo and relationship material."
+}

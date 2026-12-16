@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2005-elektra",
+  "title": "Elektra",
+  "year": 2005,
+  "version": "2005 US PG-13 theatrical feature; director’s cut outside this assessment",
+  "checked_at": "2026-12-02",
+  "observation": "Typhoid kisses Elektra on the lips. Elektra visibly weakens and ages as the kiss drains her life.",
+  "source_scope": "The contact functions as an attack. The guide’s sexual interpretation does not establish mutual attraction or a relationship.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/elektra/",
+    "https://www.bbfc.co.uk/release/elektra-q29sbgvjdglvbjpwwc00mdu0ote"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "unresolved_scope",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the attack and its lead-in on the theatrical cut before classifying the gesture."
+}

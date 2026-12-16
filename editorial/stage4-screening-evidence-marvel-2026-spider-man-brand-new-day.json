@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2026-spider-man-brand-new-day",
+  "title": "Spider-Man: Brand New Day",
+  "year": 2026,
+  "version": "2026 English-language theatrical feature; BBFC records 138m47s 2D and 144m49s ScreenX submissions, while Common Sense Media lists 145 minutes and states that its review excludes the extended cut.",
+  "checked_at": "2026-12-04",
+  "observation": "Characters kiss. One person invites another to remove his clothes and join her in a hot pool. A character has written a love letter, and dialogue includes other sex-related topics. The cited guide explicitly limits its findings to the original theatrical version, not the extended cut.",
+  "source_scope": "BBFC establishes materially different theatrical formats and corroborates kissing and innuendo. Common Sense Media supplies the hot-pool invitation, love-letter and dialogue details and states its edition limit. No complete captions or extended-cut review was available.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/spider-man-brand-new-day-q29sbgvjdglvbjpwwc0xmtezmty0",
+    "https://www.commonsensemedia.org/movie-reviews/spider-man-brand-new-day"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Several brief romantic or sexual references are documented for the theatrical version. Character identities, cumulative duration and extended-cut additions remain unverified.",
+  "next_step": "Pin the catalog cut, review complete theatrical captions and visuals, and separately compare the extended cut before assigning prominence."
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-the-cat-in-the-hat-2026",
+  "title": "The Cat in the Hat",
+  "year": 2026,
+  "version": "2026 English-language animated feature; Australian Classification lists 107 minutes, Plugged In lists 107 minutes, and BBFC records a 113m29s UK cinema submission. The catalog cut is unresolved.",
+  "checked_at": "2026-12-04",
+  "observation": "A finger-puppet melodrama includes two characters kissing and a line that a baby belongs to one of them. A couple kisses in a flashback. The Cat leans toward his fish for a kiss, but the fish immediately refuses; the scene is comic. Underwear, rear-end and parentage jokes also occur. A performer voice does not establish the animated character's identity, and no identity is inferred from the rejected comic kiss.",
+  "source_scope": "BBFC and Australian Classification establish materially different classified runtimes. Plugged In supplies scene-level relationship and body-humor observations. No complete captions or frame-by-frame inventory was available.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/the-cat-in-the-hat-q29sbgvjdglvbjpwwc0xmdmxmtq5",
+    "https://www.classification.gov.au/titles/cat-hat-4",
+    "https://www.pluggedin.com/movie-reviews/cat-in-the-hat-2026/"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Two brief kissing moments, one refused comic kiss and several body or parentage jokes are documented. Edition differences, cumulative duration and remaining background relationship imagery are unverified.",
+  "next_step": "Resolve the 107- versus 113m29s edition difference and review complete captions and visuals, especially the puppet play, flashback, fish interaction and ending, before assigning prominence."
+}

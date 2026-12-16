@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2023-peterpanandwendy",
+  "title": "Peter Pan & Wendy",
+  "year": 2023,
+  "version": "2023 Peter Pan & Wendy, original US English streaming release targeted. Playback edition unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Wendy meets a group called the Lost Boys that includes girls. Trailer dialogue has Wendy question the name; a review of the released film confirms the group’s composition.",
+  "source_scope": "The name concerns group membership. It does not establish any individual child’s orientation or gender identity.",
+  "sources": [
+    "https://www.newyorker.com/goings-on-about-town/movies/peter-pan-and-wendy",
+    "https://abc17news.com/entertainment/cnn-entertainment/2023/02/28/peter-pan-wendy-trailer-sparks-disney-nostalgia-with-live-action-update-of-animated-classic/"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the exact line in the 2023 Disney+ feature and review later group scenes."
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-minecraft-movie",
+  "title": "A Minecraft Movie",
+  "year": 2025,
+  "version": "2025 A Minecraft Movie English-language feature; original feature release targeted, playback edition unverified",
+  "checked_at": "2026-12-02",
+  "observation": "Marlene dates the villager after her divorce. In the mid-credits office scene she and the villager profess affection in front of her former husband.",
+  "source_scope": "A recurring comic subplot, including a credits scene. Neither source documents every exchange involving the ex-husband.",
+  "sources": [
+    "https://www.gamesradar.com/entertainment/adventure-movies/a-minecraft-movie-ending-explained-recap-jack-black-steve-malgosha-piglins-overworld/",
+    "https://people.com/a-minecraft-movie-jennifer-coolidge-behind-the-scenes-video-exclusive-11733326"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the complete office exchange and other credits footage in the theatrical master before coding any additional attraction."
+}

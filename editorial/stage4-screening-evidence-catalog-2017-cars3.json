@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2017-cars3",
+  "title": "Cars 3",
+  "year": 2017,
+  "version": "Original 2017 English-language theatrical animated feature; Disney+ and Google Play list approximately 102 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Lightning McQueen and Cruz Ramirez's trainer–trainee relationship develops into mutual respect and mentorship, and Lightning's memory of Doc Hudson shapes his choices. These friendship and mentorship bonds are central. The reviewed sources do not provide a complete inventory of Lightning's relationship with Sally or of identity-related dialogue, so those categories remain open.",
+  "source_scope": "Disney+, Google Play, Rotten Tomatoes, Common Sense Media, and a family guide identify the 2017 feature and its mentorship focus. No complete-caption or full-film screening was performed.",
+  "sources": [
+    "https://www.disneyplus.com/browse/entity-610e18a4-d8d8-43b5-8051-672655e715f3",
+    "https://play.google.com/store/movies/details/Cars_3?gl=US&hl=en&id=m1x24PXWaak.P",
+    "https://www.rottentomatoes.com/m/cars_3",
+    "https://www.commonsensemedia.org/movie-reviews/cars-3",
+    "https://raisingchildren.net.au/guides/movie-reviews/cars-3"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Lightning–Cruz mentorship is central; romantic and identity-related material is not comprehensively measured.",
+  "next_step": "Review complete captions or the 102-minute feature for all secondary relationship and identity-related references."
+}

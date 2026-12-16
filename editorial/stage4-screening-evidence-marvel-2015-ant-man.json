@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2015-ant-man",
+  "title": "Ant-Man",
+  "year": 2015,
+  "version": "Original 2015 Marvel Studios theatrical feature; Disney+ identifies the 2015 PG-13 title and Common Sense Media lists 117 minutes.",
+  "checked_at": "2026-12-04",
+  "observation": "Characters kiss. An adult woman sits on her boyfriend while whispering and laughing. Women are called 'hot,' and a man makes a crude reference to the first breasts he touched. These are relationship and sexual-reference observations, not identity or advocacy claims.",
+  "source_scope": "Disney+ establishes the exact 2015 Marvel Studios feature. Common Sense Media supplies the 117-minute runtime and detailed relationship and sexual-reference observations. No complete captions or full-feature viewing was available.",
+  "sources": [
+    "https://www.disneyplus.com/browse/entity-af42798c-b9db-457f-b748-5e1f029c1ece",
+    "https://www.commonsensemedia.org/movie-reviews/ant-man"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Kissing, one adult-couple moment and several crude or objectifying remarks are documented; cumulative duration and any remaining relationship content are unverified.",
+  "next_step": "Pin the exact catalog theatrical or streaming master and review complete captions and visuals for all relationship and sexual-reference scenes before assigning prominence."
+}

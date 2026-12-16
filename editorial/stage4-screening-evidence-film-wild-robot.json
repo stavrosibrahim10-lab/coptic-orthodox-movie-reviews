@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-wild-robot",
+  "title": "The Wild Robot",
+  "year": 2024,
+  "version": "2024 DreamWorks animated theatrical feature",
+  "checked_at": "2026-12-02",
+  "observation": "Roz raises the gosling Brightbill. The parent-child bond is caregiving.",
+  "source_scope": "Plugged In explicitly records no sexual or romantic content and Raising Children Network reports no sexual references. These categories do not exhaustively cover incidental signs, family descriptions or nonromantic references.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/wild-robot-2024/",
+    "https://raisingchildren.net.au/guides/movie-reviews/wild-robot"
+  ],
+  "prior_ledger_score": 0,
+  "proposed_score": null,
+  "score_status": "historical_zero_broader_scope_unverified",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Retain the historical 0 with its limited provenance. Review the visual track and dialogue for the broader rubric before release."
+}

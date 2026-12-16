@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-dora-and-the-search-for-sol-dorado-2025",
+  "title": "Dora and the Search for Sol Dorado",
+  "year": 2025,
+  "version": "2025 English-language live-action feature; Common Sense Media lists an unrated 96-minute release.",
+  "checked_at": "2026-12-04",
+  "observation": "Diego and his former girlfriend clearly retain feelings while discussing why they separated. She lands on him after a fall and kisses him on the cheek when saying goodbye. These mild relationship scenes are factual context and are not classified as harmful by identity.",
+  "source_scope": "One detailed film-specific guide supplies the 96-minute release identity and scene-level former-relationship, fall and cheek-kiss observations. No classification record, transcript or independent full-feature viewing was available.",
+  "sources": ["https://www.commonsensemedia.org/movie-reviews/dora-and-the-search-for-sol-dorado"],
+  "coverage": {"classification_or_runtime_record": false, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "A mild former-romance thread and one cheek kiss are documented. Dialogue frequency, cumulative duration and any additional relationship imagery remain unverified.",
+  "next_step": "Review complete captions and visuals for the 96-minute release, especially Diego's conversations, the fall and farewell, before assigning prominence."
+}

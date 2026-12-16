@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2012-the-avengers",
+  "title": "The Avengers",
+  "year": 2012,
+  "version": "Original 2012 theatrical feature, released in the UK as Marvel Avengers Assemble; BBFC records a 142m37s 3D cinema submission and shorter later records.",
+  "checked_at": "2026-12-04",
+  "observation": "The film contains flirty banter and form-fitting costumes. Bruce is briefly shown naked after transforming, with no sensitive anatomy visible. The available guide does not identify a sustained central romance.",
+  "source_scope": "BBFC establishes the UK theatrical identity and classified versions and notes mild sexual innuendo. Common Sense Media supplies the flirty-banter, costume and non-explicit nudity observations. Source silence is not treated as proof that no other relationship content exists.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/marvel-avengers-assemble-q29sbgvjdglvbjpwwc00mjg4ndy",
+    "https://www.commonsensemedia.org/movie-reviews/the-avengers"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Brief flirting, body presentation and non-explicit nudity are documented; no film-wide relationship inventory or absence finding is supported.",
+  "next_step": "Pin the catalog theatrical master and review complete captions and visuals, including all banter and post-transformation scenes, before assigning prominence."
+}

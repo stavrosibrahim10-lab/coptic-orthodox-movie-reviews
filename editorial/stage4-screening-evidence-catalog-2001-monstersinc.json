@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2001-monstersinc",
+  "title": "Monsters, Inc.",
+  "year": 2001,
+  "version": "2001 animated feature, original English theatrical edition targeted; playback copy unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Mike and Celia go on a date at Harryhausen’s. They also address each other by affectionate nicknames.",
+  "source_scope": "A scene guide identifies the date; a translation study reproduces their exchange in English and Italian. Neither source is a full visual screening.",
+  "sources": [
+    "https://cdn.hswstatic.com/pdf/how-monsters-inc-works.pdf#page=3",
+    "https://iris.unito.it/bitstream/2318/1705174/1/DiNuovoGiacconeValenti_ItalianDubbing-SubtitlingMonstersInc1-6-3-18.pdf#page=9"
+  ],
+  "next_step": "Check the English restaurant sequence and distinguish the couple’s nicknames from other characters’ friendly forms of address.",
+  "proposed_score": null,
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review"
+}

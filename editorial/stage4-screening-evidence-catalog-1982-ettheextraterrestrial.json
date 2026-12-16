@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1982-ettheextraterrestrial",
+  "title": "E.T. the Extra-Terrestrial",
+  "year": 1982,
+  "version": "Original 1982 English-language feature in the current restoration family; BBFC lists 114m26s and Common Sense Media rounds to 115 minutes. Earlier altered editions are not treated as interchangeable.",
+  "checked_at": "2026-12-03",
+  "observation": "Elliott and E.T.'s friendship is central. Elliott's mother and siblings form the principal human family relationships, with the absent father and family strain shaping the children's behavior. The cited guides do not provide a complete inventory of romantic or identity-related dialogue.",
+  "source_scope": "BBFC identifies a 114m26s cinema version and Common Sense Media describes the 115-minute feature's friendship and parent-child themes. No complete captions, cut comparison or full-film screening was performed.",
+  "sources": ["https://www.bbfc.co.uk/release/e-t-the-extra-terrestrial-q29sbgvjdglvbjpwwc0zmdgynjy", "https://www.commonsensemedia.org/movie-reviews/et-the-extra-terrestrial"],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Friendship and family separation are central; romantic and identity-related references are not comprehensively measured.",
+  "next_step": "Match the catalog edition to the 114m26s restoration and review complete captions, including family and peer dialogue."
+}

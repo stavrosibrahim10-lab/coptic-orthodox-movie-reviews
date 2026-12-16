@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2021-spider-man-no-way-home",
+  "title": "Spider-Man: No Way Home",
+  "year": 2021,
+  "version": "2021 original theatrical feature; revised final-cut script and release-period reporting.",
+  "checked_at": "2026-12-02",
+  "observation": "One Peter tells his two counterparts he loves them. The three later embrace before separating. In a separate joke, Flash promotes a book about what he calls his friendship with Peter.",
+  "source_scope": "Garfield’s account and release reporting place the declaration among the three Spider-Men. The script identifies Flash’s book pitch as a friendship claim. These two scenes do not establish a romance.",
+  "prominence": "Two distinct contexts: affection among teammates and a publicity gag.",
+  "sources": [
+    "https://comicbook.com/movies/news/spider-man-no-way-home-andrew-garfield-improvised-line-love-you-guys-brothers/",
+    "https://www.thinkmovies.it/wp-content/uploads/2022/01/Spider-Man-No-Way-Home-Read-The-Screenplay.pdf#page=28"
+  ],
+  "proposed_score": null,
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the original 2021 version, including Peter and MJ’s farewell. Inventory additions to the later extended cut separately."
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1984-theneverendingstory",
+  "title": "The NeverEnding Story",
+  "year": 1984,
+  "version": "Original 1984 English-language feature; BBFC lists 93m37s and Common Sense Media rounds to 94 minutes. A separate 89m58s listing is not assumed equivalent.",
+  "checked_at": "2026-12-03",
+  "observation": "Bastian's grief and strained relationship with his father frame the story, while Atreyu's loyalty to Artax and service to the Childlike Empress drive the fantasy narrative. The detailed guide records prominent bare-breasted sphinx statues but does not identify a romantic relationship subplot.",
+  "source_scope": "BBFC and Common Sense Media identify the 93m37s/94-minute feature and describe family, friendship and the sphinx imagery. No complete captions or full-film screening were reviewed, and the shorter listing remains unresolved.",
+  "sources": ["https://www.bbfc.co.uk/release/the-never-ending-story-q29sbgvjdglvbjpwwc0zmjk5mtu", "https://www.commonsensemedia.org/movie-reviews/the-neverending-story"],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Parent-child grief and companionship are recurring; the sphinx nudity is a visual motif rather than a relationship. Other categories remain unmeasured.",
+  "next_step": "Identify the catalog cut, reconcile the 93m37s and 89m58s listings, and review complete captions before scoring."
+}

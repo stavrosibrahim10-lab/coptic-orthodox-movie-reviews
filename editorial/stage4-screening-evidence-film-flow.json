@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-flow",
+  "title": "Flow",
+  "year": 2024,
+  "version": "2024 Latvian animated feature, Flow (Straume)",
+  "checked_at": "2026-12-02",
+  "observation": "The cat survives a flood alongside other animals. The feature has no spoken dialogue.",
+  "source_scope": "Common Sense explicitly rates its sex, romance and nudity category absent. The film’s lack of dialogue leaves visual evidence especially important; silence cannot validate the wider screening category.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/flow"
+  ],
+  "prior_ledger_score": 0,
+  "proposed_score": null,
+  "score_status": "historical_zero_broader_scope_unverified",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "A reviewer needs the complete visual edition and a record of which nonverbal family or relationship depictions were checked before accepting the historical 0."
+}

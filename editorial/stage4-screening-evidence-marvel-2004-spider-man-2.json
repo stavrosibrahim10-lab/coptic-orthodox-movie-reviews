@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2004-spider-man-2",
+  "title": "Spider-Man 2",
+  "year": 2004,
+  "version": "Original 2004 theatrical feature, excluding Spider-Man 2.1; BBFC records 127m12s and 128m06s cinema submissions and a later 127m20s full-uncut home version.",
+  "checked_at": "2026-12-04",
+  "observation": "Romantic kissing is documented. The available guide does not enumerate every kiss or relationship scene, so cumulative duration and prominence remain unknown.",
+  "source_scope": "BBFC establishes the original theatrical identity and multiple classified runtimes and notes kissing and mild sexual references. Common Sense Media supplies a film-specific relationship-content category. Neither source is a complete caption transcript or frame-by-frame inventory.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/spider-man-2-q29sbgvjdglvbjpwwc00ntkxnzk",
+    "https://www.commonsensemedia.org/movie-reviews/spider-man-2"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "At least one romantic-kissing context is established, but frequency, duration, background imagery and the catalog master are unverified.",
+  "next_step": "Pin the catalog master among the theatrical and home runtimes and review complete captions and visuals for every relationship reference before assigning prominence; do not extend findings to Spider-Man 2.1."
+}

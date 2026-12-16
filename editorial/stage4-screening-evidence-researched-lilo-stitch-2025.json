@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "researched-lilo-stitch-2025",
+  "title": "Lilo & Stitch",
+  "year": 2025,
+  "version": "2025 English-language live-action feature; BBFC UK 2D version 107m 32s.",
+  "checked_at": "2026-12-03",
+  "observation": "David expresses romantic interest in Nani, and she reciprocates. An end-credits photograph shows them hugging and kissing. Nani and Lilo’s sister/guardian relationship and the chosen-family bond with Stitch are central throughout.",
+  "source_scope": "BBFC establishes the UK 2D runtime. Common Sense Media describes the David-Nani interest, the end-credits photograph and the biological and chosen-family relationships. No complete-film or caption screening was performed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/lilo-stitch-q29sbgvjdglvbjpwwc0xmdi2mtg5",
+    "https://www.commonsensemedia.org/movie-reviews/lilo-stitch-2025",
+    "https://movies.disney.com/lilo-and-stitch-2025"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Family relationships are central; the documented romantic payoff is confined to an end-credits photograph. Other appearances remain unmeasured.",
+  "next_step": "Review the 107m32 cut and end credits, then check all David-Nani and disguised-alien dialogue against the released captions."
+}

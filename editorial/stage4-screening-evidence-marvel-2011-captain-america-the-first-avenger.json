@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2011-captain-america-the-first-avenger",
+  "title": "Captain America: The First Avenger",
+  "year": 2011,
+  "version": "Original 2011 theatrical feature; BBFC records 123m59s 2D/3D cinema submissions and distinct 124m11s 3D and 119m00s 2D home records.",
+  "checked_at": "2026-12-04",
+  "observation": "Steve and Peggy flirt and kiss, and their romantic tension recurs. Soldiers ogle a woman. A performance includes underwear and implied mooning, and Steve is shown shirtless. These are factual relationship and body-content observations; affection and attraction are not treated as intrinsically harmful.",
+  "source_scope": "BBFC establishes the 2D/3D cinema and home records and notes partner/'dance' innuendo. Common Sense Media supplies the kissing, flirting, ogling, underwear, mooning and shirtless-body observations. Complete captions and full visuals were not reviewed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/captain-america-the-first-avenger-q29sbgvjdglvbjpwwc00mjg4nza",
+    "https://www.commonsensemedia.org/movie-reviews/captain-america-the-first-avenger"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "A recurring Steve-Peggy romance plus several body-presentation moments is documented; exact duration, frequency and cut differences remain unknown.",
+  "next_step": "Pin the catalog 2D/3D and cinema/home master and review complete captions and visuals for all Steve-Peggy and performance scenes before assigning prominence."
+}

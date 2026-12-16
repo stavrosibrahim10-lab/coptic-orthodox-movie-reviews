@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2015-thegooddinosaur",
+  "title": "The Good Dinosaur",
+  "year": 2015,
+  "version": "Original 2015 English-language animated feature; BBFC lists a 100m37s cinema presentation with a short and Common Sense Media lists the feature at 100 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Arlo's grief for his father, desire to return to his mother and siblings, and friendship with Spot are central. Arlo and Spot use stick figures and burial gestures to communicate their family losses. The detailed guide does not provide a complete relationship or identity-dialogue inventory.",
+  "source_scope": "BBFC identifies the cinema presentation and notes that it includes a short; Common Sense Media describes the 100-minute feature and family/friendship scenes. No exact feature-only timing, complete captions or full-film screening was performed.",
+  "sources": ["https://www.bbfc.co.uk/release/the-good-dinosaur-q29sbgvjdglvbjpwwc00mdazmtg", "https://www.commonsensemedia.org/movie-reviews/the-good-dinosaur"],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Family grief and Arlo–Spot friendship are central; romantic and identity-related content remains unmeasured.",
+  "next_step": "Match the catalog's feature-only cut, exclude Sanjay's Super Team, and review complete captions before scoring."
+}

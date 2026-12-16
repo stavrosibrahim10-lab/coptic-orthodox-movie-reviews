@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2008-bolt",
+  "title": "Bolt",
+  "year": 2008,
+  "version": "2008 English-language animated feature with multiple listed cuts: BBFC records 103m04s cinema presentations including a short and 96m21s and 92m20s home versions; Common Sense Media lists 96 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Bolt's loyal bond with Penny and his developing friendships with Mittens and Rhino are central. The guide describes characters learning to accept affection but does not establish a romantic subplot; its category label is not treated as proof of film-wide absence.",
+  "source_scope": "BBFC documents materially different cinema and home runtimes, including a cinema short. Common Sense Media describes the central bonds. No catalog-cut match, complete captions or full-film screening was performed.",
+  "sources": ["https://www.bbfc.co.uk/release/bolt-q29sbgvjdglvbjpwwc00mty3odu", "https://www.commonsensemedia.org/movie-reviews/bolt"],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Owner-pet loyalty and friendship are central. Romance and identity content remain unverified rather than absent.",
+  "next_step": "Identify whether the catalog uses the 96m21s or 92m20s home feature, exclude the cinema short, and review complete captions."
+}

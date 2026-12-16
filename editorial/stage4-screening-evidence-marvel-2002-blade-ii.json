@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2002-blade-ii",
+  "title": "Blade II",
+  "year": 2002,
+  "version": "Original 2002 feature; the BFI and Common Sense Media both list 117 minutes.",
+  "checked_at": "2026-12-04",
+  "observation": "The detailed guide records sexual references and situations but does not identify the dialogue or scenes precisely enough for a final prominence assessment. The MPAA explanation reproduced by the guide includes sex among the rated elements.",
+  "source_scope": "BFI independently establishes the title, year and 117-minute running time. Common Sense Media supplies the film-specific sexual-content category and the same runtime but not a sufficiently detailed scene inventory. Neither source is complete captions or full-film visual review.",
+  "sources": [
+    "https://www.bfi.org.uk/film/7e73db21-138e-50c2-b88d-6d2b7e5bb9af/blade-ii",
+    "https://www.commonsensemedia.org/movie-reviews/blade-ii"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Presence is supported at a general category level, but scene content, context and prominence remain unresolved.",
+  "next_step": "Review complete captions and visuals for the 117-minute feature, identify every sexual reference or situation, and record exact scene context before any score or prominence conclusion."
+}

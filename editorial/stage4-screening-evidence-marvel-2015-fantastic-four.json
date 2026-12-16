@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2015-fantastic-four",
+  "title": "Fantastic Four",
+  "year": 2015,
+  "version": "Original 2015 feature; BBFC records 99m50s for cinema and 99m58s for home media. Common Sense Media lists 106 minutes, creating an unresolved runtime mismatch.",
+  "checked_at": "2026-12-04",
+  "observation": "The detailed guide records loaded looks and some flirting. Its statement that it found no actual romance or sex is limited to that guide's review and is not treated as proof of film-wide absence.",
+  "source_scope": "BBFC establishes the 99m50s cinema and 99m58s home submissions. Common Sense Media supplies the flirting observation but lists a materially different 106-minute runtime. Neither source is complete captions or a full visual inventory.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/fantastic-four-q29sbgvjdglvbjpwwc0zodu4mdq",
+    "https://www.commonsensemedia.org/movie-reviews/fantastic-four-2015"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Flirting is supported, but prominence and any absence conclusion remain unresolved because the edition mismatch is material and the guide is not exhaustive.",
+  "next_step": "Resolve the 99m50s/99m58s versus 106-minute discrepancy, identify the exact catalog master, and review its complete captions and visuals."
+}

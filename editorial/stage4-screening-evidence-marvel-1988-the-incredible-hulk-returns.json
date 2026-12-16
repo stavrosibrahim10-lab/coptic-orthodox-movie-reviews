@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-1988-the-incredible-hulk-returns",
+  "title": "The Incredible Hulk Returns",
+  "year": 1988,
+  "version": "1988 television film; Prime Video lists 93 minutes",
+  "checked_at": "2026-12-05",
+  "observation": "Reactor describes Banner's relationship with biogeneticist Maggie Shaw; IMDb plot summary describes Banner relying on thoughts of her to remain calm.",
+  "source_scope": "Retrieved public search excerpts from named film-specific sources; full pages, complete dialogue and visuals not independently reviewed. Plot summaries cannot establish exhaustive screening.",
+  "sources": [
+    "https://reactormag.com/first-draft-of-the-mcu-the-incredible-hulk-returns-the-trial-of-the-incredible-hulk-and-the-death-of-the-incredible-hulk//",
+    "https://www.imdb.com/title/tt0095368/plotsummary/",
+    "https://www.primevideo.com/region/na/detail/0MIUR6WT3X9PRX5TW0MF5Y0QK4"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": false,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; no film-wide absence claim.",
+  "next_step": "Confirm exact edition and review complete accessible dialogue and visuals; independently corroborate observations before canonical acceptance."
+}

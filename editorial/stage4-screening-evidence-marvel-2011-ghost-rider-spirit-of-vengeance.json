@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2011-ghost-rider-spirit-of-vengeance",
+  "title": "Ghost Rider: Spirit of Vengeance",
+  "year": 2011,
+  "version": "Original feature released theatrically in 2012; Common Sense Media lists 95 minutes. The catalog year is retained as 2011, while exact territory/release dating and master remain to be pinned.",
+  "checked_at": "2026-12-04",
+  "observation": "An animated graphic briefly shows Johnny Blaze's bare butt during a motorcycle stunt. A separate scene implies that a businessman is trying to pick up a woman for sex, without an overt proposition in the guide's account.",
+  "source_scope": "The Australian Classification record identifies the exact titled feature and classification context. Common Sense Media supplies the 95-minute runtime and the two scene-level observations. Neither source is complete captions or a full visual inventory.",
+  "sources": [
+    "https://www.classification.gov.au/titles/ghost-rider-spirit-vengeance-1",
+    "https://www.commonsensemedia.org/movie-reviews/ghost-rider-spirit-of-vengeance"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Two brief moments are documented, but their exact duration, dialogue and total prominence are not established.",
+  "next_step": "Resolve the catalog's 2011 year against the 2012 theatrical release record, pin the exact master and review complete captions and visuals for the animated stunt and implied-pickup scene."
+}

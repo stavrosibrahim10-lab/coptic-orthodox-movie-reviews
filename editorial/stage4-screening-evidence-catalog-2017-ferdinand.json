@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2017-ferdinand",
+  "title": "Ferdinand",
+  "year": 2017,
+  "version": "2017 Blue Sky animated feature, English dialogue.",
+  "checked_at": "2026-12-02",
+  "observation": "Nina hugs Lupe, and the goat asks if the feeling is love. The family guide describes Nina as the child who helps raise Ferdinand.",
+  "source_scope": "The quote listing and excerpt describe the same embrace; they may share a transcription. The guide independently identifies the child and animal-care context.",
+  "prominence": "One exchange of affection between a child and an animal.",
+  "sources": [
+    "https://www.imdb.com/title/tt3411444/characters/nm0571952",
+    "https://clip.cafe/ferdinand-2017/is-love/",
+    "https://kids-in-mind.com/f/ferdinand.htm"
+  ],
+  "proposed_score": null,
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the reunion visually and review the other animals’ dialogue in the 2017 cut before estimating any relationship theme."
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "researched-the-bad-guys-2",
+  "title": "The Bad Guys 2",
+  "year": 2025,
+  "version": "2025 English-language feature, The Bad Guys 2; original release targeted, no independently played copy",
+  "checked_at": "2026-12-02",
+  "observation": "Over toasted marshmallows, Snake and Doom deny attraction while staring at each other. Wolf and Diane flirt and later kiss; a human bride and groom also kiss.",
+  "source_scope": "Two film-specific guides describe the bird and snake’s exchange. The romantic joke recurs within a deception subplot. A wedding kiss and other guests’ presence should be documented separately.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/bad-guys-2-2025/",
+    "https://kids-in-mind.com/b/bad-guys-2-parents-guide-movie-review-rating.htm"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the wedding crowd and final sequence visually in the 2025 sequel; the published wedding description identifies the marrying couple only."
+}

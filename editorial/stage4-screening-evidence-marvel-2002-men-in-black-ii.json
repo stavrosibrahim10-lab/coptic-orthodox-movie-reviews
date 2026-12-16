@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2002-men-in-black-ii",
+  "title": "Men in Black II",
+  "year": 2002,
+  "version": "Original 2002 theatrical feature; Australian Classification and Common Sense Media both identify an 88-minute release.",
+  "checked_at": "2026-12-04",
+  "observation": "Characters flirt. Women appear in lingerie-like or revealing clothing, including a lace bra-and-panty set and a diamond bralette. During a kiss, an alien character's tongue becomes snake-like. Dialogue references a past Kama Sutra encounter, an alien's genital-like facial feature and a small-world 'XXX girls' sign. The guide also describes female characters as objectified. These are factual sexual-reference, body-presentation and relationship observations, not identity or advocacy claims.",
+  "source_scope": "Australian Classification establishes the 2002 88-minute feature. Common Sense Media independently lists 88 minutes and supplies the detailed flirting, kiss, clothing, Kama Sutra, body-humor and signage observations. No complete captions or full-feature visual inventory was available.",
+  "sources": [
+    "https://www.classification.gov.au/titles/men-black-ii-3",
+    "https://www.commonsensemedia.org/movie-reviews/men-in-black-ii"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Multiple flirting, sexualized-presentation, kissing and sexual-reference moments are documented, but their exact frequency, duration and remaining background content are unverified.",
+  "next_step": "Review complete captions and visuals for the exact 88-minute catalog release, including the Victoria's Secret, kissing, Kama Sutra and small-world scenes, before assigning prominence."
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-2008-wall-e",
+  "title": "WALL-E",
+  "year": 2008,
+  "version": "2008 WALL-E, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "EVE watches the people in Hello, Dolly! hold hands and looks at her own hands. In a separate scene aboard the Axiom, John lowers his hand and touches Mary’s.",
+  "source_scope": "Hand-holding recurs in the robots’ courtship. The human passengers’ touch is a separate event. The excerpts document gestures without establishing identities.",
+  "sources": [
+    "https://f004.backblazeb2.com/file/screenplays/posts/wall-e-2008/scripts/Wall-E%20-%20Release.pdf#page=64",
+    "https://f004.backblazeb2.com/file/screenplays/posts/wall-e-2008/scripts/Wall-E%20-%20Release.pdf#page=94",
+    "https://f004.backblazeb2.com/file/screenplays/posts/wall-e-2008/scripts/Wall-E%20-%20Release.pdf#page=58"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the embedded movie, subsequent robot gestures and background passenger pairings visually against the released feature."
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "v8-2023-the-magician-s-elephant",
+  "title": "The Magician's Elephant",
+  "year": 2023,
+  "version": "2023 English-language animated feature; BBFC records a 99m 36s UK 2D cinema version and 99m 37s VOD/streaming version, while Common Sense Media lists 103 minutes. The catalog cut is not yet reconciled.",
+  "checked_at": "2026-12-03",
+  "observation": "Peter searches for his sister Adele after both children were separated during war. Leo and his wife are a married couple who discuss being unable to have children and want to give Peter a home. Peter ultimately prioritizes returning the elephant to her own family.",
+  "source_scope": "BBFC identifies the married couple's infertility discussion and the siblings' mother's death; Common Sense Media describes Peter's search for Adele, Leo and his wife's wish to adopt him, and the elephant's separation from her herd. Neither source is a complete relationship transcript.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/the-magicians-elephant-q29sbgvjdglvbjpwwc0xmdexmjc2",
+    "https://www.commonsensemedia.org/movie-reviews/the-magicians-elephant"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Sibling reunion, prospective adoptive parenthood, and the elephant's family separation are central. Other relationship references and their frequency remain unverified.",
+  "next_step": "Identify the catalog cut, reconcile the approximately 100- and 103-minute listings, and review complete captions plus visual context for all relationship references."
+}

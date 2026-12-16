@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "review-theboyandtheheron-2023",
+  "title": "The Boy and the Heron",
+  "year": 2023,
+  "version": "2023 Japanese animated feature; BBFC records UK 2D cinema submissions of 123m 42s and 123m 48s and a 123m 55s physical-media/VOD version. Japanese- and English-language presentations exist; the catalog presentation is not yet pinned.",
+  "checked_at": "2026-12-03",
+  "observation": "Mahito grieves his mother's death in a fire and moves to the countryside with his father Shoichi and Shoichi's new wife Natsuko, who is expecting a baby. The family transition and Mahito's grief frame his journey.",
+  "source_scope": "BBFC identifies the 2023 feature versions, bereavement and Mahito's self-injury while grieving. Common Sense Media identifies Shoichi, Natsuko, the new marriage and pregnancy. Neither source provides complete dialogue or shot-by-shot relationship coverage.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/the-boy-and-the-heron-q29sbgvjdglvbjpwwc0xmde3mtkz",
+    "https://www.commonsensemedia.org/movie-reviews/the-boy-and-the-heron"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Bereavement, remarriage, pregnancy and the forming household are central narrative facts. Other relationship content and cut- or dub-specific dialogue remain unknown.",
+  "next_step": "Pin the catalog language and release version, then review complete captions and visual context for every relationship reference before assigning film-wide prominence."
+}

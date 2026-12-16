@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2016-sing",
+  "title": "Sing",
+  "year": 2016,
+  "version": "2016 animated feature. BBFC records a 107m56s 3D cinema version; Common Sense Media lists 108 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Mike flirts with a female mouse and they become a couple. Rosita's husband kisses her after her performance. Ash discovers her boyfriend flirting, hugging and singing with another porcupine, ending their cohabiting relationship. Audition and performance material includes rear-focused lyrics/dancing and skimpy costumes. These are distinct relationship and comic-performance observations, not identity claims.",
+  "source_scope": "BBFC identifies the approximately 108-minute cinema release and selected content. Common Sense Media provides film-specific relationship and performance descriptions. IMDb offers secondary corroboration for the performance and kiss. No full-film or complete-caption review occurred.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/sing-q29sbgvjdglvbjpwwc00mzi2odu",
+    "https://www.commonsensemedia.org/movie-reviews/sing",
+    "https://www.imdb.com/title/tt3470600/parentalguide/violence"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Several secondary relationship arcs recur, while the singing competition remains central. Exact frequency and visual duration are unresolved.",
+  "next_step": "Review complete captions and the matched 107m56s/108-minute feature, separating song lyrics, visual gags and relationship plot beats before scoring."
+}

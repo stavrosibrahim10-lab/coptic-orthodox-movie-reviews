@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2024-despicableme4",
+  "title": "Despicable Me 4",
+  "year": 2024,
+  "version": "2024 English-language animated theatrical feature; BBFC lists the 2D cinema version at 94m14s. Common Sense Media lists 95 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Gru and Lucy, a married couple raising their children, briefly kiss and show affection. A detailed guide also records two married couples embracing. Maxime and Valentina operate as partners in the villain plot, but this record does not infer beyond sourced relationship descriptions.",
+  "source_scope": "BBFC identifies the 94m14s 2D cinema version. Common Sense Media details the marital affection; People identifies Gru and Lucy as married. No complete-caption or full-film inventory was completed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/despicable-me-4-q29sbgvjdglvbjpwwc0xmde4odi0",
+    "https://www.commonsensemedia.org/movie-reviews/despicable-me-4",
+    "https://people.com/new-characters-despicable-me-4-8673255"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Gru and Lucy's marriage and parenting are recurring family context; the kisses and embraces are brief. Other relationship content remains uncounted.",
+  "next_step": "Review the 94m14s 2D release or complete captions and identify the second embracing married couple and every romantic/family relationship beat."
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-2019-frozen-ii",
+  "title": "Frozen II",
+  "year": 2019,
+  "version": "2019 Frozen II English-language feature; original feature release targeted, playback edition unverified",
+  "checked_at": "2026-12-02",
+  "observation": "Honeymaren and Elsa discuss the fifth spirit by the campfire. Honeymaren later tells Elsa she belongs in the forest.",
+  "source_scope": "Scholarly readings discuss audience interpretation separately from these words. The passages document a conversation and invitation, without an explicit romantic declaration.",
+  "sources": [
+    "https://doi.org/10.1080%2F09540253.2021.2023112",
+    "https://scholarsbank.uoregon.edu//bitstreams/27fdde35-3440-47e6-ba0e-a4900b571e8e/download#page=81",
+    "https://ninercommons.charlotte.edu/nanna/record/1472/files/Farris_uncc_0694N_12343.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=57"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Review the campfire and closing forest scenes in the English 2019 cut, and record explicit dialogue separately from visual interpretation."
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2024-madame-web",
+  "title": "Madame Web",
+  "year": 2024,
+  "version": "Madame Web (2024), English-language theatrical feature targeted. Exact playback copy unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Ben mentions meeting someone new. At a family gathering Mary is pregnant and identified as Ben’s sister-in-law.",
+  "source_scope": "The dialogue concerns a date and, separately, a relative. Entertainment Weekly distinguishes the unnamed girlfriend from the franchise inference about her name.",
+  "sources": [
+    "https://ew.com/madame-web-spider-man-connections-explained-8582035",
+    "https://maximumfun.org/wp-content/uploads/2024/05/MBMBaM-Ep706-Climax-Denouement-Spider-Man-Test.pdf#page=8"
+  ],
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check the ambulance conversation and baby-shower dialogue for exact wording and later identification."
+}

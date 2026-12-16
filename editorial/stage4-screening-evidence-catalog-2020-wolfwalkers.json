@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2020-wolfwalkers",
+  "title": "Wolfwalkers",
+  "year": 2020,
+  "version": "2020 Wolfwalkers English-language feature; original feature release targeted, playback edition unverified",
+  "checked_at": "2026-12-02",
+  "observation": "Robyn befriends Mebh in the forest. Mebh seeks her mother; Robyn’s father tries to keep his daughter safe.",
+  "source_scope": "The girls’ bond motivates the story. Festival reporting discusses a friendship or first-crush dynamic while describing an earlier draft with a different Robyn. That account cannot establish a declaration in the completed film.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/wolfwalkers-2020/",
+    "https://sbiff.org/wolfwalkers/"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the forest meeting and family reunion in the released feature for words and gestures that distinguish friendship, kinship and stated romance."
+}

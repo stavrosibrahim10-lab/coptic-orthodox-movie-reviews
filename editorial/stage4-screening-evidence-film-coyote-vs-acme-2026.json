@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-coyote-vs-acme-2026",
+  "title": "Coyote vs. Acme",
+  "year": 2026,
+  "version": "2026 English-language hybrid feature; BBFC records a 102m47s 2D cinema submission and Common Sense Media lists 103 minutes.",
+  "checked_at": "2026-12-04",
+  "observation": "A comic artist asks a character to drop his pants for a painting, and Daffy appears unclothed after a laboratory test. The detailed guide does not describe a romantic relationship or sexual act. This limited guide result does not establish that all relationship content is absent from the feature.",
+  "source_scope": "BBFC establishes the classified cinema edition. Common Sense Media supplies the film-specific pants and cartoon-nudity observations. Neither source is a complete transcript or frame-by-frame relationship inventory.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/coyote-vs-acme-q29sbgvjdglvbjpwwc0xmte4mde4",
+    "https://www.commonsensemedia.org/movie-reviews/coyote-vs-acme"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Two brief body-related comic moments are documented. Romance, relationship frequency and remaining visual background content are unverified.",
+  "next_step": "Review complete captions and visuals for the 102m47s/103-minute release, including courtroom, laboratory and closing sequences, before assigning prominence or absence."
+}

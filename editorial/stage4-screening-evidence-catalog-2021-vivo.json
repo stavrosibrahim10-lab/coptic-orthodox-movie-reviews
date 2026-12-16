@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2021-vivo",
+  "title": "Vivo",
+  "year": 2021,
+  "version": "2021 English-language animated feature; BBFC records a 95m 0s UK cinema version, a 92m 0s streaming version and a separate 95m 0s streaming submission. Common Sense Media lists 103 minutes. The catalog cut is not yet reconciled.",
+  "checked_at": "2026-12-03",
+  "observation": "Andrés plans to deliver a love song to his former musical partner Marta, whom he loved but never told. After Andrés dies, Vivo and Gabi carry out that purpose. Gabi lives with her widowed mother Rosa. Two spoonbills seek mates, pair up and sing about finding love.",
+  "source_scope": "BBFC identifies the love-song premise, bereavement and the 92/95-minute release records. Common Sense Media describes Andrés and Marta's unspoken love, Rosa's widowhood, and the spoonbill courtship. The 103-minute listing conflicts with BBFC and is not treated as an exact cut.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/vivo-q29sbgvjdglvbjpwwc01mziwmjc",
+    "https://www.commonsensemedia.org/movie-reviews/vivo"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Andrés's undelivered declaration to Marta motivates the central journey; the spoonbill courtship is a secondary animal subplot. Film-wide frequency remains unknown.",
+  "next_step": "Identify the catalog cut, resolve the 92-, 95- and 103-minute listings, and review complete captions and visuals for all human and animal relationship references."
+}

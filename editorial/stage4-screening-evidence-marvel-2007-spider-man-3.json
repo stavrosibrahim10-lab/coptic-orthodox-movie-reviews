@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2007-spider-man-3",
+  "title": "Spider-Man 3",
+  "year": 2007,
+  "version": "Original 2007 theatrical feature, excluding the later Editor's Cut; BBFC records 138m58s cinema and 133m22s home versions.",
+  "checked_at": "2026-12-04",
+  "observation": "Several characters kiss. Peter and Gwen perform a romantic dance that Peter uses to humiliate Mary Jane. The relationship context is documented without treating attraction or kissing as intrinsically harmful.",
+  "source_scope": "BBFC establishes the original theatrical identity, the cinema/home runtime difference and kissing with mild sexual references. Common Sense Media supplies the romantic-dance context. Complete captions and visuals were not reviewed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/spider-man-3-q29sbgvjdglvbjpwwc00mtu0mdu",
+    "https://www.commonsensemedia.org/movie-reviews/spider-man-3"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Multiple kisses and one plot-relevant romantic dance are established; cumulative duration and remaining relationship references are unknown.",
+  "next_step": "Pin the catalog theatrical master and review complete captions and visuals for all relationship scenes before assigning prominence; do not extend findings to the Editor's Cut."
+}

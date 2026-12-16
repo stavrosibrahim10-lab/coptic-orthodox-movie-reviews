@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1964-marypoppins",
+  "title": "Mary Poppins",
+  "year": 1964,
+  "version": "Original 1964 English-language feature; BBFC lists 138m54s/138m57s editions and Common Sense Media rounds to 140 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "The Banks marriage and parents' reconnection with Jane and Michael are central. A detailed guide records a kiss on the lips between the married couple and flirting and hand-holding between Bert and Mary Poppins. These are depicted relationship findings, not harm classifications.",
+  "source_scope": "BBFC establishes the 1964 feature and 138m54s/138m57s editions. Common Sense Media documents the family and affection scenes but is not a complete transcript. No full-film screening was performed.",
+  "sources": ["https://www.bbfc.co.uk/release/mary-poppins-q29sbgvjdglvbjpwwc0ymzg1mju", "https://www.commonsensemedia.org/movie-reviews/mary-poppins"],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Marriage and parent-child reconciliation are central; Bert–Mary flirtation is recurring but its exact duration is unmeasured.",
+  "next_step": "Review complete captions or the matched 138m54s feature to enumerate affection and relationship dialogue before scoring."
+}

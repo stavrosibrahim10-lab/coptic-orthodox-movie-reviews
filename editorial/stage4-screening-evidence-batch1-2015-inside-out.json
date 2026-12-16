@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-2015-inside-out",
+  "title": "Inside Out",
+  "year": 2015,
+  "version": "2015 catalog feature; linked feature-specific materials; exact cut not independently played",
+  "checked_at": "2026-12-02",
+  "observation": "An imaginary boyfriend appears in Imagination Land. The figure belongs to Riley’s fantasy world.",
+  "source_scope": "The feature screenplay and Pixar clip listing place this gag inside Riley’s imagination. They do not document her relationships across the film.",
+  "sources": [
+    "https://bluecatscreenplay.com/wp-content/uploads/2024/03/Inside-Out-Script.pdf#page=77",
+    "https://www.youtube.com/watch?v=ovTeuWpwLkc"
+  ],
+  "proposed_score": null,
+  "prominence": "Whole-film prominence unresolved.",
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check real-world scenes and end credits separately from Imagination Land in the 2015 feature."
+}

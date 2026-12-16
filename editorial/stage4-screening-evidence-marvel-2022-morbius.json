@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2022-morbius",
+  "title": "Morbius",
+  "year": 2022,
+  "version": "Original 2022 feature; BBFC records a 104-minute ScreenX submission and a 100-minute home version, while Common Sense Media lists 104 minutes. The catalog master is unresolved.",
+  "checked_at": "2026-12-04",
+  "observation": "Kissing and shirtless male presentation occur. Australian Classification also records the word 'sex' in a song lyric, but the available sources do not enumerate every relationship scene or identify cut-specific differences. These observations do not establish identity, advocacy or film-wide absence.",
+  "source_scope": "BBFC establishes materially different classified versions. Common Sense Media supplies the kissing and shirtless-male observations, and Australian Classification records the brief song-lyric reference. No complete captions or full-feature visual inventory was reviewed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/morbius-q29sbgvjdglvbjpwwc00otmzmja",
+    "https://www.classification.gov.au/titles/morbius",
+    "https://www.commonsensemedia.org/movie-reviews/morbius"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Kissing, shirtless male presentation and one lyric reference are documented, but scene count, duration and the 100/104-minute version difference remain unresolved.",
+  "next_step": "Pin the catalog theatrical, ScreenX or home master and review complete captions and visuals for all Morbius-Martine interactions, body presentation and song lyrics before assigning prominence."
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-1990-the-death-of-the-incredible-hulk",
+  "title": "The Death of the Incredible Hulk",
+  "year": 1990,
+  "version": "1990 television film; Rotten Tomatoes lists 96 minutes",
+  "checked_at": "2026-12-05",
+  "observation": "Two film reviews describe a romantic relationship developing between Banner and Jasmine after he helps her.",
+  "source_scope": "Retrieved public search excerpts from named film-specific sources; full pages, complete dialogue and visuals not independently reviewed. Plot summaries cannot establish exhaustive screening.",
+  "sources": [
+    "https://www.bulletproofaction.com/2025/12/11/no-surrender-cinema-the-death-of-the-incredible-hulk-1990/",
+    "https://wevegotbackissues.com/2019/09/21/the-death-of-the-incredible-hulk/",
+    "https://www.rottentomatoes.com/m/death_of_the_incredible_hulk"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": false,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; no film-wide absence claim.",
+  "next_step": "Confirm exact edition and review complete accessible dialogue and visuals; independently corroborate observations before canonical acceptance."
+}

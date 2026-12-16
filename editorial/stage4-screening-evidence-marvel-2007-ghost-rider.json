@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2007-ghost-rider",
+  "title": "Ghost Rider",
+  "year": 2007,
+  "version": "Original 2007 Sony Pictures theatrical feature; Sony identifies the Nicolas Cage/Eva Mendes film and Common Sense Media lists 114 minutes. The separately distributed extended cut is outside this record until the catalog master is pinned.",
+  "checked_at": "2026-12-04",
+  "observation": "Johnny and his childhood sweetheart Roxy kiss several times, including one passionate kiss. Roxy's clothing repeatedly emphasizes cleavage, and Mack jokes about Johnny needing 'a woman's touch.' The guide describes Johnny and Roxy as looking out for each other. These are relationship and presentation observations, not identity or harm findings.",
+  "source_scope": "Sony Pictures establishes the exact 2007 feature and principal relationship. Common Sense Media supplies the 114-minute runtime and detailed kissing, clothing and dialogue observations. No complete captions or full-feature viewing was available, and extended-cut differences remain unreviewed.",
+  "sources": [
+    "https://www.sonypictures.com/movies/ghostrider",
+    "https://www.commonsensemedia.org/movie-reviews/ghost-rider"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "A recurring Johnny-Roxy romance, several kisses, body-emphasizing clothing and one joke are documented; exact duration and extended-cut differences remain unknown.",
+  "next_step": "Confirm whether the catalog uses the 114-minute theatrical or extended cut, then review complete captions and visuals for every Johnny-Roxy interaction before assigning prominence."
+}

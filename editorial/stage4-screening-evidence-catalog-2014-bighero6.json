@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2014-bighero6",
+  "title": "Big Hero 6",
+  "year": 2014,
+  "version": "2014 catalog feature; linked feature-specific materials; exact cut not independently played",
+  "checked_at": "2026-12-02",
+  "observation": "After the credits, Fred discovers a hidden room, reunites with his father and hugs him. The scene is a family reunion.",
+  "source_scope": "The post-credit scene guide explicitly identifies Fred’s father and describes the hug. Its focus on credits cannot establish the scope of the main feature.",
+  "sources": [
+    "https://aftercredits.com/2014/11/big-hero-6-2014/"
+  ],
+  "proposed_score": null,
+  "prominence": "Whole-film prominence unresolved.",
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Review the team’s interactions in the main 2014 feature and include credits in the inventory. Keep series episodes separate."
+}

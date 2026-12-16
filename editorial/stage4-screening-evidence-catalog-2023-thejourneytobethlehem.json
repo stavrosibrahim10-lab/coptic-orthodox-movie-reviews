@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2023-thejourneytobethlehem",
+  "title": "Journey to Bethlehem",
+  "year": 2023,
+  "version": "Original 2023 English-language theatrical musical feature; BBFC lists the feature at 98m35s, consistent with 98-minute listings.",
+  "checked_at": "2026-12-03",
+  "observation": "The film dramatizes Mary and Joseph's courtship and marriage within its musical retelling of the Nativity. Guides document hand-holding, an embrace, a kiss on the cheek, and a brief kiss on the lips. These are findings about the adaptation's on-screen presentation, not claims that the added courtship details appear in the Gospel text.",
+  "source_scope": "BBFC and Sony identify the exact 2023 musical adaptation. Common Sense Media and Raising Children Network describe affection scenes. The sources are not complete transcripts, and the full film was not screened.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/journey-to-bethlehem-q29sbgvjdglvbjpwwc0xmde2ndu0",
+    "https://www.commonsensemedia.org/movie-reviews/journey-to-bethlehem",
+    "https://raisingchildren.net.au/guides/movie-reviews/journey-to-bethlehem",
+    "https://www.sonypictures.com/movies/journeytobethlehem"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Mary and Joseph's dramatized relationship is central and recurring; the total number and duration of affection scenes remain unmeasured.",
+  "next_step": "Review complete captions or the 98m35s feature to enumerate all courtship dialogue and distinguish scriptural material from adaptation-specific additions."
+}

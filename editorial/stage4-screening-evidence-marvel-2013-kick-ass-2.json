@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2013-kick-ass-2",
+  "title": "Kick-Ass 2",
+  "year": 2013,
+  "version": "2013 theatrical Kick-Ass 2",
+  "checked_at": "2026-12-02",
+  "observation": "Insect Man says he was bullied for being gay and explains why he protects people who cannot defend themselves. He connects wearing a mask to hiding again.",
+  "source_scope": "The spoken introduction explicitly identifies the character. Discriminatory bullying is the harm. The estimate concerns the brief explanation, not total screen time for the character.",
+  "sources": [
+    "https://www.imdb.com/title/tt1650554/characters/nm3016166/",
+    "https://www.advocate.com/politics/media/2014/07/22/glaad-issues-failing-grades-two-major-movie-studios"
+  ],
+  "prior_ledger_score": 1,
+  "proposed_score": 1,
+  "score_status": "tentative_prominence_for_independent_review",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check later team scenes for additional relationship or identity references."
+}

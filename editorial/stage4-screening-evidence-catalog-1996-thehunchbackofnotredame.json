@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1996-thehunchbackofnotredame",
+  "title": "The Hunchback of Notre Dame",
+  "year": 1996,
+  "version": "Disney’s 1996 animated feature; stage adaptation and other film versions excluded.",
+  "checked_at": "2026-12-02",
+  "observation": "Esmeralda hugs Quasimodo. He places her hand in Phoebus’s, and Esmeralda and Phoebus kiss.",
+  "source_scope": "A scene transcript and film retrospective agree on the sequence. The staging distinguishes gratitude and friendship from the couple’s kiss without treating the gestures as interchangeable.",
+  "prominence": "One closing sequence. Other courtship and coercion scenes require separate review.",
+  "sources": [
+    "https://taweb.aichi-u.ac.jp/satsukam/satoshi_tsukamoto_at_aichi_university/Transcripts_files/HunchbackNotre.pdf#page=74",
+    "https://thedisneypurist.com/2024/01/05/34-the-hunchback-of-notre-dame-1996/",
+    "https://d23.com/a-to-z/hunchback-of-notre-dame-the-film/"
+  ],
+  "proposed_score": null,
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check Frollo’s demands on Esmeralda and earlier consensual interactions separately from this ending in the 1996 film."
+}

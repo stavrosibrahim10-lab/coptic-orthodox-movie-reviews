@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2016-doctor-strange",
+  "title": "Doctor Strange",
+  "year": 2016,
+  "version": "Original 2016 theatrical feature; BBFC records 114m49s for the 2D, 3D and IMAX cinema submissions. A later 2018 IMAX submission is 116m03s and is not assumed to be identical.",
+  "checked_at": "2026-12-04",
+  "observation": "Stephen Strange and Christine Palmer are former intimate partners who speak comfortably about their relationship. Dialogue includes a question about whether Christine is sleeping with anyone; the BBFC independently records this as a very mild sex reference.",
+  "source_scope": "BBFC establishes the original 2016 theatrical runtime and independently flags the sleeping-with-someone reference. Common Sense Media describes the former intimate relationship and the same dialogue topic. Neither source is a complete caption transcript or full visual inventory.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/doctor-strange-q29sbgvjdglvbjpwwc00mzm0ndg",
+    "https://www.commonsensemedia.org/movie-reviews/doctor-strange"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Two sources corroborate a brief relationship-related exchange, but complete captions and visuals are still required to measure its prominence and identify any other relationship content.",
+  "next_step": "Pin the catalog master to the 114m49s 2016 theatrical version or document the later 116m03s IMAX difference, then review complete captions and visuals for all Stephen-Christine interactions."
+}

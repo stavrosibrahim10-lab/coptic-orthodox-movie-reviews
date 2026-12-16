@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-before-the-ice-melts-2026",
+  "title": "Before the Ice Melts",
+  "year": 2026,
+  "version": "2026 English-language independent streaming feature; Common Sense Media lists an unrated 75-minute release dated September 8, 2026.",
+  "checked_at": "2026-12-04",
+  "observation": "Common Sense Media reports no material in its sex, romance and nudity category. The guide focuses on Nora's hockey ambition, family support, gender stereotypes in sport and draft-day pressure. Advocacy for equal opportunity in sport is not an identity or relationship finding. The guide result does not establish film-wide absence.",
+  "source_scope": "One detailed film-specific guide supplies the release identity, plot context and category result. No classification record, complete captions or independent full-feature playback was available.",
+  "sources": ["https://www.commonsensemedia.org/movie-reviews/before-the-ice-melts"],
+  "coverage": {"classification_or_runtime_record": false, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "No romantic or sexual scene is identified within the available guide's rubric. Film-wide absence, background relationships and prominence remain unverified.",
+  "next_step": "Obtain the exact 75-minute release and review complete captions and visuals, including family conversations, rink scenes and the resolution, before assigning zero or any other prominence."
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2022-strangeworld",
+  "title": "Strange World",
+  "year": 2022,
+  "version": "2022 Strange World, original US English theatrical release targeted. Playback edition unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Searcher teases Ethan about Diazo near the beginning. Later Ethan seeks Jaeger’s advice about asking Diazo out. The ending presents the two together.",
+  "classification": "documented_relationship_reference",
+  "parental_content_note": "Ethan expresses a crush on Diazo; his grandfather discusses that crush with him, and references recur.",
+  "sources": [
+    "https://assets.glaad.org/m/3235608fa1547fcf/original/GLAAD-2023-Studio-Responsibility-Index.pdf#page=70",
+    "https://www.pluggedin.com/movie-reviews/strange-world-2022/",
+    "https://theweek.com/culture/1014325/lightyear-disney-lgbtq-representation"
+  ],
+  "source_scope": "These separated story beats support a recurring secondary relationship during the Clade family adventure. The estimate measures narrative recurrence.",
+  "proposed_score": 3,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Match the opening encounter, advice and closing sequence to the theatrical cut and check for further appearances.",
+  "prior_ledger_score": 3,
+  "score_status": "source_supported_prominence_estimate_pending_independent_review",
+  "previous_note_revision": "7b1310a9950b0865190917c296524e6d4a62003a",
+  "prior_observation": "Ethan expresses a crush on Diazo; his grandfather discusses that crush with him, and references recur."
+}

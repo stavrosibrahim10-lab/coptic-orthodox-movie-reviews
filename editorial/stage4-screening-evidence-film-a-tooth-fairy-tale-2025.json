@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-a-tooth-fairy-tale-2025",
+  "title": "A Tooth Fairy Tale",
+  "year": 2025,
+  "version": "2025 animated feature; BBFC lists 88m38s and 88m25s",
+  "checked_at": "2026-12-05",
+  "observation": "Common Sense Media describes a romance bridging rival communities. The available summary does not establish all relationship portrayals or differences between cuts.",
+  "source_scope": "Public classification, distributor or film-specific parental-guide search excerpts; complete source pages, captions and visuals not independently reviewed in this pass.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/a-tooth-fairy-tale-q29sbgvjdglvbjpwwc0xmdmxodq3",
+    "https://www.commonsensemedia.org/movie-reviews/a-tooth-fairy-tale"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": false,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; no film-wide absence or prominence claim.",
+  "next_step": "Read complete linked guides, confirm exact release and review complete dialogue and visuals before canonical acceptance."
+}

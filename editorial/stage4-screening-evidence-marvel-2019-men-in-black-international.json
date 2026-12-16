@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2019-men-in-black-international",
+  "title": "Men in Black: International",
+  "year": 2019,
+  "version": "2019 Men in Black: International English-language feature; original feature release targeted, playback edition unverified",
+  "checked_at": "2026-12-02",
+  "observation": "At the wreckage of the alien pawns’ home, the survivor corrects a reference to him as “it.” Later he pledges service to Agent M. Agent H’s former girlfriend Riza appears in the arms-dealer sequence.",
+  "source_scope": "The pronoun correction concerns how the survivor is addressed; his pledge is service to a queen. The Riza subplot explicitly identifies a former romantic relationship.",
+  "sources": [
+    "https://www.subtitlecat.com/subs/907/Men%20in%20Black_%20International.en.closedcaptions.html",
+    "https://www.pluggedin.com/movie-reviews/men-in-black-international-2019/",
+    "https://en.wikipedia.org/wiki/Men_in_Black%3A_International"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the club, island encounter and pawn dialogue in the theatrical cut; confirm whether there are additional references outside these sequences."
+}

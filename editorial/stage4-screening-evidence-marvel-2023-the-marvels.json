@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2023-the-marvels",
+  "title": "The Marvels",
+  "year": 2023,
+  "version": "2023 theatrical feature",
+  "checked_at": "2026-12-02",
+  "observation": "Valkyrie comes to help relocate Skrull refugees. She and Carol share a kiss on the cheek.",
+  "source_scope": "The published guide and coverage describe the same gesture. Its romantic meaning is ambiguous. GLAAD identifies Valkyrie’s established identity from an earlier film and characterizes this appearance as brief.",
+  "sources": [
+    "https://comicbookmovie.com/captain-marvel/the-marvels/the-marvels-reportedly-cut-a-scene-confirming-carol-danvers-and-valkyrie-were-in-a-relationship-a207917",
+    "https://www.pluggedin.com/movie-reviews/marvels-2023/",
+    "https://assets.glaad.org/m/552a8fb05724255c/original/GLAAD-2024-Studio-Responsibility-Index.pdf#page=79"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_scope_for_film_wide_score",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check farewell dialogue and visual context in the theatrical release before assigning a film-wide score."
+}

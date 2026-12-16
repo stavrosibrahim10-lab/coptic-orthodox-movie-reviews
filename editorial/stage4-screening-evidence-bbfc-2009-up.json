@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "bbfc-2009-up",
+  "title": "Up",
+  "year": 2009,
+  "version": "2009 Up, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "An early montage follows Carl and Ellie from their wedding through their married life, ending with Carl alone after Ellie dies.",
+  "source_scope": "Contemporary reporting times the dialogue-free montage at about four minutes. It establishes the marriage and gives context for Carl’s grief. That duration applies to this sequence only.",
+  "sources": [
+    "https://www.sfchronicle.com/movies/article/couple-s-up-montage-helps-fill-in-backstory-3228013.php",
+    "https://catalog.afi.com/Film/55789-UP",
+    "https://assets.scriptslug.com/live/pdf/scripts/up-2009.pdf?v=1729115055#page=11"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Review later scrapbook scenes and incidental visual references in the 2009 feature, excluding separately released shorts."
+}

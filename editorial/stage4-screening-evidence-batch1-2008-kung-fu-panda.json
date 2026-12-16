@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-2008-kung-fu-panda",
+  "title": "Kung Fu Panda",
+  "year": 2008,
+  "version": "2008 English-language animated feature; Common Sense Media lists 88 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Po’s relationships with Shifu and the Furious Five are pupil, mentor and team relationships. A smitten bunny calls Po attractive; a separate visual joke has rice bowls stuck to Po’s chest.",
+  "source_scope": "The film-specific guide identifies the runtime and the limited attraction/body-humor moments. It is not a complete dialogue inventory and no exact-release playback was performed.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/kung-fu-panda",
+    "https://www.imdb.com/title/tt0441773/parentalguide/certificates"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "One brief attraction remark and a body-humor image are documented. Total relationship-content prominence remains unmeasured.",
+  "next_step": "Check the 88-minute release and captions for the bunny remark, the rice-bowl joke and any otherwise unlisted relationship dialogue."
+}

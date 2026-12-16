@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2005-man-thing",
+  "title": "Man-Thing",
+  "year": 2005,
+  "version": "2005 feature; Prime Video lists 96 minutes",
+  "checked_at": "2026-12-05",
+  "observation": "Prime Video flags sexual content and nudity. SIMKL user comments describe an interrupted intimate scene and later kissing; these are provisional crowd-sourced observations.",
+  "source_scope": "Public web results and accessible guide sections only; observations attributed to sources, not independent viewing. Exact edition and comprehensive relationship coverage remain unverified.",
+  "sources": [
+    "https://www.primevideo.com/detail/0OSMUVD7R2WBZ32WJBPA1NAB1L",
+    "https://simkl.com/movies/75524/man-thing",
+    "https://www.imdb.com/title/tt0290747/parentalguide/"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": false,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; source silence is not evidence of absence.",
+  "next_step": "Confirm exact release and obtain full dialogue and visual coverage; corroborate preliminary observations and reconcile independently."
+}

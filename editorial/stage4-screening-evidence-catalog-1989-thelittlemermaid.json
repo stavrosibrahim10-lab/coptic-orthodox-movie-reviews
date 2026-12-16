@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1989-thelittlemermaid",
+  "title": "The Little Mermaid",
+  "year": 1989,
+  "version": "1989 The Little Mermaid, original US English theatrical release targeted. Playback edition unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Ursula takes the human appearance of Vanessa and attempts to marry Eric. Ariel and Eric’s courtship and the interrupted wedding occur in the animated feature.",
+  "source_scope": "Divine’s influence on Ursula’s design is documented production history. The depicted transformation is part of the deception plot. Neither establishes Ursula’s identity.",
+  "sources": [
+    "https://d23.com/a-to-z/little-mermaid-the-film/",
+    "https://en.wikipedia.org/wiki/The_Little_Mermaid_%281989_film%29",
+    "https://time.com/6282514/little-mermaid-ursula-drag-queen-divine/"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the lagoon, transformation and wedding barge in the 1989 theatrical cut separately from the live-action version."
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2011-thor-tales-of-asgard",
+  "title": "Thor: Tales of Asgard",
+  "year": 2011,
+  "version": "2011 animated feature, 77 minutes per Rotten Tomatoes",
+  "checked_at": "2026-12-05",
+  "observation": "A member of the Warriors Three repeatedly flirts with women; a female warrior leader makes a sexual innuendo about men. Neither establishes another character's orientation.",
+  "source_scope": "Common Sense Media editorial parental-guide relationship section directly inspected; IMDb guide located but not independently verified. Exact cut, captions and complete visuals not confirmed.",
+  "sources": [
+    "https://www.commonsensemedia.org/movie-reviews/thor-tales-of-asgard",
+    "https://www.imdb.com/title/tt1667903/parentalguide/"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "Unresolved; no claim of film-wide presence or absence beyond described source scope.",
+  "next_step": "Confirm exact release, corroborate described material and review complete dialogue and visuals before canonical acceptance."
+}

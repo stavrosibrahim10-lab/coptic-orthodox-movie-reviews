@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2000-theemperorsnewgroove",
+  "title": "The Emperor’s New Groove",
+  "year": 2000,
+  "version": "2000 English-language feature, The Emperor’s New Groove; original release targeted, no independently played copy",
+  "checked_at": "2026-12-02",
+  "observation": "After Kuzco falls unconscious in the river in llama form, Pacha gives him rescue breaths. Kuzco reacts as if kissed; Pacha explains the rescue.",
+  "source_scope": "A brief physical gag followed by a verbal correction. The guide for the original feature and the later 4K review describe the same scene; they are not independent accounts of the whole film.",
+  "sources": [
+    "https://www.jesusfreakhideout.com/movies/EmperorsNewGroove.asp",
+    "https://www.moviequotedb.com/movies/emperors-new-groove-the/quote_101674.html",
+    "https://justlovemovies.com/2025/12/12/the-emperors-new-groove-4k-digital-review/"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the river rescue and following exchange in the original cut and keep medical assistance distinct from a romantic kiss."
+}

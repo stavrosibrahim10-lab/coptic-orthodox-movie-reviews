@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2017-wonder",
+  "title": "Wonder",
+  "year": 2017,
+  "version": "2017 English-language theatrical feature; BBFC lists 113m1s and Common Sense Media lists 113 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Via and Justin's teenage relationship includes a conversation about kissing and kisses in a couple of scenes. Adult characters also flirt or exchange mild innuendo. Auggie's family relationships and school friendships remain the primary focus.",
+  "source_scope": "BBFC identifies the exact feature. Common Sense Media and Kids-In-Mind independently describe the teen kisses, mild adult flirtation and central family story. No full-film or complete-caption review was performed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/wonder-q29sbgvjdglvbjpwwc00mzq2odc",
+    "https://www.commonsensemedia.org/movie-reviews/wonder",
+    "https://kids-in-mind.com/w/wonder.htm",
+    "https://tv.apple.com/us/movie/wonder/umc.cmc.1az1oiykk5wjiczwacw3i05y2"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Via–Justin romance recurs as a secondary subplot; family and friendship are central. Exact scene duration and otherwise unlisted content remain open.",
+  "next_step": "Review the 113m1s feature or complete captions, counting the Via–Justin and adult-flirtation scenes."
+}

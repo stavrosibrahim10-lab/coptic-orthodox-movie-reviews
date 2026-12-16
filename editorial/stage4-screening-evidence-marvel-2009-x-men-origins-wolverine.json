@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2009-x-men-origins-wolverine",
+  "title": "X-Men Origins: Wolverine",
+  "year": 2009,
+  "version": "Original 2009 theatrical feature; 20th Century Studios identifies the film and Google Play lists the 107-minute release. Alternate-version material is outside this record until the catalog master is pinned.",
+  "checked_at": "2026-12-04",
+  "observation": "A committed couple cuddles and makes out. A soldier begins abducting a young woman for an implied sexual purpose but is interrupted. Logan's nude buttocks appear briefly in an action-scene context. The studio synopsis identifies Logan's romantic past as part of the story. These are relationship, sexual-threat and non-sexual-nudity observations; no identity inference is made.",
+  "source_scope": "20th Century Studios and Google Play establish the 2009 feature and 107-minute released version. Common Sense Media supplies the committed-couple, attempted abduction and nude-buttocks observations. No complete captions or full-feature visual inventory was reviewed.",
+  "sources": [
+    "https://www.20thcenturystudios.com/movies/x-men-origins-wolverine/",
+    "https://play.google.com/store/movies/details/X_Men_Origins_Wolverine?hl=en_US&id=uLmPIh0xfig",
+    "https://www.commonsensemedia.org/movie-reviews/x-men-origins-wolverine"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "A committed romance, make-out scene, interrupted sexual threat and brief non-sexual nudity are documented; exact frequency, duration and alternate-version differences remain unverified.",
+  "next_step": "Pin the exact 107-minute catalog master, review complete captions and visuals for all Logan-Kayla scenes, the interrupted abduction and nudity, and assess any alternate cut separately before assigning prominence."
+}

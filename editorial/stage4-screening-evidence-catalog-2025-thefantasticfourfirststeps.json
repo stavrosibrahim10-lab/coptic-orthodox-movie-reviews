@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2025-thefantasticfourfirststeps",
+  "title": "The Fantastic Four: First Steps",
+  "year": 2025,
+  "version": "Original 2025 English-language theatrical feature; BBFC lists the ScreenX feature at 114m29s and major platform listings round to 115 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Reed Richards and Sue Storm are married, affectionate, and expecting a child. Guides document hand-holding, gentle kisses, Sue awaiting and then sharing a pregnancy result, and the couple embracing and kissing. Their marriage, pregnancy, and impending parenthood are central family-story elements. A guide also notes a secondary dating reference involving Ben Grimm; its extent is not fully inventoried here.",
+  "source_scope": "BBFC and Apple TV establish the exact released feature and runtime. Common Sense Media, Kids-In-Mind, and Plugged In provide film-specific relationship details; no complete captions or full feature were reviewed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/the-fantastic-four-first-steps-q29sbgvjdglvbjpwwc0xmdi3otcx",
+    "https://www.commonsensemedia.org/movie-reviews/the-fantastic-four-first-steps",
+    "https://kids-in-mind.com/f/fantastic-four-first-steps-parents-guide-movie-review-rating.htm",
+    "https://www.pluggedin.com/movie-reviews/fantastic-four-first-steps-2025/",
+    "https://tv.apple.com/us/movie/the-fantastic-four-first-steps/umc.cmc.i8en6ccbtt7tcb61g7psc3zz"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Reed and Sue's marriage and parenthood are central; other dating or identity references are secondary and not fully measured.",
+  "next_step": "Review complete captions or the 114m29s feature to enumerate secondary relationship references and confirm whether guides omit any identity-specific dialogue."
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2000-x-men",
+  "title": "X-Men",
+  "year": 2000,
+  "version": "2000 X-Men, English-language theatrical feature. Referenced through published records; playback cut and timestamps unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Rogue kisses a boy and her touch incapacitates him. In the screenplay she later tells Logan that the first boy she kissed was in a coma.",
+  "source_scope": "This encounter introduces the danger of Rogue’s power and explains her fear of touch. Dialogue from the production script needs comparison with the released soundtrack.",
+  "sources": [
+    "https://assets.scriptslug.com/live/pdf/scripts/x-men-2000.pdf?v=1729115064#page=84",
+    "https://assets.scriptslug.com/live/pdf/scripts/x-men-2000.pdf?v=1729115064#page=6",
+    "https://en.wikipedia.org/wiki/X-Men_%28film%29"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the opening kiss and later conversation in the 2000 theatrical cut. Keep family conversations introduced in subsequent films separate."
+}

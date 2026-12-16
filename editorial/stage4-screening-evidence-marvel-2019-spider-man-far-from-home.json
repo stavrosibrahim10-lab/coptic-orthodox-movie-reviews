@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2019-spider-man-far-from-home",
+  "title": "Spider-Man: Far From Home",
+  "year": 2019,
+  "version": "2019 US theatrical feature covered by the 2020 Studio Responsibility Index.",
+  "checked_at": "2026-12-02",
+  "observation": "Zach is one of Peter’s schoolmates on the European trip. GLAAD examined this release and found no indication in the film that Zach or the featured extra played by Tyler Luke Cunningham is transgender.",
+  "source_scope": "An explicit, film-specific finding about two roles. The casting account establishes who played a student. Neither the performers’ identities nor the index’s tally resolves every line, relationship or visual in the feature.",
+  "prominence": "The two casting claims are resolved within the scope of the index.",
+  "sources": [
+    "https://media.glaad.org/wp-content/uploads/2020/07/10053020/GLAAD-2020-Studio-Responsibility-Index-231.pdf#page=25",
+    "https://abcnews.com/culture/story/spider-man-home-casts-trans-actors-marvel-blockbuster/?id=60443657"
+  ],
+  "proposed_score": null,
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Review classroom and trip scenes for other explicit verbal or visual references in the original theatrical edition; separate the later extended release."
+}

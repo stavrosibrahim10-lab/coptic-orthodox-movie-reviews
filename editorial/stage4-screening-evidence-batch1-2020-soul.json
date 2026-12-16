@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "movie_id": "batch1-2020-soul",
+  "title": "Soul",
+  "year": 2020,
+  "version": "2020 English-language Pixar animated feature; BBFC lists a 97-minute version while Common Sense Media lists 100 minutes, so edition differences remain open.",
+  "checked_at": "2026-12-03",
+  "observation": "Joe’s relationships with the soul called 22, his mother and fellow musicians anchor the story. The detailed guide labels its sex, romance and nudity category “not present.”",
+  "source_scope": "BBFC supplies classification metadata and Common Sense Media describes Joe’s family, friendship and community relationships. The differing runtimes were not reconciled, and no full release or captions were screened.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/soul-q29sbgvjdglvbjpwwc00odmznza",
+    "https://www.commonsensemedia.org/movie-reviews/soul"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Platonic, family and professional relationships are documented. The guide’s category statement is source-scoped and does not establish film-wide absence.",
+  "next_step": "Identify the catalog’s exact platform cut, compare the 97- and 100-minute listings, and search complete captions for relationship references."
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-1940-pinocchio",
+  "title": "Pinocchio",
+  "year": 1940,
+  "version": "Original 1940 English-language animated feature; BBFC lists 87m41s and Common Sense Media rounds to 88 minutes.",
+  "checked_at": "2026-12-03",
+  "observation": "Geppetto's fatherly love for Pinocchio is the central relationship, while Jiminy Cricket serves as guide and conscience. Common Sense Media records a brief gag in which Jiminy touches the rear of a female statue and immediately reacts; this is isolated comic behavior, not evidence of a romantic subplot or identity claim.",
+  "source_scope": "BBFC identifies the 87m41s release and Common Sense Media describes the 88-minute feature and the isolated statue gag. Neither source is a complete transcript, and no full-film screening was performed.",
+  "sources": ["https://www.bbfc.co.uk/release/pinocchio-q29sbgvjdglvbjpwwc0ynzewntm", "https://www.commonsensemedia.org/movie-reviews/pinocchio"],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Parent-child love is central; the documented statue gag is momentary. Other relationship or identity references remain unmeasured.",
+  "next_step": "Review complete captions or the matched 87m41s feature before assigning a prominence score or making an absence finding."
+}

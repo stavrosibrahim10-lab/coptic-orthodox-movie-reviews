@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2012-the-amazing-spider-man",
+  "title": "The Amazing Spider-Man",
+  "year": 2012,
+  "version": "Original 2012 theatrical feature; BBFC records 136m07s cinema, 136m13s 3D home and 130m39s 2D home versions.",
+  "checked_at": "2026-12-04",
+  "observation": "Peter and Gwen flirt and share several romantic kisses. Familial love and their developing romance are recurring story elements. These relationships are recorded consistently as context and are not classified as harmful by identity.",
+  "source_scope": "BBFC establishes the cinema and home versions. Common Sense Media supplies the flirting, kissing and relationship-theme observations. Complete captions and full-feature visual review were not available.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/the-amazing-spider-man-q29sbgvjdglvbjpwwc00nzmwmtu",
+    "https://www.commonsensemedia.org/movie-reviews/the-amazing-spider-man"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "A recurring Peter-Gwen romance with flirting and several kisses is established; exact duration, frequency and edition differences remain unverified.",
+  "next_step": "Pin the catalog cinema or home master and review complete captions and visuals for all Peter-Gwen interactions before assigning prominence."
+}

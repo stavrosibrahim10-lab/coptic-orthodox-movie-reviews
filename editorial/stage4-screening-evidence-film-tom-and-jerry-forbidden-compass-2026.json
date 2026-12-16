@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-tom-and-jerry-forbidden-compass-2026",
+  "title": "Tom and Jerry: Forbidden Compass",
+  "year": 2026,
+  "version": "2026 English-dubbed animated release; BBFC records 99m25s while Common Sense Media lists 104 minutes. The underlying production was originally released in Mandarin, and the catalog language cut is unresolved.",
+  "checked_at": "2026-12-04",
+  "observation": "Tom becomes visibly enamored with Jade while she performs, with a racing heart and heart-shaped eyes. He continues flirting and trying to impress her. The attraction is mild and comic; the available guide does not establish a reciprocal relationship or every relevant scene.",
+  "source_scope": "BBFC establishes the 99m25s English release and Common Sense Media supplies the attraction and flirting observations while listing a longer runtime. Neither source provides complete captions for the Mandarin and English tracks.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/tom-jerry-forbidden-compass-q29sbgvjdglvbjpwwc0xmte2mti3",
+    "https://www.commonsensemedia.org/movie-reviews/tom-and-jerry-forbidden-compass"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "A recurring mild crush and attempts to impress Jade are documented. Reciprocal dialogue, total frequency, language-track differences and background relationships remain unverified.",
+  "next_step": "Pin the catalog language and cut, reconcile the 99- versus 104-minute records, and review complete captions and visuals for all Tom-Jade interactions before assigning prominence."
+}

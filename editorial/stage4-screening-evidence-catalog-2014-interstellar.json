@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2014-interstellar",
+  "title": "Interstellar",
+  "year": 2014,
+  "version": "2014 English-language theatrical feature; BBFC lists 167m31s and 168m49s 2D versions, while Common Sense Media and Apple TV list 169 minutes. The catalog cut remains to be identified.",
+  "checked_at": "2026-12-03",
+  "observation": "Cooper is a widowed father whose relationships with Murph and Tom drive the story. Two adults share one celebratory kiss; romance is not the principal focus in the cited guide. Characters also discuss marriage, children and love as a motivating bond.",
+  "source_scope": "BBFC supplies two version-specific runtimes. Paramount and Apple TV identify the father-family premise; Common Sense Media and IMDb's guide identify the brief kiss. No complete-caption or exact-cut playback was performed.",
+  "sources": [
+    "https://www.bbfc.co.uk/release/interstellar-q29sbgvjdglvbjpwwc0zode4nzi",
+    "https://www.paramount.com/movies/interstellar",
+    "https://www.commonsensemedia.org/movie-reviews/interstellar",
+    "https://tv.apple.com/us/movie/interstellar/umc.cmc.1vrwat5k1ucm5k42q97ioqyq3",
+    "https://www.imdb.com/title/tt0816692/parentalguide"
+  ],
+  "coverage": {
+    "classification_or_runtime_record": true,
+    "detailed_film_specific_guide": true,
+    "complete_captions_reviewed": false,
+    "full_film_screened": false
+  },
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "prominence": "Parent-child love is central; the documented adult kiss is brief and incidental. Cut-specific dialogue coverage and any otherwise unlisted content remain open.",
+  "next_step": "Identify the catalog cut, compare the 167m31s/168m49s/169-minute listings, and review complete captions for relationship references."
+}

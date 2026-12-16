@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "movie_id": "film-minions-monsters-2026",
+  "title": "Minions & Monsters",
+  "year": 2026,
+  "version": "2026 English-language animated feature; Australian Classification and Common Sense Media list a 90-minute release.",
+  "checked_at": "2026-12-04",
+  "observation": "Dort and Debbie flirt, date and nearly kiss. A femme-fatale character calls a Minion handsome. Bare Minion buttocks appear in a sauna and other gags; one Minion strips to a thong and is briefly unclothed, a monster has a wardrobe malfunction, and a naked character appears briefly during the end credits. These are documented as attraction, dating and body comedy without inferring identity beyond the depicted scenes.",
+  "source_scope": "Australian Classification corroborates undetailed cartoon buttocks and establishes the 90-minute release. Common Sense Media supplies the flirting, dating, near-kiss and additional nudity observations. Complete captions and visuals were not independently reviewed.",
+  "sources": [
+    "https://www.classification.gov.au/titles/minions-monsters",
+    "https://www.commonsensemedia.org/movie-reviews/minions-monsters"
+  ],
+  "coverage": {"classification_or_runtime_record": true, "detailed_film_specific_guide": true, "complete_captions_reviewed": false, "full_film_screened": false},
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "prominence": "One dating/flirting thread and several brief cartoon-nudity gags are documented. Duration, end-credit coverage and any additional relationship imagery remain unverified.",
+  "next_step": "Review complete 90-minute captions and visuals, including Hollywood scenes, the Dort-Debbie thread, sauna, battle preparation and end credits, before assigning prominence."
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "movie_id": "catalog-2023-teenagemutantninjaturtlesmutantmayhem",
+  "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+  "year": 2023,
+  "version": "2023 animated theatrical feature",
+  "checked_at": "2026-12-02",
+  "observation": "The turtles stop at a school bulletin board displaying LGBTQ history and Pride flyers and a transgender flag. In a separate scene two people share popcorn.",
+  "source_scope": "The visible school display supports the existing incidental prominence estimate. Sharing popcorn does not establish a date. The separate Splinter and Scumbug kiss has no bearing on the sign finding.",
+  "sources": [
+    "https://www.pluggedin.com/movie-reviews/teenage-mutant-ninja-turtles-mutant-mayhem-2023/",
+    "https://childrenandmedia.org.au/movie-reviews/movies/teenage-mutant-ninja-turtles-mutant-mayhem"
+  ],
+  "prior_ledger_score": 1,
+  "proposed_score": 1,
+  "score_status": "tentative_prominence_for_independent_review",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Confirm the bulletin board text and duration in the released visual track; captions alone may omit signs."
+}

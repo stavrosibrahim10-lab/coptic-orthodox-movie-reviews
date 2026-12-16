@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "movie_id": "marvel-2024-argylle",
+  "title": "Argylle",
+  "year": 2024,
+  "version": "Argylle (2024), English-language theatrical feature targeted. Exact playback copy unverified.",
+  "checked_at": "2026-12-02",
+  "observation": "Saba suggests there are things Elly has forgotten about their past. GLAAD describes their exchange as brief and the nature of the relationship as unstated.",
+  "source_scope": "One conversation associated with Elly’s missing memories. GLAAD explicitly considered this scene and did not count either character on its basis.",
+  "sources": [
+    "https://assets.glaad.org/m/619bf8f01c5e27d7/original/GLAAD-2025-Studio-Responsibility-Index.pdf#page=45",
+    "https://www.imdb.com/title/tt15009428/plotsummary/"
+  ],
+  "proposed_score": null,
+  "status": "source_findings_pending_canonical_review",
+  "full_film_screened": false,
+  "next_step": "Check Saba’s exchange and subsequent memory scenes against theatrical picture and captions for any explicit clarification."
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "movie_id": "review-rayaandthelastdragon-2021",
+  "title": "Raya and the Last Dragon",
+  "year": 2021,
+  "version": "2021 English-language feature, Raya and the Last Dragon; original release targeted, no independently played copy",
+  "checked_at": "2026-12-02",
+  "observation": "Raya notices Namaari’s dragon pendant at the gathering of clans. Namaari later gives it to her as the two bond over dragons.",
+  "source_scope": "The screenplay documents the encounter and gift. Kelly Marie Tran separately described playing romantic feelings; her interpretation does not establish an on-screen declaration.",
+  "sources": [
+    "https://assets.scriptslug.com/live/pdf/scripts/raya-and-the-last-dragon-2021.pdf?v=1729114977#page=13",
+    "https://assets.scriptslug.com/live/pdf/scripts/raya-and-the-last-dragon-2021.pdf?v=1729114977#page=16",
+    "https://comicbook.com/movies/news/raya-and-the-last-dragon-kelly-marie-tran-lgbtq-raya-namaari-romance/"
+  ],
+  "prior_ledger_score": null,
+  "proposed_score": null,
+  "score_status": "insufficient_film_wide_coverage",
+  "full_film_screened": false,
+  "status": "source_findings_pending_canonical_review",
+  "next_step": "Check the released pendant handoff, later reunions and final confrontation for visible gestures and exact words before assigning a relationship or prominence."
+}
