@@ -69,10 +69,17 @@ async function moderate(body,actor,role){
   const decision=str(body.decision,20);
   if(!['approved','rejected'].includes(decision))throw new ApiError('Choose approve or reject');
   const note=str(body.moderator_note,800);
-  if(decision==='rejected'&&note.length<8)throw new ApiError('Record a brief reason for rejection');
+  // A decline is valid with or without an editorial note.
   const changed=await patch('studio_suggestions',{id:'eq.'+id,state:'eq.pending'},{state:decision,moderator_note:note,reviewed_by:actor,moderated_at:new Date().toISOString()});
   if(!changed.length)throw new ApiError('This suggestion was already reviewed; reload the queue',409);
-  await insert('studio_activity',{actor_id:actor,action:decision+' visitor suggestion',movie_id:changed[0].movie_id,detail:changed[0].kind+' · '+id});
+  // The suggestion row already records the moderator, decision, note and timestamp.
+  // An unavailable activity feed must not report the committed moderation as failed.
+  try{
+    await insert('studio_activity',{actor_id:actor,action:decision+' visitor suggestion',movie_id:changed[0].movie_id,detail:changed[0].kind+' · '+id});
+  }catch(error){
+    console.error('Reader suggestion activity log failed',id,error?.message);
+    return {suggestion:changed[0],audit_warning:'Decision saved; the activity log could not be updated.'};
+  }
   return {suggestion:changed[0]};
 }
 export default async function handler(req){

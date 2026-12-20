@@ -19,7 +19,7 @@
 
 ### Security and moderation behavior
 
-- No unauthenticated moderation endpoints. Only active owner/editor roles can approve or reject suggestions. Reviewers may read queue but not moderate.
+- No unauthenticated moderation endpoints. Only active owner/editor roles can approve or decline suggestions. Reviewers may read the queue but not moderate. Declining immediately records the rejected state, moderator and timestamp; the editorial note is optional.
 - The public API exposes only approved, film-linked suggestions and excludes internal notes and hashes.
 - User prose and URLs are HTML-escaped on public pages. Source URLs must be HTTPS.
 - Public submissions are capped at 1,800 characters; the API includes a honeypot, duplicate-content hash and a site-wide 60-per-10-minute submission cap. These are basic abuse controls, **not a complete anti-spam or DDoS solution**; use host-level protections if volume grows.
