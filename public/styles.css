@@ -282,3 +282,46 @@
 
 .review-banner-info .verification-tag{display:inline-flex;align-items:center;gap:4px;margin-inline-start:6px;font-size:12px;font-weight:500;line-height:1.5;color:#506762;vertical-align:middle;white-space:nowrap;letter-spacing:normal;text-transform:none}
 .verification-tag svg{width:14px;height:14px}
+
+/* About: a continuous mission and methodology page. */
+.about-hero{padding:65px 0 45px}
+.about-hero .about-lede{font-size:clamp(18px,2.3vw,24px);line-height:1.5;color:var(--ink)}
+.about-hero .text-link{display:inline-block;margin-top:9px}
+.about-body{padding-top:43px;padding-bottom:56px}
+.about-foundation{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:start;gap:32px}
+.about-page p{max-width:78ch}
+.about-scripture{background:#e8ede7;border-color:#d7e3d7}
+.about-scripture-ref{font-weight:800;color:var(--forest);margin-bottom:0}
+.about-scripture blockquote{margin:12px 0 0}
+.about-scripture blockquote p{font-family:'Libre Baskerville',Georgia,serif;font-size:15px;line-height:1.8}
+.about-scripture cite{font-size:12px;color:var(--muted)}
+.about-section{border-top:1px solid var(--border);padding-top:35px;margin-top:35px;scroll-margin-top:105px}
+.about-intro{color:var(--muted);margin-bottom:22px}
+.about-verdicts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:13px 0 22px}
+.about-verdict{border:1px solid var(--border);border-top:4px solid var(--forest);background:var(--paper);padding:18px;border-radius:7px}
+.about-verdict.neutral{border-top-color:var(--amber)}
+.about-verdict.destructive{border-top-color:var(--red)}
+.about-verdict h4{margin:0;font-size:17px}
+.about-verdict h4 span{padding-right:5px}
+.about-verdict p{margin:8px 0 0;color:var(--muted)}
+.about-verdict.edifying h4{color:var(--green)}
+.about-verdict.neutral h4{color:#86601d}
+.about-verdict.destructive h4{color:var(--red)}
+.about-rating-layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;align-items:start}
+.about-page .paper-panel{min-width:0}
+.about-page .paper-panel p:last-child{margin-bottom:0}
+.about-table-wrap{overflow-x:auto}
+.about-table-caption{text-align:left;font-weight:700;padding:0 0 8px}
+.about-page .rubric tbody th{background:transparent;white-space:nowrap}
+.about-page .rubric th,.about-page .rubric td{padding:9px}
+.about-weights{margin:16px 0 10px}
+.about-weights div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--border)}
+.about-weights dd{margin:0;font-weight:800;color:var(--forest);font-variant-numeric:tabular-nums}
+.about-guidance{margin-top:18px}
+.about-age{font-weight:700;color:var(--forest)}
+.about-source-note{color:var(--muted);font-size:13px;margin-top:18px}
+.about-family .btn{display:inline-block;margin-top:8px}
+.about-credits{border-top:1px solid var(--border);margin-top:35px;padding-top:24px;color:var(--muted);font-size:13px}
+.about-credits h3{font-size:16px;color:var(--ink)}
+@media(max-width:800px){.about-foundation,.about-rating-layout{grid-template-columns:1fr;gap:18px}}
+@media(max-width:650px){.about-hero{padding:42px 0 30px}.about-body{padding-top:28px;padding-bottom:36px}.about-section{padding-top:26px;margin-top:26px;scroll-margin-top:88px}.about-verdicts{grid-template-columns:1fr}.about-verdict{padding:15px}.about-table-wrap .rubric th,.about-table-wrap .rubric td{padding:8px 6px;font-size:12px}}
