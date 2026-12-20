@@ -40,6 +40,14 @@
       {
         "label": "Parents — released-film family guide",
         "url": "https://www.parents.com/is-avengers-doomsday-for-kids-12392704"
+      },
+      {
+        "label": "The Advocate — released-film representation-focused review",
+        "url": "https://www.advocate.com/film/ian-mckellen-avengers-doomsday"
+      },
+      {
+        "label": "IMDb — audience-submitted parental guide",
+        "url": "https://www.imdb.com/title/tt21357150/parentalguide"
       }
     ],
     "officialRating": "PG-13",
@@ -256,9 +264,9 @@
       {
         "name": "LGBTQ Themes & Messaging",
         "type": "context",
-        "score": null,
-        "portrayal": "unverified",
-        "evidence": "Released-film guides describe affection between married couples and one male character's compliment, but do not explicitly establish exhaustive LGBTQ screening. No prominence score is claimed until reliable scoped screening is complete.",
+        "score": 0,
+        "portrayal": "descriptive",
+        "evidence": "Source-scoped screening of the December 2026 theatrical feature: the published romance guides identify married Steve and Peggy's affection and an isolated male character's compliment, but no explicit LGBTQ dialogue, relationship or identity disclosure in this film. The Advocate's film-specific review discusses returning characters' established identities from comics and other productions, and the actors' real-life identities; it does not identify a literal disclosure or relationship scene in Doomsday. Those contextual facts are not counted as on-screen content. The 0 score records no verified explicit finding in the checked sources, not a guarantee of absence. TOL owner separately confirmed a team reviewer watched the full film.",
         "references": [
           {
             "label": "Plugged In — released-film review",
@@ -271,6 +279,14 @@
           {
             "label": "Common Sense Media via The Washington Post (December 18)",
             "url": "https://www.washingtonpost.com/dc-md-va/2026/12/18/what-parents-need-know-about-avengers-doomsday-dune-part-three-more/"
+          },
+          {
+            "label": "The Advocate — released-film representation-focused review",
+            "url": "https://www.advocate.com/film/ian-mckellen-avengers-doomsday"
+          },
+          {
+            "label": "IMDb — audience-submitted parental guide",
+            "url": "https://www.imdb.com/title/tt21357150/parentalguide"
           }
         ]
       }

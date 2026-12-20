@@ -42,7 +42,7 @@ test('a Studio publication with a legacy ID replaces its matching seed and keeps
   assert.match(html,/Content findings/);
 });
 
-test('Doomsday is a single complete new release awaiting human screening',()=>{
+test('Doomsday is a single complete new release with the owner-confirmed personal screening badge',()=>{
   const matches=allMovies().filter(m=>m.id==='marvel-2026-avengers-doomsday');
   assert.equal(matches.length,1);
   const [review]=matches;
@@ -51,9 +51,14 @@ test('Doomsday is a single complete new release awaiting human screening',()=>{
   assert.equal(review.verdict,'destructive');
   assert.equal(review.age,'16+');
   assert.equal(review.officialRating,'PG-13');
-  assert.equal(verificationLevel(review.id),'none');
+  assert.equal(verificationLevel(review.id),'personal');
   assert.ok(review.biblicalParallels.length>=5);
   assert.ok(review.questions.length>=5);
+  const screening=review.themes.find(theme=>theme.name==='LGBTQ Themes & Messaging');
+  assert.equal(screening.score,0);
+  assert.match(screening.evidence,/not a guarantee of absence/);
+  assert.ok(screening.references.some(ref=>ref.url.includes('advocate.com')));
   assert.match(reviewedDetail(review),/Provisional assessment/);
-  assert.doesNotMatch(reviewedDetail(review),/Independently Verified|Personally Screened/);
+  assert.match(reviewedDetail(review),/Personally Screened/);
+  assert.doesNotMatch(reviewedDetail(review),/Independently Verified/);
 });

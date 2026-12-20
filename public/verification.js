@@ -317,6 +317,10 @@ const reviewedIds = new Set([
   'v8-2024-transformers-one',
 ]);
 
+// Additional individually confirmed full-film screenings; the historical cohort above remains fixed.
+// December 20, 2026: TOL owner confirmed a reviewer watched Doomsday in its entirety.
+const personallyScreenedIds = new Set(['marvel-2026-avengers-doomsday']);
+
 export const badges = Object.freeze({
   independent: 'Independently Verified',
   personal: 'Personally Screened'
@@ -326,5 +330,6 @@ export function verificationLevel(id, overrides = {}) {
   if (Object.hasOwn(overrides, id)) {
     return Object.hasOwn(badges, overrides[id]) ? overrides[id] : 'none';
   }
+  if (personallyScreenedIds.has(id)) return 'personal';
   return reviewedIds.has(id) ? 'independent' : 'none';
 }
