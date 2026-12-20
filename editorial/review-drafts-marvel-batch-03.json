@@ -1735,8 +1735,16 @@
     "genre": "Marvel · Live action",
     "sources": [
       {
+        "label": "Disney (official 2019 film details)",
+        "url": "https://movies.disney.com/avengers-endgame"
+      },
+      {
         "label": "Plugged In",
         "url": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/"
+      },
+      {
+        "label": "Common Sense Media (original theatrical cut)",
+        "url": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame"
       },
       {
         "label": "BBFC",
@@ -1750,30 +1758,106 @@
     "officialRating": "PG-13",
     "age": "13+",
     "verdict": "neutral",
-    "synopsis": "Surviving Avengers look for a way to undo Thanos’s destruction and take personal risks to restore those lost.",
-    "verdictRationale": "The Avengers’ readiness to risk themselves and the film’s attention to grief carry positive weight. The balance includes lethal revenge, heavy drinking, strong language and an incidental support-group reference under the screening rubric.",
-    "ageRationale": "Strong language, a beheading, a vigilante killing sequence, bereavement and heavy drinking warrant teen guidance.",
-    "reflection": "The film shows several ways of living with loss, including isolation and revenge. The scene at the support group also opens a conversation about listening to a person who is trying to begin again.",
+    "synopsis": "Five years after Thanos has devastated the universe, the surviving Avengers confront grief and fractured friendships. A new possibility offers them the chance to restore what was lost, but demands cooperation, courage and personal sacrifice. This assessment covers the original 2019 theatrical film (181 minutes), not the expanded 2026 Encore cut.",
+    "verdictRationale": "Neutral: the film's strongest moral achievement is its contrast between self-giving love and destructive control. Tony Stark's growth from self-protection to service, Natasha's loyalty and Steve's perseverance offer meaningful examples of courage. But repeated violence, revenge presented through stylish action, misuse of God's name, other profanity and alcohol used to escape grief make this a mixed viewing experience rather than an unqualified recommendation. The Christian viewer can appreciate the virtues without treating every heroic action or the film's supernatural mythology as spiritually sound.",
+    "ageRationale": "Suggested 13+ with parental discretion; older teens may be better prepared if sensitive to grief. The original film contains sustained fantasy combat, some bloody injuries, a beheading, vigilante killings, major character deaths, repeated coarse language and blasphemous exclamations, drunkenness and crude jokes. It also includes a brief non-explicit dating reference and affectionate kisses. These elements and the emotional weight of bereavement make it unsuitable for many younger children.",
+    "reflection": "Endgame asks what a person does when the world they trusted falls apart. Thor attempts to numb his shame; Clint responds to bereavement with vengeance; Steve and Natasha continue seeking ways to serve. In Orthodox life, sorrow is not a failure of faith, nor does it excuse cruelty. Prayer, repentance, fellowship and patient care for one another offer a different response to pain. Tony's willingness to put others ahead of himself can awaken a conversation about sacrificial love, but Christ's voluntary Passion and Resurrection are unique: they are not equivalent to a fictional exchange of lives or an artifact that reverses death. Families should distinguish helping others at personal cost from deliberately harming oneself, and discuss the value of seeking help when grief becomes overwhelming. True victory is not the possession of unlimited power but love that refuses to make another person expendable.",
     "themes": [
       {
         "name": "Sacrificial love",
         "type": "positive",
         "score": 5,
         "portrayal": "affirmed",
-        "evidence": "Natasha gives her life, and Tony risks his life to stop Thanos.",
+        "evidence": "Tony ultimately chooses to protect others even at the cost of his life; the team continually risks personal safety to rescue the lost.",
         "references": [
           {
             "label": "Plugged In",
             "url": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/"
+          },
+          {
+            "label": "Common Sense Media (original theatrical cut)",
+            "url": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame"
           }
         ]
       },
       {
-        "name": "Support in grief",
+        "name": "Hope and perseverance",
+        "type": "positive",
+        "score": 5,
+        "portrayal": "affirmed",
+        "evidence": "The survivors continue working for a better future after the devastation, despite years of discouragement and loss.",
+        "references": [
+          {
+            "label": "Disney (official 2019 film details)",
+            "url": "https://movies.disney.com/avengers-endgame"
+          },
+          {
+            "label": "Plugged In",
+            "url": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/"
+          },
+          {
+            "label": "Common Sense Media (original theatrical cut)",
+            "url": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame"
+          }
+        ]
+      },
+      {
+        "name": "Compassion in grief",
         "type": "positive",
         "score": 4,
         "portrayal": "affirmed",
-        "evidence": "Steve leads a group for survivors processing their loss.",
+        "evidence": "Steve facilitates a group for grieving survivors, while Natasha stays connected with the remaining heroes rather than abandoning them.",
+        "references": [
+          {
+            "label": "Plugged In",
+            "url": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/"
+          },
+          {
+            "label": "Common Sense Media (original theatrical cut)",
+            "url": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame"
+          }
+        ]
+      },
+      {
+        "name": "Teamwork and reconciliation",
+        "type": "positive",
+        "score": 4,
+        "portrayal": "affirmed",
+        "evidence": "Formerly divided Avengers reunite and depend on each other's distinct abilities to protect those they love.",
+        "references": [
+          {
+            "label": "Disney (official 2019 film details)",
+            "url": "https://movies.disney.com/avengers-endgame"
+          },
+          {
+            "label": "Common Sense Media (original theatrical cut)",
+            "url": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame"
+          }
+        ]
+      },
+      {
+        "name": "Family and responsibility",
+        "type": "positive",
+        "score": 4,
+        "portrayal": "affirmed",
+        "evidence": "Parent-child bonds and the responsibilities of caregivers give weight to the heroes' choices; their loved ones are not an abstraction.",
+        "references": [
+          {
+            "label": "Plugged In",
+            "url": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/"
+          },
+          {
+            "label": "Common Sense Media (original theatrical cut)",
+            "url": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame"
+          }
+        ]
+      },
+      {
+        "name": "Repentance and moral growth",
+        "type": "positive",
+        "score": 4,
+        "portrayal": "affirmed",
+        "evidence": "Natasha seeks a better life after her past as an assassin; Tony's story moves toward responsibility and service rather than self-interest.",
         "references": [
           {
             "label": "Plugged In",
@@ -1782,12 +1866,37 @@
         ]
       },
       {
-        "name": "Vengeance",
+        "name": "Violence and revenge",
         "type": "harmful",
         "score": 4,
-        "portrayal": "criticized",
-        "evidence": "Clint kills people during his vigilante period.",
+        "portrayal": "mixed",
+        "evidence": "Clint takes vengeance after his loss, and the spectacle of repeated combat can obscure the distinction between protection and retaliation.",
         "references": [
+          {
+            "label": "Plugged In",
+            "url": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/"
+          },
+          {
+            "label": "Common Sense Media (original theatrical cut)",
+            "url": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame"
+          },
+          {
+            "label": "BBFC",
+            "url": "https://www.bbfc.co.uk/release/avengers-endgame-q29sbgvjdglvbjpwwc00mde4oda"
+          }
+        ]
+      },
+      {
+        "name": "Control and devaluing life",
+        "type": "harmful",
+        "score": 4,
+        "portrayal": "condemned",
+        "evidence": "Thanos treats lives as expendable in pursuit of his vision of order; the heroes resist his attempt to impose that vision.",
+        "references": [
+          {
+            "label": "Disney (official 2019 film details)",
+            "url": "https://movies.disney.com/avengers-endgame"
+          },
           {
             "label": "Plugged In",
             "url": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/"
@@ -1795,15 +1904,57 @@
         ]
       },
       {
-        "name": "Excessive drinking",
+        "name": "Alcohol as escape",
         "type": "harmful",
         "score": 3,
         "portrayal": "criticized",
-        "evidence": "Thor repeatedly turns to alcohol while coping with loss.",
+        "evidence": "Thor turns to drink after personal failure and grief. His eventual return to his companions shows that isolation and intoxication have not healed him.",
         "references": [
           {
             "label": "Plugged In",
             "url": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/"
+          },
+          {
+            "label": "Common Sense Media (original theatrical cut)",
+            "url": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame"
+          }
+        ]
+      },
+      {
+        "name": "Coarse speech and blasphemy",
+        "type": "harmful",
+        "score": 3,
+        "portrayal": "descriptive",
+        "evidence": "Multiple characters use vulgar expressions and misuse sacred names, sometimes in moments of humor or stress.",
+        "references": [
+          {
+            "label": "Plugged In",
+            "url": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/"
+          },
+          {
+            "label": "Common Sense Media (original theatrical cut)",
+            "url": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame"
+          },
+          {
+            "label": "BBFC",
+            "url": "https://www.bbfc.co.uk/release/avengers-endgame-q29sbgvjdglvbjpwwc00mde4oda"
+          }
+        ]
+      },
+      {
+        "name": "Fantasy powers and afterlife",
+        "type": "context",
+        "score": 3,
+        "portrayal": "descriptive",
+        "evidence": "Time travel, immensely powerful stones and spell-like effects belong to the fictional universe; a reference to the afterlife is not a presentation of Orthodox teaching.",
+        "references": [
+          {
+            "label": "Plugged In",
+            "url": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/"
+          },
+          {
+            "label": "Common Sense Media (original theatrical cut)",
+            "url": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame"
           }
         ]
       },
@@ -1812,8 +1963,12 @@
         "type": "context",
         "score": 1,
         "portrayal": "descriptive",
-        "evidence": "A man at Steve Rogers’s survivor support group briefly talks about going on a date with another man. The man and his date are discussed in a single scene.",
+        "evidence": "A participant in Steve Rogers's grief-support meeting briefly mentions a date with another man. The film does not depict the date itself; this is an incidental verbal reference.",
         "references": [
+          {
+            "label": "Common Sense Media (original theatrical cut)",
+            "url": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame"
+          },
           {
             "label": "Plugged In",
             "url": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/"
@@ -1827,69 +1982,110 @@
     ],
     "warnings": [
       {
-        "name": "Sexual content",
-        "details": "Couples kiss. A man in Steve Rogers’s support group mentions a date with another man. There are also crude remarks about bodies.",
-        "severity": "Moderate",
-        "sourceUrl": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/"
+        "name": "Sexual content and nudity",
+        "details": "Brief romantic embraces and kisses, some suggestive or body-related humor, and male shirtlessness. One support-group participant describes a date with a man. The consulted guides do not report explicit sex or female nudity in the original film.",
+        "severity": "Mild",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame"
       },
       {
-        "name": "Language",
-        "details": "The guide reports repeated profanity.",
+        "name": "Language and blasphemy",
+        "details": "Recurring coarse speech, including several uses of the s-word and other vulgar insults; sacred names are used as exclamations. Plugged In also reports one possible indistinct stronger expletive, which is not confirmed by the other guides.",
         "severity": "Moderate",
         "sourceUrl": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/"
       },
       {
         "name": "Violence and peril",
-        "details": "The theatrical cut includes Thanos’s beheading, Clint’s violent vengeance and a large-scale final battle.",
+        "details": "A beheading, a vigilante killing sequence, fantasy warfare, injuries with limited blood, explosions and deaths of major characters. Prolonged action and fear of losing loved ones may upset sensitive viewers.",
         "severity": "Strong",
-        "sourceUrl": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/"
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame"
       },
       {
         "name": "Spiritual material",
-        "details": "Magical-looking portals and shields appear, and a character voices an expectation of an afterlife.",
+        "details": "The story uses supernatural-looking artifacts, portals and time manipulation and includes an afterlife reference. A fictional sacrifice is required for one artifact; it is not Christian teaching about salvation or a model for conduct.",
         "severity": "Moderate",
         "sourceUrl": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/"
       },
       {
         "name": "Drinking and substance use",
-        "details": "Thor drinks repeatedly and is sometimes intoxicated.",
+        "details": "Thor repeatedly drinks to cope with shame and despair; intoxication is sometimes used for humor. The guides describe beer and other alcohol.",
         "severity": "Moderate",
-        "sourceUrl": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/"
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame"
+      },
+      {
+        "name": "Moral themes and emotional intensity",
+        "details": "The aftermath of mass loss, strained relationships, deception, guilt and revenge are prominent. Discuss the difference between self-giving service and harmful choices made in despair.",
+        "severity": "Strong",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame"
       }
     ],
     "scripture": [
-      "John 15:13"
+      "John 15:13",
+      "Romans 12:19–21",
+      "Galatians 6:2",
+      "Philippians 2:3–4",
+      "1 Corinthians 15:54–57"
     ],
     "themeScripture": {
       "reference": "John 15:13",
       "url": "https://www.biblegateway.com/passage/?search=John%2015%3A13&version=KJV",
-      "connection": "Christ speaks of giving one’s own life in love. Natasha’s choice is a way into the subject of freely serving others. The fantasy premise of obtaining a stone through death deserves its own discussion.",
+      "connection": "Christ teaches His disciples the depth of self-giving love. Tony's decision to put the lives of others before his own illustrates the moral cost of love, without equating fictional heroism with Christ's saving Passion. Love is expressed every day through humble service and care for one's neighbor.",
       "translation": "KJV",
       "text": "Greater love hath no man than this, that a man lay down his life for his friends."
     },
     "patristic": {
       "author": "St. John Chrysostom",
       "work": "Homily 77 on the Gospel of John",
-      "section": "John 15:12–13",
-      "url": "https://catenabible.com/commentary/9f0de56646fb2d8f83885b6e310d35e0a83a650c3c0ae988fa569d2d808be9aa/78",
+      "section": "John 15:11–12, Homily 77, §1",
+      "url": "https://www.newadvent.org/fathers/240177.htm",
       "text": "Because this is the mark of the disciples, this the bond of virtue.",
       "type": "verified_quote"
     },
     "biblicalParallels": [
       {
-        "title": "Giving one’s life for others",
-        "filmMoment": "Natasha gives her life so Clint can return with the Soul Stone.",
+        "title": "Self-giving love",
+        "filmMoment": "In the final confrontation, Tony puts the survival of others before his own safety.",
         "scriptureReference": "John 15:13",
-        "reflection": "Christ speaks of giving one’s own life in love. Natasha’s choice is a way into the subject of freely serving others. The fantasy premise of obtaining a stone through death deserves its own discussion.",
+        "reflection": "Christ calls disciples to selfless love. The film supplies an illustration of courage for the sake of others, but His Passion and Resurrection are not interchangeable with superhero sacrifice. Love also includes caring for oneself and seeking help.",
         "sourceUrl": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/"
+      },
+      {
+        "title": "Do not be overcome by evil",
+        "filmMoment": "Clint's response to losing his family turns into ruthless vengeance.",
+        "scriptureReference": "Romans 12:19–21",
+        "reflection": "The apostle Paul calls believers away from revenge and toward overcoming evil with good. Grief explains Clint's anger without excusing it; Christian repentance asks us to seek reconciliation and refuse retaliation.",
+        "sourceUrl": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame"
+      },
+      {
+        "title": "Bear one another's burdens",
+        "filmMoment": "Steve listens to grieving survivors in a support group while struggling with his own sorrow.",
+        "scriptureReference": "Galatians 6:2",
+        "reflection": "Christian fellowship is not a demand to instantly stop grieving. Bearing burdens calls for patient presence, mercy and practical help for those who suffer.",
+        "sourceUrl": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/"
+      },
+      {
+        "title": "Humility and common purpose",
+        "filmMoment": "The remaining heroes put aside old divisions and work together to restore the people who were lost.",
+        "scriptureReference": "Philippians 2:3–4",
+        "reflection": "Paul calls Christians to attend to the needs of others rather than seeking status. Each person's contribution matters; cooperation becomes spiritually meaningful when motivated by humility and service.",
+        "sourceUrl": "https://movies.disney.com/avengers-endgame"
+      },
+      {
+        "title": "The Christian hope beyond death",
+        "filmMoment": "The Avengers seek to undo the devastation through fictional time travel and extraordinary artifacts.",
+        "scriptureReference": "1 Corinthians 15:54–57",
+        "reflection": "The film imaginatively explores the longing to recover the dead. Orthodox Christians place their ultimate hope in the risen Christ, not control over time, science or supernatural objects.",
+        "sourceUrl": "https://movies.disney.com/avengers-endgame"
       }
     ],
     "questions": [
-      "What is Steve trying to give people at the support group?",
-      "How is Clint’s response to grief different from Natasha’s?",
-      "Why do the survivors need to work across old disagreements?",
-      "What does Tony decide to risk near the end?",
-      "How can a family listen well when someone is grieving?"
+      "How does Tony's willingness to serve others show growth from his earlier self-centered choices?",
+      "Why is Clint's grief understandable but his revenge not justified? What could repentance look like for him?",
+      "What is the difference between supporting a grieving person and pressuring them to move on?",
+      "How do Thor's attempts to numb his pain differ from seeking help and healing?",
+      "How do the Avengers' restored friendships illustrate humility and cooperation?",
+      "Why is Christian sacrificial love not the same as a fictional exchange of lives for an artifact?",
+      "How is the Christian hope in the Resurrection different from the heroes' attempt to reverse loss?",
+      "What is one concrete act of self-giving love our family can practice this week?"
     ],
     "editorialStatus": "draft",
     "theologicalApproval": "pending",
@@ -1898,13 +2094,19 @@
         "sexual_content": {
           "status": "specific_findings_verified",
           "findings": [
-            "Couples kiss. A man in Steve Rogers’s support group mentions a date with another man. There are also crude remarks about bodies."
+            "Brief romantic embraces and kisses, some suggestive or body-related humor, and male shirtlessness. One support-group participant describes a date with a man. The consulted guides do not report explicit sex or female nudity in the original film."
           ],
           "evidence": [
             {
+              "provider": "Common Sense Media (original theatrical cut)",
+              "url": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
               "provider": "Plugged In",
               "url": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/",
-              "checked_at": "2026-11-25",
+              "checked_at": "2026-12-20",
               "scope": "external_guide"
             }
           ],
@@ -1913,13 +2115,25 @@
         "language": {
           "status": "specific_findings_verified",
           "findings": [
-            "The guide reports repeated profanity."
+            "Recurring coarse speech, including several uses of the s-word and other vulgar insults; sacred names are used as exclamations. Plugged In also reports one possible indistinct stronger expletive, which is not confirmed by the other guides."
           ],
           "evidence": [
             {
               "provider": "Plugged In",
               "url": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/",
-              "checked_at": "2026-11-25",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "Common Sense Media (original theatrical cut)",
+              "url": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "BBFC",
+              "url": "https://www.bbfc.co.uk/release/avengers-endgame-q29sbgvjdglvbjpwwc00mde4oda",
+              "checked_at": "2026-12-20",
               "scope": "external_guide"
             }
           ],
@@ -1928,13 +2142,25 @@
         "violence": {
           "status": "specific_findings_verified",
           "findings": [
-            "The theatrical cut includes Thanos’s beheading, Clint’s violent vengeance and a large-scale final battle."
+            "A beheading, a vigilante killing sequence, fantasy warfare, injuries with limited blood, explosions and deaths of major characters. Prolonged action and fear of losing loved ones may upset sensitive viewers."
           ],
           "evidence": [
             {
+              "provider": "Common Sense Media (original theatrical cut)",
+              "url": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
               "provider": "Plugged In",
               "url": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/",
-              "checked_at": "2026-11-25",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "BBFC",
+              "url": "https://www.bbfc.co.uk/release/avengers-endgame-q29sbgvjdglvbjpwwc00mde4oda",
+              "checked_at": "2026-12-20",
               "scope": "external_guide"
             }
           ],
@@ -1943,13 +2169,19 @@
         "spiritual_material": {
           "status": "specific_findings_verified",
           "findings": [
-            "Magical-looking portals and shields appear, and a character voices an expectation of an afterlife."
+            "The story uses supernatural-looking artifacts, portals and time manipulation and includes an afterlife reference. A fictional sacrifice is required for one artifact; it is not Christian teaching about salvation or a model for conduct."
           ],
           "evidence": [
             {
               "provider": "Plugged In",
               "url": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/",
-              "checked_at": "2026-11-25",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "Common Sense Media (original theatrical cut)",
+              "url": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame",
+              "checked_at": "2026-12-20",
               "scope": "external_guide"
             }
           ],
@@ -1958,13 +2190,19 @@
         "substance_use": {
           "status": "specific_findings_verified",
           "findings": [
-            "Thor drinks repeatedly and is sometimes intoxicated."
+            "Thor repeatedly drinks to cope with shame and despair; intoxication is sometimes used for humor. The guides describe beer and other alcohol."
           ],
           "evidence": [
             {
               "provider": "Plugged In",
               "url": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/",
-              "checked_at": "2026-11-25",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "Common Sense Media (original theatrical cut)",
+              "url": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame",
+              "checked_at": "2026-12-20",
               "scope": "external_guide"
             }
           ],
@@ -1973,13 +2211,26 @@
         "moral_themes": {
           "status": "specific_findings_verified",
           "findings": [
-            "The surviving team responds to grief with differing choices before cooperating in a rescue."
+            "The aftermath of mass loss, strained relationships, deception, guilt and revenge are prominent. Discuss the difference between self-giving service and harmful choices made in despair.",
+            "The story affirms cooperation, responsibility, perseverance and costly service."
           ],
           "evidence": [
             {
               "provider": "Plugged In",
               "url": "https://www.pluggedin.com/movie-reviews/avengers-endgame-2019/",
-              "checked_at": "2026-11-25",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "Common Sense Media (original theatrical cut)",
+              "url": "https://www.commonsensemedia.org/movie-reviews/avengers-endgame",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "Disney (official 2019 film details)",
+              "url": "https://movies.disney.com/avengers-endgame",
+              "checked_at": "2026-12-20",
               "scope": "external_guide"
             }
           ],
