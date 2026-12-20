@@ -33,6 +33,143 @@ const fathers = {
 };
 
 const readings = new Map([
+  // Stage 5, Batch 5 — additional sourced family readings.
+  ["bbfc-2006-cars", {
+    father: fathers.service,
+    parallel: {
+      title: "Choosing another driver's finish", scriptureReference: "Philippians 2:3-4",
+      filmMoment: "Lightning McQueen gives up a possible victory to help the injured King cross the finish line.",
+      reflection: "St. Paul asks believers to regard the needs of others rather than seek their own glory. Lightning sacrifices the prize he has been chasing because another driver needs help. Would we be willing to lose a competition if that were the right way to care for someone?",
+      sourceUrl: "https://www.youtube.com/watch?v=DCLylv_HyXo"
+    }
+  }],
+  ["bbfc-2001-shrek", {
+    father: fathers.mercy,
+    parallel: {
+      title: "Looking beyond an ogre's appearance", scriptureReference: "1 Samuel 16:7",
+      filmMoment: "Fiona worries that her ogre appearance makes her unlovable, while Shrek's affection challenges the tale's conventional beauty expectations.",
+      reflection: "In choosing David, God looks at the heart rather than outward appearance. Our dignity does not come from meeting others' physical ideals. What qualities could we learn to notice in a person before judging their appearance, popularity or social standing?",
+      sourceUrl: "https://www.pluggedin.com/movie-reviews/shrek/"
+    }
+  }],
+  ["bbfc-2009-up", {
+    father: fathers.grief,
+    parallel: {
+      title: "A badge for Russell", scriptureReference: "Romans 12:15",
+      filmMoment: "At Russell's ceremony, Carl presents him with a keepsake from Ellie alongside the recognition Russell has earned.",
+      reflection: "St. Paul invites us to rejoice and weep with others. Carl's sorrow for Ellie can coexist with his joy in being present for Russell. Is there someone whose achievement we could celebrate, especially if they might otherwise have no one there to cheer them on?",
+      sourceUrl: "https://en.wikipedia.org/wiki/Up_(2009_film)"
+    }
+  }],
+  ["bbfc-2012-brave", {
+    father: fathers.peace,
+    parallel: {
+      title: "Repairing more than a tapestry", scriptureReference: "Ephesians 6:1-3",
+      filmMoment: "Merida repairs the torn tapestry and tearfully apologizes to her mother for the harm she caused.",
+      reflection: "Ephesians calls children to honor their parents. Honoring a parent does not mean never having a disagreement, and genuine reconciliation takes humility and listening. The film's spell is fictional, not a model for Christian spiritual life. What might a sincere apology sound like after an argument at home?",
+      sourceUrl: "https://en.wikipedia.org/wiki/Brave_(2012_film)"
+    }
+  }],
+  ["bbfc-2014-the-lego-movie", {
+    father: fathers.unity,
+    parallel: {
+      title: "The builders work together", scriptureReference: "1 Corinthians 12:12",
+      filmMoment: "Emmet encourages the individual Master Builders to combine their different abilities to confront their common problem.",
+      reflection: "St. Paul describes the Church as one body with many members, each needed and valued. Cooperation is more than everybody following one personality. Which different gifts in our family or parish could work together to accomplish a task that none of us could do alone?",
+      sourceUrl: "https://www.pluggedin.com/movie-reviews/lego-movie/"
+    }
+  }],
+  ["bbfc-2013-monsters-university", {
+    father: fathers.peace,
+    parallel: {
+      title: "The prize that was not earned", scriptureReference: "Romans 12:10",
+      filmMoment: "Sulley secretly rigs a contest in Mike's favor, undermining his friend's genuine effort and the team's achievement.",
+      reflection: "Romans calls us to honor one another sincerely. Cheating to protect a friend can actually deny that friend's dignity and damage trust. How could Sulley have supported Mike honestly, even if they lost, and how might he begin to repair the damage afterward?",
+      sourceUrl: "https://www.pluggedin.com/movie-reviews/monsters-university/"
+    }
+  }],
+  ["bbfc-2016-finding-dory", {
+    father: fathers.courage,
+    parallel: {
+      title: "Shells marking the way home", scriptureReference: "Romans 12:12",
+      filmMoment: "Dory follows a trail of shells laid by her parents and is finally reunited with them.",
+      reflection: "St. Paul joins hope, patience in hardship and steadfast prayer. The shell trail illustrates sustained practical love through a long period of uncertainty. Whom can we continue supporting even if we cannot see immediate results, and what reminder of our care would help them?",
+      sourceUrl: "https://www.youtube.com/watch?v=bU2ygNtaNug"
+    }
+  }],
+  ["bbfc-2018-incredibles-2", {
+    father: fathers.service,
+    parallel: {
+      title: "Homework instead of heroics", scriptureReference: "Mark 10:43",
+      filmMoment: "While Helen is away on missions, Bob stays home and works through Dash's unfamiliar math homework while caring for the other children.",
+      reflection: "Christ teaches His disciples that greatness is found in service. Bob faces an ordinary responsibility that demands effort without public applause. What overlooked household task could each of us take on this week, not because someone will praise us but because it is useful to others?",
+      sourceUrl: "https://www.commonsensemedia.org/movie-reviews/incredibles-2"
+    }
+  }],
+  ["review-theirongiant-1999", {
+    father: fathers.service,
+    parallel: {
+      title: "The Giant's choice", scriptureReference: "John 15:13",
+      filmMoment: "The Iron Giant chooses to put himself in danger to save the town and its inhabitants.",
+      reflection: "John 15 connects love with laying down one's life for friends. The Giant's fictional act can prompt reflection on Christ's self-giving, without equating the two. We need not seek danger to love others: what comfort, time or convenience can we freely give up for someone's good?",
+      sourceUrl: "https://www.youtube.com/watch?v=Md_RQzfixSE"
+    }
+  }],
+  ["review-howtotrainyourdragon-2010", {
+    father: fathers.mercy,
+    parallel: {
+      title: "Freeing Toothless", scriptureReference: "Romans 12:18",
+      filmMoment: "Hiccup discovers a trapped dragon and decides to release it rather than kill it to prove himself to his village.",
+      reflection: "St. Paul calls us to live peaceably with others as far as it depends on us. Hiccup recognizes vulnerability in a creature he has been taught to fear. Where can we choose a peaceful response without abandoning necessary boundaries or ignoring actual danger?",
+      sourceUrl: "https://www.youtube.com/watch?v=SemTGQ9TOr4"
+    }
+  }],
+  ["review-rayaandthelastdragon-2021", {
+    father: fathers.peace,
+    parallel: {
+      title: "Inviting rivals to the same table", scriptureReference: "Colossians 3:13",
+      filmMoment: "Raya's father prepares a shared meal for competing groups, hoping to replace distrust with reconciliation.",
+      reflection: "Colossians calls Christians to forgive as the Lord forgives. A meal can make a place for listening rather than assuming someone is an enemy. The film's magical solution is not a Christian sacrament, and forgiveness need not mean ignoring harm. What first step toward a safe reconciliation could we take?",
+      sourceUrl: "https://www.pluggedin.com/movie-reviews/raya-and-the-last-dragon-2021/"
+    }
+  }],
+  ["catalog-2017-wonder", {
+    father: fathers.mercy,
+    parallel: {
+      title: "An invitation to sit together", scriptureReference: "1 Samuel 16:7",
+      filmMoment: "Summer befriends Auggie at school, choosing to include him rather than following the social attitudes surrounding his facial differences.",
+      reflection: "God looks at the heart rather than physical appearance. Summer makes room for a classmate who is often excluded, seeing a person rather than a difference. At school, church or a gathering, who might appreciate an invitation to sit with us?",
+      sourceUrl: "https://www.youtube.com/watch?v=Ch1bTXipncA"
+    }
+  }],
+  ["catalog-2006-akeelah-and-the-bee", {
+    father: fathers.service,
+    parallel: {
+      title: "A neighborhood helps a student learn", scriptureReference: "1 Peter 4:10",
+      filmMoment: "Akeelah develops her spelling talent with guidance from Dr. Larabee and support from members of her community.",
+      reflection: "St. Peter teaches that each person should use their gifts to serve others as a steward of God's grace. Akeelah's success becomes a shared endeavor rather than a solitary achievement. What skill have we received from someone else, and how can we freely pass it on?",
+      sourceUrl: "https://www.pluggedin.com/movie-reviews/akeelahandthebee/"
+    }
+  }],
+  ["catalog-2016-hiddenfigures", {
+    father: fathers.peace,
+    parallel: {
+      title: "A needless barrier to belonging", scriptureReference: "James 2:1–9",
+      filmMoment: "The film depicts Katherine Johnson repeatedly having to travel far from her office because of segregated restroom facilities.",
+      reflection: "James condemns favoritism and reminds Christians that status does not determine human worth. This dramatized scene illustrates the injustice of segregation; it should not be mistaken for a precise historical account of Johnson's experience. What unfair practice could we notice and help change instead of tolerating it?",
+      sourceUrl: "https://www.rogerebert.com/reviews/hidden-figures-2016"
+    }
+  }],
+  ["review-theprincessbride-1987", {
+    father: fathers.mercy,
+    parallel: {
+      title: "When revenge becomes a life's purpose", scriptureReference: "Romans 12:19",
+      filmMoment: "Inigo pursues the nobleman responsible for his father's death, having built much of his life around avenging the loss.",
+      reflection: "Romans warns believers against taking vengeance into their own hands. The film presents Inigo's revenge sympathetically, but that does not make it the Christian ideal. How can we seek justice, protect the vulnerable and acknowledge grief without letting hatred become the purpose of our lives?",
+      sourceUrl: "https://www.latimes.com/archives/la-xpm-1993-01-07-ol-1122-story.html"
+    }
+  }],
+  // Earlier family readings.
   ['batch1-1998-the-prince-of-egypt', {
     father: fathers.service,
     parallel: {
