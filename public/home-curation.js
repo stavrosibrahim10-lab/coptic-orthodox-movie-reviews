@@ -79,5 +79,5 @@ export function newestReleases(movies, now = new Date()) {
     if (!dated.has(id) || eligible(film)) dated.set(id, {film, time});
   }
   return [...dated.values()].sort((a,b) => b.time - a.time || a.film.title.localeCompare(b.film.title))
-    .slice(0,6).map(item => item.film);
+    .slice(0,4).map(item => item.film);
 }
