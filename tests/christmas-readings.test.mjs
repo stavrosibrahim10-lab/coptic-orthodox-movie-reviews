@@ -48,3 +48,11 @@ test('both seasonal additions have a family question and the correct film source
     assert.equal(reading.sourceUrl,'https://www.pluggedin.com/movie-reviews/'+slug+'/');
   }
 });
+
+test('The Man with the Bag is in the Christmas collection without replacing its full review',async()=>{
+ const {supplementalReviews}=await import('../public/family-review-ratings.js');
+ const review=supplementalReviews.find(r=>r.id==='film-the-man-with-the-bag-2026');
+ assert.ok(review);
+ assert.ok(isChristmasMovie(review));
+ assert.deepEqual(withChristmasReading(review,library),review);
+});

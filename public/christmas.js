@@ -1,5 +1,8 @@
 // Each source documents the film scene. The reflection is editorial commentary.
 const entries = [
+  ['film-the-man-with-the-bag-2026','man-with-the-bag-2026','The gift that cannot be wrapped','Luke 12:15',
+    'Vance tries to reconnect with Emma and supports her love of performing.',
+    'Christ warns that possessions cannot measure a life. Vance’s relationship with Emma is a reminder that attention, honesty and time are gifts money cannot replace. What can we offer a family member this Christmas?'],
   ['film-david-2025','david-2025','The boy still in the fields','1 Samuel 16:7',
     'Samuel comes to Jesse’s home to anoint Israel’s next king. The boy God has chosen spends his days tending sheep.',
     'Read on to verse 13. How many sons has Samuel seen when he asks Jesse if anyone is missing? It takes humility for the prophet to let God correct his first impression. At the Nativity we hear Bethlehem called the city of David. Who might we overlook in our own parish, and what could we learn by spending time with them?',

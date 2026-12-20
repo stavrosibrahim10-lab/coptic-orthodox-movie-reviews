@@ -431,3 +431,85 @@ supplementalContentEvidenceById[zeroAdReview.id] = {content_categories:{
   substance_use:zeroAdFindings(['Characters consume wine.'],zeroAdPI),
   moral_themes:zeroAdFindings(['Faith, family protection, loyalty, betrayal, grief and abuse of power drive the story.'],zeroAdAB,zeroAdNCR,zeroAdCT)
 },special_advisories:[]};
+
+/* The Man with the Bag (2026): film-specific, source-informed provisional review. */
+const bagPrime = source('Prime Video — official film listing','https://www.primevideo.com/detail/0KNW7EGFPTSTAD0R3T05LT9JVU?tr=us');
+const bagAmazon = source('Amazon — official release and synopsis','https://www.aboutamazon.com/news/entertainment/the-man-with-the-bag-arnold-schwarzenegger-christmas-movie-prime-video');
+const bagMPA = source('MPA — official PG classification','https://www.filmratings.com/search-results/?search=Man+With+The+Bag');
+const bagPI = source('Plugged In — detailed parent guide','https://www.pluggedin.com/movie-reviews/man-with-the-bag-2026/');
+const bagCSM = source('Common Sense Media — parent guide','https://www.commonsensemedia.org/movie-reviews/the-man-with-the-bag');
+const bagPP = source('Parent Previews — content guide','https://parentpreviews.com/movie-reviews/the-man-with-the-bag/');
+const bagBBFC = source('BBFC — streaming edition classification','https://www.bbfc.co.uk/release/the-man-with-the-bag-q29sbgvjdglvbjpwwc0xmtizmdg2');
+const bagReview = {
+  id:'film-the-man-with-the-bag-2026',
+  title:'The Man with the Bag',year:2026,genre:'Christmas · Action · Adventure · Comedy',
+  runtime:'1h 53m',officialRating:'PG',
+  synopsis:'After a disgruntled elf steals Santa’s magical sack, he enlists Vance, a jewel thief recently released from prison, to recover it. Vance brings together his old associates while trying to reconnect with his young daughter Emma. Their unlikely Christmas mission challenges Santa’s assumptions about good and bad children and forces Vance to reconsider what his daughter really needs from him.',
+  verdict:'neutral',
+  verdictRationale:'The film has an encouraging thread of compassion, second chances and a father learning to put his child before possessions. Its challenge to judging people solely by their past offers an opening for Christian discussion of repentance. The moral picture is nevertheless mixed: a criminal adventure supplies much of the humor, a child is involved in dangerous wrongdoing, and the fantasy includes frightening witchcraft and possession. Although the witch is an antagonist rather than a moral example, the film treats supernatural power as an entertaining device. Suggestive humor and irreverent language also warrant discernment. Christmas is principally framed around Santa, gifts and family reconciliation, not the Incarnation. The useful lessons can be discussed, but the film is not a spiritual guide or an especially suitable Nativity celebration for young children.',
+  age:'10+',
+  ageRationale:'Suggested for children ten and older with an adult, not an automatic recommendation for every child. The US PG rating is for action and suggestive references. Supernatural possession, threatening imagery involving souls, fighting, crude jokes and suggestive dialogue may disturb younger or sensitive children. Families that avoid witchcraft-themed entertainment should choose another film regardless of age.',
+  themes:[
+    theme('Second chances and repentance','positive',5,'affirmed','Vance is given an opportunity to act differently from his past and Santa reconsiders his treatment of people he has judged.',bagAmazon,bagPI,bagCSM),
+    theme('Fatherhood and family reconciliation','positive',5,'affirmed','Vance struggles to rebuild his relationship with Emma, ultimately recognizing the importance of being present for her.',bagPI,bagCSM),
+    theme('Compassion and righteous judgment','positive',4,'affirmed','Santa learns to consider the circumstances behind a child’s actions rather than relying solely on a label.',bagCSM,bagPI),
+    theme('Teamwork and friendship','positive',4,'affirmed','The unlikely group pools its abilities to recover the bag; Emma contributes ideas.',bagAmazon,bagCSM),
+    theme('Theft, deception and questionable means','context',4,'mixed','A professional thief and his associates are recruited for a heist, and the story uses deception and a child’s participation in the adventure for comedy. The aim is restorative, but the means deserve scrutiny.',bagPI,bagPP),
+    theme('Witchcraft, possession and fantasy magic','harmful',4,'mixed','Santa’s invented supernatural abilities form the premise. A folkloric witch possesses an elf, threatens souls and is opposed by the heroes; magical devices help contain her.',bagPI,bagCSM),
+    theme('Greed and materialism','context',4,'mixed','Swizzle’s pursuit of possessions fuels her conflict; Vance learns that family presence matters more than presents, yet the restoration of Christmas is closely tied to distributing gifts.',bagPI,bagCSM),
+    theme('Action violence and frightening peril','harmful',3,'descriptive','Fights and exaggerated physical attacks include characters tossed around and frightening supernatural threats; many impacts are played for laughs.',bagBBFC,bagPI,bagCSM),
+    theme('Suggestive humor and immodesty','harmful',2,'descriptive','Flirtation, sexual double meanings and a stage performance with revealing costumes are reported.',bagMPA,bagPI,bagCSM),
+    theme('Profanity and irreverent language','harmful',2,'descriptive','The guides report mild profanity, insults and casual use of God’s name.',bagPI,bagCSM,bagPP),
+    theme('Alcohol in social settings','context',2,'descriptive','Adults drink in a bar and at a social function; a holiday drinking outing becomes part of the comedy.',bagPI,bagCSM,bagPP),
+    {name:'LGBTQ Themes & Messaging',type:'context',score:null,portrayal:'unverified',evidence:'The reviewed guides do not establish a specific on-screen relationship, identity statement or advocacy relevant to this category. An actor’s identity is not evidence about a character. Full-film screening is pending; no absence claim is made.',references:[bagPI,bagCSM,bagPP]}
+  ],
+  warnings:[
+    {name:'Witchcraft and frightening supernatural imagery',severity:'Strong',details:'An antagonistic witch possesses a character, changes her appearance, and attempts to capture souls. The story uses magical objects and a fictional supernatural confrontation.'},
+    {name:'Violence and peril',severity:'Moderate',details:'Comic fights, forceful impacts, and potentially frightening threats. A child participates in dangerous events.'},
+    {name:'Theft and deception',severity:'Recurring',details:'Breaking laws and deceiving others are central to the heist premise; discuss whether a good aim justifies dishonest methods.'},
+    {name:'Suggestive references and costumes',severity:'Brief',details:'Flirtation, innuendo and a musical performance featuring revealing outfits.'},
+    {name:'Language and irreverence',severity:'Brief',details:'Mild profanity, insults, casual misuse of God’s name and crude bodily-function humor.'},
+    {name:'Alcohol',severity:'Moderate',details:'Bar and social drinking scenes, including a holiday bar crawl.'},
+    {name:'Secular Christmas',severity:'Context',details:'Christmas is chiefly depicted through Santa, presents and family; a few seasonal songs allude to Christ’s birth without making it the focus.'}
+  ],
+  reflection:'A person is more than the worst thing he has done. Vance’s desire to reconnect with Emma can lead families to consider the difference between a sentimental second chance and genuine repentance (metanoia), a change of heart expressed through changed conduct and repairing harm. Mercy is not the denial of sin or the abandonment of healthy boundaries; Christian parents can correct a child without reducing that child to a label. The heist raises a different question: even a worthy goal does not license dishonest means. The film’s invented magic should be distinguished from the Church’s rejection of occult practices and from the real gift of God’s grace. At the Nativity, we celebrate the eternal Son of God becoming man for our salvation, not the preservation of a gift-delivery system. Saint Nicholas of Myra is honored for Christian charity and fidelity to Christ, not as the magical figure of modern holiday folklore. A family can direct its desire to give toward almsgiving, attention to neglected neighbors, prayer, and the Nativity Liturgy.',
+  scripture:['Ephesians 4:28','John 7:24','Luke 12:15','Deuteronomy 18:10–12','Luke 2:11'],
+  themeScripture:{reference:'Ephesians 4:28',url:'https://www.biblegateway.com/passage/?search=Ephesians%204%3A28&version=KJV',connection:'St. Paul calls the person who once stole not merely to stop stealing but to work honestly so that he can share with those in need. Vance’s second chance invites a conversation about how a changed life benefits others, rather than simply using old habits for a more sympathetic cause.'},
+  patristic:{author:'St. John Chrysostom',work:'Homily 14 on Ephesians',section:'Ephesians 4:28',type:'verified_quote',text:'it is possible, very possible, to put off the reproach, not only by ceasing from the sin, but by working some good thing also.',url:'https://catenabible.com/com/57558dcd3c6effa740dddac2'},
+  biblicalParallels:[
+    {title:'From taking to giving',filmMoment:'Santa enlists Vance, a former prisoner still involved in theft, to recover the stolen sack.',scriptureReference:'Ephesians 4:28',reflection:'St. Paul describes repentance as active transformation: the person who took from others can become someone who supports them through honest work. What would Vance need to do beyond completing this mission to make a lasting change?',sourceUrl:bagPI.url},
+    {title:'Seeing the person behind the label',filmMoment:'Santa begins to recognize that some children he categorized as naughty were responding to difficult circumstances.',scriptureReference:'John 7:24',reflection:'Christ commands righteous judgment rather than judgment based on appearances. Compassion takes context seriously without declaring all actions innocent. How can we correct a wrong while honoring the person’s dignity?',sourceUrl:bagCSM.url},
+    {title:'The gift that cannot be wrapped',filmMoment:'Vance wants to mend his bond with Emma and makes an effort to support her interest in performing.',scriptureReference:'Luke 12:15',reflection:'Christ warns against measuring life by possessions. Emma needs a trustworthy, loving father more than a perfect gift. What time or attention can we offer a family member this Christmas?',sourceUrl:bagPI.url},
+    {title:'Discernment about magic',filmMoment:'The elf Swizzle becomes possessed by a folkloric witch, who is resisted by the other characters.',scriptureReference:'Deuteronomy 18:10–12',reflection:'Biblical faith forbids practicing occult arts. A fantasy villain is not the same as an invitation to practice witchcraft, but frightening imagery and its appeal deserve careful attention, especially with children. Which stories help us seek God rather than imagined supernatural power?',sourceUrl:bagPI.url},
+    {title:'What Christmas really celebrates',filmMoment:'The characters work together so Santa can resume giving presents to children at Christmas.',scriptureReference:'Luke 2:11',reflection:'In the Gospel, the angel announces the birth of the Savior. Generosity can be a response to that joy, but it cannot replace Christ Himself. How might we celebrate by giving quietly to someone who has little?',sourceUrl:bagAmazon.url}
+  ],
+  questions:[
+    'What is the difference between giving Vance another chance and pretending his previous choices did not matter?',
+    'What does Emma need from her father that cannot be bought or wrapped?',
+    'When does Santa judge unfairly, and how can we correct our judgments while still recognizing wrongdoing?',
+    'Is a good objective enough to justify lying, stealing or putting a child in danger? What other choices could the characters make?',
+    'Why is the witch’s magic different from prayer and trust in God? How should Christians approach frightening fantasy?',
+    'How does the film define Christmas? What is missing when we compare it with the Gospel account of the Nativity?',
+    'What act of honest work, reconciliation or secret charity can our family undertake this week?'
+  ],
+  familyAdvisories:{
+    parentalAuthority:{details:'Vance lets Emma participate in a dangerous undertaking. The story values her ingenuity, but adults remain responsible for protecting children rather than recruiting them into risky or dishonest activities.',url:bagPI.url},
+    familyPortrayal:{details:'A father who has been separated from his daughter works to rebuild trust and take an active interest in her life. Discuss how consistent responsible presence matters more than expensive gifts.',url:bagCSM.url}
+  },
+  sources:[bagPrime,bagAmazon,bagMPA,bagBBFC,bagPI,bagCSM,bagPP],
+  sourceLinks:[bagPrime,bagAmazon,bagMPA,bagBBFC,bagPI,bagCSM,bagPP],
+  isSeed:true,isDemo:false,status:'provisional',featured:false,posterClass:'p3',
+  contentVerification:'partial_external_guidance',theologicalApproval:'pending',checkedAt:'2026-12-20',
+  editorNote:'The December 2, 2026 Prime Video release was identified through Amazon and the official US rating. Detailed external guides were compared on December 20; this is not a personal viewing, exhaustive scene audit, independent editorial clearance or theological approval.',
+  scoringNote:'Scores describe the prominence of specific material or themes, not moral endorsement. Unverified categories remain unscored.'
+};
+supplementalReviews.push(bagReview);
+const bagFindings = (findings,...guides) => findingsCheckedOn(findings,'2026-12-20',...guides);
+supplementalContentEvidenceById[bagReview.id] = {content_categories:{
+  sexual_content:bagFindings(['Suggestive dialogue and flirting; revealing costumes in a stage performance are reported.'],bagMPA,bagPI,bagCSM,bagPP),
+  language:bagFindings(['Mild profanity, casual misuse of God’s name and insults.'],bagPI,bagCSM,bagPP),
+  violence:bagFindings(['Exaggerated fights, physical impacts and supernatural threats; child peril is part of the adventure.'],bagBBFC,bagPI,bagCSM,bagPP),
+  spiritual_material:bagFindings(['Santa and elves have invented magical abilities. A folkloric witch possesses an elf and threatens souls; the witch is an antagonist.'],bagPI,bagCSM),
+  substance_use:bagFindings(['Adults drink alcohol in a bar and social settings.'],bagPI,bagCSM,bagPP),
+  moral_themes:bagFindings(['A father tries to rebuild his relationship with his daughter. The plot favors second chances and compassion, while its central recovery mission uses heist and deception conventions. Material greed is a source of conflict.'],bagAmazon,bagPI,bagCSM,bagPP)
+},special_advisories:[]};
