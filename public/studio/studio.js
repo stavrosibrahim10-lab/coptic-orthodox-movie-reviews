@@ -95,13 +95,13 @@ function readerSuggestions(){
  const pending=items.filter(x=>x.state==='pending');
  const history=items.filter(x=>x.state!=='pending');
  const kindLabel={film_request:'Movie request',biblical_parallel:'Biblical parallel',gospel_reflection:'Gospel reflection',review_correction:'Review correction',general_feedback:'Other feedback'};
- const itemCard=x=>`<article class="box suggestion-moderation sectiongap"><div class="title-row"><h2>${h(kindLabel[x.kind]||'Reader suggestion')} · ${h(x.movie_title)}</h2>${issueChip(x.state)}</div>
-   <p class="note">Received ${x.created_at?new Date(x.created_at).toLocaleString():'recently'} · ${h(x.state)}</p>
+ const itemCard=x=>`<article class="box suggestion-moderation sectiongap"><div class="title-row"><h2>${h(kindLabel[x.kind]||'Reader suggestion')} · ${h(x.movie_title)}</h2>${issueChip(x.state==='rejected'?'declined':x.state)}</div>
+   <p class="note">Received ${x.created_at?new Date(x.created_at).toLocaleString():'recently'} · ${h(x.state==='rejected'?'declined':x.state)}</p>
    ${x.scripture_reference?`<p><strong>Scripture:</strong> ${h(x.scripture_reference)}</p>`:''}
    <p class="suggestion-copy">${h(x.details)}</p>
    ${/^https:\/\//i.test(x.source_url||'')?`<p><a href="${h(x.source_url)}" target="_blank" rel="noopener noreferrer">Supporting source ↗</a></p>`:''}
    ${x.movie_id?smallBtn('Open movie draft','open',`data-id="${h(x.movie_id)}"`):''}
-   ${x.state==='pending'&&!S.demo&&['owner','editor'].includes(S.role)?`<div class="field"><label for="suggestion-note-${h(x.id)}">Editorial note / reason if declined</label><textarea class="control" id="suggestion-note-${h(x.id)}" placeholder="Verification notes or reason for declining"></textarea></div><div class="actions">${smallBtn('Approve for public display','moderate-approve',`data-id="${h(x.id)}"`)}${smallBtn('Decline suggestion','moderate-reject',`data-id="${h(x.id)}"`,'danger')}</div>`:''}
+   ${x.state==='pending'&&!S.demo&&['owner','editor'].includes(S.role)?`<div class="field"><label for="suggestion-note-${h(x.id)}">Editorial note (optional)</label><textarea class="control" id="suggestion-note-${h(x.id)}" placeholder="Optional verification notes or reason for declining" maxlength="800"></textarea></div><div class="actions">${smallBtn('Approve for public display','moderate-approve',`data-id="${h(x.id)}"`)}${smallBtn('Decline suggestion','moderate-reject',`data-id="${h(x.id)}"`,'danger')}</div><p id="suggestion-status-${h(x.id)}" class="note" role="status" aria-live="polite"></p>`:''}
    ${x.moderator_note?`<p class="note">Editorial note: ${h(x.moderator_note)}</p>`:''}
   </article>`;
  return header('Reader suggestions','Community submissions remain private until an editor approves them. Approving a suggestion does not change a film’s editorial verdict or publish its review.',smallBtn('Refresh queue','refresh-suggestions'))+
@@ -382,8 +382,29 @@ async function handle(action,node){
     const id=node.dataset.id;const decision=action==='moderate-approve'?'approved':'rejected';
     const moderator_note=document.getElementById('suggestion-note-'+id)?.value.trim()||'';
     if(decision==='approved'&&!confirm('Approve this reader contribution for public display where the movie appears? It will not change the editorial review.'))return;
-    await suggestionApi('moderate',{id,decision,moderator_note},'POST');
-    await loadSuggestions();note('Reader suggestion '+decision+'.','good');return;
+    const card=node.closest('.suggestion-moderation');
+    const buttons=[...(card?.querySelectorAll('[data-action^="moderate-"]')||[])];
+    const status=document.getElementById('suggestion-status-'+id);
+    const label=decision==='rejected'?'declined':'approved';
+    const email=S.email;
+    buttons.forEach(button=>button.disabled=true);
+    if(status)status.textContent='Saving decision…';
+    try{
+      const result=await suggestionApi('moderate',{id,decision,moderator_note},'POST');
+      if(result.suggestion?.id!==id||result.suggestion?.state!==decision)throw Error('The decision was not confirmed. Refresh the queue and try again.');
+      // Use the confirmed database row rather than waiting for a second queue request.
+      if(!S.token||S.email!==email)return;
+      S.suggestions=S.suggestions.map(x=>x.id===id?result.suggestion:x);
+      S.suggestionError='';
+      if(S.tab==='suggestions'){
+        render();
+        note('Reader suggestion '+label+'.'+(result.audit_warning?' '+result.audit_warning:''),result.audit_warning?'info':'good');
+      }
+    }catch(error){
+      if(status)status.textContent=error.message||'Decision could not be saved. Try again.';
+      throw error;
+    }finally{buttons.forEach(button=>button.disabled=false)}
+    return;
   }
   if(action==='add-parallel'){
     if(S.demo||!['owner','editor'].includes(S.role))throw Error('Editorial access required');

@@ -13,6 +13,8 @@ const sampleMovie=seed.reviews[0];
 const editorId='ab1a1212-1212-1212-1212-121212121212';
 const submissions=[];
 let editorRole='owner';
+let failActivity=false;
+const activity=[];
 const reply=(data,status=200)=>new Response(JSON.stringify(data),{status,headers:{'content-type':'application/json'}});
 function select(items,url){
  const where=url.searchParams;
@@ -31,7 +33,10 @@ globalThis.fetch=async (url,opt={})=>{
  if(u.pathname==='/auth/v1/user')return reply({id:editorId,email:'moderator@orthodox.example'});
  if(u.pathname==='/rest/v1/studio_members')return reply([{user_id:editorId,active:true,role:editorRole}]);
  if(u.pathname==='/rest/v1/studio_reviews')return reply([{movie_id:sampleMovie.id,title:sampleMovie.title}]);
- if(u.pathname==='/rest/v1/studio_activity')return reply([{}],201);
+ if(u.pathname==='/rest/v1/studio_activity'){
+   if(failActivity)return reply({message:'activity log unavailable'},503);
+   activity.push(JSON.parse(opt.body));return reply([{}],201);
+ }
  if(u.pathname==='/rest/v1/studio_suggestions'){
   if(method==='GET'){
     const items=select(submissions,u);
@@ -119,4 +124,58 @@ test('a film review request only needs its title', async () => {
  assert.equal(result.status,202);
  assert.equal(submissions.at(-1).state,'pending');
  assert.equal(submissions.at(-1).movie_title,request.movie_title);
+});
+
+test('an editor can decline without a note; the decision persists and stays private',async()=>{
+ const request={...valid,details:'This alternative film interpretation is a suggestion we will decline without a note.'};
+ await send(call('POST','submit',request));
+ const id=submissions.at(-1).id;
+ editorRole='reviewer';
+ const forbidden=await send(call('POST','moderate',{id,decision:'rejected'},true));
+ assert.equal(forbidden.status,403);
+ assert.equal(submissions.at(-1).state,'pending');
+ editorRole='editor';
+ try{
+   const declined=await send(call('POST','moderate',{id,decision:'rejected'},true));
+   assert.equal(declined.status,200);
+   assert.equal(declined.body.suggestion.state,'rejected');
+   assert.equal(declined.body.suggestion.moderator_note,'');
+   assert.equal(declined.body.suggestion.reviewed_by,editorId);
+   assert.ok(declined.body.suggestion.moderated_at);
+   assert.equal(activity.at(-1).action,'rejected visitor suggestion');
+   const queue=await send(call('GET','queue',{},true));
+   assert.equal(queue.status,200);
+   assert.equal(queue.body.suggestions.find(x=>x.id===id).state,'rejected');
+   assert.ok(!queue.body.suggestions.some(x=>x.id===id&&x.state==='pending'));
+   const publicFeed=await send(call('GET','approved',{movie_id:sampleMovie.id}));
+   assert.ok(!publicFeed.body.suggestions.some(x=>x.id===id));
+   const repeat=await send(call('POST','moderate',{id,decision:'rejected'},true));
+   assert.equal(repeat.status,409);
+ }finally{editorRole='owner'}
+});
+
+test('declining retains short optional notes and supports title-only suggestions',async()=>{
+ const request=await send(call('POST','submit',{kind:'film_request',movie_title:'Another unlisted film'}));
+ assert.equal(request.status,202);
+ const id=submissions.at(-1).id;
+ const declined=await send(call('POST','moderate',{id,decision:'rejected',moderator_note:'No'},true));
+ assert.equal(declined.status,200);
+ assert.equal(declined.body.suggestion.state,'rejected');
+ assert.equal(declined.body.suggestion.moderator_note,'No');
+ assert.equal(activity.at(-1).movie_id,null);
+});
+
+test('a committed decline is acknowledged even when activity logging fails',async()=>{
+ const request=await send(call('POST','submit',{kind:'film_request',movie_title:'An audit failure test film'}));
+ assert.equal(request.status,202);
+ const id=submissions.at(-1).id;
+ failActivity=true;
+ try{
+   const declined=await send(call('POST','moderate',{id,decision:'rejected'},true));
+   assert.equal(declined.status,200);
+   assert.equal(declined.body.suggestion.state,'rejected');
+   assert.match(declined.body.audit_warning,/Decision saved/);
+   const queue=await send(call('GET','queue',{},true));
+   assert.equal(queue.body.suggestions.find(x=>x.id===id).state,'rejected');
+ }finally{failActivity=false}
 });
