@@ -233,6 +233,158 @@ const readings = new Map([
       sourceUrl: 'https://www.pluggedin.com/movie-reviews/encanto-2021/'
     }
   }],
+  // Stage 5, Batch 6
+  ["catalog-2017-cars3", {
+    father: fathers.service,
+    parallel: {
+      "title": "A turn behind the wheel",
+      "scriptureReference": "Philippians 2:3–4",
+      "filmMoment": "Lightning remembers that Cruz wanted to race and asks his crew to prepare her to take his place.",
+      "reflection": "St. Paul asks us to look after the interests of others. Cruz had been helping Lightning train. When did he start to see her own hopes? Who has helped you prepare for something, and how could you give that person a turn?",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cars_3"
+    }
+  }],
+  ["catalog-2019-toystory4", {
+    father: fathers.mercy,
+    parallel: {
+      "title": "Why Bonnie keeps Forky",
+      "scriptureReference": "1 Corinthians 13:4–5",
+      "filmMoment": "Bonnie treasures the toy she made, but Forky keeps trying to throw himself away. Woody keeps bringing him back.",
+      "reflection": "St. Paul describes the patience of love. Woody gets a lot of practice because the same problem keeps coming back. How does knowing what Forky means to Bonnie change the way Woody responds? What recurring request at home tries our patience?",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toy_Story_4"
+    }
+  }],
+  ["catalog-1998-mulan", {
+    father: fathers.courage,
+    parallel: {
+      "title": "A daughter takes her father’s place",
+      "scriptureReference": "John 15:13",
+      "filmMoment": "When her father is called to serve in the army, Mulan takes his place at great personal risk.",
+      "reflection": "Christ speaks of giving His life for His friends. Mulan sees what the summons could cost her father. Which burdens do the adults in our family usually carry quietly? Name one we could safely share with them today.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mulan_%281998_film%29"
+    }
+  }],
+  ["catalog-2001-monstersinc", {
+    father: fathers.mercy,
+    parallel: {
+      "title": "A child on the wrong side of the door",
+      "scriptureReference": "Matthew 18:5",
+      "filmMoment": "Sulley and Mike try to get Boo home safely in a city where monsters are taught to fear human children.",
+      "reflection": "Jesus tells His disciples that welcoming a child in His name means welcoming Him. How does the situation change when the monsters ask what frightens Boo? What might a child visiting our church for the first time need from us?",
+      "sourceUrl": "https://www.imdb.com/title/tt0198781/plotsummary/"
+    }
+  }],
+  ["catalog-2000-theemperorsnewgroove", {
+    father: fathers.service,
+    parallel: {
+      "title": "The emperor needs a guide",
+      "scriptureReference": "Philippians 2:3–4",
+      "filmMoment": "Stranded in the jungle as a llama, Kuzco depends on Pacha to find his way home.",
+      "reflection": "St. Paul asks us to practice humility. Imagine telling this part of the story from Pacha’s side. What does the journey cost him? When have we assumed that someone else could drop everything to help us, and how could we ask more thoughtfully?",
+      "sourceUrl": "https://d23.com/a-to-z/emperors-new-groove-the-film/"
+    }
+  }],
+  ["catalog-1940-pinocchio", {
+    father: fathers.courage,
+    parallel: {
+      "title": "A detour on the way to school",
+      "scriptureReference": "Proverbs 1:10",
+      "filmMoment": "On his way to school, Pinocchio meets Honest John, who tempts him with the prospect of becoming a performer.",
+      "reflection": "Proverbs prepares a young listener to refuse an enticing invitation. What makes the offer sound so good to Pinocchio? Practice a short answer you could give if a persuasive friend urged you to break a promise.",
+      "sourceUrl": "https://catalog.afi.com/Film/5131-PINOCCHIO?cxt=ymal"
+    }
+  }],
+  ["catalog-2014-bighero6", {
+    father: fathers.peace,
+    parallel: {
+      "title": "A friend intervenes",
+      "scriptureReference": "Romans 12:19–21",
+      "filmMoment": "Hiro orders Baymax to kill Callaghan. Honey Lemon puts the healthcare chip back and stops the attack.",
+      "reflection": "St. Paul warns against taking revenge. Honey Lemon cares enough about Hiro to oppose him while he is grieving. What could a friend say that takes our pain seriously while helping us step back from a choice that would hurt someone?",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Big_Hero_6_%28film%29"
+    }
+  }],
+  ["catalog-2020-onward", {
+    father: fathers.grief,
+    parallel: {
+      "title": "Two brothers missing their father",
+      "scriptureReference": "Philippians 2:4",
+      "filmMoment": "Ian and Barley discover that their late father left them a magical way to spend a single day with him.",
+      "reflection": "The brothers share a loss, yet each has his own hopes for the day. St. Paul asks us to take an interest in what matters to others. In our family, how might we remember someone in prayer and make room for a relative who grieves differently?",
+      "sourceUrl": "https://www.pixar.com/onward"
+    }
+  }],
+  ["catalog-2018-ralphbreakstheinternet", {
+    father: fathers.unity,
+    parallel: {
+      "title": "Can a friendship change?",
+      "scriptureReference": "1 Corinthians 13:5",
+      "filmMoment": "Ralph overhears Vanellope telling Shank that she would like to stay in Slaughter Race.",
+      "reflection": "St. Paul says love does not seek its own advantage. What might Ralph fear losing if Vanellope stays? Imagine a friend moving to another school. How could you tell them you will miss them while sharing their excitement?",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ralph_Breaks_the_Internet"
+    }
+  }],
+  ["catalog-2015-thegooddinosaur", {
+    father: fathers.courage,
+    parallel: {
+      "title": "A companion for Arlo",
+      "scriptureReference": "Joshua 1:9",
+      "filmMoment": "Arlo, who struggles with fear even on the family farm, finds an unexpected friend in a human boy called Spot.",
+      "reflection": "God gives Joshua a daunting responsibility and promises His presence. Think about a time you were still scared even with a friend beside you. What did that friend make possible? Whom could you accompany through a difficult first step?",
+      "sourceUrl": "https://www.pixar.com/the-good-dinosaur"
+    }
+  }],
+  ["catalog-2003-brotherbear", {
+    father: fathers.peace,
+    parallel: {
+      "title": "Hearing Koda’s side",
+      "scriptureReference": "Ephesians 4:31–32",
+      "filmMoment": "Listening to Koda describe his mother protecting him from hunters, Kenai realizes that he killed her.",
+      "reflection": "St. Paul calls us to put away bitterness and become tenderhearted. What can Kenai finally understand when he hears Koda tell the story? How can we acknowledge the harm we caused without asking the person we hurt to comfort us?",
+      "sourceUrl": "https://www.imdb.com/title/tt0328880/plotsummary/"
+    }
+  }],
+  ["catalog-1977-therescuers", {
+    father: fathers.service,
+    parallel: {
+      "title": "A letter from Penny",
+      "scriptureReference": "Proverbs 31:8–9",
+      "filmMoment": "Penny sends a plea for help in a bottle. The mice who find it bring her message to the Rescue Aid Society.",
+      "reflection": "Proverbs calls us to speak up for people who cannot defend themselves. Penny has already found a way to speak. Who will make sure someone listens? If a child told us they felt unsafe, which trusted adult could we reach together?",
+      "sourceUrl": "https://catalog.afi.com/Film/55897-THE-RESCUERS?cxt=filmography"
+    }
+  }],
+  ["catalog-1990-therescuersdownunder", {
+    father: fathers.mercy,
+    parallel: {
+      "title": "Cody guards a nest",
+      "scriptureReference": "Proverbs 12:10",
+      "filmMoment": "Cody tries to protect a rare golden eagle and her eggs from a poacher in the Australian outback.",
+      "reflection": "Proverbs connects righteousness with the way a person cares for an animal. What does Cody notice that the poacher ignores? Think of an animal that depends on people near our home. What care does it need every day?",
+      "sourceUrl": "https://www.imdb.com/title/tt0100477/plotsummary/"
+    }
+  }],
+  ["catalog-1997-hercules", {
+    father: fathers.service,
+    parallel: {
+      "title": "What Hercules risks for Meg",
+      "scriptureReference": "John 15:13",
+      "filmMoment": "Hercules enters the underworld and risks his life in the River Styx to rescue Meg.",
+      "reflection": "The film draws on Greek mythology. In John’s Gospel, Christ speaks to His friends about the love He will show on the Cross. What does Hercules stand to lose for Meg? What might love cost us on an ordinary day when a friend needs our time?",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hercules_%281997_film%29"
+    }
+  }],
+  ["catalog-1999-tarzan", {
+    father: fathers.mercy,
+    parallel: {
+      "title": "A place in Kala’s family",
+      "scriptureReference": "Romans 12:10",
+      "filmMoment": "After Tarzan loses his parents, Kala takes the human infant into her gorilla family and raises him.",
+      "reflection": "St. Paul asks Christians to show one another the affection of family. A baby needs care long after the first welcome. When someone joins our parish, what could we do on their second or third Sunday to help them feel remembered?",
+      "sourceUrl": "https://d23.com/a-to-z/tarzan-film/"
+    }
+  }],
+  // Batch 3 continued
   ['batch1-2017-coco', {
     father: fathers.grief,
     parallel: {
