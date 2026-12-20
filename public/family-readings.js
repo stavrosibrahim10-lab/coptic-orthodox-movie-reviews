@@ -167,6 +167,142 @@ const readings = new Map([
       reflection: 'St. Paul gives us a way to recognize love in a difficult moment. Can the other person say no freely? Belle owes the Beast nothing for letting her go. How could we respond kindly when a friend chooses something different from what we hoped?',
       sourceUrl: 'https://www.pluggedin.com/movie-reviews/beautyandthebeast/'
     }
+  }],
+  // Stage 5, Batch 4 — additionally sourced family readings.
+  ["film-wild-robot", {
+    father: fathers.service,
+    parallel: {
+      title: "Teaching Brightbill to fly", scriptureReference: "John 15:13",
+      filmMoment: "Roz seeks help from other animals to teach her adopted gosling the skills he needs to survive migration.",
+      reflection: "Christ calls us to a love that gives itself for others. Roz must devote time, energy and patience to a creature whose needs differ from her own. Who has helped us learn a difficult skill, and whom can we patiently teach this week?",
+      sourceUrl: "https://www.pluggedin.com/movie-reviews/wild-robot-2024/"
+    }
+  }],
+  ["film-inside-out-2", {
+    father: fathers.grief,
+    parallel: {
+      title: "When Riley cannot calm herself", scriptureReference: "Psalm 42:5",
+      filmMoment: "During a hockey game, Riley experiences overwhelming anxiety as the emotion struggles to control her thoughts.",
+      reflection: "Psalm 42 gives words to a troubled soul without treating its distress as shameful. Prayer and patient companionship can coexist with seeking appropriate help. What words could we offer someone who feels pressured to prove their worth?",
+      sourceUrl: "https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/inside-out-2-the-adolescent-mind-and-the-role-of-anxiety-psychiatry-in-movies/C86942BABBF1D03201F4B3D008EF1DB3"
+    }
+  }],
+  ["film-paddington-peru", {
+    father: fathers.service,
+    parallel: {
+      title: "Making another person's search our own", scriptureReference: "Romans 12:10",
+      filmMoment: "When Paddington goes to Peru to find Aunt Lucy, the Brown family accompanies him rather than leaving him to undertake the search alone.",
+      reflection: "St. Paul asks Christians to honor one another with familial affection. The Browns make Paddington’s concern their own, even though their journey is inconvenient. Is there a relative we can support with more than a reassuring message?",
+      sourceUrl: "https://www.rogerebert.com/reviews/paddington-3-in-peru-film-review-2025"
+    }
+  }],
+  ["film-flow", {
+    father: fathers.mercy,
+    parallel: {
+      title: "Rescue when the boat tips", scriptureReference: "Luke 10:33–37",
+      filmMoment: "When a capybara is trapped in a precariously balanced boat, the other animals work together to save it, and the capybara in turn saves the cat.",
+      reflection: "The Samaritan refuses to leave a wounded stranger unaided. The animals gradually stop treating survival as their own private concern. Who might we overlook because they are unfamiliar, difficult or different, and what practical help could we offer them?",
+      sourceUrl: "https://raisingchildren.net.au/guides/movie-reviews/flow"
+    }
+  }],
+  ["film-the-forge", {
+    father: fathers.peace,
+    parallel: {
+      title: "Turning mentorship into action", scriptureReference: "James 2:17",
+      filmMoment: "Joshua offers Isaiah both a job and mentorship, which later develops into shared Bible study, prayer and Christian discipleship.",
+      reflection: "James teaches that genuine faith is active, not merely verbal. Isaiah’s developing responsibility offers a conversation about living faith through repentance, service and prayer. In our Orthodox life, how can a spiritual mentor help us translate what we learn into concrete acts of love?",
+      sourceUrl: "https://www.commonsensemedia.org/movie-reviews/the-forge"
+    }
+  }],
+  ["batch1-2005-the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe", {
+    father: fathers.service,
+    parallel: {
+      title: "Aslan at the Stone Table", scriptureReference: "John 15:13",
+      filmMoment: "Aslan accepts humiliation and death at the Stone Table in place of Edmund, whose betrayal has left him in danger.",
+      reflection: "The scene deliberately evokes sacrificial love, but Aslan is a fictional image rather than Christ Himself. Read John 15 in the light of the actual Cross and Resurrection. What does the Lord's voluntary self-offering teach us about forgiving someone who has wronged us?",
+      sourceUrl: "https://www.pluggedin.com/movie-reviews/chroniclesofnarniathelionthewitchandthewardrobe/"
+    }
+  }],
+  ["batch1-2001-the-lord-of-the-rings-the-fellowship-of-the-ring", {
+    father: fathers.courage,
+    parallel: {
+      title: "Galadriel refuses the Ring", scriptureReference: "Mark 8:36",
+      filmMoment: "Frodo offers Galadriel the Ring, and she faces the temptation of extraordinary power before refusing to take it.",
+      reflection: "Christ asks what profit it is to possess the whole world at the cost of one's soul. Galadriel's refusal illustrates the danger of mastering others for supposedly good ends. What opportunity might we need to refuse because accepting it would compromise our integrity?",
+      sourceUrl: "https://tolkiengateway.net/wiki/The_Mirror_of_Galadriel_(scene)"
+    }
+  }],
+  ["batch1-2001-harry-potter-and-the-sorcerer-s-stone", {
+    father: fathers.courage,
+    parallel: {
+      title: "The mirror and the heart", scriptureReference: "Proverbs 3:5–6",
+      filmMoment: "Harry returns to a magical mirror that shows him his parents, and Dumbledore warns him against losing himself in what he longs to see.",
+      reflection: "Proverbs calls us to trust God rather than our own understanding. Grief deserves tenderness, but even strong desires do not reveal truth. Without endorsing the film's magic as spiritual practice, how might prayer, remembrance and trusted counsel help someone face a longing they cannot fulfill?",
+      sourceUrl: "https://www.youtube.com/watch?v=rae6JjpSuLs"
+    }
+  }],
+  ["batch1-2022-puss-in-boots-the-last-wish", {
+    father: fathers.courage,
+    parallel: {
+      title: "Choosing the life already given", scriptureReference: "Psalm 90:12",
+      filmMoment: "After discovering he has only one life left, Puss pursues a magical wish but eventually learns to value his relationships and the life he already has.",
+      reflection: "Psalm 90 asks God to teach us to number our days wisely. The Christian response to mortality rests in Christ, not a magical escape or fear alone. What can we do today to show gratitude for the time and people entrusted to us?",
+      sourceUrl: "https://www.pluggedin.com/movie-reviews/puss-in-boots-the-last-wish-2022/"
+    }
+  }],
+  ["batch1-2022-turning-red", {
+    father: fathers.peace,
+    parallel: {
+      title: "The hidden concert plan", scriptureReference: "Ephesians 4:25",
+      filmMoment: "After her mother forbids a concert outing, Mei makes plans to attend without her permission and hides parts of her life from her parents.",
+      reflection: "St. Paul calls members of Christ's body to speak truthfully to one another. The desire for independence does not excuse deception, and parents also need to listen with patience. How could Mei express a disagreement honestly instead of keeping a secret?",
+      sourceUrl: "https://www.pluggedin.com/movie-reviews/turning-red-2022/"
+    }
+  }],
+  ["batch1-2021-luca", {
+    father: fathers.mercy,
+    parallel: {
+      title: "Going back for Giulia", scriptureReference: "Luke 10:33–37",
+      filmMoment: "During the race, Luca and Alberto turn back to help Giulia after she falls trying to protect them.",
+      reflection: "In the Good Samaritan, the neighbor is the one who stops to show mercy. Luca and Alberto must choose between pursuing their own goal and responding to a friend's distress. When have we been tempted to hurry past someone because helping would interrupt our plans?",
+      sourceUrl: "https://en.wikipedia.org/wiki/Luca_(2021_film)"
+    }
+  }],
+  ["batch1-2020-soul", {
+    father: fathers.service,
+    parallel: {
+      title: "The value of an ordinary teacher", scriptureReference: "Psalm 139:13–16",
+      filmMoment: "Joe learns from a former student, Curly, that his teaching made a lasting difference to the student's decision to pursue music.",
+      reflection: "Psalm 139 speaks of God's personal knowledge of each human life, whose worth does not depend on fame or achievement. The film's imagined pre-existence of souls is not Orthodox teaching. What ordinary work or quiet act of kindness might have a significance we cannot yet see?",
+      sourceUrl: "https://www.pluggedin.com/movie-reviews/soul-2020/"
+    }
+  }],
+  ["batch1-2008-kung-fu-panda", {
+    father: fathers.courage,
+    parallel: {
+      title: "Training the unlikely student", scriptureReference: "1 Timothy 4:8",
+      filmMoment: "Shifu finally begins training Po, whose enthusiasm initially far exceeds his skill and physical discipline.",
+      reflection: "St. Paul distinguishes bodily exercise from the deeper value of godliness. Po's perseverance can be a starting point for discussing practice, not an endorsement of the story's religious mythology. What small habit of prayer, humility or service could we practice consistently even when progress feels slow?",
+      sourceUrl: "https://www.pluggedin.com/movie-reviews/kungfupanda/"
+    }
+  }],
+  ["film-ratatouille-2007", {
+    father: fathers.peace,
+    parallel: {
+      title: "Giving the true cook credit", scriptureReference: "Proverbs 12:22",
+      filmMoment: "With the restaurant under pressure, Linguini admits to the kitchen staff that Remy is the actual chef, risking their confidence in him.",
+      reflection: "Proverbs contrasts truthful conduct with deceit. Linguini's confession costs him the reputation he gained under false pretenses. What does giving honest credit look like in school, at work or at home, especially when we would rather keep the praise?",
+      sourceUrl: "https://catalog.afi.com/Catalog/moviedetails/55185"
+    }
+  }],
+  ["film-despicable-me-2010", {
+    father: fathers.service,
+    parallel: {
+      title: "Learning to be a father", scriptureReference: "Philippians 2:4",
+      filmMoment: "Gru sends the girls back to the orphanage and later recognizes his mistake, choosing to rescue and care for them rather than use them for his ambitions.",
+      reflection: "Philippians calls us to attend to the interests of others. Gru begins to see the girls as persons to love rather than tools for a plan. Where might we be treating someone's needs as an inconvenience, and what would a sincere change of priorities look like?",
+      sourceUrl: "https://www.pluggedin.com/movie-reviews/despicableme/"
+    }
   }]
 ]);
 
