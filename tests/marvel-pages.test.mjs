@@ -14,7 +14,7 @@ for(const [file,names] of [
   const code=readFileSync(new URL('../public/'+file+'.js',import.meta.url),'utf8');
   vm.runInThisContext(code+'\n;Object.assign(globalThis,{'+names+'});',{filename:file});
 }
-const {allMovies,reviewedDetail,setPublishedForBuild}=await import('../public/app.js');
+const {allMovies,home,reviewedDetail,setPublishedForBuild}=await import('../public/app.js');
 
 test('each Marvel film has one complete public review and the correct verification badge',()=>{
   const movies=allMovies();
@@ -61,4 +61,18 @@ test('Doomsday is a single complete new release with the owner-confirmed persona
   assert.match(reviewedDetail(review),/Provisional assessment/);
   assert.match(reviewedDetail(review),/Personally Screened/);
   assert.doesNotMatch(reviewedDetail(review),/Independently Verified/);
+});
+
+
+test('homepage displays exactly four movie cards in newest release order',()=>{
+ const html=home(new Date('2026-12-20T18:00Z'));
+ const cards=[...html.matchAll(/<a class="movie-card" href="([^"]+)">/g)].map(match=>match[1]);
+ assert.deepEqual(cards,[
+  '/movies/avengers-doomsday-2026/',
+  '/movies/zero-a-d-the-birth-of-christ-2026/',
+  '/movies/the-man-with-the-bag-2026/',
+  '/movies/the-cat-in-the-hat-2026/'
+ ]);
+ assert.match(html,/Latest releases/);
+ assert.match(html,/Browse movies/);
 });

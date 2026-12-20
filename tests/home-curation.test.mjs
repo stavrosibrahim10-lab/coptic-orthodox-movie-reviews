@@ -59,3 +59,10 @@ test('release dates use Eastern days, preserve status and exclude future films a
  const approved={...film,reviewType:'published'};
  assert.deepEqual(newestReleases([earlier,film,...invalid,approved],new Date('2026-12-18T05:00Z')),[approved,earlier]);
 });
+
+
+test('homepage latest releases are limited to the four newest dated films, regardless of verdict',()=>{
+ const dates=['2026-11-06','2026-12-02','2026-12-11','2026-12-18','2026-09-25','2026-12-21'];
+ const films=dates.map((releaseDate,i)=>({...movies[i],title:'Film '+i,releaseDate,reviewType:'seed',verdict:i===3?'destructive':'neutral'}));
+ assert.deepEqual(newestReleases(films,new Date('2026-12-20T18:00Z')).map(f=>f.id),['m3','m2','m1','m0']);
+});
