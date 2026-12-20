@@ -1,0 +1,603 @@
+[
+  {
+    "id": "marvel-2026-avengers-doomsday",
+    "title": "Avengers: Doomsday",
+    "year": 2026,
+    "genre": "Marvel · Live action",
+    "sources": [
+      {
+        "label": "Disney — official film details",
+        "url": "https://movies.disney.com/avengers-doomsday"
+      },
+      {
+        "label": "MPA film rating",
+        "url": "https://www.filmratings.com/search-results/?search=Avengers%3A+Doomsday"
+      },
+      {
+        "label": "Australian Classification — original 150-minute version",
+        "url": "https://www.classification.gov.au/titles/avengers-doomsday-0"
+      },
+      {
+        "label": "BBFC — cinema classification",
+        "url": "https://www.bbfc.co.uk/release/avengers-doomsday-q29sbgvjdglvbjpwwc0xmdm0nzi1"
+      },
+      {
+        "label": "Alberta film classification",
+        "url": "https://www.alberta.ca/search-movie-ratings.aspx?fid=33969"
+      },
+      {
+        "label": "Plugged In — released-film review",
+        "url": "https://www.pluggedin.com/movie-reviews/avengers-doomsday-2026/"
+      },
+      {
+        "label": "Common Sense Media via The Washington Post (December 18)",
+        "url": "https://www.washingtonpost.com/dc-md-va/2026/12/18/what-parents-need-know-about-avengers-doomsday-dune-part-three-more/"
+      },
+      {
+        "label": "Kids-In-Mind — content guide",
+        "url": "https://kids-in-mind.com/a/avengers-doomsday-parents-guide-movie-review-rating.htm"
+      },
+      {
+        "label": "Parents — released-film family guide",
+        "url": "https://www.parents.com/is-avengers-doomsday-for-kids-12392704"
+      },
+      {
+        "label": "The Advocate — released-film representation-focused review",
+        "url": "https://www.advocate.com/film/ian-mckellen-avengers-doomsday"
+      },
+      {
+        "label": "IMDb — audience-submitted parental guide",
+        "url": "https://www.imdb.com/title/tt21357150/parentalguide"
+      }
+    ],
+    "officialRating": "PG-13",
+    "age": "16+",
+    "verdict": "neutral",
+    "synopsis": "As separate universes begin to collide, the Avengers, Fantastic Four and X-Men are forced to confront a shared threat. Their unlikely alliances are tested by the ambitions of Victor von Doom. The original theatrical release opened December 18, 2026 and runs approximately 150 minutes.",
+    "verdictRationale": "Neutral, with strong spiritual-content cautions. The story affirms family devotion, fidelity, cooperation, compassion and sacrificial courage. Doom's coercive ambition and dark sorcery are presented as dangerous rather than morally admirable. However, occult rituals and mythological invocation remain prominent, including supernatural practices associated with protagonists, and the film contains severe peril, bloody injuries, coarse language and a bleak atmosphere. The Orthodox viewer can affirm the genuine moral virtues without accepting the fantasy's spiritual framework or imitating its practices. Families should exercise significant discernment; this is not an unrestricted recommendation, and younger or spiritually sensitive viewers may reasonably choose to avoid it.",
+    "ageRationale": "Suggested minimum 16+ with strong parental discretion. The U.S. classification is PG-13 for action and violence, bloody imagery and language. Frightening supernatural imagery, deaths, family bereavement and a pivotal dark ritual may weigh more heavily on younger children. Brief marital affection and alcohol references are secondary concerns. Age guidance is editorial, not an official rating or endorsement.",
+    "reflection": "The most valuable tension in Doomsday is between protection and possession. Caring for a family, refusing to abandon a friend and joining forces for the vulnerable reflect good human desires. But when the fear of loss becomes an insistence on controlling everything, affection can be turned toward domination. Orthodox Christianity locates our ultimate hope in the living God rather than in a character's ability to command reality. No amount of grief gives a person the right to trade away another's life or seek occult power; neither can a heroic goal make every means virtuous. The Incarnation, Cross and Resurrection are God's healing of humanity, not a technique for mastering hidden forces. Discuss the everyday faithfulness of a parent, the courage of a friend who remains present in suffering and the responsibility to seek help rather than let fear or vengeance rule. The film's positive moments do not require parents to set aside spiritual discernment.",
+    "themes": [
+      {
+        "name": "Family devotion",
+        "type": "positive",
+        "score": 5,
+        "portrayal": "affirmed",
+        "evidence": "Steve and Peggy value raising their son, and other parents face peril while trying to protect or remain connected with their children.",
+        "references": [
+          {
+            "label": "Plugged In — released-film review",
+            "url": "https://www.pluggedin.com/movie-reviews/avengers-doomsday-2026/"
+          },
+          {
+            "label": "Parents — released-film family guide",
+            "url": "https://www.parents.com/is-avengers-doomsday-for-kids-12392704"
+          }
+        ]
+      },
+      {
+        "name": "Sacrificial courage",
+        "type": "positive",
+        "score": 4,
+        "portrayal": "affirmed",
+        "evidence": "The heroes undertake dangerous efforts to preserve lives beyond their own worlds, sometimes at great personal cost.",
+        "references": [
+          {
+            "label": "Australian Classification — original 150-minute version",
+            "url": "https://www.classification.gov.au/titles/avengers-doomsday-0"
+          },
+          {
+            "label": "Alberta film classification",
+            "url": "https://www.alberta.ca/search-movie-ratings.aspx?fid=33969"
+          },
+          {
+            "label": "Common Sense Media via The Washington Post (December 18)",
+            "url": "https://www.washingtonpost.com/dc-md-va/2026/12/18/what-parents-need-know-about-avengers-doomsday-dune-part-three-more/"
+          }
+        ]
+      },
+      {
+        "name": "Teamwork and trust",
+        "type": "positive",
+        "score": 4,
+        "portrayal": "affirmed",
+        "evidence": "The threat cannot be met by a single superhero; Reed seeks cooperation among groups who initially distrust one another.",
+        "references": [
+          {
+            "label": "Disney — official film details",
+            "url": "https://movies.disney.com/avengers-doomsday"
+          },
+          {
+            "label": "Plugged In — released-film review",
+            "url": "https://www.pluggedin.com/movie-reviews/avengers-doomsday-2026/"
+          },
+          {
+            "label": "Alberta film classification",
+            "url": "https://www.alberta.ca/search-movie-ratings.aspx?fid=33969"
+          }
+        ]
+      },
+      {
+        "name": "Compassion and friendship",
+        "type": "positive",
+        "score": 4,
+        "portrayal": "affirmed",
+        "evidence": "Charles Xavier tries to stand beside the suffering Magneto; Yelena cares about Bob rather than treating him solely as a source of power.",
+        "references": [
+          {
+            "label": "Plugged In — released-film review",
+            "url": "https://www.pluggedin.com/movie-reviews/avengers-doomsday-2026/"
+          }
+        ]
+      },
+      {
+        "name": "Tyranny and obsessive control",
+        "type": "harmful",
+        "score": 5,
+        "portrayal": "condemned",
+        "evidence": "Doom's desire to control the outcome and his use of coercive authority make the danger of absolute power a central conflict.",
+        "references": [
+          {
+            "label": "Plugged In — released-film review",
+            "url": "https://www.pluggedin.com/movie-reviews/avengers-doomsday-2026/"
+          },
+          {
+            "label": "Parents — released-film family guide",
+            "url": "https://www.parents.com/is-avengers-doomsday-for-kids-12392704"
+          }
+        ]
+      },
+      {
+        "name": "Occult magic and ritual",
+        "type": "harmful",
+        "score": 5,
+        "portrayal": "mixed",
+        "evidence": "Doctor Doom is a powerful sorcerer whose dark ritual endangers an innocent; the story also includes supernatural powers associated with its protagonists and mythological framework. His cruelty is criticized, but magical power remains integral to the narrative.",
+        "references": [
+          {
+            "label": "Plugged In — released-film review",
+            "url": "https://www.pluggedin.com/movie-reviews/avengers-doomsday-2026/"
+          }
+        ]
+      },
+      {
+        "name": "Mythological gods and invocation",
+        "type": "context",
+        "score": 4,
+        "portrayal": "descriptive",
+        "evidence": "Thor calls on his deceased father Odin; Norse mythology and a cosmic tree are part of the film's fantasy cosmology. These are not presented as Orthodox Christian prayer.",
+        "references": [
+          {
+            "label": "Plugged In — released-film review",
+            "url": "https://www.pluggedin.com/movie-reviews/avengers-doomsday-2026/"
+          }
+        ]
+      },
+      {
+        "name": "Violence and peril",
+        "type": "harmful",
+        "score": 5,
+        "portrayal": "mixed",
+        "evidence": "Prolonged superhuman fights, visible injury and life-threatening conflict dominate much of the film. Some heroes also fight one another.",
+        "references": [
+          {
+            "label": "Australian Classification — original 150-minute version",
+            "url": "https://www.classification.gov.au/titles/avengers-doomsday-0"
+          },
+          {
+            "label": "BBFC — cinema classification",
+            "url": "https://www.bbfc.co.uk/release/avengers-doomsday-q29sbgvjdglvbjpwwc0xmdm0nzi1"
+          },
+          {
+            "label": "Common Sense Media via The Washington Post (December 18)",
+            "url": "https://www.washingtonpost.com/dc-md-va/2026/12/18/what-parents-need-know-about-avengers-doomsday-dune-part-three-more/"
+          },
+          {
+            "label": "Alberta film classification",
+            "url": "https://www.alberta.ca/search-movie-ratings.aspx?fid=33969"
+          }
+        ]
+      },
+      {
+        "name": "Grief and vengeance",
+        "type": "harmful",
+        "score": 4,
+        "portrayal": "criticized",
+        "evidence": "The loss of loved ones influences powerful characters' choices. The conflict provides a contrast between mourning with love and using loss to justify destructive control.",
+        "references": [
+          {
+            "label": "Alberta film classification",
+            "url": "https://www.alberta.ca/search-movie-ratings.aspx?fid=33969"
+          },
+          {
+            "label": "Parents — released-film family guide",
+            "url": "https://www.parents.com/is-avengers-doomsday-for-kids-12392704"
+          },
+          {
+            "label": "Plugged In — released-film review",
+            "url": "https://www.pluggedin.com/movie-reviews/avengers-doomsday-2026/"
+          }
+        ]
+      },
+      {
+        "name": "Coarse language and blasphemy",
+        "type": "harmful",
+        "score": 3,
+        "portrayal": "descriptive",
+        "evidence": "Several characters use vulgar insults and interjections, including misuse of sacred names.",
+        "references": [
+          {
+            "label": "BBFC — cinema classification",
+            "url": "https://www.bbfc.co.uk/release/avengers-doomsday-q29sbgvjdglvbjpwwc0xmdm0nzi1"
+          },
+          {
+            "label": "Plugged In — released-film review",
+            "url": "https://www.pluggedin.com/movie-reviews/avengers-doomsday-2026/"
+          },
+          {
+            "label": "MPA film rating",
+            "url": "https://www.filmratings.com/search-results/?search=Avengers%3A+Doomsday"
+          }
+        ]
+      },
+      {
+        "name": "Alcohol references",
+        "type": "context",
+        "score": 1,
+        "portrayal": "descriptive",
+        "evidence": "The sources describe alcohol references and brief adult drinking, rather than alcohol as the central story.",
+        "references": [
+          {
+            "label": "BBFC — cinema classification",
+            "url": "https://www.bbfc.co.uk/release/avengers-doomsday-q29sbgvjdglvbjpwwc0xmdm0nzi1"
+          },
+          {
+            "label": "Alberta film classification",
+            "url": "https://www.alberta.ca/search-movie-ratings.aspx?fid=33969"
+          },
+          {
+            "label": "Common Sense Media via The Washington Post (December 18)",
+            "url": "https://www.washingtonpost.com/dc-md-va/2026/12/18/what-parents-need-know-about-avengers-doomsday-dune-part-three-more/"
+          }
+        ]
+      },
+      {
+        "name": "LGBTQ Themes & Messaging",
+        "type": "context",
+        "score": 0,
+        "portrayal": "descriptive",
+        "evidence": "Source-scoped screening of the December 2026 theatrical feature: the published romance guides identify married Steve and Peggy's affection and an isolated male character's compliment, but no explicit LGBTQ dialogue, relationship or identity disclosure in this film. The Advocate's film-specific review discusses returning characters' established identities from comics and other productions, and the actors' real-life identities; it does not identify a literal disclosure or relationship scene in Doomsday. Those contextual facts are not counted as on-screen content. The 0 score records no verified explicit finding in the checked sources, not a guarantee of absence. TOL owner separately confirmed a team reviewer watched the full film.",
+        "references": [
+          {
+            "label": "Plugged In — released-film review",
+            "url": "https://www.pluggedin.com/movie-reviews/avengers-doomsday-2026/"
+          },
+          {
+            "label": "Kids-In-Mind — content guide",
+            "url": "https://kids-in-mind.com/a/avengers-doomsday-parents-guide-movie-review-rating.htm"
+          },
+          {
+            "label": "Common Sense Media via The Washington Post (December 18)",
+            "url": "https://www.washingtonpost.com/dc-md-va/2026/12/18/what-parents-need-know-about-avengers-doomsday-dune-part-three-more/"
+          },
+          {
+            "label": "The Advocate — released-film representation-focused review",
+            "url": "https://www.advocate.com/film/ian-mckellen-avengers-doomsday"
+          },
+          {
+            "label": "IMDb — audience-submitted parental guide",
+            "url": "https://www.imdb.com/title/tt21357150/parentalguide"
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      {
+        "name": "Sexual content and nudity",
+        "details": "The guides describe brief affection between married partners, including kissing and embracing, and an incidental compliment about a man's appearance. No explicit sex or female nudity is reported by the consulted guides; this is not an independently verified absence.",
+        "severity": "Mild",
+        "sourceUrl": "https://kids-in-mind.com/a/avengers-doomsday-parents-guide-movie-review-rating.htm"
+      },
+      {
+        "name": "Language and blasphemy",
+        "details": "Several uses of coarse language and insults, including scatological profanity; God's and Jesus' names are used irreverently.",
+        "severity": "Moderate",
+        "sourceUrl": "https://www.bbfc.co.uk/release/avengers-doomsday-q29sbgvjdglvbjpwwc0xmdm0nzi1"
+      },
+      {
+        "name": "Violence and peril",
+        "details": "Sustained fantasy action, occasional blood and wounds, multiple deaths and frightening transformations. A family tragedy is shown in flashback and grief may upset viewers.",
+        "severity": "Strong",
+        "sourceUrl": "https://www.classification.gov.au/titles/avengers-doomsday-0"
+      },
+      {
+        "name": "Occult and spiritual material",
+        "details": "Doom practices dark sorcery, including a ritual that involves an innocent life. Norse mythical figures and cosmic mythology feature prominently, and Thor invokes Odin. Parents should distinguish the fantasy premise from Christian prayer and faith.",
+        "severity": "Strong",
+        "sourceUrl": "https://www.pluggedin.com/movie-reviews/avengers-doomsday-2026/"
+      },
+      {
+        "name": "Alcohol and substance use",
+        "details": "Brief drinking and references to alcoholic beverages occur. Available sources do not report drug use as a principal theme.",
+        "severity": "Mild",
+        "sourceUrl": "https://www.alberta.ca/search-movie-ratings.aspx?fid=33969"
+      },
+      {
+        "name": "Moral themes and emotional intensity",
+        "details": "Bereavement, vengeance, coercion, distrust and the prospect of whole worlds being lost create heavy emotional stakes. Some sequences contain intense horror and flashing imagery.",
+        "severity": "Strong",
+        "sourceUrl": "https://www.parents.com/is-avengers-doomsday-for-kids-12392704"
+      }
+    ],
+    "scripture": [
+      "Ephesians 6:4",
+      "Deuteronomy 18:10–12",
+      "Philippians 2:3–4",
+      "Galatians 6:2",
+      "Romans 12:21",
+      "John 15:13"
+    ],
+    "themeScripture": {
+      "reference": "Ephesians 6:4",
+      "translation": "KJV",
+      "text": "And, ye fathers, provoke not your children to wrath: but bring them up in the nurture and admonition of the Lord.",
+      "url": "https://www.biblegateway.com/passage/?search=Ephesians%206%3A4&version=KJV",
+      "connection": "The ordinary care Steve and Peggy give their son challenges the idea that public accomplishments are the measure of a person's life. St. Paul goes further, calling parents to form their children in God's love and teaching."
+    },
+    "patristic": {
+      "author": "St. John Chrysostom",
+      "work": "Homily 21 on Ephesians",
+      "section": "Ephesians 6:4",
+      "url": "https://www.newadvent.org/fathers/230121.htm",
+      "text": "Tempers are wanted, not talking; character, not cleverness; deeds, not words.",
+      "type": "verified_quote"
+    },
+    "biblicalParallels": [
+      {
+        "title": "A parent's true responsibility",
+        "filmMoment": "Steve and Peggy reflect on the meaning of being present in their son's ordinary life.",
+        "scriptureReference": "Ephesians 6:4",
+        "reflection": "The apostle's instruction points to forming a child's heart in faith. Public heroism cannot substitute for the love, discipline and patient example a parent offers at home.",
+        "sourceUrl": "https://www.pluggedin.com/movie-reviews/avengers-doomsday-2026/"
+      },
+      {
+        "title": "Discernment about spiritual power",
+        "filmMoment": "Doom employs dark magic as part of his attempt to master the crisis, and a ritual endangers an innocent person.",
+        "scriptureReference": "Deuteronomy 18:10–12",
+        "reflection": "Scripture warns against seeking occult power. The Christian's trust belongs to God, not a spiritual technique or promise of control. A dramatic fictional ritual should never be copied or treated as a means of salvation.",
+        "sourceUrl": "https://www.pluggedin.com/movie-reviews/avengers-doomsday-2026/"
+      },
+      {
+        "title": "Humility instead of rivalry",
+        "filmMoment": "Reed seeks alliances between heroes from different worlds who initially distrust one another.",
+        "scriptureReference": "Philippians 2:3–4",
+        "reflection": "Paul calls believers to attend to one another in humility. Shared strength becomes good when it serves the neighbor instead of seeking recognition or control.",
+        "sourceUrl": "https://movies.disney.com/avengers-doomsday"
+      },
+      {
+        "title": "Bearing another person's suffering",
+        "filmMoment": "Friends such as Charles Xavier and Yelena attempt to support people who are struggling.",
+        "scriptureReference": "Galatians 6:2",
+        "reflection": "Christian compassion is a decision to be present to another person, not merely admiration for what they can accomplish. Faithful listening and prayer can help someone carry a difficult burden.",
+        "sourceUrl": "https://www.pluggedin.com/movie-reviews/avengers-doomsday-2026/"
+      },
+      {
+        "title": "Refusing revenge",
+        "filmMoment": "The tragic history of loss surrounding Doom gives context to the threat he poses.",
+        "scriptureReference": "Romans 12:21",
+        "reflection": "Grief is real and deserves compassion, but suffering does not authorize cruelty or domination. Overcoming evil with good means refusing to turn pain into harm toward others.",
+        "sourceUrl": "https://www.parents.com/is-avengers-doomsday-for-kids-12392704"
+      },
+      {
+        "title": "Love that protects rather than consumes",
+        "filmMoment": "Heroes risk personal safety as the worlds face destruction.",
+        "scriptureReference": "John 15:13",
+        "reflection": "Christ's command of love gives meaning to serving others without using them as a means to an end. His saving Passion is unique and must not be equated with sacrificing an innocent person or with unsafe acts of self-harm.",
+        "sourceUrl": "https://www.classification.gov.au/titles/avengers-doomsday-0"
+      }
+    ],
+    "questions": [
+      "What do Steve and Peggy's ordinary choices teach us about the value of being a faithful parent?",
+      "How can grief make someone want to control others, and what would Christlike healing look like instead?",
+      "What distinguishes protecting a person from trying to possess or control that person?",
+      "Why does a good goal not automatically make every means of pursuing it good?",
+      "How does Christian prayer differ from seeking power through spells or mythological forces?",
+      "What do the heroes learn about cooperating with people they do not initially trust?",
+      "How can we stand beside a friend in pain without expecting them to stop grieving on demand?",
+      "What act of humble service can our family practice this week?"
+    ],
+    "editorialStatus": "draft",
+    "theologicalApproval": "pending",
+    "contentEvidence": {
+      "content_categories": {
+        "sexual_content": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "The guides describe brief affection between married partners, including kissing and embracing, and an incidental compliment about a man's appearance. No explicit sex or female nudity is reported by the consulted guides; this is not an independently verified absence."
+          ],
+          "evidence": [
+            {
+              "provider": "Kids-In-Mind — content guide",
+              "url": "https://kids-in-mind.com/a/avengers-doomsday-parents-guide-movie-review-rating.htm",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "Plugged In — released-film review",
+              "url": "https://www.pluggedin.com/movie-reviews/avengers-doomsday-2026/",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "Common Sense Media via The Washington Post (December 18)",
+              "url": "https://www.washingtonpost.com/dc-md-va/2026/12/18/what-parents-need-know-about-avengers-doomsday-dune-part-three-more/",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "Parents — released-film family guide",
+              "url": "https://www.parents.com/is-avengers-doomsday-for-kids-12392704",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            }
+          ],
+          "absence_verified": false
+        },
+        "language": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Several uses of coarse language and insults, including scatological profanity; God's and Jesus' names are used irreverently."
+          ],
+          "evidence": [
+            {
+              "provider": "BBFC — cinema classification",
+              "url": "https://www.bbfc.co.uk/release/avengers-doomsday-q29sbgvjdglvbjpwwc0xmdm0nzi1",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "Australian Classification — original 150-minute version",
+              "url": "https://www.classification.gov.au/titles/avengers-doomsday-0",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "Alberta film classification",
+              "url": "https://www.alberta.ca/search-movie-ratings.aspx?fid=33969",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "MPA film rating",
+              "url": "https://www.filmratings.com/search-results/?search=Avengers%3A+Doomsday",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "Plugged In — released-film review",
+              "url": "https://www.pluggedin.com/movie-reviews/avengers-doomsday-2026/",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            }
+          ],
+          "absence_verified": false
+        },
+        "violence": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Sustained fantasy action, occasional blood and wounds, multiple deaths and frightening transformations. A family tragedy is shown in flashback and grief may upset viewers."
+          ],
+          "evidence": [
+            {
+              "provider": "Australian Classification — original 150-minute version",
+              "url": "https://www.classification.gov.au/titles/avengers-doomsday-0",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "BBFC — cinema classification",
+              "url": "https://www.bbfc.co.uk/release/avengers-doomsday-q29sbgvjdglvbjpwwc0xmdm0nzi1",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "Alberta film classification",
+              "url": "https://www.alberta.ca/search-movie-ratings.aspx?fid=33969",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "Common Sense Media via The Washington Post (December 18)",
+              "url": "https://www.washingtonpost.com/dc-md-va/2026/12/18/what-parents-need-know-about-avengers-doomsday-dune-part-three-more/",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "Parents — released-film family guide",
+              "url": "https://www.parents.com/is-avengers-doomsday-for-kids-12392704",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            }
+          ],
+          "absence_verified": false
+        },
+        "spiritual_material": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Doom practices dark sorcery, including a ritual that involves an innocent life. Norse mythical figures and cosmic mythology feature prominently, and Thor invokes Odin. Parents should distinguish the fantasy premise from Christian prayer and faith."
+          ],
+          "evidence": [
+            {
+              "provider": "Plugged In — released-film review",
+              "url": "https://www.pluggedin.com/movie-reviews/avengers-doomsday-2026/",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            }
+          ],
+          "absence_verified": false
+        },
+        "substance_use": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Brief drinking and references to alcoholic beverages occur. Available sources do not report drug use as a principal theme."
+          ],
+          "evidence": [
+            {
+              "provider": "BBFC — cinema classification",
+              "url": "https://www.bbfc.co.uk/release/avengers-doomsday-q29sbgvjdglvbjpwwc0xmdm0nzi1",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "Alberta film classification",
+              "url": "https://www.alberta.ca/search-movie-ratings.aspx?fid=33969",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "Common Sense Media via The Washington Post (December 18)",
+              "url": "https://www.washingtonpost.com/dc-md-va/2026/12/18/what-parents-need-know-about-avengers-doomsday-dune-part-three-more/",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            }
+          ],
+          "absence_verified": false
+        },
+        "moral_themes": {
+          "status": "specific_findings_verified",
+          "findings": [
+            "Bereavement, vengeance, coercion, distrust and the prospect of whole worlds being lost create heavy emotional stakes. Some sequences contain intense horror and flashing imagery.",
+            "Family devotion, costly courage, trust and loyalty are counterpoints to coercion and revenge."
+          ],
+          "evidence": [
+            {
+              "provider": "Parents — released-film family guide",
+              "url": "https://www.parents.com/is-avengers-doomsday-for-kids-12392704",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "Alberta film classification",
+              "url": "https://www.alberta.ca/search-movie-ratings.aspx?fid=33969",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "Australian Classification — original 150-minute version",
+              "url": "https://www.classification.gov.au/titles/avengers-doomsday-0",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            },
+            {
+              "provider": "Plugged In — released-film review",
+              "url": "https://www.pluggedin.com/movie-reviews/avengers-doomsday-2026/",
+              "checked_at": "2026-12-20",
+              "scope": "external_guide"
+            }
+          ],
+          "absence_verified": false
+        }
+      }
+    }
+  }
+]

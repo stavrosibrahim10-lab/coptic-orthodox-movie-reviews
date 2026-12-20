@@ -1,4 +1,4 @@
-// Released feature films based on Marvel properties and imprints, through November 25, 2026.
+// Released feature films based on Marvel properties and imprints, through December 20, 2026.
 // Existing reviews retain their IDs. Alternate cuts, episodes, serials, shorts and unreleased films are excluded.
 export const marvelCatalog = [
   {"id":"marvel-1978-dr-strange","title":"Dr. Strange","year":1978,"genre":"Marvel · Live action","sources":[{"label":"Film details","url":"https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)"}]},
@@ -118,6 +118,7 @@ export const marvelCatalog = [
   {"id":"catalog-2025-thefantasticfourfirststeps","title":"The Fantastic Four: First Steps","year":2025,"genre":"Marvel · Live action","sources":[{"label":"Film details","url":"https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps"}]},
   {"id":"marvel-2025-thunderbolts","title":"Thunderbolts*","year":2025,"genre":"Marvel · Live action","sources":[{"label":"Film details","url":"https://en.wikipedia.org/wiki/Thunderbolts*"}]},
   {"id":"marvel-2026-spider-man-brand-new-day","title":"Spider-Man: Brand New Day","year":2026,"genre":"Marvel · Live action","sources":[{"label":"Film details","url":"https://thewaltdisneycompany.com/news/d23-2026-disney-entertainment-showcase/"}]},
+  {"id":"marvel-2026-avengers-doomsday","title":"Avengers: Doomsday","year":2026,"genre":"Marvel · Live action","sources":[{"label":"Disney — official film details","url":"https://movies.disney.com/avengers-doomsday"},{"label":"MPA film rating","url":"https://www.filmratings.com/search-results/?search=Avengers%3A+Doomsday"},{"label":"Australian Classification — original 150-minute version","url":"https://www.classification.gov.au/titles/avengers-doomsday-0"}]},
 ];
 
 export function catalogFilmKey(movie) {

@@ -12,6 +12,9 @@ test('Only owner-confirmed titles have a default, which can be removed or overri
   assert.equal(verificationLevel('film-the-cat-in-the-hat-2003'),'none');
   assert.equal(verificationLevel('film-the-cat-in-the-hat-2026'),'independent');
   assert.equal(verificationLevel('future-release'),'none');
+  assert.equal(verificationLevel('marvel-2026-avengers-doomsday'),'personal');
+  assert.equal(verificationLevel('marvel-2026-avengers-doomsday',{'marvel-2026-avengers-doomsday':'none'}),'none');
+  assert.equal(verificationLevel('marvel-2026-avengers-doomsday',{'marvel-2026-avengers-doomsday':'independent'}),'independent');
   assert.equal(verificationLevel(id,{[id]:'none'}),'none');
   assert.equal(verificationLevel(id,null),'none');
   assert.equal(verificationLevel(id,{[id]:'personal'}),'personal');

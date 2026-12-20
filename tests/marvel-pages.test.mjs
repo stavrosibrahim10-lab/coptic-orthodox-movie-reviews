@@ -3,6 +3,7 @@ import test from 'node:test';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 import {marvelCatalog,catalogFilmKey} from '../public/marvel-catalog.js';
+import {verificationLevel} from '../public/verification.js';
 
 // Use the same browser globals and rendering path as the static site build.
 for(const [file,names] of [
@@ -15,7 +16,7 @@ for(const [file,names] of [
 }
 const {allMovies,reviewedDetail,setPublishedForBuild}=await import('../public/app.js');
 
-test('each Marvel film has one complete public review and one detail badge',()=>{
+test('each Marvel film has one complete public review and the correct verification badge',()=>{
   const movies=allMovies();
   for(const film of marvelCatalog){
     const matches=movies.filter(m=>catalogFilmKey(m)===catalogFilmKey(film));
@@ -24,7 +25,7 @@ test('each Marvel film has one complete public review and one detail badge',()=>
     assert.ok(review.verdict && review.age && review.reflection && review.questions.length,film.id);
     const html=reviewedDetail(review);
     assert.match(html,/Content findings/);
-    assert.equal(html.split('verification-tag').length-1,1,film.id);
+    assert.equal(html.split('verification-tag').length-1,verificationLevel(film.id)==='none'?0:1,film.id);
     assert.doesNotMatch(html,/Research pending|\[object Object\]|\bundefined\b/);
   }
 });
@@ -39,4 +40,25 @@ test('a Studio publication with a legacy ID replaces its matching seed and keeps
   assert.match(html,/Edited Studio reflection/);
   assert.match(html,/Personally Screened/);
   assert.match(html,/Content findings/);
+});
+
+test('Doomsday is a single complete new release with the owner-confirmed personal screening badge',()=>{
+  const matches=allMovies().filter(m=>m.id==='marvel-2026-avengers-doomsday');
+  assert.equal(matches.length,1);
+  const [review]=matches;
+  assert.equal(review.title,'Avengers: Doomsday');
+  assert.equal(review.year,2026);
+  assert.equal(review.verdict,'neutral');
+  assert.equal(review.age,'16+');
+  assert.equal(review.officialRating,'PG-13');
+  assert.equal(verificationLevel(review.id),'personal');
+  assert.ok(review.biblicalParallels.length>=5);
+  assert.ok(review.questions.length>=5);
+  const screening=review.themes.find(theme=>theme.name==='LGBTQ Themes & Messaging');
+  assert.equal(screening.score,0);
+  assert.match(screening.evidence,/not a guarantee of absence/);
+  assert.ok(screening.references.some(ref=>ref.url.includes('advocate.com')));
+  assert.match(reviewedDetail(review),/Provisional assessment/);
+  assert.match(reviewedDetail(review),/Personally Screened/);
+  assert.doesNotMatch(reviewedDetail(review),/Independently Verified/);
 });
