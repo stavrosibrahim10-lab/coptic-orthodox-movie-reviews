@@ -48,7 +48,7 @@ test('Doomsday is a single complete new release with the owner-confirmed persona
   const [review]=matches;
   assert.equal(review.title,'Avengers: Doomsday');
   assert.equal(review.year,2026);
-  assert.equal(review.verdict,'destructive');
+  assert.equal(review.verdict,'neutral');
   assert.equal(review.age,'16+');
   assert.equal(review.officialRating,'PG-13');
   assert.equal(verificationLevel(review.id),'personal');
