@@ -61,7 +61,7 @@ import {withLgbtqTheme} from '../public/lgbtq-audit.js';
 
 test('released Marvel reviews match the editorial batches and include all six content categories',()=>{
   execFileSync(process.execPath,['scripts/prepare-marvel.mjs','--check']);
-  assert.equal(marvelReviews.length,113);
+  assert.equal(marvelReviews.length,114);
   for(const review of marvelReviews){
     assert.ok(review.reflection && review.warnings.length && review.synopsis,review.id);
     const cells=Object.values(marvelEvidenceById[review.id].content_categories);
