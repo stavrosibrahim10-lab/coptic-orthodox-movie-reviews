@@ -82,3 +82,25 @@ test('Zero A.D. has a provisional sourced review and all six content categories'
  }
  assert.equal(categories.language.status,'source_reports_not_present');
 });
+
+test('The Man with the Bag has a full provisional review, sourced themes and six-category evidence',()=>{
+ const review=supplementalReviews.find(r=>r.id==='film-the-man-with-the-bag-2026');
+ assert.ok(review);
+ assert.equal(validateReview(review),review);
+ assert.equal(review.verdict,'neutral');
+ assert.equal(review.age,'10+');
+ assert.equal(review.officialRating,'PG');
+ assert.equal(review.theologicalApproval,'pending');
+ assert.equal(review.themes.find(t=>t.name==='LGBTQ Themes & Messaging').score,null);
+ assert.equal(new Set(review.themes.map(t=>t.name)).size,review.themes.length);
+ assert.ok(review.biblicalParallels.length>=5);
+ assert.ok(review.questions.length>=5);
+ assert.equal(review.patristic.type,'verified_quote');
+ assert.ok(review.patristic.url.startsWith('https://catenabible.com/'));
+ const categories=supplementalContentEvidenceById[review.id].content_categories;
+ for(const category of ['sexual_content','language','violence','spiritual_material','substance_use','moral_themes']){
+   assert.ok(categories[category].findings.length);
+   assert.ok(categories[category].evidence.every(item=>item.url.startsWith('https://')));
+   assert.equal(categories[category].absence_verified,false);
+ }
+});
