@@ -51,3 +51,33 @@ export function curateHome(movies,now=new Date(),options={}){
  const library=pick(pool,8,'library'+tick);
  return {weekly,featured,seasonal,recent,trending,discoveryFallback,latest,library,seasonTitle:season.title};
 }
+
+// US release dates for catalog entries with only a year. Keep the year to distinguish remakes.
+const releases = new Map([
+  ["Avengers: Doomsday|2026", '2026-12-18'], // https://movies.disney.com/avengers-doomsday
+  ["Zero A.D.: The Birth of Christ|2026", '2026-12-11'], // https://support.angel.com/hc/en-us/articles/44609429754647-Zero-A-D-The-Birth-of-Christ-FAQ
+  ["The Man with the Bag|2026", '2026-12-02'], // https://www.aboutamazon.com/news/entertainment/the-man-with-the-bag-arnold-schwarzenegger-christmas-movie-prime-video
+  ["The Cat in the Hat|2026", '2026-11-06'], // https://www.youtube.com/watch?v=Vuv0kqGWjno
+  ["Forgotten Island|2026", '2026-09-25'], // https://www.nbcuniversal.com/article/dreamworks-forgotten-island-releases-september-25
+  ["Shaun the Sheep: The Beast of Mossy Bottom|2026", '2026-09-18'], // https://gkids.com/2026/08/26/tickets-are-now-on-sale-and-new-trailer-for-shaun-the-sheep-the-beast-of-mossy-bottom-coming-to-us-theatres-september-18th/
+  ["Coyote vs. Acme|2026", '2026-08-28'], // https://www.amctheatres.com/movies/coyote-vs-acme-65798
+  ["PAW Patrol: The Dino Movie|2026", '2026-08-14'], // https://paramountglobalcontent.com/title/paw-patrol-the-dino-movie
+  ["Minions & Monsters|2026", '2026-07-01'], // https://www.fandango.com/minions-and-monsters-2026-244409/movie-overview
+  ["Toy Story 5|2026", '2026-06-19'], // https://movies.disney.com/toy-story-5
+]);
+
+export function newestReleases(movies, now = new Date()) {
+  const today = easternDay(now) * dayMs;
+  const dated = new Map();
+  for (const film of movies) {
+    if (!film.verdict || !(eligible(film) || film.reviewType === 'seed')) continue;
+    const id = film.title + '|' + film.year;
+    const date = film.releaseDate || releases.get(id);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) continue;
+    const time = Date.parse(date);
+    if (!Number.isFinite(time) || time > today || new Date(time).toISOString().slice(0,10) !== date) continue;
+    if (!dated.has(id) || eligible(film)) dated.set(id, {film, time});
+  }
+  return [...dated.values()].sort((a,b) => b.time - a.time || a.film.title.localeCompare(b.film.title))
+    .slice(0,6).map(item => item.film);
+}
