@@ -33,6 +33,141 @@ const fathers = {
 };
 
 const readings = new Map([
+  ['catalog-1996-thehunchbackofnotredame', {
+    father: fathers.mercy,
+    parallel: {
+      title: 'A view from the tower', scriptureReference: 'Luke 18:9–14',
+      filmMoment: 'Quasimodo ventures down from the cathedral tower into Paris despite Frollo’s orders.',
+      reflection: 'In Christ’s parable, two men enter the temple. Only one sees his need for mercy. When we catch ourselves judging someone by appearance, how could the tax collector’s prayer change our next words?',
+      sourceUrl: 'https://d23.com/a-to-z/hunchback-of-notre-dame-the-film/'
+    }
+  }],
+  ['catalog-2008-bolt', {
+    father: fathers.peace,
+    parallel: {
+      title: 'When the cameras stop', scriptureReference: 'Proverbs 27:6',
+      filmMoment: 'Bolt sets out from New York to find Penny, still convinced that his television powers are real.',
+      reflection: 'A friend who tells Bolt the truth risks disappointing him. Proverbs calls a faithful friend’s wounds trustworthy. How could you correct a friend privately and then stay to help?',
+      sourceUrl: 'https://d23.com/a-to-z/bolt-film/'
+    }
+  }],
+  ['catalog-2023-wish', {
+    father: fathers.service,
+    parallel: {
+      title: 'Who holds the wishes?', scriptureReference: 'Micah 6:8',
+      filmMoment: 'Asha sets out to give the people of Rosas their wishes back.',
+      reflection: 'Micah joins justice to mercy and humility. Sometimes we take over because we think we know what someone needs. Whose opinion could we ask before planning our next act of service?',
+      sourceUrl: 'https://d23.com/5-things-to-know-about-disney-animations-wish/'
+    }
+  }],
+  ['catalog-2022-lightyear', {
+    father: fathers.unity,
+    parallel: {
+      title: 'Stranded together', scriptureReference: 'Ecclesiastes 4:9–10',
+      filmMoment: 'Buzz and his commander Alisha are stranded with their crew on a hostile planet.',
+      reflection: 'Ecclesiastes asks who will help a person who falls alone. Imagine being in charge of the stranded crew. Which task would you find hardest to entrust to someone else, and why?',
+      sourceUrl: 'https://d23.com/a-to-z/lightyear-film/'
+    }
+  }],
+  ['catalog-2022-strangeworld', {
+    father: fathers.peace,
+    parallel: {
+      title: 'Room for a younger voice', scriptureReference: 'Ephesians 6:4',
+      filmMoment: 'Three generations of the Clade family face the dangers of an unfamiliar world together.',
+      reflection: 'St. Paul warns fathers against provoking their children. What would it sound like for a parent to take a child’s fear seriously while still asking the family to do something difficult?',
+      sourceUrl: 'https://d23.com/a-to-z/strange-world-film/'
+    }
+  }],
+  ['catalog-1995-pocahontas', {
+    father: fathers.mercy,
+    parallel: {
+      title: 'Asking for a life', scriptureReference: 'Micah 6:8',
+      filmMoment: 'In Disney’s telling, Pocahontas begs her father to spare John Smith’s life.',
+      reflection: 'Micah places mercy alongside justice. How could someone speak up for a classmate who did wrong while still caring for the person who was hurt?',
+      sourceUrl: 'https://d23.com/a-to-z/pocahontas-film/'
+    }
+  }],
+  ['catalog-1989-thelittlemermaid', {
+    father: fathers.courage,
+    parallel: {
+      title: 'The longing beyond the waves', scriptureReference: 'Proverbs 4:23',
+      filmMoment: 'Ariel is drawn to the human world and falls in love with Eric despite Triton’s fears.',
+      reflection: 'Proverbs asks us to guard the heart. When you want something so much that every warning sounds unfair, who could help you pray and give the decision another day?',
+      sourceUrl: 'https://d23.com/a-to-z/little-mermaid-the-film/'
+    }
+  }],
+  ['catalog-2002-treasureplanet', {
+    father: fathers.service,
+    parallel: {
+      title: 'A cabin boy’s teachers', scriptureReference: 'Proverbs 13:20',
+      filmMoment: 'Jim Hawkins boards the solar ship Legacy as a young cabin boy on a treasure hunt.',
+      reflection: 'Proverbs says that we grow wise by walking with wise people. If Jim watched the crew for one day, how could he tell whom to imitate? What do younger children learn by watching us?',
+      sourceUrl: 'https://d23.com/a-to-z/treasure-planet-film/'
+    }
+  }],
+  ['catalog-1967-thejunglebook', {
+    father: fathers.mercy,
+    parallel: {
+      title: 'A place in the pack', scriptureReference: 'James 2:1',
+      filmMoment: 'Wolves raise Mowgli as their own, but Shere Khan’s threat makes the jungle unsafe for him.',
+      reflection: 'St. James asks how we welcome people who look different. Imagine a new student sitting alone at lunch. What invitation could you offer that would still be there tomorrow?',
+      sourceUrl: 'https://d23.com/a-to-z/jungle-book-the-film/'
+    }
+  }],
+  ['catalog-1950-cinderella', {
+    father: fathers.service,
+    parallel: {
+      title: 'The work no one notices', scriptureReference: 'Romans 12:21',
+      filmMoment: 'Cinderella’s stepmother and stepsisters make her serve them in her own home.',
+      reflection: 'St. Paul asks us to overcome evil with good. Cinderella deserves protection from cruelty. If you saw one sibling getting all the chores, how could you help and ask an adult to make things fair?',
+      sourceUrl: 'https://d23.com/a-to-z/cinderella-film/'
+    }
+  }],
+  ['catalog-1937-snowwhiteandthesevendwarfs', {
+    father: fathers.mercy,
+    parallel: {
+      title: 'A refuge in the forest', scriptureReference: '1 Samuel 16:7',
+      filmMoment: 'Snow White flees the Queen and takes shelter in the home of the seven dwarfs.',
+      reflection: 'God tells Samuel that He sees the heart. What would you learn about the people in this story if you described only how they treat a frightened visitor and left out every detail of appearance?',
+      sourceUrl: 'https://d23.com/a-to-z/snow-white-and-the-seven-dwarfs-film/'
+    }
+  }],
+  ['catalog-1959-sleepingbeauty', {
+    father: fathers.service,
+    parallel: {
+      title: 'Love through the waiting', scriptureReference: '1 Corinthians 13:4–7',
+      filmMoment: 'Maleficent places Aurora under a curse that threatens her before her sixteenth birthday.',
+      reflection: 'St. Paul begins his portrait of love with patience and kindness. Think of a family waiting for difficult news. What small kindness could we repeat each week while they wait?',
+      sourceUrl: 'https://d23.com/a-to-z/sleeping-beauty-film/'
+    }
+  }],
+  ['catalog-1951-aliceinwonderland', {
+    father: fathers.peace,
+    parallel: {
+      title: 'Following the rabbit', scriptureReference: 'Proverbs 18:13',
+      filmMoment: 'Alice follows the White Rabbit down a hole into a world she struggles to understand.',
+      reflection: 'Proverbs warns against answering before hearing. When a story sounds as strange as Alice’s, what question could you ask before deciding that the speaker must be wrong?',
+      sourceUrl: 'https://d23.com/a-to-z/alice-in-wonderland-film/'
+    }
+  }],
+  ['catalog-2001-atlantisthelostempire', {
+    father: fathers.service,
+    parallel: {
+      title: 'Who gets to draw the map?', scriptureReference: 'Philippians 2:3–4',
+      filmMoment: 'Milo joins a well-funded expedition to locate Atlantis using his skills with maps and languages.',
+      reflection: 'St. Paul asks us to attend to the interests of others. Whose interests could disappear from an explorer’s map? What should Milo ask the people who live there before sharing what he finds?',
+      sourceUrl: 'https://d23.com/a-to-z/atlantis-the-lost-empire-film/'
+    }
+  }],
+  ['catalog-2007-meettherobinsons', {
+    father: fathers.unity,
+    parallel: {
+      title: 'More than an inventor', scriptureReference: 'Psalm 68:5–6',
+      filmMoment: 'Twelve-year-old Lewis has already made a remarkable collection of inventions as he searches for a family.',
+      reflection: 'The psalm describes God giving the lonely a home. Imagine that none of Lewis’s inventions worked. How could a family show him that his place at the table was already his?',
+      sourceUrl: 'https://d23.com/a-to-z/meet-the-robinsons-film/'
+    }
+  }],
   // Stage 5, Batch 5 — additional sourced family readings.
   ["bbfc-2006-cars", {
     father: fathers.service,
