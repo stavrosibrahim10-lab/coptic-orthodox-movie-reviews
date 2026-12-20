@@ -48,3 +48,14 @@ test('low engagement discovery picks rotate across dates without quality ranking
  assert.notDeepEqual(a.discoveryFallback.map(m=>m.id),b.discoveryFallback.map(m=>m.id));
  assert.deepEqual(a.discoveryFallback,curateHome(movies,new Date('2026-12-04T23:00:00Z')).discoveryFallback);
 });
+
+import {newestReleases} from '../public/home-curation.js';
+test('release dates use Eastern days, preserve status and exclude future films and drafts',()=>{
+ const film={...movies[0],title:'Avengers: Doomsday',reviewType:'seed'};
+ const earlier={...film,title:'Zero A.D.: The Birth of Christ'};
+ const invalid=[{...film,title:'Unknown'}, {...film,title:'Impossible',releaseDate:'2026-02-30'},
+   {...film,reviewType:'published',theologicalApproval:'pending',title:'Draft',releaseDate:'2026-12-16'}];
+ assert.deepEqual(newestReleases([film,...invalid,earlier],new Date('2026-12-18T04:59Z')),[earlier]);
+ const approved={...film,reviewType:'published'};
+ assert.deepEqual(newestReleases([earlier,film,...invalid,approved],new Date('2026-12-18T05:00Z')),[approved,earlier]);
+});

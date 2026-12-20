@@ -3,7 +3,7 @@ import {withFamilyReading,hasFamilyReading} from './family-readings.js';
 import {isChristmasMovie,withChristmasReading} from './christmas.js';
 import {marvelReviews, marvelEvidenceById} from './marvel-reviews.js';
 import {badges,verificationLevel} from './verification.js';
-import {curateHome,showChristmasPromotion} from './home-curation.js';
+import {newestReleases,curateHome,showChristmasPromotion} from './home-curation.js';
 import {trackAudience} from "./audience.js";
 import {movieSearchMatches,movieSlug,moviePath,publicSynopsis,reviewStatus,warningCategories,warningFinding,inCollection,guidanceKey,faithPrompts,newsletter,shareLinks} from './discovery.js';
 import {catalogFilmKey, marvelCatalog} from './marvel-catalog.js';
@@ -104,21 +104,21 @@ function verificationBadge(movie){
   return `<span class="verification-tag verification-${level}" title="${description}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${mark}</svg>${badges[level]}</span>`;
 }
 
-function card(r){
+function card(r,showStatus=false){
   const reviewed=!!r.verdict;
   return `<a class="movie-card" href="${routeLink(r)}">
     ${renderCover(r)}
     <div class="movie-card-body">
       ${reviewed?'<div class="card-topline">'+pill(r.verdict)+(r.age?'<span class="age-chip">'+esc(r.age)+'</span>':'')+'</div>':''}
-      <h3>${esc(r.title)}</h3>
+      <h3>${esc(r.title)}</h3>${showStatus===true?`<p class="review-status">${esc(reviewStatus(r))}</p>`:''}
       <p>${esc(r.year)} · ${esc(r.genre||'Film')}</p>
     </div>
   </a>`;
 }
 
-function curatedSection(title,description,movies,eyebrow='Discover more'){
+function curatedSection(title,description,movies,eyebrow='Discover more',showStatus=false){
  if(!movies.length)return '';
- return `<section class="section"><div class="container"><div class="section-header"><div><div class="eyebrow">${esc(eyebrow)}</div><h2>${esc(title)}</h2><p>${esc(description)}</p></div><a href="/#browse" class="text-link">Browse movies →</a></div><div class="movie-grid">${movies.map(card).join('')}</div></div></section>`;
+ return `<section class="section"><div class="container"><div class="section-header"><div><div class="eyebrow">${esc(eyebrow)}</div><h2>${esc(title)}</h2><p>${esc(description)}</p></div><a href="/#browse" class="text-link">Browse movies →</a></div><div class="movie-grid">${movies.map(movie=>card(movie,showStatus)).join('')}</div></div></section>`;
 }
 
 function summaryStrip(){
@@ -148,10 +148,12 @@ function christmasReviewDirectory(now=new Date()){
 }
 
 function home(){
-  const curated=curateHome(reviewedItems(),new Date(),homeCuration);
-  const recent=curated.recent;
+  const movies=reviewedItems(), now=new Date();
+  const recent=newestReleases(movies,now);
+  const curated=curateHome(movies.filter(movie=>!recent.includes(movie)),now,homeCuration);
   const reviewed=curated.library;
   return `<section class="hero"><div class="hero-inner"><div class="eyebrow">✣ &nbsp; Faithful discernment for the whole family</div><h1>Stories shape us.<br><em>Choose them wisely.</em></h1><p class="hero-lede">The Orthodox Lens is an independent movie review site for families, written from a Coptic Orthodox Christian perspective. Each review helps parents explore a film’s content, reflect on Scripture, and start a conversation after watching.</p><div class="theme-verse"><span class="theme-verse-ref">PHILIPPIANS 4:8</span><span>${esc(scriptureQuotes["Philippians 4:8"])}</span><small><a href="${esc(scriptureUrl("Philippians 4:8"))}" target="_blank" rel="noopener noreferrer">King James Version (KJV)</a></small></div><form class="hero-search" id="heroSearch"><span class="search-ico">⌕</span><input id="heroInput" placeholder="Search movies, genres, and themes..." aria-label="Search movies" autocomplete="off"><button class="btn gold" type="submit">Explore movies →</button></form><div class="hero-note"><span class="dot"></span> Independent guidance for Christian families</div></div></section>
+  ${curatedSection('Latest releases','Find guidance for recently released movies, newest first.',recent,'New in theaters and streaming',true)}
   ${christmasReviewDirectory()}
   ${curatedSection('Featured family reviews','Thoughtfully selected approved reviews, refreshed daily.',curated.featured,'Start exploring')}
   ${curatedSection('Film of the week','An edifying selection for your family to explore together.',curated.weekly,'Weekly selection')}
@@ -159,7 +161,6 @@ function home(){
   ${summaryStrip()}
   ${guidanceKey()}
   ${curatedSection(curated.seasonTitle,curated.seasonTitle==='Stories of Christian virtue'?'Explore virtues through family films.':'Explore positive themes connected with the Coptic Orthodox season.',curated.seasonal,curated.seasonTitle==='Stories of Christian virtue'?'Family reflections':'The seasonal lens')}
-  ${curatedSection('Best recent movies','Explore recent releases with approved editorial reviews.',recent,'Fresh recommendations')}
   ${curatedSection('Trending on TOL','Popular approved reviews among readers over the past seven days.',curated.trending,'Reader interest')}
   ${curatedSection(curated.trending.length?'More films to discover':'Discover our family picks','Editorial selections from our approved review library.',curated.discoveryFallback,'Selected by The Orthodox Lens')}
   ${curatedSection('Recently published reviews','Discover the latest approved reviews.',curated.latest,'New in the library')}
