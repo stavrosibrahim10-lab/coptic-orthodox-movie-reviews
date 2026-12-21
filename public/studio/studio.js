@@ -1,24 +1,20 @@
 import {withFamilyReading} from '../family-readings.js';
 import {withChristmasReading} from '../christmas.js';
-import {marvelReviews, marvelEvidenceById} from '../marvel-reviews.js';
-import {badges,verificationLevel} from '../verification.js';
+import {marvelEvidenceById} from '../marvel-reviews.js';
+import {badges} from '../verification.js';
 import {movieOpportunities,audienceSignals} from './overview-insights.js';
 let overviewSequence=0;
-import {marvelCatalog} from '../marvel-catalog.js';
 // The Orthodox Lens Editorial Studio. Admin mutations always go through protected Netlify API.
-import {applyFamilyReviewRecommendation, supplementalReviews, supplementalContentEvidenceById} from '../family-review-ratings.js';
+import {applyFamilyReviewRecommendation, supplementalContentEvidenceById} from '../family-review-ratings.js';
 import {LGBTQ_THEME_NAME,withLgbtqTheme,lgbtqImpact,LGBTQ_SCORING_GUIDE} from '../lgbtq-audit.js';
 
-const studioSeedReviews = [...seedReviews, ...supplementalReviews, ...marvelReviews].map(applyFamilyReviewRecommendation).map(r=>withLgbtqTheme(r,{proposeVerdict:true}));
-const studioSeedIds=new Set(studioSeedReviews.map(review=>review.id));
-studioSeedReviews.push(...marvelCatalog.filter(film=>!studioSeedIds.has(film.id)).map(film=>withLgbtqTheme({...film,themes:[],warnings:[],questions:[]})));
 const el=document.getElementById('studio-root');
 const escapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const h=escapeHtml;
 const years=new Date().getFullYear();
 const verdictLabels={edifying:'Edifying',neutral:'Neutral',destructive:'Destructive to Spiritual Wellness'};
 const tabs=[['overview','◫','Overview'],['queue','☷','Approval queue'],['library','▦','Movie library'],['suggestions','✉','Reader suggestions'],['sources','♧','Research & sources'],['analytics','▥','Analytics'],['curation','✦','Homepage curation'],['newsletter','✉','Newsletter'],['assistant','✦','AI assistant'],['team','♙','Settings & team']];
-let S={connected:false,demo:false,token:sessionStorage.getItem('tol_access')||'',refresh:sessionStorage.getItem('tol_refresh')||'',role:'',email:'',member:null,tab:'overview',data:{reviews:[],issues:[],members:[],activity:[]},selected:null,metric:null,metricDays:30,filter:'',status:'all',issueFilter:'open',suggestions:[],suggestionError:'',notice:null,proposal:null,aiEvidence:'',lastSaved:''};
+let S={connected:false,token:sessionStorage.getItem('tol_access')||'',refresh:sessionStorage.getItem('tol_refresh')||'',role:'',email:'',member:null,tab:'overview',data:{reviews:[],issues:[],members:[],activity:[]},selected:null,metric:null,metricDays:30,filter:'',status:'all',issueFilter:'open',suggestions:[],suggestionError:'',notice:null,proposal:null,aiEvidence:'',lastSaved:''};
 function note(text,kind='info'){S.notice={text,kind};const old=document.querySelector('#banner');if(old)old.outerHTML=noticeHtml();}
 function noticeHtml(){return S.notice?`<div id="banner" class="alert ${h(S.notice.kind)}">${h(S.notice.text)}</div>`:'<div id="banner"></div>'}
 async function api(action,payload=null,method='GET',auth=true){
@@ -47,16 +43,13 @@ async function suggestionApi(action,payload=null,method='GET'){
  return data;
 }
 async function loadSuggestions(){
- if(S.demo){S.suggestions=[];S.suggestionError='This feature needs the connected Editorial Studio.';render();return}
  try{const data=await suggestionApi('queue');S.suggestions=data.suggestions||[];S.suggestionError='';}
  catch(e){S.suggestions=[];S.suggestionError=e.message;}
  render();
 }
 function setSession(x){S.token=x.access_token||'';S.refresh=x.refresh_token||'';sessionStorage.setItem('tol_access',S.token);sessionStorage.setItem('tol_refresh',S.refresh);S.role=x.member?.role||S.role;S.email=x.email||S.email;}
-function clearSession(){S.curation=null;S.curationError='';overviewSequence++;S.overviewMetrics=null;S.overviewSuggestions=null;S.overviewUpdated=null;S.overviewLoading=false;S.newsletter=null;S.newsletterError='';S.tab='overview';S.token='';S.refresh='';S.role='';S.demo=false;S.selected=null;sessionStorage.removeItem('tol_access');sessionStorage.removeItem('tol_refresh');}
-function demoBootstrap(){const source=studioSeedReviews;return {user:{email:'Preview Mode',role:'owner',display_name:'Editor preview'},members:[],activity:[],reviews:source.map(r=>({movie_id:r.id,title:r.title,release_year:r.year,workflow:'draft',verdict:r.verdict,suggested_age:r.age,revision:1,has_live_version:false,facts_by:null,age_by:null,spiritual_by:null,updated_at:null})),issues:typeof demoIssues!=='undefined'?demoIssues:[]};}
+function clearSession(){S.curation=null;S.curationError='';overviewSequence++;S.overviewMetrics=null;S.overviewSuggestions=null;S.overviewUpdated=null;S.overviewLoading=false;S.newsletter=null;S.newsletterError='';S.tab='overview';S.token='';S.refresh='';S.role='';S.member=null;S.selected=null;sessionStorage.removeItem('tol_access');sessionStorage.removeItem('tol_refresh');}
 async function bootstrap(){
-  if(S.demo){S.data=demoBootstrap();S.role='owner';S.email='Preview mode';render();return;}
   const data=await post('bootstrap',{});S.data=data;S.role=data.user.role;S.email=data.user.email;S.member=data.user;
   if(data.releaseDraftsPending)S.notice={text:'New release drafts could not be imported. Refresh Studio to retry.',kind:'bad'};
   render();if(S.tab==='overview')void refreshOverview();
@@ -79,7 +72,7 @@ function stateChip(state){return `<span class="chip ${h(state)}">${h(({draft:'Dr
 function shell(content){
   const current=tabs.find(t=>t[0]===S.tab);
   const nav=tabs.map(([key,icon,label])=>`<button class="nav-btn ${S.tab===key?'active':''}" data-action="nav" data-tab="${key}"><span>${icon}</span><span class="nav-label">${label}</span></button>`).join('');
-  el.innerHTML=`${S.demo?'<div class="preview-flag">READ-ONLY PREVIEW — Sign in to the connected Studio to save edits.</div>':''}<div class="shell"><aside class="rail"><div class="rail-brand"><span class="mark">✣</span><div><strong>THE ORTHODOX LENS</strong><small>EDITORIAL STUDIO</small></div></div>${nav}<div class="rail-bottom"><div>${S.demo?'Preview mode':h(S.email)}<br>${h(S.role.toUpperCase())}</div><a href="/">← Back to public website</a><button class="btn small secondary" data-action="logout">${S.demo?'Exit preview':'Sign out'}</button></div></aside><div class="workspace"><div class="mobile-top">${tabs.map(t=>`<button data-action="nav" data-tab="${t[0]}" class="${S.tab===t[0]?'active':''}">${t[2]}</button>`).join('')}</div><header class="topbar"><div class="crumb">Editorial Studio <span class="muted"> / ${h(current?.[2]||'Review')}</span></div><div class="right-meta"><span class="muted">${S.demo?'Read-only preview':h(S.email)}</span><span class="chip">${h(S.role)}</span><div class="avatar">✣</div></div></header><main class="main">${noticeHtml()}${content}<footer class="footer-note">The Orthodox Lens is an independent Christian family-review project, not an official Church publication. Editorial approval is not ecclesiastical endorsement.</footer></main></div></div>`;
+  el.innerHTML=`<div class="shell"><aside class="rail"><div class="rail-brand"><span class="mark">✣</span><div><strong>THE ORTHODOX LENS</strong><small>EDITORIAL STUDIO</small></div></div>${nav}<div class="rail-bottom"><div>${h(S.email)}<br>${h(S.role.toUpperCase())}</div><a href="/">← Back to public website</a><button class="btn small secondary" data-action="logout">Sign out</button></div></aside><div class="workspace"><div class="mobile-top">${tabs.map(t=>`<button data-action="nav" data-tab="${t[0]}" class="${S.tab===t[0]?'active':''}">${t[2]}</button>`).join('')}</div><header class="topbar"><div class="crumb">Editorial Studio <span class="muted"> / ${h(current?.[2]||'Review')}</span></div><div class="right-meta"><span class="muted">${h(S.email)}</span><span class="chip">${h(S.role)}</span><div class="avatar">✣</div></div></header><main class="main">${noticeHtml()}${content}<footer class="footer-note">The Orthodox Lens is an independent Christian family-review project, not an official Church publication. Editorial approval is not ecclesiastical endorsement.</footer></main></div></div>`;
 }
 function header(title,description,controls=''){return `<div class="pagehead"><div><div class="eyebrow">The Orthodox Lens · Editorial management</div><h1>${title}</h1><p>${description}</p></div>${controls?`<div class="actions">${controls}</div>`:''}</div>`}
 function stat(title,value,sub=''){return `<div class="stat"><small>${h(title)}</small><strong>${h(value)}</strong><em>${h(sub)}</em></div>`}
@@ -101,7 +94,7 @@ function readerSuggestions(){
    <p class="suggestion-copy">${h(x.details)}</p>
    ${/^https:\/\//i.test(x.source_url||'')?`<p><a href="${h(x.source_url)}" target="_blank" rel="noopener noreferrer">Supporting source ↗</a></p>`:''}
    ${x.movie_id?smallBtn('Open movie draft','open',`data-id="${h(x.movie_id)}"`):''}
-   ${x.state==='pending'&&!S.demo&&['owner','editor'].includes(S.role)?`<div class="field"><label for="suggestion-note-${h(x.id)}">Editorial note (optional)</label><textarea class="control" id="suggestion-note-${h(x.id)}" placeholder="Optional verification notes or reason for declining" maxlength="800"></textarea></div><div class="actions">${smallBtn('Approve for public display','moderate-approve',`data-id="${h(x.id)}"`)}${smallBtn('Decline suggestion','moderate-reject',`data-id="${h(x.id)}"`,'danger')}</div><p id="suggestion-status-${h(x.id)}" class="note" role="status" aria-live="polite"></p>`:''}
+   ${x.state==='pending'&&['owner','editor'].includes(S.role)?`<div class="field"><label for="suggestion-note-${h(x.id)}">Editorial note (optional)</label><textarea class="control" id="suggestion-note-${h(x.id)}" placeholder="Optional verification notes or reason for declining" maxlength="800"></textarea></div><div class="actions">${smallBtn('Approve for public display','moderate-approve',`data-id="${h(x.id)}"`)}${smallBtn('Decline suggestion','moderate-reject',`data-id="${h(x.id)}"`,'danger')}</div><p id="suggestion-status-${h(x.id)}" class="note" role="status" aria-live="polite"></p>`:''}
    ${x.moderator_note?`<p class="note">Editorial note: ${h(x.moderator_note)}</p>`:''}
   </article>`;
  return header('Reader suggestions','Community submissions remain private until an editor approves them. Approving a suggestion does not change a film’s editorial verdict or publish its review.',smallBtn('Refresh queue','refresh-suggestions'))+
@@ -115,7 +108,7 @@ function overview(){
   const verdicts=S.data.reviews.reduce((acc,r)=>{if(r.verdict)acc[r.verdict]=(acc[r.verdict]||0)+1;return acc},{edifying:0,neutral:0,destructive:0});
   return header('Command Center','Your publication at a glance — audience activity, editorial priorities and growth.',`<a class="btn secondary" href="/" target="_blank">View public site ↗</a>`)+
   commandCenter()+`<div class="stats-grid sectiongap">${stat('Movie records',total,'Current Studio library')}${stat('Published',done,`${pct(done,total)}% editorial approvals complete`)}${stat('Open source claims',countOpen('source'),'Verify exact content and interpretation')}${stat('Age guidance flags',countOpen('age'),'Prioritize sensitive recommendations')}</div>
-  <div class="box sectiongap"><div class="title-row"><h2>LGBTQ Themes &amp; Messaging — catalog scoring</h2><span class="chip">${total} Studio movie records</span></div><p class="note">The 0–5 score tracks prominence. 0 = N/A after screening, 1 = Neutral, 2–5 = Destructive under this site's editorial policy. Unchecked titles show Not Verified. Review each title’s current verification status and supporting sources. Existing edits and published versions are preserved.</p><p class="note">Initialize missing rating fields in drafts without overwriting saved ratings. Affected drafts return to review and lose previous sign-offs; existing flags are not silently closed.</p><div class="actions">${S.role==='owner'&&!S.demo?smallBtn('Add 0–5 category to all Studio drafts','lgbtq-init'):''}${smallBtn('Browse film drafts','nav','data-tab="library"')}</div></div>
+  <div class="box sectiongap"><div class="title-row"><h2>LGBTQ Themes &amp; Messaging — catalog scoring</h2><span class="chip">${total} Studio movie records</span></div><p class="note">The 0–5 score tracks prominence. 0 = N/A after screening, 1 = Neutral, 2–5 = Destructive under this site's editorial policy. Unchecked titles show Not Verified. Review each title’s current verification status and supporting sources. Existing edits and published versions are preserved.</p><p class="note">Initialize missing rating fields in drafts without overwriting saved ratings. Affected drafts return to review and lose previous sign-offs; existing flags are not silently closed.</p><div class="actions">${S.role==='owner'?smallBtn('Add 0–5 category to all Studio drafts','lgbtq-init'):''}${smallBtn('Browse film drafts','nav','data-tab="library"')}</div></div>
   <div class="two-col sectiongap"><section class="box"><div class="title-row"><h2>Stage 4 approval progress</h2><span class="chip">${done} / ${total}</span></div><div class="bar-bg"><div class="bar-fg" style="width:${pct(done,total)}%"></div></div><div class="progress-steps"><span class="done">✓ ${total} movie records</span><span>Review claims</span><span>Approve decisions</span><span>Publish</span></div><p class="note" style="margin-top:17px">Movie records may be research-only, provisional, or published. Research and editorial sign-off must be completed before publication. A review is not marked approved just because an external guide has been linked.</p><div class="actions">${smallBtn('Open approval queue','nav','data-tab="queue"')}${smallBtn('View source flags','nav','data-tab="sources"')}</div></section><section class="box"><div class="title-row"><h2>Provisional verdict mix</h2><span class="muted tiny">Imported reviews</span></div>${Object.entries(verdicts).map(([type,n])=>`<div class="metric-line"><span>${h(verdictLabels[type])}</span><div class="actions"><div class="pill-bar"><span style="width:${pct(n,total)}%"></span></div><strong>${n}</strong></div></div>`).join('')}<div class="callout" style="margin-top:15px">Verdicts are independent Christian editorial assessments, not official Church teaching.</div></section></div>
   <div class="two-col sectiongap"><section class="box"><div class="title-row"><h2>Priority approval queue</h2>${smallBtn('All movies','nav','data-tab="queue"')}</div>${needs.length?movieTable(needs):'<p class="note">No open issues in this workspace.</p>'}</section><section class="box"><div class="title-row"><h2>Recent team activity</h2></div>${S.data.activity.length?S.data.activity.slice(0,9).map(a=>`<div class="metric-line"><span><strong>${h(a.action)}</strong><br><span class="muted tiny">${h(a.movie_id||a.detail)}</span></span><span class="muted tiny">${new Date(a.created_at).toLocaleDateString()}</span></div>`).join(''):'<div class="empty"><strong>No recorded actions yet</strong>Actions will appear after the database is connected.</div>'}</section></div>`;
 }
@@ -154,11 +147,11 @@ function analytics(){
     <div class="box sectiongap"><h2>How to interpret these metrics</h2><p class="note">Browser IDs rotate after 30 days and are not verified people; sessions expire after 30 minutes of inactivity in a tab. Repeat readership means activity on at least two UTC dates in the selected period. Privacy settings and blocked scripts can reduce counts; bots can inflate them. New metrics are prospective, not backfilled. Interest registrations are stored separately from analytics and are unverified expressions of interest, not subscribers. No email, IP, full referrer URL or device fingerprint is stored in the analytics table. Search phrases are retained with basic filtering of contact information. The current day is partial.</p></div>`;
 }
 function team(){
-  return header('Settings & team','Invite editors, manage access, export data, and review publication safeguards.')+`<div class="two-col"><section class="box"><h2>Team members</h2><p class="note">Only the Editor-in-Chief can invite or change roles.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Member</th><th>Role</th><th>Status</th><th></th></tr></thead><tbody>${S.data.members.map(m=>`<tr><td>${h(m.display_name||m.user_id)}<div class="muted tiny mono">${h(m.user_id.slice(0,8))}…</div></td><td>${h(m.role)}</td><td>${m.active?'<span class="chip resolved">Active</span>':'<span class="chip open">Inactive</span>'}</td><td>${S.role==='owner'&&!S.demo?`<select data-role-id="${h(m.user_id)}" class="control"><option ${m.role==='owner'?'selected':''} value="owner">Owner</option><option ${m.role==='editor'?'selected':''} value="editor">Editor</option><option ${m.role==='reviewer'?'selected':''} value="reviewer">Reviewer</option></select>${smallBtn('Save role','save-team-role',`data-id=\"${h(m.user_id)}\"`)} ${smallBtn(m.active?'Deactivate':'Activate','toggle-team',`data-id="${h(m.user_id)}" data-active="${m.active}"`)}`:''}</td></tr>`).join('')||'<tr><td colspan="4">No members loaded in preview.</td></tr>'}</tbody></table></div></section><section class="box"><h2>Invite a team member</h2><div class="field"><label>Email</label><input class="control" type="email" id="inviteEmail" placeholder="editor@example.com" autocomplete="off"></div><div class="field"><label>Display name</label><input class="control" id="inviteName" placeholder="Reviewer name"></div><div class="field"><label>Permission</label><select class="control" id="inviteRole"><option value="editor">Editor — edit, check facts/age</option><option value="reviewer">Reviewer — spiritual sign-off</option></select></div><div class="actions">${smallBtn('Send invitation','invite',S.role!=='owner'||S.demo?'disabled':'','') }</div><p class="note">Invite-only: create accounts through Supabase Auth. The owner remains accountable for final publication.</p></section></div>
-  <div class="two-col sectiongap"><section class="box"><h2>Backup and restore</h2><p class="note">Export all draft and published reviews as a JSON backup. Revision history is also retained in the database, so older drafts can be restored without automatically changing the live version.</p>${smallBtn('Export full JSON backup','export',S.role!=='owner'||S.demo?'disabled':'')}</section><section class="box"><h2>Approval rules</h2><p class="note">Factual evidence ✓ · independent age guidance ✓ · spiritual interpretation ✓ · no open audit flags ✓. Edits invalidate earlier sign-offs. Publishing requires an owner and never happens automatically after an AI draft.</p><div class="chip ready">Secure server-side permissions</div></section></div>`;
+  return header('Settings & team','Invite editors, manage access, export data, and review publication safeguards.')+`<div class="two-col"><section class="box"><h2>Team members</h2><p class="note">Only the Editor-in-Chief can invite or change roles.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Member</th><th>Role</th><th>Status</th><th></th></tr></thead><tbody>${S.data.members.map(m=>`<tr><td>${h(m.display_name||m.user_id)}<div class="muted tiny mono">${h(m.user_id.slice(0,8))}…</div></td><td>${h(m.role)}</td><td>${m.active?'<span class="chip resolved">Active</span>':'<span class="chip open">Inactive</span>'}</td><td>${S.role==='owner'?`<select data-role-id="${h(m.user_id)}" class="control"><option ${m.role==='owner'?'selected':''} value="owner">Owner</option><option ${m.role==='editor'?'selected':''} value="editor">Editor</option><option ${m.role==='reviewer'?'selected':''} value="reviewer">Reviewer</option></select>${smallBtn('Save role','save-team-role',`data-id=\"${h(m.user_id)}\"`)} ${smallBtn(m.active?'Deactivate':'Activate','toggle-team',`data-id="${h(m.user_id)}" data-active="${m.active}"`)}`:''}</td></tr>`).join('')||'<tr><td colspan="4">No members loaded.</td></tr>'}</tbody></table></div></section><section class="box"><h2>Invite a team member</h2><div class="field"><label>Email</label><input class="control" type="email" id="inviteEmail" placeholder="editor@example.com" autocomplete="off"></div><div class="field"><label>Display name</label><input class="control" id="inviteName" placeholder="Reviewer name"></div><div class="field"><label>Permission</label><select class="control" id="inviteRole"><option value="editor">Editor — edit, check facts/age</option><option value="reviewer">Reviewer — spiritual sign-off</option></select></div><div class="actions">${smallBtn('Send invitation','invite',S.role!=='owner'?'disabled':'','') }</div><p class="note">Invite-only: create accounts through Supabase Auth. The owner remains accountable for final publication.</p></section></div>
+  <div class="two-col sectiongap"><section class="box"><h2>Backup and restore</h2><p class="note">Export all draft and published reviews as a JSON backup. Revision history is also retained in the database, so older drafts can be restored without automatically changing the live version.</p>${smallBtn('Export full JSON backup','export',S.role!=='owner'?'disabled':'')}</section><section class="box"><h2>Approval rules</h2><p class="note">Factual evidence ✓ · independent age guidance ✓ · spiritual interpretation ✓ · no open audit flags ✓. Edits invalidate earlier sign-offs. Publishing requires an owner and never happens automatically after an AI draft.</p><div class="chip ready">Secure server-side permissions</div></section></div>`;
 }
 function assistant(){
- return header('AI research assistant','Prepare a revision from editor-supplied evidence. AI never approves, publishes, or invents film-source claims.')+`<div class="two-col"><section class="box"><div class="field"><label>Movie to research</label><select class="control" id="aiFilm"><option value="">Select an existing movie</option>${S.data.reviews.slice().sort((a,b)=>a.title.localeCompare(b.title)).map(r=>`<option value="${h(r.movie_id)}" ${S.selected?.movie_id===r.movie_id?'selected':''}>${h(r.title)} (${r.release_year})</option>`).join('')}</select></div><div class="field"><label>Verified film observations and moral conflict</label><textarea class="control" id="aiEvidence" style="min-height:220px" placeholder="Describe film-specific plot events, wrongdoing, positive virtues, concerning content and verified source observations; cite URLs. 150 characters minimum.">${h(S.aiEvidence)}</textarea></div><div class="field"><label>Source URLs (one per line)</label><textarea class="control" id="aiSources" placeholder="https://..." style="min-height:88px"></textarea></div><div class="actions">${smallBtn('✦ Prepare AI revision','ai-generate',S.demo?'disabled':'','')}${S.selected?smallBtn('Return to movie','open',`data-id="${h(S.selected.movie_id)}"`):''}</div><p class="note">The model is instructed to use only the observations you provide. Every conclusion must still be independently verified by an editor.</p></section><section class="box"><h2>AI proposal</h2><div id="aiResult">${S.proposal?`<pre class="mono" style="white-space:pre-wrap;font-size:11px;max-height:600px;overflow:auto">${h(JSON.stringify(S.proposal,null,2))}</pre>${smallBtn('Apply narrative to selected review','apply-ai',!S.selected?'disabled':'')}`:'<div class="empty"><strong>No proposed changes yet</strong>Evidence-based AI suggestions will appear here. They are not saved automatically.</div>'}</div></section></div>`;
+ return header('AI research assistant','Prepare a revision from editor-supplied evidence. AI never approves, publishes, or invents film-source claims.')+`<div class="two-col"><section class="box"><div class="field"><label>Movie to research</label><select class="control" id="aiFilm"><option value="">Select an existing movie</option>${S.data.reviews.slice().sort((a,b)=>a.title.localeCompare(b.title)).map(r=>`<option value="${h(r.movie_id)}" ${S.selected?.movie_id===r.movie_id?'selected':''}>${h(r.title)} (${r.release_year})</option>`).join('')}</select></div><div class="field"><label>Verified film observations and moral conflict</label><textarea class="control" id="aiEvidence" style="min-height:220px" placeholder="Describe film-specific plot events, wrongdoing, positive virtues, concerning content and verified source observations; cite URLs. 150 characters minimum.">${h(S.aiEvidence)}</textarea></div><div class="field"><label>Source URLs (one per line)</label><textarea class="control" id="aiSources" placeholder="https://..." style="min-height:88px"></textarea></div><div class="actions">${smallBtn('✦ Prepare AI revision','ai-generate','','')}${S.selected?smallBtn('Return to movie','open',`data-id="${h(S.selected.movie_id)}"`):''}</div><p class="note">The model is instructed to use only the observations you provide. Every conclusion must still be independently verified by an editor.</p></section><section class="box"><h2>AI proposal</h2><div id="aiResult">${S.proposal?`<pre class="mono" style="white-space:pre-wrap;font-size:11px;max-height:600px;overflow:auto">${h(JSON.stringify(S.proposal,null,2))}</pre>${smallBtn('Apply narrative to selected review','apply-ai',!S.selected?'disabled':'')}`:'<div class="empty"><strong>No proposed changes yet</strong>Evidence-based AI suggestions will appear here. They are not saved automatically.</div>'}</div></section></div>`;
 }
 function field(label,id,value,kind='textarea',cls=''){return `<div class="field ${cls}"><label for="${h(id)}">${h(label)}</label>${kind==='textarea'?`<textarea class="control" id="${h(id)}">${h(value)}</textarea>`:`<input class="control" id="${h(id)}" value="${h(value)}">`}</div>`}
 const options=(values,selected)=>values.map(x=>`<option ${x===selected?'selected':''} value="${h(x)}">${h(x)}</option>`).join('');
@@ -174,7 +167,7 @@ function stage3Panel(id){const ev=stage3({movie_id:id});if(!ev)return '<p class=
   return `<div class="audit-finding"><strong>${h(label)} <span class="chip">${h((item.status||'unverified').replaceAll('_',' '))}</span></strong>${(item.findings||[]).slice(0,5).map(f=>`<p>${h(f)}</p>`).join('')}${item.research_note?`<p>${h(item.research_note)}</p>`:''}<div>${links}</div></div>`;
  }).join('');
 }
-function issueEditor(i){return `<div class="issue ${h(i.state)}"><div class="title-row" style="margin:0"><h4>${h(i.kind.toUpperCase())} · ${h(i.title)}</h4>${issueChip(i.state)}</div><p>${h(i.detail)}</p>${i.source_url&&/^https:\/\//.test(i.source_url)?`<a class="tiny" href="${h(i.source_url)}" target="_blank" rel="noopener noreferrer">Open supporting source ↗</a>`:''}${i.state!=='open'?`<p><strong>Disposition:</strong> ${h(i.resolution_note)}</p>`:''}${S.demo?'':`<textarea id="issue-note-${h(i.id)}" class="control" placeholder="Describe what you verified or why the issue is being waived…">${h(i.resolution_note||'')}</textarea><div class="actions">${i.state==='open'?smallBtn('Mark resolved','issue-resolve',`data-id="${h(i.id)}"`):smallBtn('Reopen','issue-reopen',`data-id="${h(i.id)}"`)}${S.role==='owner'&&i.state==='open'?smallBtn('Waive with reason','issue-waive',`data-id="${h(i.id)}"`):''}</div>`}</div>`}
+function issueEditor(i){return `<div class="issue ${h(i.state)}"><div class="title-row" style="margin:0"><h4>${h(i.kind.toUpperCase())} · ${h(i.title)}</h4>${issueChip(i.state)}</div><p>${h(i.detail)}</p>${i.source_url&&/^https:\/\//.test(i.source_url)?`<a class="tiny" href="${h(i.source_url)}" target="_blank" rel="noopener noreferrer">Open supporting source ↗</a>`:''}${i.state!=='open'?`<p><strong>Disposition:</strong> ${h(i.resolution_note)}</p>`:''}<textarea id="issue-note-${h(i.id)}" class="control" placeholder="Describe what you verified or why the issue is being waived…">${h(i.resolution_note||'')}</textarea><div class="actions">${i.state==='open'?smallBtn('Mark resolved','issue-resolve',`data-id="${h(i.id)}"`):smallBtn('Reopen','issue-reopen',`data-id="${h(i.id)}"`)}${S.role==='owner'&&i.state==='open'?smallBtn('Waive with reason','issue-waive',`data-id="${h(i.id)}"`):''}</div></div>`}
 function historyEditor(hist){return hist.map(x=>`<div class="history-row"><span><strong>Revision ${h(x.revision)}</strong><br><span class="muted">${h(x.action)} · ${new Date(x.created_at).toLocaleString()}</span></span>${smallBtn('Restore draft','restore',`data-history="${h(x.id)}"`, 'secondary')}</div>`).join('')||'<p class="note">History will appear after the first saved edit.</p>'}
 function parallelEditor(p={},i=0,canWrite=true){
  return `<article class="mini-theme" data-parallel-row><div class="title-row"><strong>Biblical connection ${i+1}</strong>${canWrite?smallBtn('Remove','remove-parallel',`data-index="${i}"`,'secondary'):''}</div>
@@ -186,8 +179,8 @@ function parallelEditor(p={},i=0,canWrite=true){
  </article>`;
 }
 function verificationPanel(selected){
-  const level=S.demo?verificationLevel(selected.row.movie_id):selected.verification;
-  const writable=!S.demo && S.role==='owner' && level!=null;
+  const level=selected.verification;
+  const writable=S.role==='owner' && level!=null;
   const options={none:'No public badge',...badges};
   return `<section class="box" style="margin-bottom:18px">
     <div class="title-row"><h2>Public verification badge</h2>
@@ -207,10 +200,9 @@ function verificationPanel(selected){
 function reviewEditor(){
  const selected=S.selected;if(!selected)return overview();
  const r=withLgbtqTheme(selected.workingDraft||selected.row.draft||{});const meta=selected.row;const issuesList=selected.issues||[];
- const canWrite=!S.demo&&['owner','editor'].includes(S.role);
+ const canWrite=['owner','editor'].includes(S.role);
  const approved=[['facts','Content & factual review',meta.facts_by],['age','Age guidance review',meta.age_by],['spiritual','Spiritual interpretation',meta.spiritual_by]];
  const approvedCount=approved.filter(x=>x[2]).length;
- const btnDisabled=S.demo?'disabled':'';
  return header('Review: '+h(meta.title),`${meta.release_year} · ${h(meta.movie_id)} · Revision ${meta.revision}`,
      `${smallBtn('← Back to queue','nav','data-tab="queue"')}${smallBtn('Open public page','public-review',`data-id="${h(meta.movie_id)}"`)}`)+
  `<div class="stats-grid" style="margin-bottom:18px">${stat('Approval checkpoints',`${approvedCount} / 3`,'Facts · Age · Spiritual')}${stat('Open issues',issuesList.filter(i=>i.state==='open').length,'Each requires resolution or waiver')}${stat('Draft revision',meta.revision,`Updated ${meta.updated_at?new Date(meta.updated_at).toLocaleDateString():'on import'}`)}${stat('Public version',meta.published?'Exists':'Not yet published',meta.published_at?new Date(meta.published_at).toLocaleDateString():'Current site still shows provisional seed')}</div>
@@ -224,7 +216,7 @@ function reviewEditor(){
  ${field('Film-specific source links','fSources',(r.sources||[]).map(s=>`${s.label||''} | ${s.url||''} | ${s.notes||''}`).join('\n'))}${field('Content warnings','fWarnings',(r.warnings||[]).map(w=>`${w.name||''} | ${w.severity||''} | ${w.details||''}`).join('\n'))}${field('Editor notes','fEditorNote',r.editorNote)}
  ${familyAdvisoryEditor(r,canWrite)}
  <div class="actions" style="margin-top:20px">${smallBtn('Save draft & reset approvals','save',canWrite?'':'disabled','')}${smallBtn('Preview edits','preview-edits')}${smallBtn('AI revision suggestions','nav','data-tab="assistant"')}</div><div id="editPreview"></div></section>
- <section class="box sectiongap"><div class="title-row"><h2>Record approvals</h2><span class="muted tiny">Three independent checkpoints</span></div><p class="note">Approving attests to your editorial review of that dimension. It does not claim official ecclesiastical endorsement.</p>${approved.map(([key,label,who])=>`<div class="metric-line"><span><strong>${label}</strong><br><span class="muted tiny">${who?'Signed by '+who.slice(0,8)+'…':'Awaiting qualified review'}</span></span>${who?'<span class="chip resolved">✓ Signed</span>':smallBtn('Sign off','approve',`data-part="${key}" ${S.demo||(key==='spiritual'&&!['owner','reviewer'].includes(S.role))||(key!=='spiritual'&&!canWrite)?'disabled':''}`)}</div>`).join('')}<div class="divider"></div><div class="actions">${smallBtn('Publish approved version','publish',S.demo||S.role!=='owner'||approvedCount!==3||issuesList.some(i=>i.state==='open')?'disabled':'','')}${meta.published?'<span class="chip published">Previous public version preserved</span>':''}</div><p class="note">Publishing is blocked server-side unless the draft has all three sign-offs, required fields, and no open issues.</p></section>
+ <section class="box sectiongap"><div class="title-row"><h2>Record approvals</h2><span class="muted tiny">Three independent checkpoints</span></div><p class="note">Approving attests to your editorial review of that dimension. It does not claim official ecclesiastical endorsement.</p>${approved.map(([key,label,who])=>`<div class="metric-line"><span><strong>${label}</strong><br><span class="muted tiny">${who?'Signed by '+who.slice(0,8)+'…':'Awaiting qualified review'}</span></span>${who?'<span class="chip resolved">✓ Signed</span>':smallBtn('Sign off','approve',`data-part="${key}" ${(key==='spiritual'&&!['owner','reviewer'].includes(S.role))||(key!=='spiritual'&&!canWrite)?'disabled':''}`)}</div>`).join('')}<div class="divider"></div><div class="actions">${smallBtn('Publish approved version','publish',S.role!=='owner'||approvedCount!==3||issuesList.some(i=>i.state==='open')?'disabled':'','')}${meta.published?'<span class="chip published">Previous public version preserved</span>':''}</div><p class="note">Publishing is blocked server-side unless the draft has all three sign-offs, required fields, and no open issues.</p></section>
  <section class="box sectiongap"><div class="title-row"><h2>Revision history</h2></div>${historyEditor(selected.history||[])}</section></div>
  <aside class="sticky-side"><section class="box"><div class="title-row"><h2>Stage 4 evidence queue</h2><span class="chip open">${issuesList.filter(i=>i.state==='open').length} open</span></div>${issuesList.length?issuesList.map(issueEditor).join(''):'<p class="note">No flagged issues for this movie; reviewers should still verify content and interpretations.</p>'}</section><section class="box sectiongap"><div class="title-row"><h2>Stage 3 parent content guide</h2></div><p class="note">Original six-category evidence ledger preserved, with source-scoped observations. Reported absence is not independent absence certification.</p>${stage3Panel(meta.movie_id)}</section><section class="box sectiongap"><h2>Review notes</h2><p class="note">Spiritual verdicts examine what the film asks viewers to admire and how it depicts wrongdoing. The same verdict may carry a mature age recommendation. Ask a father of confession or parish priest for individual pastoral discernment.</p></section></aside></div>`;
 }
@@ -281,22 +273,22 @@ function collectDraft(){
 function editPreview(){try{const r=collectDraft();document.getElementById('editPreview').innerHTML=`<div class="preview-card"><div class="eyebrow">Unpublished editor preview</div><h2>${h(r.title)} · ${h(verdictLabels[r.verdict])}</h2><p><strong>Recommended age: ${h(r.age)}</strong></p><p>${h(r.verdictRationale)}</p><p>${h(r.ageRationale)}</p><h3>Theme ratings</h3>${r.themes.map(t=>`<p class="tiny"><strong>${h(t.name)}: ${t.score===null?'Not Verified':h(t.score)+'/5'}</strong> · ${h(t.portrayal)} — ${h(t.evidence)}</p>`).join('')}${Object.entries(getFamilyAdvisories(r)).map(([type, advisory])=>advisory.details?`<p><strong>${h(familyAdvisoryLabels[type])}</strong> ${h(advisory.details)}</p>`:'').join('')}<h3>Family questions</h3>${r.questions.map((q,i)=>`<p class="tiny">${i+1}. ${h(q)}</p>`).join('')}</div>`;}catch(e){note(e.message,'bad')}}
 async function openFilm(id){
   if(!id)return;try{
-    let data;if(S.demo){const r=studioSeedReviews.find(x=>x.id===id);if(!r)throw Error('Movie missing from preview data');data={row:{movie_id:r.id,title:r.title,release_year:r.year,revision:1,workflow:'draft',draft:JSON.parse(JSON.stringify(r)),published:null},issues:issues(id),history:[]};}
-    else data=await api('item',{id});
+    const data=await api('item',{id});
     if(data.row.draft)data.row.draft=withFamilyReading(withChristmasReading(data.row.draft,seedReviews));
     S.selected=data;S.tab='review';S.notice=null;render();
   }catch(e){note(e.message,'bad')}
 }
 function render(){
+  if(!S.member||!S.token){loginPage();return;}
   let content;
   switch(S.tab){case 'overview':content=overview();break;case 'queue':content=library(true);break;case 'library':content=library(false);break;case 'suggestions':content=readerSuggestions();break;case 'sources':content=sources();break;case 'analytics':content=analytics();break;case 'curation':content=curationView();break;case 'newsletter':content=newsletterView();break;case 'team':content=team();break;case 'assistant':content=assistant();break;case 'review':content=reviewEditor();break;default:content=overview();}
   shell(content);
 }
 function loginPage(message=''){
-  el.innerHTML=`<div class="signin-bg"><div class="signin"><div class="mark">✣</div><span class="eyebrow">Private publishing workspace</span><h1>The Orthodox Lens</h1><p>Editorial Studio · Sign in to review, edit, and approve movie assessments.</p>${S.notice?`<div class="alert ${h(S.notice.kind)}">${h(S.notice.text)}</div>`:""}${message?`<div class="alert bad">${h(message)}</div>`:''}<form id="loginForm"><div class="field"><label for="loginEmail">Email address</label><input id="loginEmail" class="control" type="email" autocomplete="username" required placeholder="editor@example.com"></div><div class="field"><label for="loginPassword">Password</label><input id="loginPassword" class="control" type="password" autocomplete="current-password" required placeholder="••••••••"></div><button type="submit" class="btn" style="width:100%">Sign in securely →</button></form><p><button class="btn subtle" data-action="forgot-password" style="width:100%">Forgot password?</button></p><div class="divider"></div><div class="note">Invite-only accounts. No public sign-up. For setup, see <strong>SETUP_STUDIO.md</strong> in the downloaded project.</div><button class="btn subtle" data-action="demo" style="width:100%;margin-top:15px">Preview dashboard without connecting</button><p class="note" style="margin-top:15px;text-align:center"><a href="/">← Return to public reviews</a></p></div></div>`;
+  el.innerHTML=`<div class="signin-bg"><div class="signin"><div class="mark">✣</div><span class="eyebrow">Private publishing workspace</span><h1>The Orthodox Lens</h1><p>Editorial Studio · Sign in to review, edit, and approve movie assessments.</p>${S.notice?`<div class="alert ${h(S.notice.kind)}">${h(S.notice.text)}</div>`:""}${message?`<div class="alert bad">${h(message)}</div>`:''}<form id="loginForm"><div class="field"><label for="loginEmail">Email address</label><input id="loginEmail" class="control" type="email" autocomplete="username" required placeholder="editor@example.com"></div><div class="field"><label for="loginPassword">Password</label><input id="loginPassword" class="control" type="password" autocomplete="current-password" required placeholder="••••••••"></div><button type="submit" class="btn" style="width:100%">Sign in securely →</button></form><p><button class="btn subtle" data-action="forgot-password" style="width:100%">Forgot password?</button></p><div class="divider"></div><div class="note">Invite-only accounts. No public sign-up. For setup, see <strong>SETUP_STUDIO.md</strong> in the downloaded project.</div><p class="note" style="margin-top:15px;text-align:center"><a href="/">← Return to public reviews</a></p></div></div>`;
 }
 function setupPage(){
-  el.innerHTML=`<div class="signin-bg"><div class="signin"><div class="mark">✣</div><div class="eyebrow">Backend build ready · Connection required</div><h1>Connect Editorial Studio</h1><p>This release includes the live approval system, but no Supabase project credentials have been supplied yet.</p><ol class="steps"><li>Create a Supabase project.</li><li>Run <strong>supabase/migrations/20261118_editorial_studio.sql</strong> in its SQL Editor.</li><li>Add project URL, publishable key and secret key to Netlify environment variables.</li><li>Create your invited Supabase Auth account and make it the owner.</li><li>Import the starter film reviews with <strong>npm run studio:seed</strong>.</li></ol><div class="actions" style="margin-top:20px"><button class="btn" data-action="demo">Explore read-only preview →</button><a class="btn secondary" href="/">Public site ↗</a></div><div class="callout" style="margin-top:15px">No reviews are published or approved during setup. Secrets must be entered in Netlify, never into the website or chat.</div></div></div>`;
+  el.innerHTML=`<div class="signin-bg"><div class="signin"><div class="mark">✣</div><div class="eyebrow">Backend build ready · Connection required</div><h1>Connect Editorial Studio</h1><p>This release includes the live approval system, but no Supabase project credentials have been supplied yet.</p><ol class="steps"><li>Create a Supabase project.</li><li>Run <strong>supabase/migrations/20261118_editorial_studio.sql</strong> in its SQL Editor.</li><li>Add project URL, publishable key and secret key to Netlify environment variables.</li><li>Create your invited Supabase Auth account and make it the owner.</li><li>Import the starter film reviews with <strong>npm run studio:seed</strong>.</li></ol><div class="actions" style="margin-top:20px"><a class="btn secondary" href="/">Public site ↗</a></div><div class="callout" style="margin-top:15px">No reviews are published or approved during setup. Secrets must be entered in Netlify, never into the website or chat.</div></div></div>`;
 }
 
 function passwordSetupPage(){
@@ -309,11 +301,12 @@ async function finishPassword(e){
  catch(err){note(err.message,'bad')}
 }
 
-async function login(e){e.preventDefault();const submit=e.target.querySelector('button[type=submit]');submit.disabled=true;submit.textContent='Signing in…';try{const result=await api('login',{email:document.getElementById('loginEmail').value,password:document.getElementById('loginPassword').value},'POST',false);setSession(result);S.demo=false;await bootstrap();}catch(err){loginPage(err.message)}finally{if(submit.isConnected){submit.disabled=false;submit.textContent='Sign in securely →'}}}
+async function login(e){e.preventDefault();const submit=e.target.querySelector('button[type=submit]');submit.disabled=true;submit.textContent='Signing in…';try{const result=await api('login',{email:document.getElementById('loginEmail').value,password:document.getElementById('loginPassword').value},'POST',false);setSession(result);await bootstrap();}catch(err){loginPage(err.message)}finally{if(submit.isConnected){submit.disabled=false;submit.textContent='Sign in securely →'}}}
 async function reloadAfterUpdate(id){await bootstrap();await openFilm(id);note('Changes saved securely.','good')}
 async function post(action,data){return api(action,data,'POST')}
 function saveFile(filename,value){const blob=new Blob([JSON.stringify(value,null,2)],{type:'application/json'});const a=document.createElement('a');const url=URL.createObjectURL(blob);a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000)}
 async function handle(action,node){
+  if(action!=='forgot-password'&&(!S.member||!S.token)){loginPage();return;}
   if(action==='save-badge'){
     const selected=S.selected;
     const field=document.getElementById('verificationLevel');
@@ -337,11 +330,10 @@ async function handle(action,node){
     S.notice={text:'If the account exists, a reset link has been sent to the email address.',kind:'info'};
     loginPage();return;
   }
-  if(action==='demo'){S.demo=true;S.tab='overview';S.metric=null;S.notice=null;await bootstrap();return}
-  if(action==='logout'){if(!S.demo&&S.token)await post('logout',{}).catch(()=>{});clearSession();S.demo=false;loginPage();return}
+  if(action==='logout'){if(S.token)await post('logout',{}).catch(()=>{});clearSession();loginPage();return}
   if(action==='curation-refresh'){await loadCuration();return;}
   if(action==='curation-save'){
-    if(S.demo||S.role!=='owner'||!S.curation)throw Error('Owner access required');
+    if(S.role!=='owner'||!S.curation)throw Error('Owner access required');
     const settings={rotation:document.getElementById('curationRotation').value,pins:[...document.querySelectorAll('[data-curation-pin]:checked')].map(n=>n.value)};
     if(settings.pins.length>4)throw Error('Select at most four pinned films');
     for(const k of ['automatic','seasonal','weekly','trending'])settings[k]=document.getElementById('curation-'+k).checked;
@@ -351,12 +343,12 @@ async function handle(action,node){
   if(action==='newsletter-csv'){exportNewsletter();return;}
   if(action==='overview-refresh'){await bootstrap();return;}
   if(action==='nav'){
-    if(S.tab==='review'&&S.selected&&!S.demo){try{if(JSON.stringify(collectDraft())!==JSON.stringify(withLgbtqTheme(S.selected.row.draft))&&!confirm('You have unsaved edits. Leave this review?'))return}catch{}}
+    if(S.tab==='review'&&S.selected){try{if(JSON.stringify(collectDraft())!==JSON.stringify(withLgbtqTheme(S.selected.row.draft))&&!confirm('You have unsaved edits. Leave this review?'))return}catch{}}
     S.tab=node.dataset.tab;S.notice=null;overviewSequence++;if(S.tab==='overview'){await bootstrap();return;}
-    if(S.tab==='analytics'&&!S.demo)S.metric=await api('metrics',{days:S.metricDays});if(S.tab==='curation'){await loadCuration();return;}if(S.tab==='newsletter'){await loadNewsletter();return;}if(S.tab==='suggestions'){await loadSuggestions();return;}render();return;
+    if(S.tab==='analytics')S.metric=await api('metrics',{days:S.metricDays});if(S.tab==='curation'){await loadCuration();return;}if(S.tab==='newsletter'){await loadNewsletter();return;}if(S.tab==='suggestions'){await loadSuggestions();return;}render();return;
   }
   if(action==='lgbtq-init'){
-    if(S.role!=='owner'||S.demo)throw Error('Sign in as the owner to initialize ratings');
+    if(S.role!=='owner')throw Error('Sign in as the owner to initialize ratings');
     if(!confirm('Add the LGBTQ 0–5 field to the existing movie drafts? Existing editorial edits and published versions will be preserved. Affected draft approvals will be reset for re-review.'))return;
     const ids=[...new Set(S.data.reviews.map(r=>r.movie_id))];
     const summary={saved:0,already_present:0,error:0,errors:[]};
@@ -378,7 +370,7 @@ async function handle(action,node){
   if(action==='public-review'){window.open('/#review/'+encodeURIComponent(node.dataset.id),'_blank','noopener');return}
   if(action==='refresh-suggestions'){await loadSuggestions();return}
   if(action==='moderate-approve'||action==='moderate-reject'){
-    if(S.demo||!['owner','editor'].includes(S.role))throw Error('Sign in as an editor');
+    if(!['owner','editor'].includes(S.role))throw Error('Sign in as an editor');
     const id=node.dataset.id;const decision=action==='moderate-approve'?'approved':'rejected';
     const moderator_note=document.getElementById('suggestion-note-'+id)?.value.trim()||'';
     if(decision==='approved'&&!confirm('Approve this reader contribution for public display where the movie appears? It will not change the editorial review.'))return;
@@ -407,7 +399,7 @@ async function handle(action,node){
     return;
   }
   if(action==='add-parallel'){
-    if(S.demo||!['owner','editor'].includes(S.role))throw Error('Editorial access required');
+    if(!['owner','editor'].includes(S.role))throw Error('Editorial access required');
     const draft=collectDraft();draft.biblicalParallels ||= [];draft.biblicalParallels.push({title:'',filmMoment:'',scriptureReference:'',reflection:'',sourceUrl:''});S.selected.workingDraft=draft;render();return;
   }
   if(action==='remove-parallel'){
@@ -420,14 +412,13 @@ async function handle(action,node){
     const r=collectDraft();r.themes.splice(Number(node.dataset.index),1);S.selected.workingDraft=r;render();return;
   }
   if(action==='apply-family-ratings'){
-    if(S.demo||!['owner','editor'].includes(S.role))throw Error('An editor is required');
+    if(!['owner','editor'].includes(S.role))throw Error('An editor is required');
     S.selected.workingDraft=applyFamilyReviewRecommendation(collectDraft());
     render();
     note('Suggested review updates loaded. Review them, then save the draft.','good');
     return;
   }
   if(action==='preview-edits'){editPreview();return}
-  if(S.demo)throw Error('Read-only preview. Connect Supabase and sign in to save or approve.');
   if(action==='save'){const draft=collectDraft();await post('save',{movie_id:S.selected.row.movie_id,revision:S.selected.row.revision,review:draft});await reloadAfterUpdate(S.selected.row.movie_id);return}
   if(action==='approve'){
     const part=node.dataset.part;const label={facts:'factual source and content claims',age:'age suitability',spiritual:'spiritual verdict and interpretation'}[part];
@@ -498,7 +489,7 @@ document.addEventListener('change',async e=>{
  if(e.target.id==='statusFilter')e.target.dispatchEvent(new Event('input',{bubbles:true}));
  if(e.target.id==='issueState'){S.issueFilter=e.target.value;render()}
  if(e.target.id==='issueSearch'){S.filter=e.target.value;render()}
- if(e.target.id==='metricDays'){S.metricDays=Number(e.target.value);if(!S.demo){try{S.metric=await api('metrics',{days:S.metricDays})}catch(err){note(err.message,'bad')}}render()}
+ if(e.target.id==='metricDays'){S.metricDays=Number(e.target.value);try{S.metric=await api('metrics',{days:S.metricDays})}catch(err){note(err.message,'bad')}render()}
 });
 (async function start(){
   try{const config=await api('config',null,'GET',false);S.connected=config.connected;
@@ -517,20 +508,20 @@ document.addEventListener('change',async e=>{
 
 async function loadNewsletter(){
  S.newsletter=null;S.newsletterError='';render();
- if(S.demo||S.role!=='owner')return;
+ if(S.role!=='owner')return;
  try{const data=await api('newsletter');if(S.token&&S.role==='owner'&&S.tab==='newsletter')S.newsletter=data;}
  catch{if(S.token&&S.tab==='newsletter')S.newsletterError='Newsletter data could not be loaded. Try refreshing.';}
  if(S.token&&S.tab==='newsletter')render();
 }
 function exportNewsletter(){
- if(S.demo||S.role!=='owner'||!S.newsletter)return;
+ if(S.role!=='owner'||!S.newsletter)return;
  const cell=v=>{let s=String(v??'');if(/^[=+@\-\t\r\n]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';};
  const csv=[['Email','Status','Interest registered','Brevo contact created'],...S.newsletter.records.map(x=>[x.email,x.status,x.registered_at,x.subscriber_created_at])].map(row=>row.map(cell).join(',')).join('\r\n');
  const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='tol-newsletter.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
 function newsletterView(){
  const head=header('Newsletter','Interest registrations, mailing list membership and campaign performance.',smallBtn('Refresh','newsletter-refresh'));
- if(S.demo||S.role!=='owner')return head+'<div class="box">Sign in as the owner to view private subscriber information.</div>';
+ if(S.role!=='owner')return head+'<div class="box">Sign in as the owner to view private subscriber information.</div>';
  const d=S.newsletter;if(!d)return head+'<div class="box">'+h(S.newsletterError||'Loading newsletter data…')+'</div>';
  const num=v=>v==null?'—':Number(v).toLocaleString();
  const date=v=>v?h(new Date(v).toLocaleDateString()):'—';
@@ -545,7 +536,7 @@ function newsletterView(){
 
 
 async function refreshOverview(){
- if(S.demo||!S.token||S.tab!=='overview')return;
+ if(!S.token||S.tab!=='overview')return;
  const seq=++overviewSequence;
  S.overviewLoading=true;render();
  const [metrics,suggestions]=await Promise.allSettled([api('metrics',{days:7}),suggestionApi('queue')]);
@@ -566,18 +557,18 @@ function commandCenter(){
  const opportunities=movieOpportunities(a,suggestions,S.data.reviews);
  const val=x=>x==null?'—':Number(x).toLocaleString();
  const target=k=>k==='newsletter'?'newsletter':k;
- const status=S.demo?'Preview mode: live audience data unavailable.':S.overviewLoading?'Refreshing live insights…':S.overviewUpdated?'Updated '+new Date(S.overviewUpdated).toLocaleTimeString():'Live insights not loaded.';
- return `<section class="command-center"><div class="command-heading"><div><span class="eyebrow">Live workspace · last 7 UTC days</span><h2>What's happening</h2><p class="note">${h(status)} ${!S.demo&&!S.overviewLoading&&S.overviewUpdated&&(!a||suggestions===null)?'Some sources are unavailable; missing data is not zero.':''}</p></div>${smallBtn('↻ Refresh','overview-refresh',S.demo?'disabled':'')}</div>
+ const status=S.overviewLoading?'Refreshing live insights…':S.overviewUpdated?'Updated '+new Date(S.overviewUpdated).toLocaleTimeString():'Live insights not loaded.';
+ return `<section class="command-center"><div class="command-heading"><div><span class="eyebrow">Live workspace · last 7 UTC days</span><h2>What's happening</h2><p class="note">${h(status)} ${!S.overviewLoading&&S.overviewUpdated&&(!a||suggestions===null)?'Some sources are unavailable; missing data is not zero.':''}</p></div>${smallBtn('↻ Refresh','overview-refresh','')}</div>
  <div class="command-signals">${signals.map(x=>`<div class="command-signal"><div><strong>${h(x.title)}</strong><p>${h(x.detail)}</p></div>${smallBtn('Open','nav',`data-tab="${target(x.kind)}"`)}</div>`).join('')||'<p class="note">No priority signals available yet.</p>'}</div>
  <div class="stats-grid sectiongap">${stat('Newsletter interest',a?.analytics_version===2?val(interest.total):'—','All-time registrations · not subscribers')}${stat('New this week',a?.analytics_version===2?val(interest.added):'—','Interest registrations')}${stat('Movie views',val(t.views),'Last 7 UTC days')}${stat('Ready for review',ready.length,'No open flags in loaded records')}</div>
  <div class="two-col sectiongap"><section class="box"><div class="title-row"><h2>What should we add next?</h2>${smallBtn('Reader suggestions','nav','data-tab="suggestions"')}</div><p class="note">Ranked by repeated no-result searches and pending film requests. Check title, year and existing aliases before adding.</p>${opportunities.map(x=>`<div class="metric-line"><span><strong>${h(x.title)}</strong><br><span class="muted tiny">${x.searches} unsuccessful searches · ${x.requests} reader requests</span></span><span class="chip">Research</span></div>`).join('')||'<p class="note">No qualifying opportunities recorded in available data.</p>'}</section><section class="box"><div class="title-row"><h2>Audience favorites</h2>${smallBtn('Analytics','nav','data-tab="analytics"')}</div>${(a?.top_movies||[]).slice(0,5).map(x=>`<div class="metric-line"><span>${h(x.title||x.movie_id)}</span><strong>${val(x.views)} views</strong></div>`).join('')||'<p class="note">No movie view data available.</p>'}</section></div></section>`;
 }
 
-setInterval(()=>{if(!document.hidden&&S.tab==='overview'&&S.token&&!S.demo&&!S.overviewLoading)void refreshOverview();},60000);
+setInterval(()=>{if(!document.hidden&&S.tab==='overview'&&S.token&&!S.overviewLoading)void refreshOverview();},60000);
 
 async function loadCuration(){
  S.curation=null;S.curationError='';render();
- if(S.demo||S.role!=='owner')return;
+ if(S.role!=='owner')return;
  const token=S.token;
  try{const data=await api('home_curation');if(S.token===token&&S.tab==='curation')S.curation=data;}
  catch(err){if(S.token===token&&S.tab==='curation')S.curationError=err.message;}
@@ -585,7 +576,7 @@ async function loadCuration(){
 }
 function curationView(){
  const top=header('Homepage curation','Manage public movie recommendations, rotation and featured pins.',smallBtn('Refresh','curation-refresh'));
- if(S.demo||S.role!=='owner')return top+'<div class="box">Only the connected Studio owner can change homepage settings.</div>';
+ if(S.role!=='owner')return top+'<div class="box">Only the connected Studio owner can change homepage settings.</div>';
  if(!S.curation)return top+'<div class="box">'+h(S.curationError||'Loading homepage settings…')+'</div>';
  const {settings:s,eligible,trending}=S.curation;
  const labels={automatic:'Automatic rotation',seasonal:'Seasonal recommendations',weekly:'Film of the week',trending:'Trending on TOL'};

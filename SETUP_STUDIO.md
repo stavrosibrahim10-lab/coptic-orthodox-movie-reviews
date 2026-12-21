@@ -10,7 +10,7 @@ On Windows, extract this ZIP completely. Install Node.js **22+** if needed. Open
 node server.js
 ```
 
-Open **http://localhost:3000/studio/** and select **Explore read-only preview**. This displays the real 200-film draft library and the 241 outstanding audit flags. Preview actions cannot save, sign off or publish. Visit **http://localhost:3000/** to see the unchanged public review site and Stage 3 content warnings. Leave the terminal open while using the local website.
+Open **http://localhost:3000/studio/**. The Editorial Studio requires a configured backend and an invited, authenticated account; an offline dashboard preview is no longer available. Visit **http://localhost:3000/** to see the unchanged public review site and Stage 3 content warnings. Leave the terminal open while using the local website.
 
 You no longer need the old single-password `ADMIN_PASSWORD` editor. The old `/api/admin/...` endpoints are disabled in this release.
 
