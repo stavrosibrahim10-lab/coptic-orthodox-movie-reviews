@@ -325,3 +325,13 @@
 .about-credits h3{font-size:16px;color:var(--ink)}
 @media(max-width:800px){.about-foundation,.about-rating-layout{grid-template-columns:1fr;gap:18px}}
 @media(max-width:650px){.about-hero{padding:42px 0 30px}.about-body{padding-top:28px;padding-bottom:36px}.about-section{padding-top:26px;margin-top:26px;scroll-margin-top:88px}.about-verdicts{grid-template-columns:1fr}.about-verdict{padding:15px}.about-table-wrap .rubric th,.about-table-wrap .rubric td{padding:8px 6px;font-size:12px}}
+
+/* Discovery and reviewed-tier refinements */
+.collection-links{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:8px}
+.collection-links a{padding:10px 14px;font-size:13px;white-space:normal}
+.reviewed-tier{background:#e4f1e8;color:#245f43;font-weight:800}
+.translation-links a{color:var(--forest);text-decoration:underline;font-weight:700}
+.hero .theme-verse a{color:inherit}
+#editorial-team{scroll-margin-top:100px}
+.filters .field{flex:1 1 100%;min-width:0}
+@media(max-width:650px){.filters{display:grid;grid-template-columns:1fr}.filters>*{width:100%;min-width:0}.collection-links a{flex:1 1 40%}}
