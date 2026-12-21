@@ -11,7 +11,7 @@ const movieIds = new Map([
   ['the fantastic four first steps|2025', 617126]
 ]);
 const response = (payload, status=200) => new Response(JSON.stringify(payload), {
-  status, headers: {'Content-Type':'application/json; charset=utf-8','Cache-Control':'public, max-age=86400','X-Content-Type-Options':'nosniff'}
+  status, headers: {'Content-Type':'application/json; charset=utf-8','Cache-Control':status!==200?'no-store':payload.posterUrl?'public, max-age=86400, stale-while-revalidate=604800':'public, max-age=300','X-Content-Type-Options':'nosniff'}
 });
 export const config = {path:'/api/poster'};
 export default async function handler(request) {
