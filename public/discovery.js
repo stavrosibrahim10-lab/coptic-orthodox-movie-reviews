@@ -30,8 +30,11 @@ export const warningCategories={
   sexual_content:'Sexual content',language:'Language & blasphemy',violence:'Violence & peril',
   spiritual_material:'Occult / spiritual material',substance_use:'Alcohol, drugs & smoking',moral_themes:'Moral themes'
 };
+export function isHumanReviewed(movie){
+  return movie.reviewType==='published'&&movie.theologicalApproval==='approved'&&movie.contentVerification==='editor_checked'&&movie.editorialStatus==='published';
+}
 export function reviewStatus(movie){
-  if(movie.reviewType==='published'&&movie.theologicalApproval==='approved')return 'Published editorial review';
+  if(isHumanReviewed(movie))return 'Reviewed — human editorial and theological approval complete';
   return movie.verdict?'Provisional assessment — human editorial and theological approval pending':'Research pending — no verdict or age recommendation';
 }
 export function warningFinding(movie,key,evidence){

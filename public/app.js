@@ -3,10 +3,11 @@ import {aboutPage} from './about.js';
 import {withFamilyReading,hasFamilyReading} from './family-readings.js';
 import {isChristmasMovie,withChristmasReading} from './christmas.js';
 import {marvelReviews, marvelEvidenceById} from './marvel-reviews.js';
+import {collectReviewSources,collections,collectionMatches,franchiseMatches,franchises} from './editorial-discovery.js';
 import {badges,verificationLevel} from './verification.js';
 import {newestReleases,showChristmasPromotion} from './home-curation.js';
 import {trackAudience} from "./audience.js";
-import {movieSearchMatches,movieSlug,moviePath,publicSynopsis,reviewStatus,warningCategories,warningFinding,inCollection,guidanceKey,faithPrompts,newsletter,shareLinks} from './discovery.js';
+import {movieSearchMatches,movieSlug,moviePath,publicSynopsis,reviewStatus,isHumanReviewed,warningCategories,warningFinding,inCollection,guidanceKey,faithPrompts,newsletter,shareLinks} from './discovery.js';
 import {catalogFilmKey, marvelCatalog} from './marvel-catalog.js';
 import {scriptureQuotes,scriptureUrl,isCatenaUrl} from './scripture-quotes.js';
 import {applyFamilyReviewRecommendation, supplementalReviews, supplementalContentEvidenceById} from './family-review-ratings.js';
@@ -23,6 +24,7 @@ let currentVerdict='all';
 let currentAge='all';
 let currentGenre='all';
 let currentTheme='all',currentWarning='all',currentCollection='all';
+let currentFranchise='all', currentReviewStatus='all';
 let mobileOpen=false;
 
 const browser=typeof document!=='undefined';
@@ -98,14 +100,14 @@ function renderCover(r,{large=false,priority=false}={}){
 let verificationOverrides={};
 function verificationBadge(movie){
   const level=verificationLevel(movie.id,verificationOverrides);
-  if(level==='none')return '';
+  if(level==='none'||(level==='independent'&&!isHumanReviewed(movie)))return '';
   const description=level==='personal'
     ? 'A reviewer watched the full film.'
-    : 'An independent reviewer checked the supporting evidence.';
+    : 'An evidence-check designation; human editorial approval is indicated separately by Reviewed.';
   const mark=level==='personal'
     ? '<path d="M3 12s3-6 9-6 9 6 9 6-3 6-9 6-9-6-9-6Z"/><circle cx="12" cy="12" r="2.6"/>'
     : '<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>';
-  return `<span class="verification-tag verification-${level}" title="${description}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${mark}</svg>${badges[level]}</span>`;
+  return `<span class="verification-tag verification-${level}" title="${description}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${mark}</svg>${level==='independent'?'Evidence checked':badges[level]}</span>`;
 }
 
 function card(r,showStatus=false,priority=false){
@@ -147,27 +149,27 @@ function christmasReviewDirectory(now=new Date()){
   const movies=allMovies();
   const entries=titles.map(([title,year])=>movies.find(m=>m.title===title&&Number(m.year)===year)).filter(Boolean);
   if(!entries.length)return '';
-  const status=m=>m.reviewType==='published'?'Published review':m.verdict?'Provisional review':'Research pending';
+  const status=m=>isHumanReviewed(m)?'Reviewed':m.verdict?'Provisional review':'Research pending';
   return `<section class="section" aria-labelledby="christmas-directory-title"><div class="container"><div class="section-header"><div><div class="eyebrow">Christmas season</div><h2 id="christmas-directory-title">Christmas film review directory</h2><a class="text-link" href="/#browse/christmas">Browse Christmas movies by age and verdict →</a><p>Explore existing movie pages for the season. Review status is shown below; inclusion is not a recommendation or an assurance that screening is complete.</p></div></div><ul class="film-directory">${entries.map(m=>`<li><a href="${esc(moviePath(m))}">${esc(m.title)} (${esc(m.year)})</a> — ${esc(status(m))}</li>`).join('')}</ul></div></section>`;
 }
 
 function home(now=new Date()){
   const recent=newestReleases(reviewedItems(),now);
-  return `<section class="hero"><div class="hero-inner"><div class="eyebrow">✣ &nbsp; Faithful discernment for the whole family</div><h1>Stories shape us.<br><em>Choose them wisely.</em></h1><p class="hero-lede">The Orthodox Lens is an independent movie review site for families, written from a Coptic Orthodox Christian perspective. Each review helps parents explore a film’s content, reflect on Scripture, and start a conversation after watching.</p><div class="theme-verse"><span class="theme-verse-ref">PHILIPPIANS 4:8</span><span>${esc(scriptureQuotes["Philippians 4:8"])}</span><small><a href="${esc(scriptureUrl("Philippians 4:8"))}" target="_blank" rel="noopener noreferrer">King James Version (KJV)</a></small></div><form class="hero-search" id="heroSearch"><span class="search-ico">⌕</span><input id="heroInput" placeholder="Search movies, genres, and themes..." aria-label="Search movies" autocomplete="off"><button class="btn gold" type="submit">Explore movies →</button></form><div class="hero-note"><span class="dot"></span> Independent guidance for Christian families</div></div></section>
+  return `<section class="hero"><div class="hero-inner"><div class="eyebrow">✣ &nbsp; Faithful discernment for the whole family</div><h1>Stories shape us.<br><em>Choose them wisely.</em></h1><p class="hero-lede">The Orthodox Lens is an independent movie review site for families, written from a Coptic Orthodox Christian perspective. Each review helps parents explore a film’s content, reflect on Scripture, and start a conversation after watching.</p><div class="theme-verse"><span class="theme-verse-ref">PHILIPPIANS 4:8</span><span>${esc(scriptureQuotes["Philippians 4:8"])}</span><small><a href="${esc(scriptureUrl("Philippians 4:8"))}" target="_blank" rel="noopener noreferrer">King James Version (KJV)</a> · <a href="${esc(scriptureUrl("Philippians 4:8",false,"NKJV"))}" target="_blank" rel="noopener noreferrer">Read NKJV</a></small></div><form class="hero-search" id="heroSearch"><span class="search-ico">⌕</span><input id="heroInput" placeholder="Search movies, genres, and themes..." aria-label="Search movies" autocomplete="off"><button class="btn gold" type="submit">Explore movies →</button></form><div class="hero-note"><span class="dot"></span> Independent guidance for Christian families</div></div></section>
   ${curatedSection('Latest releases','Find guidance for recently released movies, newest first.',recent,'New in theaters and streaming',true)}
   ${christmasReviewDirectory(now)}
   ${howToUse()}
   ${summaryStrip()}
   ${guidanceKey()}
   ${faithPrompts()}${newsletter()}
-  <section class="section"><div class="container"><h2>All movie pages</h2><details><summary>Open the full alphabetical movie directory (${allMovies().length})</summary><ul class="film-directory">${[...allMovies()].sort((a,b)=>a.title.localeCompare(b.title)||a.year-b.year).map(m=>`<li><a href="${esc(moviePath(m))}">${esc(m.title)} (${esc(m.year)})</a></li>`).join('')}</ul></details></div></section>
+  <section class="section"><div class="container"><h2>All movie pages</h2><p>Use the searchable directory to narrow by age, verdict, genre, franchise or collection.</p><a class="btn" href="/#browse">Search and filter movies</a><details><summary>Open the full alphabetical movie directory (${allMovies().length})</summary><ul class="film-directory">${[...allMovies()].sort((a,b)=>a.title.localeCompare(b.title)||a.year-b.year).map(m=>`<li><a href="${esc(moviePath(m))}">${esc(m.title)} (${esc(m.year)})</a></li>`).join('')}</ul></details></div></section>
   `;
 }
 
 function browse(){
-  const genres=[...new Set(allMovies().map(x=>(x.genre||'Film').split('·')[0].trim()))].sort();
+  const genres=[...new Set(allMovies().flatMap(x=>(x.genre||'Film').split('·').map(g=>g.trim()).filter(Boolean)))].sort();
   const themes=[...new Set(allMovies().flatMap(r=>(r.themes||[]).filter(t=>t.type==='positive'&&t.score>0).map(t=>t.name)))].sort();
-  return `<section class="page-hero"><div class="container"><div class="eyebrow">Search the catalog</div><h1>Browse movies</h1><p>Find a film by title, age guidance, verdict, genre, or collection.</p></div></section><section class="section"><div class="container"><div class="filters"><input id="searchFilter" aria-label="Search movie catalog" class="field" placeholder="Search title or genre..." value="${esc(currentSearch)}"><select id="verdictFilter" aria-label="Spiritual verdict"><option value="all">All verdicts</option><option value="edifying" ${currentVerdict==='edifying'?'selected':''}>Edifying</option><option value="neutral" ${currentVerdict==='neutral'?'selected':''}>Neutral</option><option value="destructive" ${currentVerdict==='destructive'?'selected':''}>Destructive</option><option value="pending" ${currentVerdict==='pending'?'selected':''}>No verdict</option></select><select id="ageFilter" aria-label="Suggested age"><option value="all">All ages</option>${officialAges.map(a=>`<option value="${esc(a)}" ${currentAge===a?'selected':''}>${esc(a)}</option>`).join('')}</select><select id="genreFilter" aria-label="Genre"><option value="all">All genres</option>${genres.map(g=>`<option value="${esc(g)}" ${currentGenre===g?'selected':''}>${esc(g)}</option>`).join('')}</select><select id="themeFilter" aria-label="Positive theme"><option value="all">All positive themes</option>${themes.map(t=>`<option ${currentTheme===t?'selected':''} value="${esc(t)}">${esc(t)}</option>`).join('')}</select><select id="warningFilter" aria-label="Documented content advisory"><option value="all">All content advisories</option>${Object.entries(warningCategories).map(([k,v])=>`<option ${currentWarning===k?'selected':''} value="${esc(k)}">Contains: ${esc(v)}</option>`).join('')}</select><select id="collectionFilter" aria-label="Collection"><option value="all">All collections</option><option value="family" ${currentCollection==='family'?'selected':''}>Family movie night</option>${showChristmasPromotion()||currentCollection==='christmas'?`<option value="christmas" ${currentCollection==='christmas'?'selected':''}>Christmas movies</option>`:''}</select></div><p class="muted">Advisory filters show documented findings, not proof of absence. Collections include provisional assessments.</p><div id="filteredResults" aria-live="polite"></div></div></section>`;
+  return `<section class="page-hero"><div class="container"><div class="eyebrow">Search the catalog</div><h1>Browse movies</h1><p>Find a film by title, age guidance, verdict, genre, or collection.</p></div></section><section class="section"><div class="container"><div class="collection-links" aria-label="Curated collections">${Object.entries(collections).filter(([key])=>key!=='christmas'||showChristmasPromotion()||currentCollection==='christmas').map(([key,label])=>`<a class="small-btn" href="/#browse/${key}">${esc(label)}</a>`).join('')}</div><div class="filters"><input id="searchFilter" aria-label="Search movie catalog" class="field" placeholder="Search title or genre..." value="${esc(currentSearch)}"><select id="verdictFilter" aria-label="Spiritual verdict"><option value="all">All verdicts</option><option value="edifying" ${currentVerdict==='edifying'?'selected':''}>Edifying</option><option value="neutral" ${currentVerdict==='neutral'?'selected':''}>Neutral</option><option value="destructive" ${currentVerdict==='destructive'?'selected':''}>Destructive</option><option value="pending" ${currentVerdict==='pending'?'selected':''}>No verdict</option></select><select id="ageFilter" aria-label="Suggested age"><option value="all">All ages</option>${officialAges.map(a=>`<option value="${esc(a)}" ${currentAge===a?'selected':''}>${esc(a)}</option>`).join('')}</select><select id="genreFilter" aria-label="Genre"><option value="all">All genres</option>${genres.map(g=>`<option value="${esc(g)}" ${currentGenre===g?'selected':''}>${esc(g)}</option>`).join('')}</select><select id="themeFilter" aria-label="Positive theme"><option value="all">All positive themes</option>${themes.map(t=>`<option ${currentTheme===t?'selected':''} value="${esc(t)}">${esc(t)}</option>`).join('')}</select><select id="warningFilter" aria-label="Documented content advisory"><option value="all">All content advisories</option>${Object.entries(warningCategories).map(([k,v])=>`<option ${currentWarning===k?'selected':''} value="${esc(k)}">Contains: ${esc(v)}</option>`).join('')}</select><select id="franchiseFilter" aria-label="Franchise or studio"><option value="all">All franchises / studios</option>${Object.entries(franchises).map(([key,label])=>`<option value="${key}" ${currentFranchise===key?'selected':''}>${esc(label)}</option>`).join('')}</select><select id="reviewFilter" aria-label="Editorial status"><option value="all">All review statuses</option><option value="reviewed" ${currentReviewStatus==='reviewed'?'selected':''}>Reviewed</option><option value="provisional" ${currentReviewStatus==='provisional'?'selected':''}>Provisional</option></select><select id="collectionFilter" aria-label="Collection"><option value="all">All collections</option>${Object.entries(collections).filter(([key])=>key!=='christmas'||showChristmasPromotion()||currentCollection==='christmas').map(([key,label])=>`<option value="${key}" ${currentCollection===key?'selected':''}>${esc(label)}</option>`).join('')}</select><button type="button" class="small-btn" id="resetFilters">Clear filters</button></div><p class="muted">Advisory filters show documented findings, not proof of absence. Collections include provisional assessments. Saints &amp; biblical lives currently focuses on biblical figures; dedicated saint biographies will be added as reviewed.</p><div id="filteredResults" aria-live="polite"></div></div></section>`;
 }
 
 function matchesFilters(r){
@@ -175,14 +177,17 @@ function matchesFilters(r){
   const hay=`${isChristmasMovie(r)?'Christmas ':''}${r.title} ${alternateTitle} ${r.genre||''} ${r.synopsis||''} ${(r.themes||[]).map(t=>t.name).join(' ')} ${marvelKeys.has(filmKey(r))?'Marvel':''}`.toLowerCase();
   const genre=((r.genre||'Film').split('·')[0]||'Film').trim();
   const isMarvel=marvelKeys.has(filmKey(r));
-  if(currentCollection==='christmas'?!isChristmasMovie(r):!inCollection(r,currentCollection))return false;
+  if(!collectionMatches(r,currentCollection,isChristmasMovie))return false;
+  if(!franchiseMatches(r,currentFranchise,isMarvel))return false;
+  if(currentReviewStatus==='reviewed'&&!isHumanReviewed(r))return false;
+  if(currentReviewStatus==='provisional'&&(!r.verdict||isHumanReviewed(r)))return false;
   if(currentTheme!=='all'&&!(r.themes||[]).some(t=>t.name===currentTheme&&t.type==='positive'&&t.score>0))return false;
   if(currentWarning!=='all'&&!warningFinding(r,currentWarning,marvelEvidenceById[r.contentEvidenceId||r.id]||supplementalContentEvidenceById[r.contentEvidenceId||r.id]||contentEvidenceById[r.contentEvidenceId||r.id]))return false;
   if(currentSearch && !movieSearchMatches(hay,currentSearch)) return false;
   if(currentVerdict==='pending' && r.verdict) return false;
   if(currentVerdict!=='all' && currentVerdict!=='pending' && r.verdict!==currentVerdict) return false;
   if(currentAge!=='all' && (r.age||'')!==currentAge) return false;
-  if(currentGenre==='Marvel' ? !isMarvel : currentGenre!=='all' && genre!==currentGenre) return false;
+  if(currentGenre==='Marvel' ? !isMarvel : currentGenre!=='all' && !(r.genre||'Film').split('·').map(g=>g.trim()).includes(currentGenre)) return false;
   return true;
 }
 
@@ -193,7 +198,7 @@ function drawFiltered(){
   // Keep existing card nodes (and their already loaded images) during filtering.
   const existing=new Map([...target.querySelectorAll('.movie-card')].map(el=>[el.getAttribute('href'),el]));
   const template=document.createElement('template');
-  template.innerHTML=`<div class="result-count">Showing ${items.length} of ${movies.length} movie pages</div>${items.length?`<div class="movie-grid">${items.map(r=>card(r)).join('')}</div>`:`<div class="nothing"><h3>No movies matched your filters</h3><p>Try removing a filter or searching with fewer keywords.</p></div>`}`;
+  template.innerHTML=`<div class="result-count">Showing ${items.length} of ${movies.length} movie pages</div>${items.length?`<div class="movie-grid">${items.map(r=>card(r,true)).join('')}</div>`:`<div class="nothing"><h3>No movies matched your filters</h3><p>Try removing a filter or searching with fewer keywords.</p></div>`}`;
   for(const el of template.content.querySelectorAll('.movie-card')){
     const previous=existing.get(el.getAttribute('href'));
     if(previous)el.replaceWith(previous);
@@ -317,7 +322,7 @@ function reviewBanner(r){
   return `<div class="paper-panel"><div class="review-banner">${renderCover(r,{large:true})}<div class="review-banner-info">
     <div class="review-title-row"><h1>${esc(r.title)}</h1>${shareLinks(r)}</div>
     <p class="meta">${metadata.map(esc).join(' · ')} ${verificationBadge(r)}</p>
-    ${r.verdict?`<div class="review-badges">${pill(r.verdict)}${r.age?`<span class="tag">Suggested age: ${esc(r.age)}</span>`:''}</div>`:`<p class="review-status">${esc(reviewStatus(r))}</p>`}
+    ${r.verdict?`<div class="review-badges">${isHumanReviewed(r)?'<span class="tag reviewed-tier">Reviewed</span>':''}${pill(r.verdict)}${r.age?`<span class="tag">Suggested age: ${esc(r.age)}</span>`:''}</div>`:`<p class="review-status">${esc(reviewStatus(r))}</p>`}
     ${synopsis?`<p class="movie-synopsis">${esc(synopsis)}</p>`:''}
   </div></div>${r.verdict ? themeRatingPreview(r) : ''}</div>`;
 }
@@ -348,10 +353,11 @@ const patristicQuotes = {
 };
 
 function scriptureQuotation(reference){
+  const translations=reference?`<p class="translation-links">Read in: <a href="${esc(scriptureUrl(reference))}" target="_blank" rel="noopener noreferrer">KJV</a> · <a href="${esc(scriptureUrl(reference,false,'NKJV'))}" target="_blank" rel="noopener noreferrer">NKJV</a></p>`:'';
   const text=scriptureQuotes[reference?.replaceAll('–','-')];
-  if(!text)return reference?`<p><a class="text-link" href="${esc(scriptureUrl(reference))}" target="_blank" rel="noopener noreferrer">Read ${esc(reference)} (KJV)</a></p>`:'';
+  if(!text)return translations;
   const quote=`<blockquote><p>${esc(text)}</p><cite>King James Version (KJV)</cite></blockquote>`;
-  return text.length>700?`<details><summary>Read ${esc(reference)}</summary>${quote}</details>`:quote;
+  return (text.length>700?`<details><summary>Read ${esc(reference)}</summary>${quote}</details>`:quote)+translations;
 }
 
 function faithReferences(r){
@@ -363,7 +369,7 @@ function faithReferences(r){
   const patristicUrl=verifiedCatenaSources[patristicKey] || (patristicKey==='ccel.org/ccel/athanasius/incarnation/incarnation.iv.html'
     ?'https://ccel.org/ccel/athanasius/incarnation/formats/On_the_Incarnation.pdf':fathers?.url);
   return `${verse?`<div class="faith-panel"><div class="eyebrow">Guiding Scripture</div><h3><a href="${esc(scriptureUrl(verse.reference))}" target="_blank" rel="noopener noreferrer">${esc(verse.reference)}</a></h3>${scriptureQuotation(verse.reference)}<p>${esc(verse.connection||'Read this passage in context and consider how it relates to the film.')}</p></div>`:''}
-  ${fathers && (patristicQuote||fathers.text)?`<div class="faith-panel patristic"><div class="eyebrow">Wisdom from the Church Fathers</div><h3>${esc(fathers.author)}</h3>${patristicQuote?`<blockquote><p>${esc(patristicQuote)}</p></blockquote>`:`<p>${esc(fathers.text)} <small>(Editorial paraphrase)</small></p>`}<cite><a href="${esc(patristicUrl)}" rel="noopener noreferrer" target="_blank">${esc(fathers.work)}${fathers.section?' ('+esc(fathers.section)+')':''}</a></cite>${verse?.reference?`<p><a class="text-link" href="${esc(scriptureUrl(verse.reference,true))}" target="_blank" rel="noopener noreferrer">Explore related Church Fathers commentary on Catena</a></p>`:''}</div>`:''}`;
+  ${fathers && (patristicQuote||fathers.text)?`<div class="faith-panel patristic"><div class="eyebrow">Wisdom from the Church Fathers</div>${(r.contentEvidenceId||r.id)==='batch1-2019-klaus'&&fathers.work==='Homily 49 on Matthew'?'<p class="muted"><strong>Thematic connection:</strong> This homily discusses shared charity in Matthew 14:13–21, not secret almsgiving in Matthew 6:3–4.</p>':'<p class="muted">Patristic reflection on a related theme; consult the cited work in its own context.</p>'}<h3>${esc(fathers.author)}</h3>${patristicQuote?`<blockquote><p>${esc(patristicQuote)}</p></blockquote>`:`<p>${esc(fathers.text)} <small>(Editorial paraphrase)</small></p>`}<cite><a href="${esc(patristicUrl)}" rel="noopener noreferrer" target="_blank">${esc(fathers.work)}${fathers.section?' ('+esc(fathers.section)+')':''}</a></cite>${verse?.reference?`<p><a class="text-link" href="${esc(scriptureUrl(verse.reference,true))}" target="_blank" rel="noopener noreferrer">Explore related Church Fathers commentary on Catena</a></p>`:''}</div>`:''}`;
 }
 
 function renderContentEvidence(r){
@@ -449,13 +455,14 @@ function suggestionPage(preselectedId=''){
 }
 
 function reviewSources(r){
-  const links=(r.sources||[]).filter(source=>/^https:\/\//i.test(source?.url||''));
+  const record=marvelEvidenceById[r.contentEvidenceId||r.id]||supplementalContentEvidenceById[r.contentEvidenceId||r.id]||contentEvidenceById[r.contentEvidenceId||r.id];
+  const links=collectReviewSources(r,record,getFamilyAdvisories(r),faithReferences(r),renderBiblicalParallels(r));
   return `<section id="review-sources" class="paper-panel detail-section review-target" tabindex="-1">
     <h2>Sources</h2>
     ${r.verdict?`<p class="review-status source-review-status">${esc(reviewStatus(r))}</p>`:''}
     ${links.length?`<ul class="source-list">${links.map(source=>
       `<li><a href="${esc(source.url)}" rel="noopener noreferrer" target="_blank">${esc(source.label||source.url)}</a></li>`).join('')}</ul>`:''}
-    ${researchLinksBlock(r)}
+    ${r.verdict?'':'<h3>Research starting points</h3>'}${r.verdict?'':researchLinksBlock(r)}
   </section>`;
 }
 
@@ -667,9 +674,10 @@ function wire(){
   }
   document.getElementById('heroSearch')?.addEventListener('submit',e=>{e.preventDefault();currentSearch=document.getElementById('heroInput').value;if(location.hash==='#browse')render();else location.hash='#browse';const q=currentSearch.trim();if(q.length>=2&&q.length<=60)trackPublicEvent({kind:'search',query_term:q,result_count:allMovies().filter(matchesFilters).length});});
   if(document.getElementById('filteredResults')){
-    for(const [id,setter] of [['searchFilter',v=>currentSearch=v],['verdictFilter',v=>currentVerdict=v],['ageFilter',v=>currentAge=v],['genreFilter',v=>currentGenre=v],['themeFilter',v=>currentTheme=v],['warningFilter',v=>currentWarning=v],['collectionFilter',v=>currentCollection=v]]){
+    for(const [id,setter] of [['searchFilter',v=>currentSearch=v],['verdictFilter',v=>currentVerdict=v],['ageFilter',v=>currentAge=v],['genreFilter',v=>currentGenre=v],['themeFilter',v=>currentTheme=v],['warningFilter',v=>currentWarning=v],['collectionFilter',v=>currentCollection=v],['franchiseFilter',v=>currentFranchise=v],['reviewFilter',v=>currentReviewStatus=v]]){
       document.getElementById(id).addEventListener(id==='searchFilter'?'input':'change',e=>{setter(e.target.value);drawFiltered();});
     }
+    document.getElementById('resetFilters')?.addEventListener('click',()=>{currentSearch='';currentVerdict=currentAge=currentGenre=currentTheme=currentWarning=currentCollection=currentFranchise=currentReviewStatus='all';if(location.hash==='#browse')render();else location.hash='#browse';});
     drawFiltered();
   }
   // Public app has no editing capability. The dedicated Studio is in /studio/.
@@ -720,12 +728,13 @@ function render(){
   const routeMovie=slug?allMovies().find(m=>movieSlug(m)===slug):null;
   let route=location.hash.slice(1)||(slug?(routeMovie?'review/'+routeMovie.id:'review/not-found'):'home');
   try{route=decodeURIComponent(route)}catch{route='review/not-found'}
-  if(route.startsWith('browse/'))currentCollection=['family','christmas'].includes(route.slice(7))?route.slice(7):'all';
+  if(route==='browse/collections')currentCollection='all';
+  else if(route.startsWith('browse/'))currentCollection=Object.hasOwn(collections,route.slice(7))?route.slice(7):'all';
   else if(route==='browse')currentCollection='all';
   const hash=route==='method'?'about/approach':route;
   if(hash==='admin'){location.replace('/studio/');return;}
   if(slug&&!routeMovie&&!location.hash&&app.querySelector('.review-back')){wire();loadPosters();return;}
-  app.innerHTML=hash==='home'?home():(hash==='browse'||hash.startsWith('browse/'))?browse():(hash==='about'||hash==='about/approach')?about():hash==='suggest'?suggestionPage():hash.startsWith('suggest/')?suggestionPage(hash.slice(8)):hash.startsWith('review/')?detail(hash.slice(7)):home();
+  app.innerHTML=hash==='home'?home():(hash==='browse'||hash.startsWith('browse/'))?browse():(hash==='about'||hash==='about/approach')?about():hash==='about/team'?about():hash==='suggest'?suggestionPage():hash.startsWith('suggest/')?suggestionPage(hash.slice(8)):hash.startsWith('review/')?detail(hash.slice(7)):home();
   const routeChanged=lastTrackedRoute!==hash;
   if(routeChanged){
     lastTrackedRoute=hash;
@@ -739,6 +748,7 @@ function render(){
   wire();
   loadPosters();
   if(hash==='about/approach') document.getElementById('review-approach').scrollIntoView();
+  else if(hash==='about/team') document.getElementById('editorial-team').scrollIntoView();
   else window.scrollTo(0,0);
 }
 
@@ -751,10 +761,10 @@ document.getElementById('mobileNav').onclick=()=>{
     nav=document.createElement('div');
     nav.id='mobileMenu';
     nav.className='mobile-menu';
-    nav.innerHTML='<a href="/#home">Home</a><a href="/#browse">Browse movies</a><a href="/#about">About</a><a href="/#suggest">Reader Suggestions</a><a href="/wrapped/2026/" data-wrapped-nav>✦ 2026 Wrapped</a>';
+    nav.innerHTML='<a href="/#home">Home</a><a href="/#browse">Browse movies</a><a href="/#about">About</a><a href="/#suggest">Reader Suggestions</a><a href="/#browse/collections">Collections</a>';
     document.querySelector('.nav').append(nav);
   }
-  if(Date.now()>=Date.UTC(2027,0,16))nav.querySelectorAll('[data-wrapped-nav]').forEach(el=>el.remove());
+  
   nav.style.display=mobileOpen?'flex':'none';
 };
 
