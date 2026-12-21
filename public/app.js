@@ -1,3 +1,4 @@
+import {createPosterCache} from './poster-cache.js';
 import {aboutPage} from './about.js';
 import {withFamilyReading,hasFamilyReading} from './family-readings.js';
 import {isChristmasMovie,withChristmasReading} from './christmas.js';
@@ -35,7 +36,11 @@ const pill=(v)=>`<span class="pill ${esc(v||'pending')}">${icon(v)} ${esc(verdic
 const routeLink=moviePath;
 const reviewAliases=new Map([['catalog-2025-theminecraftmovie','film-minecraft-movie']]);
 const coverClass=(r,i=0)=>r.posterClass||`p${(i%6)+1}`;
-const posterLookups=new Map();
+let posterStorage;
+if(browser){try{posterStorage=window.localStorage}catch{}}
+const posterCache=createPosterCache({storage:posterStorage});
+let posterObserver;
+const loadingPosters=new WeakSet();
 const officialAges=['All Ages','7+','10+','13+','16+','18+','Not Recommended'];
 
 function sourceSearchLinks(r){
@@ -78,14 +83,14 @@ function allMovies(){
 
 function pendingCount(){return normalizedCatalog().filter(c=>!reviewedItems().some(r=>filmKey(r)===filmKey(c))).length;}
 
-function renderCover(r,{large=false}={}){
+function renderCover(r,{large=false,priority=false}={}){
   const sizeClass=large?' large':'';
   const cls=coverClass(r);
   const genre=((r.genre||'Film').split('·')[0]||'Film').trim();
   const statusBadge=r.verdict?verdictLabel(r.verdict):'';
-  const imageUrl=r.posterUrl||((typeof posterManifest!=='undefined')?posterManifest[`${r.title}|${r.year}`]:null);
+  const imageUrl=r.posterUrl||((typeof posterManifest!=='undefined')?posterManifest[`${r.title}|${r.year}`]:null)||posterCache.get(r.title,r.year);
   return `<div data-poster-title="${esc(r.title)}" data-poster-year="${esc(r.year)}" class="poster ${cls}${sizeClass}${imageUrl?' poster-image':''}">
-    ${imageUrl?`<img loading="lazy" decoding="async" src="${esc(imageUrl)}" alt="${esc(r.title)} published movie poster" onerror="this.parentNode.classList.remove('poster-image');this.remove()">`: ''}
+    ${imageUrl?`<img loading="${priority||large?'eager':'lazy'}" ${priority||large?'fetchpriority="high"':''} decoding="async" referrerpolicy="no-referrer" src="${esc(imageUrl)}" alt="${esc(r.title)} published movie poster" onerror="this.parentNode.classList.remove('poster-image');this.remove()">`: ''}
     <div class="poster-meta"><small>${esc(r.year||'')}</small><span>${esc(r.title)}</span><em>${esc(genre)}${statusBadge?' · '+esc(statusBadge):''}</em></div>
   </div>`;
 }
@@ -103,10 +108,10 @@ function verificationBadge(movie){
   return `<span class="verification-tag verification-${level}" title="${description}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${mark}</svg>${badges[level]}</span>`;
 }
 
-function card(r,showStatus=false){
+function card(r,showStatus=false,priority=false){
   const reviewed=!!r.verdict;
   return `<a class="movie-card" href="${routeLink(r)}">
-    ${renderCover(r)}
+    ${renderCover(r,{priority})}
     <div class="movie-card-body">
       ${reviewed?'<div class="card-topline">'+pill(r.verdict)+(r.age?'<span class="age-chip">'+esc(r.age)+'</span>':'')+'</div>':''}
       <h3>${esc(r.title)}</h3>${showStatus===true?`<p class="review-status">${esc(reviewStatus(r))}</p>`:''}
@@ -117,7 +122,7 @@ function card(r,showStatus=false){
 
 function curatedSection(title,description,movies,eyebrow='Discover more',showStatus=false){
  if(!movies.length)return '';
- return `<section class="section"><div class="container"><div class="section-header"><div><div class="eyebrow">${esc(eyebrow)}</div><h2>${esc(title)}</h2><p>${esc(description)}</p></div><a href="/#browse" class="text-link">Browse movies →</a></div><div class="movie-grid">${movies.map(movie=>card(movie,showStatus)).join('')}</div></div></section>`;
+ return `<section class="section"><div class="container"><div class="section-header"><div><div class="eyebrow">${esc(eyebrow)}</div><h2>${esc(title)}</h2><p>${esc(description)}</p></div><a href="/#browse" class="text-link">Browse movies →</a></div><div class="movie-grid">${movies.map(movie=>card(movie,showStatus,showStatus)).join('')}</div></div></section>`;
 }
 
 function summaryStrip(){
@@ -183,8 +188,18 @@ function matchesFilters(r){
 
 function drawFiltered(){
   const target=document.getElementById('filteredResults'); if(!target) return;
-  const items=allMovies().filter(matchesFilters).sort((a,b)=>Number(b.year)-Number(a.year)||a.title.localeCompare(b.title));
-  target.innerHTML=`<div class="result-count">Showing ${items.length} of ${allMovies().length} movie pages</div>${items.length?`<div class="movie-grid">${items.map(card).join('')}</div>`:`<div class="nothing"><h3>No movies matched your filters</h3><p>Try removing a filter or searching with fewer keywords.</p></div>`}`;
+  const movies=allMovies();
+  const items=movies.filter(matchesFilters).sort((a,b)=>Number(b.year)-Number(a.year)||a.title.localeCompare(b.title));
+  // Keep existing card nodes (and their already loaded images) during filtering.
+  const existing=new Map([...target.querySelectorAll('.movie-card')].map(el=>[el.getAttribute('href'),el]));
+  const template=document.createElement('template');
+  template.innerHTML=`<div class="result-count">Showing ${items.length} of ${movies.length} movie pages</div>${items.length?`<div class="movie-grid">${items.map(r=>card(r)).join('')}</div>`:`<div class="nothing"><h3>No movies matched your filters</h3><p>Try removing a filter or searching with fewer keywords.</p></div>`}`;
+  for(const el of template.content.querySelectorAll('.movie-card')){
+    const previous=existing.get(el.getAttribute('href'));
+    if(previous)el.replaceWith(previous);
+  }
+  target.replaceChildren(template.content);
+  loadPosters();
 }
 
 const advisoryTypesByTheme = new Map([
@@ -650,7 +665,7 @@ function wire(){
     suggestionForm.addEventListener('submit',sendSuggestion);
     configureFields();
   }
-  document.getElementById('heroSearch')?.addEventListener('submit',e=>{e.preventDefault();currentSearch=document.getElementById('heroInput').value;location.hash='#browse';if(location.hash==='#browse') render();const q=currentSearch.trim();if(q.length>=2&&q.length<=60)trackPublicEvent({kind:'search',query_term:q,result_count:allMovies().filter(matchesFilters).length});});
+  document.getElementById('heroSearch')?.addEventListener('submit',e=>{e.preventDefault();currentSearch=document.getElementById('heroInput').value;if(location.hash==='#browse')render();else location.hash='#browse';const q=currentSearch.trim();if(q.length>=2&&q.length<=60)trackPublicEvent({kind:'search',query_term:q,result_count:allMovies().filter(matchesFilters).length});});
   if(document.getElementById('filteredResults')){
     for(const [id,setter] of [['searchFilter',v=>currentSearch=v],['verdictFilter',v=>currentVerdict=v],['ageFilter',v=>currentAge=v],['genreFilter',v=>currentGenre=v],['themeFilter',v=>currentTheme=v],['warningFilter',v=>currentWarning=v],['collectionFilter',v=>currentCollection=v]]){
       document.getElementById(id).addEventListener(id==='searchFilter'?'input':'change',e=>{setter(e.target.value);drawFiltered();});
@@ -671,25 +686,32 @@ function wire(){
 }
 
 function loadPosters(){
-  if(location.protocol==='file:') return;
-  const elems=Array.from(document.querySelectorAll('.poster[data-poster-title]:not(.poster-image)'));
-  if(!('IntersectionObserver' in window))return;
-  const observer=new IntersectionObserver(entries=>{
-    for(const entry of entries){
-      if(!entry.isIntersecting) continue;
+  if(location.protocol==='file:')return;
+  posterObserver?.disconnect();
+  const elems=Array.from(app.querySelectorAll('.poster[data-poster-title]:not(.poster-image)'));
+  function resolve(el){
+    if(loadingPosters.has(el)||el.classList.contains('poster-image'))return;
+    loadingPosters.add(el);
+    const {posterTitle:title,posterYear:year}=el.dataset;
+    posterCache.lookup(title,year).then(url=>{
+      if(!url||!el.isConnected||el.classList.contains('poster-image')){loadingPosters.delete(el);return;}
+      const img=document.createElement('img');
+      img.decoding='async';img.alt=title+' movie poster';img.referrerPolicy='no-referrer';
+      // Keep the branded cover until the real image is ready to paint.
+      img.hidden=true;
+      img.onload=()=>{loadingPosters.delete(el);el.classList.add('poster-image');img.hidden=false;};
+      img.onerror=()=>{loadingPosters.delete(el);img.remove();el.classList.remove('poster-image');};
+      el.prepend(img);img.src=url;
+    }).catch(()=>loadingPosters.delete(el));
+  }
+  if(!('IntersectionObserver' in window)){elems.forEach(resolve);return;}
+  posterObserver=new IntersectionObserver((entries,observer)=>{
+    for(const entry of entries)if(entry.isIntersecting){
       observer.unobserve(entry.target);
-      const el=entry.target,title=el.dataset.posterTitle,year=el.dataset.posterYear;
-      const key=title.toLowerCase()+'|'+year;
-      if(!posterLookups.has(key))posterLookups.set(key,fetch('/api/poster?title='+encodeURIComponent(title)+'&year='+encodeURIComponent(year)).then(r=>r.ok?r.json():{}).catch(()=>({})));
-      posterLookups.get(key).then(data=>{
-        if(!data.posterUrl||!el.isConnected) return;
-        const img=document.createElement('img');img.loading='lazy';img.decoding='async';img.alt=title+' movie poster';img.referrerPolicy='no-referrer';
-        img.onerror=()=>{img.remove();el.classList.remove('poster-image')};
-        img.src=data.posterUrl;el.classList.add('poster-image');el.prepend(img);
-      });
+      resolve(entry.target);
     }
-  },{rootMargin:'350px'});
-  elems.forEach(el=>observer.observe(el));
+  },{rootMargin:'700px'});
+  elems.forEach(el=>posterObserver.observe(el));
 }
 
 function render(){

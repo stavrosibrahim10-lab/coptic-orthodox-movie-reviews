@@ -76,3 +76,9 @@ test('homepage displays exactly four movie cards in newest release order',()=>{
  assert.match(html,/Latest releases/);
  assert.match(html,/Browse movies/);
 });
+
+test('homepage release posters are present in server-rendered HTML with eager loading',()=>{
+ const html=home(new Date('2026-12-20T18:00Z'));
+ const images=[...html.matchAll(/<img loading="eager" fetchpriority="high"[^>]*src="https:\/\/image\.tmdb\.org\/t\/p\/w500\/[^"]+"/g)];
+ assert.equal(images.length,4);
+});
