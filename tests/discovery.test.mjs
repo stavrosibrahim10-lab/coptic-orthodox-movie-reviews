@@ -8,7 +8,8 @@ test('movie URLs disambiguate remakes and normalize titles',()=>{
 test('review status never implies unconfirmed approval',()=>{
   assert.match(reviewStatus({verdict:'edifying'}),/pending/i);
   assert.match(reviewStatus({}),/research pending/i);
-  assert.match(reviewStatus({reviewType:'published',theologicalApproval:'approved',verdict:'edifying'}),/published/i);
+  assert.match(reviewStatus({reviewType:'published',theologicalApproval:'approved',verdict:'edifying'}),/pending/i);
+  assert.match(reviewStatus({reviewType:'published',theologicalApproval:'approved',contentVerification:'editor_checked',editorialStatus:'published',verdict:'edifying'}),/^Reviewed/);
 });
 test('collections require an edifying verdict and suitable themes',()=>{
   assert.equal(inCollection({verdict:'edifying',age:'7+'},'family'),true);
