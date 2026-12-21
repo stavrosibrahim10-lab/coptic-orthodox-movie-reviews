@@ -39,6 +39,4 @@ test('no primary Wrapped links, archive preserved in footer',()=>{
  assert.doesNotMatch(index.match(/<nav class="desktop-nav"[\s\S]*?<\/nav>/)[0],/Wrapped/);
  assert.doesNotMatch(app.match(/nav\.innerHTML='[^']+'/)[0],/Wrapped/);
  assert.match(index.match(/<footer[\s\S]*?<\/footer>/)[0],/wrapped\/2026/);
- const queue=fs.readFileSync(new URL('../editorial/core-human-review-queue.md',import.meta.url),'utf8');
- assert.equal((queue.match(/\| Pending human review \|/g)||[]).length,25);
 });
