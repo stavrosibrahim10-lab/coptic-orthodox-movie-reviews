@@ -25,7 +25,7 @@ test('each Marvel film has one complete public review and the correct verificati
     assert.ok(review.verdict && review.age && review.reflection && review.questions.length,film.id);
     const html=reviewedDetail(review);
     assert.match(html,/Content findings/);
-    assert.equal(html.split('verification-tag').length-1,verificationLevel(film.id)==='none'?0:1,film.id);
+    assert.equal(html.split('verification-tag').length-1,verificationLevel(film.id)==='personal'?1:0,film.id);
     assert.doesNotMatch(html,/Research pending|\[object Object\]|\bundefined\b/);
   }
 });
