@@ -1,0 +1,2460 @@
+{
+  "edition": 2027,
+  "period_start": "2026-12-02T05:00:00.000Z",
+  "as_of": "2026-12-23",
+  "merged_pull_requests": [
+    {
+      "number": 49,
+      "title": "Add temporary 2026 Wrapped navigation and shareable retrospective",
+      "merged_at": "2026-12-03T03:23:48Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/49",
+      "merge_commit": "aff8eb4bdc301d28c58ddb0e2bfa2346b7e5921e"
+    },
+    {
+      "number": 50,
+      "title": "Track annual Wrapped views in Editorial Studio analytics",
+      "merged_at": "2026-12-03T03:29:12Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/50",
+      "merge_commit": "1cce1ea9397749cf4771cb5619af6f520d4dcfae"
+    },
+    {
+      "number": 51,
+      "title": "Automate annual Wrapped evidence and December 2 draft preparation",
+      "merged_at": "2026-12-03T03:31:58Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/51",
+      "merge_commit": "6bfe1b4f8791b18ced9bbd6439c30224be8a5ce8"
+    },
+    {
+      "number": 52,
+      "title": "Fix missing Wrapped analytics in production branch",
+      "merged_at": "2026-12-03T03:44:08Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/52",
+      "merge_commit": "d5cf0545d2e21d2032ec991c9f1423a0990cc85e"
+    },
+    {
+      "number": 53,
+      "title": "Restore KJV Scripture and preserve exact Catena Church Fathers quotations",
+      "merged_at": "2026-12-03T13:33:16Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/53",
+      "merge_commit": "138232f770b5dbc1ec872f74fbacc7f0021c5d08"
+    },
+    {
+      "number": 54,
+      "title": "Dynamic homepage curation — approved reviews and seasonal rotation",
+      "merged_at": "2026-12-04T20:18:55Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/54",
+      "merge_commit": "66035f9d1f72c65b136d4e9b313f205136c31390"
+    },
+    {
+      "number": 55,
+      "title": "Add Zero A.D.: The Birth of Christ — full Nativity review",
+      "merged_at": "2026-12-11T15:51:05Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/55",
+      "merge_commit": "36d6aa17367254481947da8895e0ca949ef77b7a"
+    },
+    {
+      "number": 56,
+      "title": "Fix movie search for Zero AD and punctuated titles",
+      "merged_at": "2026-12-11T15:55:16Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/56",
+      "merge_commit": "3ac175593d3cb7396b18a4420b3068075fafb6bb"
+    },
+    {
+      "number": 57,
+      "title": "Make Register Interest popup slightly more proactive",
+      "merged_at": "2026-12-11T16:01:18Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/57",
+      "merge_commit": "31bc72e62fac5fe7623183fe859012ff4c2faf7e"
+    },
+    {
+      "number": 58,
+      "title": "Christmas 2026: staged release and status-labelled film directory",
+      "merged_at": "2026-12-15T21:14:48Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/58",
+      "merge_commit": "799fefe6fcc0546d8fc130b9641020b9292107a6"
+    },
+    {
+      "number": 25,
+      "title": "Complete Stage 4 spiritual assessments and reconcile the 59 missing reviews",
+      "merged_at": "2026-12-16T02:54:46Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/25",
+      "merge_commit": "ca80910bc2768868b743696fb8e3f7db858cd844"
+    },
+    {
+      "number": 59,
+      "title": "Show per-film verification badges and let the Studio owner change them",
+      "merged_at": "2026-12-16T02:59:30Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/59",
+      "merge_commit": "2bd1fb78bac7b274b92f5acc7c83e18a24e5d553"
+    },
+    {
+      "number": 60,
+      "title": "Keep verification labels on movie detail pages only",
+      "merged_at": "2026-12-16T03:10:21Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/60",
+      "merge_commit": "23c3a10536d787c67c845b6766a3ebb5a34a6968"
+    },
+    {
+      "number": 61,
+      "title": "Show all 113 missing Marvel reviews on the site and in Studio",
+      "merged_at": "2026-12-16T19:14:35Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/61",
+      "merge_commit": "ffeda6e70f77b4570e45ffee3a7f2777d16d5cdc"
+    },
+    {
+      "number": 62,
+      "title": "Start Stage 5 with eight Christmas film readings and a seasonal Browse filter",
+      "merged_at": "2026-12-16T19:41:30Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/62",
+      "merge_commit": "3b79c87c309dac24ed6f9415754a45c4a34230ec"
+    },
+    {
+      "number": 64,
+      "title": "Handle restricted PR creation after saving Wrapped evidence",
+      "merged_at": "2026-12-16T22:24:21Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/64",
+      "merge_commit": "4a04586d64ff14fdccca6400fbc3cae06dcaee0b"
+    },
+    {
+      "number": 65,
+      "title": "Stage 5, Batch 2 — Complete Christmas readings for David and The King of Kings",
+      "merged_at": "2026-12-16T23:43:16Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/65",
+      "merge_commit": "a7dbaf922f0bc10c23cddb74b8b43c017f878d1e"
+    },
+    {
+      "number": 66,
+      "title": "Stage 5, Batch 3 — Scripture and family discussions for 15 animated films",
+      "merged_at": "2026-12-16T23:43:48Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/66",
+      "merge_commit": "dcf944a0cad9fc3fa9223793d77ac337efef29f5"
+    },
+    {
+      "number": 67,
+      "title": "End Christmas and Nativity promotions after January 10 Eastern",
+      "merged_at": "2026-12-16T23:46:22Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/67",
+      "merge_commit": "9027fbcbc42c271423136bc2fa63872bca779413"
+    },
+    {
+      "number": 68,
+      "title": "Add The Man with the Bag (2026) full Orthodox Lens review",
+      "merged_at": "2026-12-20T16:07:49Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/68",
+      "merge_commit": "776498e226e0831dd51b92edf6225f95173f4473"
+    },
+    {
+      "number": 69,
+      "title": "Complete Avengers: Endgame (2019) review",
+      "merged_at": "2026-12-20T16:08:18Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/69",
+      "merge_commit": "f2a73a26380ae3ec1d2e70adff7d47eb5d34969f"
+    },
+    {
+      "number": 70,
+      "title": "Add Avengers: Doomsday (2026) full review",
+      "merged_at": "2026-12-20T16:18:56Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/70",
+      "merge_commit": "cdd7beb817803bc4aaa8cf951d08635a6701d10c"
+    },
+    {
+      "number": 73,
+      "title": "Make newsletter interest popups more prominent",
+      "merged_at": "2026-12-20T16:42:25Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/73",
+      "merge_commit": "9224f341b6db0a00db3cbf7fb57126f82c28d13a"
+    },
+    {
+      "number": 74,
+      "title": "Unify About and Our Approach into one cohesive page",
+      "merged_at": "2026-12-20T16:46:38Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/74",
+      "merge_commit": "90b29f36c5bdb7d61cf17c28aa56c1b163e02052"
+    },
+    {
+      "number": 75,
+      "title": "Fix one-click decline for reader suggestions",
+      "merged_at": "2026-12-20T18:22:19Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/75",
+      "merge_commit": "0cced77283e6d4056792713ec433c58d9d744a64"
+    },
+    {
+      "number": 71,
+      "title": "Stage 5, Batch 4 — 15 family films with Scripture and patristic readings",
+      "merged_at": "2026-12-20T18:22:22Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/71",
+      "merge_commit": "0f2753db96d9c7d88571c5300f0d1c04952b5b93"
+    },
+    {
+      "number": 72,
+      "title": "Stage 5, Batch 5 — Scripture and family readings for 15 more films",
+      "merged_at": "2026-12-20T18:22:36Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/72",
+      "merge_commit": "dffcb5a1e5620b2b8e234fef5c47ff333b8bffe8"
+    },
+    {
+      "number": 76,
+      "title": "Stage 5, Batch 6 — Family readings for 15 animated films",
+      "merged_at": "2026-12-20T18:22:47Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/76",
+      "merge_commit": "a1040514968b3a5f45671ae70f0fcec64f0e4496"
+    },
+    {
+      "number": 78,
+      "title": "Show newest U.S. releases first on the homepage",
+      "merged_at": "2026-12-20T18:22:55Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/78",
+      "merge_commit": "37409c85442983b035d4956377b8e98fca4096e3"
+    },
+    {
+      "number": 79,
+      "title": "Stage 5, Batch 7 — Family readings for 15 films",
+      "merged_at": "2026-12-20T18:24:40Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/79",
+      "merge_commit": "0c8cdde91fcbda19f3fc1a059fc746c1082ab693"
+    },
+    {
+      "number": 80,
+      "title": "Show only the four newest movies on the homepage",
+      "merged_at": "2026-12-20T18:41:53Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/80",
+      "merge_commit": "2013cda2c7765590fb360eb9aaf249cf0dad8a0e"
+    },
+    {
+      "number": 81,
+      "title": "Fix disappearing search posters and speed up homepage artwork",
+      "merged_at": "2026-12-21T00:11:41Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/81",
+      "merge_commit": "91104a5a4eb16ce66dae244668830305bfbc2726"
+    },
+    {
+      "number": 82,
+      "title": "Remove unauthenticated Editorial Studio preview dashboard",
+      "merged_at": "2026-12-21T00:12:32Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/82",
+      "merge_commit": "9da92d878efb475701090172a72db30061e70cc8"
+    },
+    {
+      "number": 84,
+      "title": "Remove 2026 Wrapped from desktop and mobile navigation",
+      "merged_at": "2026-12-21T23:48:32Z",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/pull/84",
+      "merge_commit": "543fae92cfe4fe5c3c9db85f6a1e0ed041239f08"
+    }
+  ],
+  "commits": [
+    {
+      "sha": "543fae92cfe4fe5c3c9db85f6a1e0ed041239f08",
+      "date": "2026-12-21T23:48:31Z",
+      "title": "Retire Wrapped 2026 homepage links and preserve direct access (#84)",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/543fae92cfe4fe5c3c9db85f6a1e0ed041239f08"
+    },
+    {
+      "sha": "9da92d878efb475701090172a72db30061e70cc8",
+      "date": "2026-12-21T00:12:31Z",
+      "title": "Remove unauthenticated Editorial Studio preview dashboard (#82)",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/9da92d878efb475701090172a72db30061e70cc8"
+    },
+    {
+      "sha": "91104a5a4eb16ce66dae244668830305bfbc2726",
+      "date": "2026-12-21T00:11:40Z",
+      "title": "Merge pull request #81 from stavrosibrahim10-lab/fix/poster-loading-search-cache",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/91104a5a4eb16ce66dae244668830305bfbc2726"
+    },
+    {
+      "sha": "74f18e0a20a585a5983551630a7433644d027d94",
+      "date": "2026-12-21T00:11:08Z",
+      "title": "Keep posters visible through search and accelerate initial loading",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/74f18e0a20a585a5983551630a7433644d027d94"
+    },
+    {
+      "sha": "2013cda2c7765590fb360eb9aaf249cf0dad8a0e",
+      "date": "2026-12-20T18:41:52Z",
+      "title": "Merge pull request #80 from stavrosibrahim10-lab/homepage-four-newest-releases",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/2013cda2c7765590fb360eb9aaf249cf0dad8a0e"
+    },
+    {
+      "sha": "7f56d16b9603445be3cd2c6aed4177f93f9766c6",
+      "date": "2026-12-20T18:40:15Z",
+      "title": "Show only the four newest releases on the homepage",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/7f56d16b9603445be3cd2c6aed4177f93f9766c6"
+    },
+    {
+      "sha": "0c8cdde91fcbda19f3fc1a059fc746c1082ab693",
+      "date": "2026-12-20T18:24:39Z",
+      "title": "Merge pull request #79 from stavrosibrahim10-lab/feature/stage-five-batch-7",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/0c8cdde91fcbda19f3fc1a059fc746c1082ab693"
+    },
+    {
+      "sha": "23d01b6a474a5554b17749153ead2a3fbbd0bf25",
+      "date": "2026-12-20T18:23:52Z",
+      "title": "Stage 5, Batch 7 — Family readings for 15 films",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/23d01b6a474a5554b17749153ead2a3fbbd0bf25"
+    },
+    {
+      "sha": "37409c85442983b035d4956377b8e98fca4096e3",
+      "date": "2026-12-20T18:22:54Z",
+      "title": "Merge pull request #78 from stavrosibrahim10-lab/feature/release-date-home",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/37409c85442983b035d4956377b8e98fca4096e3"
+    },
+    {
+      "sha": "a1040514968b3a5f45671ae70f0fcec64f0e4496",
+      "date": "2026-12-20T18:22:47Z",
+      "title": "Merge pull request #76 from stavrosibrahim10-lab/feature/stage-five-batch-6",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/a1040514968b3a5f45671ae70f0fcec64f0e4496"
+    },
+    {
+      "sha": "dffcb5a1e5620b2b8e234fef5c47ff333b8bffe8",
+      "date": "2026-12-20T18:22:36Z",
+      "title": "Merge pull request #72 from stavrosibrahim10-lab/feature/stage-five-batch-5",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/dffcb5a1e5620b2b8e234fef5c47ff333b8bffe8"
+    },
+    {
+      "sha": "0f2753db96d9c7d88571c5300f0d1c04952b5b93",
+      "date": "2026-12-20T18:22:21Z",
+      "title": "Merge pull request #71 from stavrosibrahim10-lab/feature/stage-five-batch-4",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/0f2753db96d9c7d88571c5300f0d1c04952b5b93"
+    },
+    {
+      "sha": "0cced77283e6d4056792713ec433c58d9d744a64",
+      "date": "2026-12-20T18:22:18Z",
+      "title": "Merge pull request #75 from stavrosibrahim10-lab/fix/reader-suggestion-decline-20261220",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/0cced77283e6d4056792713ec433c58d9d744a64"
+    },
+    {
+      "sha": "4034f96cfb804704a85bc113206329e8010b192c",
+      "date": "2026-12-20T18:22:09Z",
+      "title": "Show newest U.S. releases first on the homepage",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/4034f96cfb804704a85bc113206329e8010b192c"
+    },
+    {
+      "sha": "90b29f36c5bdb7d61cf17c28aa56c1b163e02052",
+      "date": "2026-12-20T16:46:38Z",
+      "title": "Merge pull request #74 from stavrosibrahim10-lab/feature/cohesive-about-page",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/90b29f36c5bdb7d61cf17c28aa56c1b163e02052"
+    },
+    {
+      "sha": "a3ea8f3fe97d26995a662b9b1c5497e85819dfd4",
+      "date": "2026-12-20T16:43:47Z",
+      "title": "Check readings, references and Studio overrides for Batch 6",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/a3ea8f3fe97d26995a662b9b1c5497e85819dfd4"
+    },
+    {
+      "sha": "7bce1c5bcf98a2993cab46a5c38b3b862bcb671a",
+      "date": "2026-12-20T16:43:46Z",
+      "title": "Connect 15 animated films to Scripture and family discussion",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/7bce1c5bcf98a2993cab46a5c38b3b862bcb671a"
+    },
+    {
+      "sha": "beb23f966951760816246472061b9e1f99c4296f",
+      "date": "2026-12-20T16:43:28Z",
+      "title": "Fix reader suggestion decline and moderation feedback",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/beb23f966951760816246472061b9e1f99c4296f"
+    },
+    {
+      "sha": "d7241ca6add02cef08326f4658fc3bd2744c9b77",
+      "date": "2026-12-20T16:43:15Z",
+      "title": "Unify About and review approach into one cohesive page",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/d7241ca6add02cef08326f4658fc3bd2744c9b77"
+    },
+    {
+      "sha": "9224f341b6db0a00db3cbf7fb57126f82c28d13a",
+      "date": "2026-12-20T16:42:25Z",
+      "title": "Merge pull request #73 from stavrosibrahim10-lab/enhancement/newsletter-popup-conversion-20261220",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/9224f341b6db0a00db3cbf7fb57126f82c28d13a"
+    },
+    {
+      "sha": "a20eb0d9a3485afb1e9fd55f41dffdcd417109f1",
+      "date": "2026-12-20T16:40:21Z",
+      "title": "Increase newsletter interest popup reach and prominence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/a20eb0d9a3485afb1e9fd55f41dffdcd417109f1"
+    },
+    {
+      "sha": "abbed36b8ffaa118f1a2198299f7151701dee880",
+      "date": "2026-12-20T16:40:12Z",
+      "title": "Test Batch 5 source coverage and Studio edit preservation",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/abbed36b8ffaa118f1a2198299f7151701dee880"
+    },
+    {
+      "sha": "bc0435515307bf2450778efb5a5ae92596e76211",
+      "date": "2026-12-20T16:40:11Z",
+      "title": "Stage 5 Batch 5: add fifteen sourced film reflections",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/bc0435515307bf2450778efb5a5ae92596e76211"
+    },
+    {
+      "sha": "5d56ff71825e248efe095ba97744b93c87ad7b92",
+      "date": "2026-12-20T16:37:37Z",
+      "title": "Test Batch 4 coverage and preservation of editorial changes",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/5d56ff71825e248efe095ba97744b93c87ad7b92"
+    },
+    {
+      "sha": "f546efc12aff200a463f080733dd229d3ea846f6",
+      "date": "2026-12-20T16:37:36Z",
+      "title": "Stage 5 Batch 4: add fifteen sourced Scripture and family readings",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/f546efc12aff200a463f080733dd229d3ea846f6"
+    },
+    {
+      "sha": "cdd7beb817803bc4aaa8cf951d08635a6701d10c",
+      "date": "2026-12-20T16:18:56Z",
+      "title": "Merge pull request #70 from stavrosibrahim10-lab/review/avengers-doomsday-2026-12-20",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/cdd7beb817803bc4aaa8cf951d08635a6701d10c"
+    },
+    {
+      "sha": "c8619dfeb2458538756e3c8500f1f47ccc3b35cf",
+      "date": "2026-12-20T16:16:49Z",
+      "title": "Set Doomsday to Neutral with strong spiritual cautions after owner review",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/c8619dfeb2458538756e3c8500f1f47ccc3b35cf"
+    },
+    {
+      "sha": "76d67c8bb2ddb3e465a8249454d4bc72b73c6523",
+      "date": "2026-12-20T16:15:39Z",
+      "title": "Document owner-confirmed personal viewing and complete scoped Doomsday screening",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/76d67c8bb2ddb3e465a8249454d4bc72b73c6523"
+    },
+    {
+      "sha": "ff8e1652586baede1bd72680797cf3929e34ed7d",
+      "date": "2026-12-20T16:11:08Z",
+      "title": "Add Avengers: Doomsday (2026) full provisional Orthodox review",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/ff8e1652586baede1bd72680797cf3929e34ed7d"
+    },
+    {
+      "sha": "f2a73a26380ae3ec1d2e70adff7d47eb5d34969f",
+      "date": "2026-12-20T16:08:18Z",
+      "title": "Merge pull request #69 from stavrosibrahim10-lab/review/avengers-endgame-full-2026-12-20",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/f2a73a26380ae3ec1d2e70adff7d47eb5d34969f"
+    },
+    {
+      "sha": "776498e226e0831dd51b92edf6225f95173f4473",
+      "date": "2026-12-20T16:07:48Z",
+      "title": "Merge pull request #68 from stavrosibrahim10-lab/review/the-man-with-the-bag-2026",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/776498e226e0831dd51b92edf6225f95173f4473"
+    },
+    {
+      "sha": "045b40b33e5826440e70dcbe091c9447d6d0bc08",
+      "date": "2026-12-20T16:04:46Z",
+      "title": "Expand Avengers: Endgame Orthodox review and sourced advisories",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/045b40b33e5826440e70dcbe091c9447d6d0bc08"
+    },
+    {
+      "sha": "fc1d2d9aa0080f30bf48a2ebf6f153f31e449769",
+      "date": "2026-12-20T16:04:23Z",
+      "title": "Add complete provisional review of The Man with the Bag (2026)",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/fc1d2d9aa0080f30bf48a2ebf6f153f31e449769"
+    },
+    {
+      "sha": "9027fbcbc42c271423136bc2fa63872bca779413",
+      "date": "2026-12-16T23:46:21Z",
+      "title": "Merge pull request #67 from stavrosibrahim10-lab/feature/christmas-january-10-cutoff",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/9027fbcbc42c271423136bc2fa63872bca779413"
+    },
+    {
+      "sha": "e996829cda905cf3145c0e94be94b080ee364db9",
+      "date": "2026-12-16T23:45:03Z",
+      "title": "Test the Eastern midnight cutoff and preserve Holy Week",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/e996829cda905cf3145c0e94be94b080ee364db9"
+    },
+    {
+      "sha": "8880a144b4abc4915e5502b4c3756c1937d6ed03",
+      "date": "2026-12-16T23:45:02Z",
+      "title": "Align Christmas promotions with the end of January 10",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/8880a144b4abc4915e5502b4c3756c1937d6ed03"
+    },
+    {
+      "sha": "dc713b61bb938963b20171cd4c9563d959890849",
+      "date": "2026-12-16T23:45:01Z",
+      "title": "Align Christmas promotions with the end of January 10",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/dc713b61bb938963b20171cd4c9563d959890849"
+    },
+    {
+      "sha": "dcf944a0cad9fc3fa9223793d77ac337efef29f5",
+      "date": "2026-12-16T23:43:47Z",
+      "title": "Merge pull request #66 from stavrosibrahim10-lab/feature/stage-five-family-batch-3",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/dcf944a0cad9fc3fa9223793d77ac337efef29f5"
+    },
+    {
+      "sha": "a7dbaf922f0bc10c23cddb74b8b43c017f878d1e",
+      "date": "2026-12-16T23:43:16Z",
+      "title": "Merge pull request #65 from stavrosibrahim10-lab/feature/stage-five-christmas-batch-2",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/a7dbaf922f0bc10c23cddb74b8b43c017f878d1e"
+    },
+    {
+      "sha": "b68c88f396a2a74f741dd18cafcb735c6e033b89",
+      "date": "2026-12-16T23:38:31Z",
+      "title": "Load the same readings in Editorial Studio",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/b68c88f396a2a74f741dd18cafcb735c6e033b89"
+    },
+    {
+      "sha": "0303a0bc3fa74d6ba8b0fa2d8e9e54fc5dae156f",
+      "date": "2026-12-16T23:38:30Z",
+      "title": "Show family readings on public film pages",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/0303a0bc3fa74d6ba8b0fa2d8e9e54fc5dae156f"
+    },
+    {
+      "sha": "1ef23b1fdb5112080c8e522f721c881dced22d8a",
+      "date": "2026-12-16T23:38:29Z",
+      "title": "Test all fifteen readings and editorial overrides",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/1ef23b1fdb5112080c8e522f721c881dced22d8a"
+    },
+    {
+      "sha": "f91079abe036c7972458c02ef00e0e21f0827c2f",
+      "date": "2026-12-16T23:38:28Z",
+      "title": "Add sourced Stage 5 readings for fifteen family films",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/f91079abe036c7972458c02ef00e0e21f0827c2f"
+    },
+    {
+      "sha": "7c8f0dd713c27f558acdd3aba33836496975bcbb",
+      "date": "2026-12-16T23:29:59Z",
+      "title": "Check attributions and respect removed quotations",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/7c8f0dd713c27f558acdd3aba33836496975bcbb"
+    },
+    {
+      "sha": "b7058a029647efe9c08f28214f6c2ebf65d89dcd",
+      "date": "2026-12-16T23:29:58Z",
+      "title": "Use verified Catena excerpts for both new readings",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/b7058a029647efe9c08f28214f6c2ebf65d89dcd"
+    },
+    {
+      "sha": "05c5a331d9804f5c34f4ed568b0554b643166d59",
+      "date": "2026-12-16T23:29:22Z",
+      "title": "Add David and The King of Kings to Christmas readings",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/05c5a331d9804f5c34f4ed568b0554b643166d59"
+    },
+    {
+      "sha": "77b8e703042e25e26845be56b6b83d79e62debed",
+      "date": "2026-12-16T23:29:21Z",
+      "title": "Check all ten readings and both new film sources",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/77b8e703042e25e26845be56b6b83d79e62debed"
+    },
+    {
+      "sha": "ed767cd2f775d5987b9251493668e3027c695e32",
+      "date": "2026-12-16T23:29:19Z",
+      "title": "Extract Luke 2:7 from the catalog’s existing KJV reading",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/ed767cd2f775d5987b9251493668e3027c695e32"
+    },
+    {
+      "sha": "4a04586d64ff14fdccca6400fbc3cae06dcaee0b",
+      "date": "2026-12-16T22:24:21Z",
+      "title": "Keep Wrapped archives reviewable under restricted Actions permissions (#64)",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/4a04586d64ff14fdccca6400fbc3cae06dcaee0b"
+    },
+    {
+      "sha": "3b79c87c309dac24ed6f9415754a45c4a34230ec",
+      "date": "2026-12-16T19:41:30Z",
+      "title": "Start Stage 5 with a Christmas collection and eight family Scripture readings (#62)",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/3b79c87c309dac24ed6f9415754a45c4a34230ec"
+    },
+    {
+      "sha": "ffeda6e70f77b4570e45ffee3a7f2777d16d5cdc",
+      "date": "2026-12-16T19:14:35Z",
+      "title": "Show all 113 missing Marvel reviews on the site and in Studio (#61)",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/ffeda6e70f77b4570e45ffee3a7f2777d16d5cdc"
+    },
+    {
+      "sha": "23c3a10536d787c67c845b6766a3ebb5a34a6968",
+      "date": "2026-12-16T03:10:20Z",
+      "title": "Show verification once in movie details and remove repeated badges from listings (#60)",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/23c3a10536d787c67c845b6766a3ebb5a34a6968"
+    },
+    {
+      "sha": "2bd1fb78bac7b274b92f5acc7c83e18a24e5d553",
+      "date": "2026-12-16T02:59:29Z",
+      "title": "Add independent verification and personal screening badges with owner-only Studio editing (#59)",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/2bd1fb78bac7b274b92f5acc7c83e18a24e5d553"
+    },
+    {
+      "sha": "ca80910bc2768868b743696fb8e3f7db858cd844",
+      "date": "2026-12-16T02:54:45Z",
+      "title": "Merge pull request #25 from stavrosibrahim10-lab/editorial/stage-4-completion",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/ca80910bc2768868b743696fb8e3f7db858cd844"
+    },
+    {
+      "sha": "1258bad8a258288becfe31bbbcfaa8ac57492542",
+      "date": "2026-12-16T02:51:55Z",
+      "title": "Cross-check four released Stage 4 animation records",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/1258bad8a258288becfe31bbbcfaa8ac57492542"
+    },
+    {
+      "sha": "d67e75314a80e5b080b0f46b0046dd1df8890b4a",
+      "date": "2026-12-16T02:42:27Z",
+      "title": "Validate the fixed 315-film cohort and report two additional catalog titles separately",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/d67e75314a80e5b080b0f46b0046dd1df8890b4a"
+    },
+    {
+      "sha": "e212b2d9f0d341568c589abb54184ae2bf996a3a",
+      "date": "2026-12-16T02:41:03Z",
+      "title": "Reconcile two guide-only scores, distinguish Daffy Season and test Stage 4 ledger consistency",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/e212b2d9f0d341568c589abb54184ae2bf996a3a"
+    },
+    {
+      "sha": "1bf23046be6cea635e8a11aa57d3a89f8cebe7c3",
+      "date": "2026-12-16T02:26:49Z",
+      "title": "Add four classic-film Stage 4 source checks",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/1bf23046be6cea635e8a11aa57d3a89f8cebe7c3"
+    },
+    {
+      "sha": "24211ed34b5eadaa22f20b27811e634fe8530edd",
+      "date": "2026-12-16T02:25:30Z",
+      "title": "Corroborate four released Stage 4 screenings",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/24211ed34b5eadaa22f20b27811e634fe8530edd"
+    },
+    {
+      "sha": "ae91bb232800e3ba17805d2a8e3238282d17e2cd",
+      "date": "2026-12-15T23:25:50Z",
+      "title": "Add eight independent Stage 4 source checks",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/ae91bb232800e3ba17805d2a8e3238282d17e2cd"
+    },
+    {
+      "sha": "86eacb6456aed2d1c4695ed6c11556c3cf1c737c",
+      "date": "2026-12-15T22:51:23Z",
+      "title": "Corroborate eight Stage 4 screening records",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/86eacb6456aed2d1c4695ed6c11556c3cf1c737c"
+    },
+    {
+      "sha": "390a53b02db0b0256a07c08b454b8a917af17b63",
+      "date": "2026-12-15T22:49:17Z",
+      "title": "Record scoped screening scores for Guardians and Monster Mia",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/390a53b02db0b0256a07c08b454b8a917af17b63"
+    },
+    {
+      "sha": "b5350d466740ee6284f15c8a71cde274aef04b52",
+      "date": "2026-12-15T22:28:05Z",
+      "title": "Corroborate ten Stage 4 screening proposals",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/b5350d466740ee6284f15c8a71cde274aef04b52"
+    },
+    {
+      "sha": "84b41370b6a072648febee4e1d938d313640664a",
+      "date": "2026-12-15T21:58:57Z",
+      "title": "Record 18 provisional dialogue assessments and reconcile the generated Stage 4 ledger",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/84b41370b6a072648febee4e1d938d313640664a"
+    },
+    {
+      "sha": "e516f3e16c900b1e69b5e2c23e0ca92c7f0c023d",
+      "date": "2026-12-15T21:46:46Z",
+      "title": "Add seven exact-edition screening proposals",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/e516f3e16c900b1e69b5e2c23e0ca92c7f0c023d"
+    },
+    {
+      "sha": "013de8fab75ee71aa10738c2b429c24100c44026",
+      "date": "2026-12-15T21:26:39Z",
+      "title": "Reconcile three Disney screening proposals and restore 25 Stage 4 batch labels",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/013de8fab75ee71aa10738c2b429c24100c44026"
+    },
+    {
+      "sha": "07b83faf62b453753653b782d613d1debcd7f4ae",
+      "date": "2026-12-15T21:23:27Z",
+      "title": "Document four Christmas priority film caption candidates and exact edition blockers",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/07b83faf62b453753653b782d613d1debcd7f4ae"
+    },
+    {
+      "sha": "799fefe6fcc0546d8fc130b9641020b9292107a6",
+      "date": "2026-12-15T21:14:48Z",
+      "title": "Merge pull request #58 from stavrosibrahim10-lab/editorial/christmas-2026-release",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/799fefe6fcc0546d8fc130b9641020b9292107a6"
+    },
+    {
+      "sha": "b0413f81951f0d5a5e659e13e2405f3c1aa76543",
+      "date": "2026-12-15T21:13:46Z",
+      "title": "Record owner-approved staged release gates and Christmas priority queue",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/b0413f81951f0d5a5e659e13e2405f3c1aa76543"
+    },
+    {
+      "sha": "870410f41b7964b496b60338d49636fae112fb93",
+      "date": "2026-12-15T21:13:34Z",
+      "title": "Add status-labelled Christmas film directory without promoting draft assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/870410f41b7964b496b60338d49636fae112fb93"
+    },
+    {
+      "sha": "bcc6e9d0f4d92ab0202336d30d7fd765188425de",
+      "date": "2026-12-14T23:18:38Z",
+      "title": "Reconcile five classic Disney provisional assessments using published film analysis",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/bcc6e9d0f4d92ab0202336d30d7fd765188425de"
+    },
+    {
+      "sha": "40a9cfd5521e29d0e7619df4cd98fb5a67bc5a17",
+      "date": "2026-12-14T23:13:42Z",
+      "title": "Verify primary-source edition metadata for eight remaining films",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/40a9cfd5521e29d0e7619df4cd98fb5a67bc5a17"
+    },
+    {
+      "sha": "dcd6262a6d9fffac886ba9ef17288c2cd449e4d1",
+      "date": "2026-12-14T23:12:24Z",
+      "title": "Document corroborated release evidence for ten outstanding Stage 4 titles",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/dcd6262a6d9fffac886ba9ef17288c2cd449e4d1"
+    },
+    {
+      "sha": "e7b4ffa460a9c58a7ebf8c44e82e994bc7b65ee8",
+      "date": "2026-12-14T23:10:44Z",
+      "title": "Synchronize Stage 4 audit checkpoint with verified canonical rechecks",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/e7b4ffa460a9c58a7ebf8c44e82e994bc7b65ee8"
+    },
+    {
+      "sha": "542feb8c2eb2d62cb85214886b7ac80a88a188ab",
+      "date": "2026-12-13T22:21:01Z",
+      "title": "Record remaining Stage 4 source acquisition handoff",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/542feb8c2eb2d62cb85214886b7ac80a88a188ab"
+    },
+    {
+      "sha": "e0e646c829173d402c846e612d9ab5a2bf7dea1b",
+      "date": "2026-12-13T22:18:32Z",
+      "title": "Reconcile Guillermo del Toro Pinocchio descriptive screening evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/e0e646c829173d402c846e612d9ab5a2bf7dea1b"
+    },
+    {
+      "sha": "8736530fbf3e69bb12b84253f709bdbd870330e2",
+      "date": "2026-12-13T22:17:38Z",
+      "title": "Reconcile Fantastic Four First Steps descriptive screening evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/8736530fbf3e69bb12b84253f709bdbd870330e2"
+    },
+    {
+      "sha": "e4b107df49f405ee6088c128f61ec8f7ed3263f4",
+      "date": "2026-12-13T21:27:43Z",
+      "title": "Document X2 evidence recheck",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/e4b107df49f405ee6088c128f61ec8f7ed3263f4"
+    },
+    {
+      "sha": "7ef8baed6cf005121d03ff872931d4e94827d1e0",
+      "date": "2026-12-13T21:27:23Z",
+      "title": "Recheck X2 theatrical assessment",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/7ef8baed6cf005121d03ff872931d4e94827d1e0"
+    },
+    {
+      "sha": "ddde923bc39a159d877efa577ae4dc48e7dfecca",
+      "date": "2026-12-13T20:20:23Z",
+      "title": "Document Spider-Man evidence recheck",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/ddde923bc39a159d877efa577ae4dc48e7dfecca"
+    },
+    {
+      "sha": "3fa71a1c54feae8b9e775c7eb1d5f7606ddd0b13",
+      "date": "2026-12-13T20:20:03Z",
+      "title": "Recheck Spider-Man theatrical assessment",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/3fa71a1c54feae8b9e775c7eb1d5f7606ddd0b13"
+    },
+    {
+      "sha": "ad264e524806ad956dced5e473439b5b7996ad6e",
+      "date": "2026-12-13T19:24:43Z",
+      "title": "Document Death of the Incredible Hulk correction",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/ad264e524806ad956dced5e473439b5b7996ad6e"
+    },
+    {
+      "sha": "6c48489bd3972bca5d01dd39e9417ed5f1792593",
+      "date": "2026-12-13T19:24:27Z",
+      "title": "Regenerate ledger after Hulk assessment correction",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/6c48489bd3972bca5d01dd39e9417ed5f1792593"
+    },
+    {
+      "sha": "3f60ad8958e462fa1533af95a70edf259099709d",
+      "date": "2026-12-13T19:24:11Z",
+      "title": "Correct Death of the Incredible Hulk assessment",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/3f60ad8958e462fa1533af95a70edf259099709d"
+    },
+    {
+      "sha": "f91bbdd6920269ab826c1672ec4c8e2073170f18",
+      "date": "2026-12-13T18:23:27Z",
+      "title": "Document Trial of the Incredible Hulk recheck",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/f91bbdd6920269ab826c1672ec4c8e2073170f18"
+    },
+    {
+      "sha": "d3af392ccfa1ae7922ef5017a19e1b79710d0f5a",
+      "date": "2026-12-13T18:23:03Z",
+      "title": "Recheck Trial of the Incredible Hulk evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/d3af392ccfa1ae7922ef5017a19e1b79710d0f5a"
+    },
+    {
+      "sha": "875bee8e85c48085716f80daff6ed7cc58d9983c",
+      "date": "2026-12-13T17:18:02Z",
+      "title": "Document 1989 Punisher prominence correction",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/875bee8e85c48085716f80daff6ed7cc58d9983c"
+    },
+    {
+      "sha": "8db7b8a9c8922c4eb75d4cd7f6ad3df4b807efd1",
+      "date": "2026-12-13T17:17:44Z",
+      "title": "Regenerate Stage 4 ledger for Punisher evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/8db7b8a9c8922c4eb75d4cd7f6ad3df4b807efd1"
+    },
+    {
+      "sha": "41449529efba9fb20b5652e8a0a1d7a116336dde",
+      "date": "2026-12-13T17:17:31Z",
+      "title": "Correct 1989 Punisher prominence evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/41449529efba9fb20b5652e8a0a1d7a116336dde"
+    },
+    {
+      "sha": "9ae0a384a8a5f44d6c7cba2603cae1267edecc07",
+      "date": "2026-12-13T16:20:20Z",
+      "title": "Document Incredible Hulk Returns recheck",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/9ae0a384a8a5f44d6c7cba2603cae1267edecc07"
+    },
+    {
+      "sha": "7e31b189f27ab11eaaeab2478e43853d8e33149a",
+      "date": "2026-12-13T16:20:00Z",
+      "title": "Recheck Incredible Hulk Returns evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/7e31b189f27ab11eaaeab2478e43853d8e33149a"
+    },
+    {
+      "sha": "9d20e00e984deb86a1a277081e8cb84d14bd4676",
+      "date": "2026-12-13T15:19:14Z",
+      "title": "Document Howard the Duck recheck",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/9d20e00e984deb86a1a277081e8cb84d14bd4676"
+    },
+    {
+      "sha": "e4476092d65fdfb3e5d64df70d8c77d594e06b8e",
+      "date": "2026-12-13T15:18:55Z",
+      "title": "Recheck Howard the Duck evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/e4476092d65fdfb3e5d64df70d8c77d594e06b8e"
+    },
+    {
+      "sha": "6def33a826b27003645b32c87cbc1e9443dc04f8",
+      "date": "2026-12-13T14:17:55Z",
+      "title": "Document 1978 Dr Strange recheck",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/6def33a826b27003645b32c87cbc1e9443dc04f8"
+    },
+    {
+      "sha": "af42caac4de720ba7a242360602df2273abd8719",
+      "date": "2026-12-13T14:17:36Z",
+      "title": "Recheck 1978 Dr Strange evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/af42caac4de720ba7a242360602df2273abd8719"
+    },
+    {
+      "sha": "010b14304b1c1afd1840327cd8bb6ed76a2948d8",
+      "date": "2026-12-13T13:22:16Z",
+      "title": "Document Captain America II recheck",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/010b14304b1c1afd1840327cd8bb6ed76a2948d8"
+    },
+    {
+      "sha": "82da0206a6494bf52b96c6de6674b49f44072b62",
+      "date": "2026-12-13T13:21:56Z",
+      "title": "Recheck Captain America II evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/82da0206a6494bf52b96c6de6674b49f44072b62"
+    },
+    {
+      "sha": "7ac42ceee8d5cfd95ff949c2738d84a81995c980",
+      "date": "2026-12-13T12:20:09Z",
+      "title": "Document 1979 Captain America recheck",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/7ac42ceee8d5cfd95ff949c2738d84a81995c980"
+    },
+    {
+      "sha": "4b76460015e798a90d297b5d0c5b40b37313369f",
+      "date": "2026-12-13T12:20:08Z",
+      "title": "Recheck 1979 Captain America evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/4b76460015e798a90d297b5d0c5b40b37313369f"
+    },
+    {
+      "sha": "98c9e94b94eb651e04f0b78b21d1669798a4ce2d",
+      "date": "2026-12-13T11:21:47Z",
+      "title": "Document Fantasia independent recheck",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/98c9e94b94eb651e04f0b78b21d1669798a4ce2d"
+    },
+    {
+      "sha": "0732697f5e966626d42d7e2cb071abfa264b01e4",
+      "date": "2026-12-13T11:21:44Z",
+      "title": "Recheck Fantasia current presentation evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/0732697f5e966626d42d7e2cb071abfa264b01e4"
+    },
+    {
+      "sha": "bc1092bdd37002cdeea7ca46e575ecf5f4f75551",
+      "date": "2026-12-13T10:24:51Z",
+      "title": "Document GOAT independent recheck",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/bc1092bdd37002cdeea7ca46e575ecf5f4f75551"
+    },
+    {
+      "sha": "10f9e97848dcbb36e36ce5944eea48d34fd81491",
+      "date": "2026-12-13T10:24:49Z",
+      "title": "Recheck GOAT crowd proposal evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/10f9e97848dcbb36e36ce5944eea48d34fd81491"
+    },
+    {
+      "sha": "772b0e54c015bfaeed56db3e34de2ef7ff4b2db4",
+      "date": "2026-12-13T09:19:21Z",
+      "title": "Document Super-Charlie independent recheck",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/772b0e54c015bfaeed56db3e34de2ef7ff4b2db4"
+    },
+    {
+      "sha": "bcc36b3e4fd95f1bd52d768865a11cd1cf57d5f3",
+      "date": "2026-12-13T09:19:19Z",
+      "title": "Recheck Super-Charlie English edition evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/bcc36b3e4fd95f1bd52d768865a11cd1cf57d5f3"
+    },
+    {
+      "sha": "6ca2dffa1b47c25d37e1b6fdf9ae9ec6b215c151",
+      "date": "2026-12-13T08:27:16Z",
+      "title": "Document Magic Faraway Tree independent recheck",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/6ca2dffa1b47c25d37e1b6fdf9ae9ec6b215c151"
+    },
+    {
+      "sha": "7d0c093d0dfc6ed0d150689336c609793d274790",
+      "date": "2026-12-13T08:27:13Z",
+      "title": "Recheck Magic Faraway Tree edition evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/7d0c093d0dfc6ed0d150689336c609793d274790"
+    },
+    {
+      "sha": "f0089ec0b0626ccf853d0c80a6e7ba5e0ea0cc10",
+      "date": "2026-12-13T07:21:09Z",
+      "title": "Document Chickenhare source conflict",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/f0089ec0b0626ccf853d0c80a6e7ba5e0ea0cc10"
+    },
+    {
+      "sha": "f3273275792333f2d1d7d61525cbc39329f45d7f",
+      "date": "2026-12-13T07:21:07Z",
+      "title": "Recheck Chickenhare relationship evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/f3273275792333f2d1d7d61525cbc39329f45d7f"
+    },
+    {
+      "sha": "448e2143995cc37c50a1ea4ac524de6964d6752f",
+      "date": "2026-12-13T04:24:05Z",
+      "title": "Document Forgotten Island independent recheck",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/448e2143995cc37c50a1ea4ac524de6964d6752f"
+    },
+    {
+      "sha": "32e0e4d4d98d39ed7d9500448a063bd19e6cf51d",
+      "date": "2026-12-13T04:24:03Z",
+      "title": "Independently recheck Forgotten Island evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/32e0e4d4d98d39ed7d9500448a063bd19e6cf51d"
+    },
+    {
+      "sha": "cf76538a08788111d1cfea90aab653af4f75611b",
+      "date": "2026-12-13T03:45:01Z",
+      "title": "Refine final even-parity Stage 4 blockers",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/cf76538a08788111d1cfea90aab653af4f75611b"
+    },
+    {
+      "sha": "5542562cd1d5cf18f899c987dcda11fe02d29397",
+      "date": "2026-12-13T03:22:13Z",
+      "title": "Review Tom and Jerry Stage 4 edition scope",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/5542562cd1d5cf18f899c987dcda11fe02d29397"
+    },
+    {
+      "sha": "94a1e5aa9881a0649d718622ffda6333642c8bad",
+      "date": "2026-12-13T02:49:16Z",
+      "title": "Resolve Tom and Jerry Stage 4 original master",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/94a1e5aa9881a0649d718622ffda6333642c8bad"
+    },
+    {
+      "sha": "f0bced3f0bd6cab38f44c30f5291dd4d066f5616",
+      "date": "2026-12-13T02:21:19Z",
+      "title": "Recheck final Marvel Stage 4 editions",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/f0bced3f0bd6cab38f44c30f5291dd4d066f5616"
+    },
+    {
+      "sha": "dc0f7bb87a8e07f5d27ace37c759b63bebd4ba4f",
+      "date": "2026-12-13T01:51:44Z",
+      "title": "Resolve Forgotten Island Stage 4 runtime",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/dc0f7bb87a8e07f5d27ace37c759b63bebd4ba4f"
+    },
+    {
+      "sha": "91fd2a100bb2fbf374f1858c09912db5850f4129",
+      "date": "2026-12-12T21:54:35Z",
+      "title": "Refine Stage 4 exact-edition blockers",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/91fd2a100bb2fbf374f1858c09912db5850f4129"
+    },
+    {
+      "sha": "21cce50b5288dff3c73b913c29da6edded133f04",
+      "date": "2026-12-12T21:24:34Z",
+      "title": "Restore Forgotten Island edition blocker",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/21cce50b5288dff3c73b913c29da6edded133f04"
+    },
+    {
+      "sha": "57b86c50df9dfeed3e29070b6bac9e91753497c5",
+      "date": "2026-12-12T20:53:36Z",
+      "title": "Record Forgotten Island prominence assessment",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/57b86c50df9dfeed3e29070b6bac9e91753497c5"
+    },
+    {
+      "sha": "65547bf7d07b88f62e5c7249b0ec76d7b82bc9b7",
+      "date": "2026-12-12T20:23:59Z",
+      "title": "Complete Marvel Stage 4 numerical assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/65547bf7d07b88f62e5c7249b0ec76d7b82bc9b7"
+    },
+    {
+      "sha": "e6c089f3bd5fac179bdbff50ef040e0a6079ea12",
+      "date": "2026-12-12T16:25:39Z",
+      "title": "Record two legacy Marvel prominence assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/e6c089f3bd5fac179bdbff50ef040e0a6079ea12"
+    },
+    {
+      "sha": "30e27e70507ec05b2612eed751a301d765486512",
+      "date": "2026-12-12T15:46:03Z",
+      "title": "Record three released Stage 4 prominence assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/30e27e70507ec05b2612eed751a301d765486512"
+    },
+    {
+      "sha": "ccf644792e968b1be24ea46bbccde0fce122eda4",
+      "date": "2026-12-12T15:28:55Z",
+      "title": "Restore complete Stage 4 checkpoint",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/ccf644792e968b1be24ea46bbccde0fce122eda4"
+    },
+    {
+      "sha": "863c06e8e13f0844b2afd53ecf48ceab895b90f8",
+      "date": "2026-12-12T15:28:03Z",
+      "title": "Complete two Marvel screening assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/863c06e8e13f0844b2afd53ecf48ceab895b90f8"
+    },
+    {
+      "sha": "07ee00cbb7a6580266cfe72ceaf41aa780089cac",
+      "date": "2026-12-12T14:52:12Z",
+      "title": "Stage 4: reconcile Fantasia screening evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/07ee00cbb7a6580266cfe72ceaf41aa780089cac"
+    },
+    {
+      "sha": "75fd89be0aa777dcf2380fd07b4c9041eba8fe38",
+      "date": "2026-12-12T11:46:45Z",
+      "title": "Stage 4: score GOAT prominence from released evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/75fd89be0aa777dcf2380fd07b4c9041eba8fe38"
+    },
+    {
+      "sha": "b5409e91381e2bf2293fb353f18945a56ad9ca99",
+      "date": "2026-12-12T11:26:17Z",
+      "title": "Stage 4: reconcile Howard the Duck screening",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/b5409e91381e2bf2293fb353f18945a56ad9ca99"
+    },
+    {
+      "sha": "c05638fe4ccd5c8db760882edb83addcd8e8d557",
+      "date": "2026-12-12T10:53:46Z",
+      "title": "Stage 4: score four even-parity releases",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/c05638fe4ccd5c8db760882edb83addcd8e8d557"
+    },
+    {
+      "sha": "b05f1bf47a7603b0b8f6f3ef52327b9c424937cc",
+      "date": "2026-12-12T10:29:03Z",
+      "title": "Stage 4: score 12 Marvel releases",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/b05f1bf47a7603b0b8f6f3ef52327b9c424937cc"
+    },
+    {
+      "sha": "19e128f77feb2da03bf38e22fe72bfb2a58f95d3",
+      "date": "2026-12-12T05:46:38Z",
+      "title": "Add four even non-Marvel screening assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/19e128f77feb2da03bf38e22fe72bfb2a58f95d3"
+    },
+    {
+      "sha": "dabd085168b664588fa650078dd790082c04a860",
+      "date": "2026-12-12T05:30:13Z",
+      "title": "Repair complete Marvel checkpoint payload",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/dabd085168b664588fa650078dd790082c04a860"
+    },
+    {
+      "sha": "882323b29b7f40fe9ef67bda6ce40bbb749390a7",
+      "date": "2026-12-12T05:29:15Z",
+      "title": "Add six Marvel screening assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/882323b29b7f40fe9ef67bda6ce40bbb749390a7"
+    },
+    {
+      "sha": "dbe0083f517cbc5e449c58438ae0db9e0dff323d",
+      "date": "2026-12-12T04:48:03Z",
+      "title": "Add five even non-Marvel screening assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/dbe0083f517cbc5e449c58438ae0db9e0dff323d"
+    },
+    {
+      "sha": "9b9e2566cea550b997df9274d8045fac8320da69",
+      "date": "2026-12-12T04:29:06Z",
+      "title": "Record successful Marvel batch CI",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/9b9e2566cea550b997df9274d8045fac8320da69"
+    },
+    {
+      "sha": "d2126e1c258c372efe93039f598c4dab4e5da0e7",
+      "date": "2026-12-12T04:27:51Z",
+      "title": "Complete third Marvel screening batch",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/d2126e1c258c372efe93039f598c4dab4e5da0e7"
+    },
+    {
+      "sha": "193c17c3138f999c16c52af7bd7a26658e1f535f",
+      "date": "2026-12-11T22:58:31Z",
+      "title": "Record passing CI, scoped scene evidence and disjoint Stage 4 research queues",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/193c17c3138f999c16c52af7bd7a26658e1f535f"
+    },
+    {
+      "sha": "3798deb876f0f5c5ae3d59b171d5d53cc2f02d56",
+      "date": "2026-12-11T22:50:01Z",
+      "title": "Refresh audit summary from current 315-film ledger and document final category evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/3798deb876f0f5c5ae3d59b171d5d53cc2f02d56"
+    },
+    {
+      "sha": "cb50155c1a09ec64f988b01917eb335849d47cfd",
+      "date": "2026-12-11T22:49:49Z",
+      "title": "Synchronize last source-linked content category in Stage 4 ledger",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/cb50155c1a09ec64f988b01917eb335849d47cfd"
+    },
+    {
+      "sha": "c52de1b1d49117a107dc7bf3736f63a31522f898",
+      "date": "2026-12-11T22:49:37Z",
+      "title": "Document Captain America (1979) scientific origin and spiritual-content evidence scope",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/c52de1b1d49117a107dc7bf3736f63a31522f898"
+    },
+    {
+      "sha": "0087c7374a997745ce04ff8caeb0d4754466a26c",
+      "date": "2026-12-11T16:53:30Z",
+      "title": "Complete even-parity non-Marvel prominence batch",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/0087c7374a997745ce04ff8caeb0d4754466a26c"
+    },
+    {
+      "sha": "31bc72e62fac5fe7623183fe859012ff4c2faf7e",
+      "date": "2026-12-11T16:01:18Z",
+      "title": "Merge pull request #57 from stavrosibrahim10-lab/enhancement/interest-popup-timing",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/31bc72e62fac5fe7623183fe859012ff4c2faf7e"
+    },
+    {
+      "sha": "98df951832a3d64c8b2d90ddfea7660ddab43130",
+      "date": "2026-12-11T15:59:50Z",
+      "title": "Test faster prompt and protect submission cooldown",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/98df951832a3d64c8b2d90ddfea7660ddab43130"
+    },
+    {
+      "sha": "247e662462257c6a0ad02560b0e8ec629d7f8e58",
+      "date": "2026-12-11T15:59:39Z",
+      "title": "Show interest popup after 15 seconds and shorten dismissal cooldown to 3 days",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/247e662462257c6a0ad02560b0e8ec629d7f8e58"
+    },
+    {
+      "sha": "3ac175593d3cb7396b18a4420b3068075fafb6bb",
+      "date": "2026-12-11T15:55:15Z",
+      "title": "Merge pull request #56 from stavrosibrahim10-lab/fix/punctuation-tolerant-movie-search",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/3ac175593d3cb7396b18a4420b3068075fafb6bb"
+    },
+    {
+      "sha": "559cb1b19a2e8fbae6ef26e8bc2ca6d34e2ffea3",
+      "date": "2026-12-11T15:54:06Z",
+      "title": "Cover Zero AD search variants and preserve canonical movie routes",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/559cb1b19a2e8fbae6ef26e8bc2ca6d34e2ffea3"
+    },
+    {
+      "sha": "495ae536af1b034e585b1b0dd7be46130634729e",
+      "date": "2026-12-11T15:53:58Z",
+      "title": "Apply normalized matching to catalog search",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/495ae536af1b034e585b1b0dd7be46130634729e"
+    },
+    {
+      "sha": "168f3f5bc941e4ededb31708c1f5689ba900311d",
+      "date": "2026-12-11T15:53:52Z",
+      "title": "Normalize movie search punctuation and whitespace",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/168f3f5bc941e4ededb31708c1f5689ba900311d"
+    },
+    {
+      "sha": "36d6aa17367254481947da8895e0ca949ef77b7a",
+      "date": "2026-12-11T15:51:05Z",
+      "title": "Merge pull request #55 from stavrosibrahim10-lab/editorial/zero-ad-nativity-review",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/36d6aa17367254481947da8895e0ca949ef77b7a"
+    },
+    {
+      "sha": "cb9379b8c182fa95e294af4766501747fbbbb942",
+      "date": "2026-12-11T15:48:43Z",
+      "title": "Test Zero A.D. review schema and evidence safeguards",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/cb9379b8c182fa95e294af4766501747fbbbb942"
+    },
+    {
+      "sha": "5fe476ef9d2915fea1ca62672b4159f26ab67077",
+      "date": "2026-12-11T15:48:35Z",
+      "title": "Add source-linked Zero A.D. Nativity review and six-category guidance",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/5fe476ef9d2915fea1ca62672b4159f26ab67077"
+    },
+    {
+      "sha": "212543a26f08b782c5dcecc6074a9fbdf387bd10",
+      "date": "2026-12-11T12:51:55Z",
+      "title": "Stage 4: score eight non-Marvel baseline films",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/212543a26f08b782c5dcecc6074a9fbdf387bd10"
+    },
+    {
+      "sha": "6a97c269422f1a1b49d35d6601f3b5b92fd63736",
+      "date": "2026-12-11T12:32:46Z",
+      "title": "Repair complete Stage 4 checkpoint payload",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/6a97c269422f1a1b49d35d6601f3b5b92fd63736"
+    },
+    {
+      "sha": "763236f61738a0f8be96f621675819a818530d84",
+      "date": "2026-12-11T12:31:26Z",
+      "title": "Add Marvel prominence assessments batch 28",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/763236f61738a0f8be96f621675819a818530d84"
+    },
+    {
+      "sha": "7b692a67197131feacca6209fc687eff7f4fd2de",
+      "date": "2026-12-11T11:49:44Z",
+      "title": "editorial: score eight baseline theatrical records",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/7b692a67197131feacca6209fc687eff7f4fd2de"
+    },
+    {
+      "sha": "22a1579f178276861f2cedfa145069c2a87876a4",
+      "date": "2026-12-11T11:23:21Z",
+      "title": "editorial: score seven Marvel theatrical records",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/22a1579f178276861f2cedfa145069c2a87876a4"
+    },
+    {
+      "sha": "a1f8e715f71be1be823e26ea364ba15bb0c198f1",
+      "date": "2026-12-11T07:58:16Z",
+      "title": "editorial: score ten non-Marvel screening records",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/a1f8e715f71be1be823e26ea364ba15bb0c198f1"
+    },
+    {
+      "sha": "617794cf5923ddc24fbf696cce9ad44305ba2cbe",
+      "date": "2026-12-11T07:26:09Z",
+      "title": "stage4: reconcile two Sony Marvel assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/617794cf5923ddc24fbf696cce9ad44305ba2cbe"
+    },
+    {
+      "sha": "85f72af3b66b2f97ceae7b513d2d932e64ddea73",
+      "date": "2026-12-11T06:53:54Z",
+      "title": "stage4: add five non-Marvel prominence assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/85f72af3b66b2f97ceae7b513d2d932e64ddea73"
+    },
+    {
+      "sha": "6ebfe3984d8e0cd229affbeff330897f57d2aba9",
+      "date": "2026-12-11T02:27:01Z",
+      "title": "Reconcile four Marvel prominence assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/6ebfe3984d8e0cd229affbeff330897f57d2aba9"
+    },
+    {
+      "sha": "4e552fcfa32e40d4d02c608db43253599770e43e",
+      "date": "2026-12-11T01:50:34Z",
+      "title": "Add 9 supported family prominence assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/4e552fcfa32e40d4d02c608db43253599770e43e"
+    },
+    {
+      "sha": "5c8fa1976a618910612141fd9ac60f0beccd0575",
+      "date": "2026-12-11T01:28:38Z",
+      "title": "Add 10 supported Marvel prominence assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/5c8fa1976a618910612141fd9ac60f0beccd0575"
+    },
+    {
+      "sha": "27e0b04fbd2c60dda7b3ca7a6dce2a5dd0160ae2",
+      "date": "2026-12-11T00:50:51Z",
+      "title": "Add 11 supported non-Marvel assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/27e0b04fbd2c60dda7b3ca7a6dce2a5dd0160ae2"
+    },
+    {
+      "sha": "cd21a021e4d035595d85abe19a42c7441b9b771a",
+      "date": "2026-12-10T23:00:29Z",
+      "title": "Add 5 supported historical theatrical assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/cd21a021e4d035595d85abe19a42c7441b9b771a"
+    },
+    {
+      "sha": "5810be4bc54c5b3fe20b7a15a7e6d420bf7c0506",
+      "date": "2026-12-10T22:59:21Z",
+      "title": "Add 7 supported historical family-film assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/5810be4bc54c5b3fe20b7a15a7e6d420bf7c0506"
+    },
+    {
+      "sha": "83371395800b5bcf845ee41f0cc5d85ff4cafaec",
+      "date": "2026-12-10T22:51:14Z",
+      "title": "Record 12 source-backed provisional family-film assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/83371395800b5bcf845ee41f0cc5d85ff4cafaec"
+    },
+    {
+      "sha": "e24ccc53d2af307fa6b78ba2bc65a7ef75421d60",
+      "date": "2026-12-10T22:48:39Z",
+      "title": "Add 9 provisional theatrical survey assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/e24ccc53d2af307fa6b78ba2bc65a7ef75421d60"
+    },
+    {
+      "sha": "10d0c9f42b73960cc37b890237d3d37e4c890a8d",
+      "date": "2026-12-10T22:47:18Z",
+      "title": "Record 11 supported provisional screening assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/10d0c9f42b73960cc37b890237d3d37e4c890a8d"
+    },
+    {
+      "sha": "771a91e9bafabb638166fe28a4597b79365cd899",
+      "date": "2026-12-10T20:51:30Z",
+      "title": "audit: add five non-Marvel prominence assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/771a91e9bafabb638166fe28a4597b79365cd899"
+    },
+    {
+      "sha": "14eeb7dc10cd3e0d029ac8c4474ef6299172664e",
+      "date": "2026-12-10T20:23:45Z",
+      "title": "audit: add four Marvel zero-prominence assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/14eeb7dc10cd3e0d029ac8c4474ef6299172664e"
+    },
+    {
+      "sha": "052e06321838f9e4a6da12cdb80280ed3cd3b456",
+      "date": "2026-12-10T19:47:21Z",
+      "title": "audit: add nine non-Marvel family assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/052e06321838f9e4a6da12cdb80280ed3cd3b456"
+    },
+    {
+      "sha": "084db552942f1a496c7495736e34140818d97000",
+      "date": "2026-12-10T19:29:51Z",
+      "title": "audit: add three Marvel zero-prominence assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/084db552942f1a496c7495736e34140818d97000"
+    },
+    {
+      "sha": "7ab8339b9cef4aa590b5a29b0141c6e77c593e4f",
+      "date": "2026-12-10T14:29:16Z",
+      "title": "repair: restore complete Stage 4 checkpoint payload",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/7ab8339b9cef4aa590b5a29b0141c6e77c593e4f"
+    },
+    {
+      "sha": "d55d4635168668f1dbc31a6bcd82fdea74b0bb56",
+      "date": "2026-12-10T14:27:52Z",
+      "title": "audit: add three Marvel prominence assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/d55d4635168668f1dbc31a6bcd82fdea74b0bb56"
+    },
+    {
+      "sha": "11aeae2e90b4c4e0776e2ba40605ae192342306d",
+      "date": "2026-12-10T13:59:02Z",
+      "title": "audit: add two non-Marvel prominence assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/11aeae2e90b4c4e0776e2ba40605ae192342306d"
+    },
+    {
+      "sha": "f7a8f81d80aad6a5911492a48264faa7c59397e1",
+      "date": "2026-12-10T09:48:03Z",
+      "title": "audit: add five non-Marvel prominence assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/f7a8f81d80aad6a5911492a48264faa7c59397e1"
+    },
+    {
+      "sha": "dc9a18721e3d4c8deee363bd58c5fbe237978535",
+      "date": "2026-12-10T09:26:52Z",
+      "title": "audit: add three Marvel prominence assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/dc9a18721e3d4c8deee363bd58c5fbe237978535"
+    },
+    {
+      "sha": "eecbf80f6d08485744929b2d2c91680bf24949cd",
+      "date": "2026-12-10T08:54:45Z",
+      "title": "Record seven non-Marvel prominence assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/eecbf80f6d08485744929b2d2c91680bf24949cd"
+    },
+    {
+      "sha": "8f71c53af25b4ede377b18df8e738fb6408311bf",
+      "date": "2026-12-10T08:31:52Z",
+      "title": "Record three provisional Marvel prominence assessments",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/8f71c53af25b4ede377b18df8e738fb6408311bf"
+    },
+    {
+      "sha": "91cd4242dd70667ec8d57fc82233a3562552bab3",
+      "date": "2026-12-08T23:05:04Z",
+      "title": "Refresh numerical screening progress in audit summary",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/91cd4242dd70667ec8d57fc82233a3562552bab3"
+    },
+    {
+      "sha": "25997ddae07f2d73a6ddfa62f162bf4ddafc51b9",
+      "date": "2026-12-08T23:05:02Z",
+      "title": "Align provisional score flags with recorded numeric values; keep independent verification open",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/25997ddae07f2d73a6ddfa62f162bf4ddafc51b9"
+    },
+    {
+      "sha": "06fcdbffcbaafdc30a3b877993451a4505aa441b",
+      "date": "2026-12-08T23:04:49Z",
+      "title": "Reconcile six provisional prominence assessments; preserve release verification gates",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/06fcdbffcbaafdc30a3b877993451a4505aa441b"
+    },
+    {
+      "sha": "435e9390332a44aa76f6a87ebc59521a0c4e0ac1",
+      "date": "2026-12-08T23:04:37Z",
+      "title": "Record 6 sourced provisional narrative-prominence assessments without verdict changes",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/435e9390332a44aa76f6a87ebc59521a0c4e0ac1"
+    },
+    {
+      "sha": "f6d6abbb7cff7819491a45b916a50814b3e62ca2",
+      "date": "2026-12-08T23:02:58Z",
+      "title": "Document remaining evidence deferrals and refresh content audit summary",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/f6d6abbb7cff7819491a45b916a50814b3e62ca2"
+    },
+    {
+      "sha": "942ceb4be720d4537f0dc224f097d73d3804918a",
+      "date": "2026-12-08T23:02:31Z",
+      "title": "Reconcile five limited-scope content findings; retain unresolved categories",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/942ceb4be720d4537f0dc224f097d73d3804918a"
+    },
+    {
+      "sha": "51887508baff59f0cba5c5db4eb9ecf82eb21c58",
+      "date": "2026-12-08T23:02:15Z",
+      "title": "Record 1 limited-scope content findings in Marvel batch 32",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/51887508baff59f0cba5c5db4eb9ecf82eb21c58"
+    },
+    {
+      "sha": "c409e87f5f5b1586b864b8acab13b530b6e09d3c",
+      "date": "2026-12-08T23:02:12Z",
+      "title": "Record 1 limited-scope content findings in Marvel batch 34",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/c409e87f5f5b1586b864b8acab13b530b6e09d3c"
+    },
+    {
+      "sha": "642b15c9aa84fb12d875cded54f6718e4d28a835",
+      "date": "2026-12-08T23:02:10Z",
+      "title": "Record 3 limited-scope content findings in Marvel batch 27",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/642b15c9aa84fb12d875cded54f6718e4d28a835"
+    },
+    {
+      "sha": "934980ce83fa42e43760dee14a8fedf9a3983b12",
+      "date": "2026-12-08T23:00:39Z",
+      "title": "Reconcile six new source-linked content observations",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/934980ce83fa42e43760dee14a8fedf9a3983b12"
+    },
+    {
+      "sha": "39f9dde6d1ab74f6e4d5fd4f4a5b0847dae98e88",
+      "date": "2026-12-08T23:00:22Z",
+      "title": "Add 2 limited-scope content observations to Marvel batch 34",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/39f9dde6d1ab74f6e4d5fd4f4a5b0847dae98e88"
+    },
+    {
+      "sha": "e5adf916eca31b0422568f643e6bc458d57a54a8",
+      "date": "2026-12-08T23:00:20Z",
+      "title": "Add 1 limited-scope content observations to Marvel batch 27",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/e5adf916eca31b0422568f643e6bc458d57a54a8"
+    },
+    {
+      "sha": "33616c50846974f74921cbb12dfddc6a8ddf4ecd",
+      "date": "2026-12-08T23:00:18Z",
+      "title": "Add 3 limited-scope content observations to Marvel batch 33",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/33616c50846974f74921cbb12dfddc6a8ddf4ecd"
+    },
+    {
+      "sha": "2790488e161fc05654f2777b63432e29c14b76e0",
+      "date": "2026-12-08T22:58:33Z",
+      "title": "Reconcile newly sourced category entries with completion ledger",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/2790488e161fc05654f2777b63432e29c14b76e0"
+    },
+    {
+      "sha": "86e958ca85937014e735d57e2d39015f679dc55d",
+      "date": "2026-12-08T22:57:51Z",
+      "title": "Integrate 4 source-scoped category findings into Marvel batch 33",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/86e958ca85937014e735d57e2d39015f679dc55d"
+    },
+    {
+      "sha": "c8713bce27188bbd522c1c9319318317c2f98988",
+      "date": "2026-12-08T22:57:48Z",
+      "title": "Integrate 1 source-scoped category findings into Marvel batch 26",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/c8713bce27188bbd522c1c9319318317c2f98988"
+    },
+    {
+      "sha": "7ad1b400b7bf42f6de0462ac1116d62597edfdbe",
+      "date": "2026-12-08T22:57:46Z",
+      "title": "Integrate 1 source-scoped category findings into Marvel batch 29",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/7ad1b400b7bf42f6de0462ac1116d62597edfdbe"
+    },
+    {
+      "sha": "ada6e3336c511c33fb03e62417b450146617312b",
+      "date": "2026-12-08T22:57:43Z",
+      "title": "Integrate 1 source-scoped category findings into Marvel batch 22",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/ada6e3336c511c33fb03e62417b450146617312b"
+    },
+    {
+      "sha": "71dac01f537dcd507027b4f2a94feb998f6e3b7e",
+      "date": "2026-12-08T22:57:40Z",
+      "title": "Integrate 3 source-scoped category findings into Marvel batch 23",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/71dac01f537dcd507027b4f2a94feb998f6e3b7e"
+    },
+    {
+      "sha": "acc9815d002e58d844fa2a62c97843dafdb8f82b",
+      "date": "2026-12-08T22:56:03Z",
+      "title": "Document source-supported language finding for marvel-2007-the-invincible-iron-man",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/acc9815d002e58d844fa2a62c97843dafdb8f82b"
+    },
+    {
+      "sha": "0c12802b09ba4d09139b04a0a18178539e7218ac",
+      "date": "2026-12-08T22:56:01Z",
+      "title": "Document source-supported substance_use finding for marvel-1989-the-punisher",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/0c12802b09ba4d09139b04a0a18178539e7218ac"
+    },
+    {
+      "sha": "c9ad309cc24bad319e236f7eb2dd298099adb7c0",
+      "date": "2026-12-08T22:54:41Z",
+      "title": "Add 5 sourced content-category findings to Marvel draft batch 33",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/c9ad309cc24bad319e236f7eb2dd298099adb7c0"
+    },
+    {
+      "sha": "1c4f16d196ab1c63c531331a91eedc8c5c24e872",
+      "date": "2026-12-08T22:54:38Z",
+      "title": "Add 1 sourced content-category findings to Marvel draft batch 26",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/1c4f16d196ab1c63c531331a91eedc8c5c24e872"
+    },
+    {
+      "sha": "4767c4516b69f010a9eac75dca69f0317a734d14",
+      "date": "2026-12-08T22:54:36Z",
+      "title": "Add 1 sourced content-category findings to Marvel draft batch 28",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/4767c4516b69f010a9eac75dca69f0317a734d14"
+    },
+    {
+      "sha": "d6c271b26c2d43cd475e5c1a680a06b3cf651ecb",
+      "date": "2026-12-07T22:43:11Z",
+      "title": "Resolve legacy Captain America language guide gap and document remaining visual evidence limitation",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/d6c271b26c2d43cd475e5c1a680a06b3cf651ecb"
+    },
+    {
+      "sha": "c149060562b5c1f82f53aeb11df3c34c6e857c09",
+      "date": "2026-12-07T22:38:31Z",
+      "title": "Document four dialogue-level content findings with explicit scope limits",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/c149060562b5c1f82f53aeb11df3c34c6e857c09"
+    },
+    {
+      "sha": "c920edf1c50cb811f72989cb793903c169a650ac",
+      "date": "2026-12-07T22:20:56Z",
+      "title": "Record six supported content findings for final seven-title research",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/c920edf1c50cb811f72989cb793903c169a650ac"
+    },
+    {
+      "sha": "75c8033d55b6e68bbf22a9ed6f41c46ee4674f54",
+      "date": "2026-12-07T22:17:01Z",
+      "title": "Integrate ten attributed content findings from final eleven-title research",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/75c8033d55b6e68bbf22a9ed6f41c46ee4674f54"
+    },
+    {
+      "sha": "f726c483be9eb8ac650d5c552cff896248c591aa",
+      "date": "2026-12-07T22:14:03Z",
+      "title": "Integrate four scoped findings from eight-title content evidence research",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/f726c483be9eb8ac650d5c552cff896248c591aa"
+    },
+    {
+      "sha": "9d3a5135e93c3cb7ca20dde44dd7756886c85285",
+      "date": "2026-12-07T22:07:00Z",
+      "title": "Integrate six scoped content findings from legacy Marvel research",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/9d3a5135e93c3cb7ca20dde44dd7756886c85285"
+    },
+    {
+      "sha": "dee8ac6f1992433011d6704b6d0a3f3627803a2d",
+      "date": "2026-12-07T22:05:06Z",
+      "title": "Integrate nine source-supported content category findings into Stage 4 checkpoint",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/dee8ac6f1992433011d6704b6d0a3f3627803a2d"
+    },
+    {
+      "sha": "6740d4816b6f138e53d4d13cf7890ab81af2e29e",
+      "date": "2026-12-07T21:46:55Z",
+      "title": "Record scoped evidence and edition conflicts for four remaining Stage 4 titles",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/6740d4816b6f138e53d4d13cf7890ab81af2e29e"
+    },
+    {
+      "sha": "472de210067faeef7e37db22017fd08e596bc048",
+      "date": "2026-12-07T17:57:17Z",
+      "title": "Stage 4: resolve source-backed general content gaps",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/472de210067faeef7e37db22017fd08e596bc048"
+    },
+    {
+      "sha": "869a1c2d20d6c2d38a3eb806bdecc5a58abf928c",
+      "date": "2026-12-07T17:57:15Z",
+      "title": "Stage 4: resolve source-backed general content gaps",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/869a1c2d20d6c2d38a3eb806bdecc5a58abf928c"
+    },
+    {
+      "sha": "552958be1790c05f0adf3af025955bdc10d47a88",
+      "date": "2026-12-07T17:57:12Z",
+      "title": "Stage 4: resolve source-backed general content gaps",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/552958be1790c05f0adf3af025955bdc10d47a88"
+    },
+    {
+      "sha": "62d176d8b9cf8e83a70e42219c2f6d95afcb0bd2",
+      "date": "2026-12-07T17:53:35Z",
+      "title": "Synchronize completed initial source-scope review ledger (Stage 4)",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/62d176d8b9cf8e83a70e42219c2f6d95afcb0bd2"
+    },
+    {
+      "sha": "47f28bd720c8403e6c72b176a6eaa33bfa87c16b",
+      "date": "2026-12-07T17:53:32Z",
+      "title": "Synchronize completed initial source-scope review ledger (Stage 4)",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/47f28bd720c8403e6c72b176a6eaa33bfa87c16b"
+    },
+    {
+      "sha": "0b4bf2cdaf01170a99219479cb29ebe5347d22b1",
+      "date": "2026-12-05T15:44:44Z",
+      "title": "Complete final ten source-scope checks with indexed evidence limitations",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/0b4bf2cdaf01170a99219479cb29ebe5347d22b1"
+    },
+    {
+      "sha": "4aac742a07be7023704ba60e734e7da4c1227503",
+      "date": "2026-12-05T15:43:50Z",
+      "title": "Review ten outstanding screening source scopes; preserve edition limits",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/4aac742a07be7023704ba60e734e7da4c1227503"
+    },
+    {
+      "sha": "c9b4ea81b24f21eb39e9eec94bbfdddd331d18fa",
+      "date": "2026-12-05T15:41:40Z",
+      "title": "Verify ten scoped source records: review-completion.md",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/c9b4ea81b24f21eb39e9eec94bbfdddd331d18fa"
+    },
+    {
+      "sha": "698eca1ee097068fef25ad9073e3865c0062ecf7",
+      "date": "2026-12-05T15:41:38Z",
+      "title": "Verify ten scoped source records: review-completion.tsv",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/698eca1ee097068fef25ad9073e3865c0062ecf7"
+    },
+    {
+      "sha": "be75db314df3c34ce2a2eae0e433eab6a95fa440",
+      "date": "2026-12-05T15:41:35Z",
+      "title": "Verify ten scoped source records: lgbtq-audit-checkpoint.json",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/be75db314df3c34ce2a2eae0e433eab6a95fa440"
+    },
+    {
+      "sha": "52177b5199a8e2d14b2bbd2c2dde6291de7cf108",
+      "date": "2026-12-05T15:39:14Z",
+      "title": "Verify ten scoped source records: review-completion.md",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/52177b5199a8e2d14b2bbd2c2dde6291de7cf108"
+    },
+    {
+      "sha": "8c58af13a076fd0e1924a1e4860214323cd43839",
+      "date": "2026-12-05T15:39:12Z",
+      "title": "Verify ten scoped source records: review-completion.tsv",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/8c58af13a076fd0e1924a1e4860214323cd43839"
+    },
+    {
+      "sha": "5cb70eeeeef7af2b11223c9b49418062c456983a",
+      "date": "2026-12-05T15:39:10Z",
+      "title": "Verify ten scoped source records: lgbtq-audit-checkpoint.json",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/5cb70eeeeef7af2b11223c9b49418062c456983a"
+    },
+    {
+      "sha": "1c40c0b735fdc1fd034d019d79bee2fcff49efb5",
+      "date": "2026-12-05T15:35:51Z",
+      "title": "Independently source-check thirteen scoped notes: review-completion.md",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/1c40c0b735fdc1fd034d019d79bee2fcff49efb5"
+    },
+    {
+      "sha": "b49700ad15d940ff434285e30538610acfa2ee4a",
+      "date": "2026-12-05T15:35:49Z",
+      "title": "Independently source-check thirteen scoped notes: review-completion.tsv",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/b49700ad15d940ff434285e30538610acfa2ee4a"
+    },
+    {
+      "sha": "e134558a6661d4097b484ffd15a4a137ea7f4c52",
+      "date": "2026-12-05T15:35:47Z",
+      "title": "Independently source-check thirteen scoped notes: lgbtq-audit-checkpoint.json",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/e134558a6661d4097b484ffd15a4a137ea7f4c52"
+    },
+    {
+      "sha": "d696097bbc887509b2348688d0d0788fed5692cf",
+      "date": "2026-12-05T15:33:28Z",
+      "title": "Reconcile final ten pending evidence records: review-completion.md",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/d696097bbc887509b2348688d0d0788fed5692cf"
+    },
+    {
+      "sha": "cfc557f6b08b9f0aa4944d78eb1e77a541df3de5",
+      "date": "2026-12-05T15:33:26Z",
+      "title": "Reconcile final ten pending evidence records: review-completion.tsv",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/cfc557f6b08b9f0aa4944d78eb1e77a541df3de5"
+    },
+    {
+      "sha": "1f66c0a2f3684cef7c1f2366983117ff09f850a1",
+      "date": "2026-12-05T15:33:23Z",
+      "title": "Reconcile final ten pending evidence records: lgbtq-audit-checkpoint.json",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/1f66c0a2f3684cef7c1f2366983117ff09f850a1"
+    },
+    {
+      "sha": "d5cf80f33bf635bd7564ca5b8e7b527df4414689",
+      "date": "2026-12-05T15:32:43Z",
+      "title": "Reconcile ten pending evidence records: review-completion.md",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/d5cf80f33bf635bd7564ca5b8e7b527df4414689"
+    },
+    {
+      "sha": "cad8f8908f8e06ce3c193e0c5915625b959f2f4a",
+      "date": "2026-12-05T15:32:40Z",
+      "title": "Reconcile ten pending evidence records: review-completion.tsv",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/cad8f8908f8e06ce3c193e0c5915625b959f2f4a"
+    },
+    {
+      "sha": "8b5d25e6716bf64ad2d4a9ec1c5796bfb35626e9",
+      "date": "2026-12-05T15:32:38Z",
+      "title": "Reconcile ten pending evidence records: lgbtq-audit-checkpoint.json",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/8b5d25e6716bf64ad2d4a9ec1c5796bfb35626e9"
+    },
+    {
+      "sha": "72b4c45ab2f20c7812f5fc71241858201ac44882",
+      "date": "2026-12-05T15:30:20Z",
+      "title": "Reconcile thirteen pending evidence records: review-completion.md",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/72b4c45ab2f20c7812f5fc71241858201ac44882"
+    },
+    {
+      "sha": "2e27ad19c62cbbd9191fcc48c35f2ce5a9ca3398",
+      "date": "2026-12-05T15:30:18Z",
+      "title": "Reconcile thirteen pending evidence records: review-completion.tsv",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/2e27ad19c62cbbd9191fcc48c35f2ce5a9ca3398"
+    },
+    {
+      "sha": "d39072c4ecc6f62fc06fc0fcccdca91f1c29488e",
+      "date": "2026-12-05T15:30:16Z",
+      "title": "Reconcile thirteen pending evidence records: lgbtq-audit-checkpoint.json",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/d39072c4ecc6f62fc06fc0fcccdca91f1c29488e"
+    },
+    {
+      "sha": "2dd5b28ae1256ab6536463e1cea6892472525a22",
+      "date": "2026-12-05T15:21:05Z",
+      "title": "Reconcile next ten scoped screening notes: review-completion.md",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/2dd5b28ae1256ab6536463e1cea6892472525a22"
+    },
+    {
+      "sha": "1e64498de30da1eecb1c050566c31150387253fd",
+      "date": "2026-12-05T15:21:03Z",
+      "title": "Reconcile next ten scoped screening notes: review-completion.tsv",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/1e64498de30da1eecb1c050566c31150387253fd"
+    },
+    {
+      "sha": "9a281f5849f567b487ac4efb0c3974d333488f78",
+      "date": "2026-12-05T15:21:01Z",
+      "title": "Reconcile next ten scoped screening notes: lgbtq-audit-checkpoint.json",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/9a281f5849f567b487ac4efb0c3974d333488f78"
+    },
+    {
+      "sha": "777e6dc2f7ad81e397fd13bb70c02535933e4c95",
+      "date": "2026-12-05T15:04:35Z",
+      "title": "Reconcile ten screening notes: review-completion.md",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/777e6dc2f7ad81e397fd13bb70c02535933e4c95"
+    },
+    {
+      "sha": "81b34939901e5f0481308e5bbc93f116089ab930",
+      "date": "2026-12-05T15:04:33Z",
+      "title": "Reconcile ten screening notes: review-completion.tsv",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/81b34939901e5f0481308e5bbc93f116089ab930"
+    },
+    {
+      "sha": "22b2dce08a18d0edbd7305dee6adde9ce185c1fd",
+      "date": "2026-12-05T15:04:30Z",
+      "title": "Reconcile ten screening notes: lgbtq-audit-checkpoint.json",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/22b2dce08a18d0edbd7305dee6adde9ce185c1fd"
+    },
+    {
+      "sha": "d887a6a29be2229acef6dde702f490215d90aeae",
+      "date": "2026-12-05T15:02:47Z",
+      "title": "Add preliminary screening source evidence for The Death of the Incredible Hulk",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/d887a6a29be2229acef6dde702f490215d90aeae"
+    },
+    {
+      "sha": "4fbae6c069dc942a91788af2f0b843a9d6f0e52f",
+      "date": "2026-12-05T15:02:44Z",
+      "title": "Add preliminary screening source evidence for Captain America",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/4fbae6c069dc942a91788af2f0b843a9d6f0e52f"
+    },
+    {
+      "sha": "566db5b67a97aade7bbdac520448eaa6e8f93a96",
+      "date": "2026-12-05T15:02:42Z",
+      "title": "Add preliminary screening source evidence for The Trial of the Incredible Hulk",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/566db5b67a97aade7bbdac520448eaa6e8f93a96"
+    },
+    {
+      "sha": "d5721a04db9f60f33586a4654815227537432249",
+      "date": "2026-12-05T15:02:39Z",
+      "title": "Add preliminary screening source evidence for The Punisher",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/d5721a04db9f60f33586a4654815227537432249"
+    },
+    {
+      "sha": "20508a7d559170f24c7936411b2086ef79d033f7",
+      "date": "2026-12-05T15:02:37Z",
+      "title": "Add preliminary screening source evidence for The Incredible Hulk Returns",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/20508a7d559170f24c7936411b2086ef79d033f7"
+    },
+    {
+      "sha": "45b140b0cbdded34730714ca00f8a0433527368c",
+      "date": "2026-12-05T15:02:35Z",
+      "title": "Add preliminary screening source evidence for The Monster of Frankenstein",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/45b140b0cbdded34730714ca00f8a0433527368c"
+    },
+    {
+      "sha": "ba8af7daa3d42fca516090b21d11cb378a1413f1",
+      "date": "2026-12-05T15:02:32Z",
+      "title": "Add preliminary screening source evidence for Dracula: Sovereign of the Damned",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/ba8af7daa3d42fca516090b21d11cb378a1413f1"
+    },
+    {
+      "sha": "8f2a85c5ff27a78a4ceef9d1deead3b27c296ce6",
+      "date": "2026-12-05T15:02:30Z",
+      "title": "Add preliminary screening source evidence for Captain America II: Death Too Soon",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/8f2a85c5ff27a78a4ceef9d1deead3b27c296ce6"
+    },
+    {
+      "sha": "fd1074451525aaa7309f3855cd698d61239d3552",
+      "date": "2026-12-05T15:02:28Z",
+      "title": "Add preliminary screening source evidence for Captain America",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/fd1074451525aaa7309f3855cd698d61239d3552"
+    },
+    {
+      "sha": "cb0dabe0bcd6e11a8f1ab52dab3e30001b565316",
+      "date": "2026-12-05T15:02:26Z",
+      "title": "Add preliminary screening source evidence for Dr. Strange",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/cb0dabe0bcd6e11a8f1ab52dab3e30001b565316"
+    },
+    {
+      "sha": "add386a2248aaf65e3fb17dcbb04bba5d1939a64",
+      "date": "2026-12-05T14:57:34Z",
+      "title": "Record screening source findings for Nick Fury: Agent of S.H.I.E.L.D.",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/add386a2248aaf65e3fb17dcbb04bba5d1939a64"
+    },
+    {
+      "sha": "1276aade88ee9751c5e624891f5da45a9f1db831",
+      "date": "2026-12-05T14:57:32Z",
+      "title": "Record screening source findings for Generation X",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/1276aade88ee9751c5e624891f5da45a9f1db831"
+    },
+    {
+      "sha": "3150b6fc299f361e9e1167209ec44318cbb499f4",
+      "date": "2026-12-05T14:57:30Z",
+      "title": "Record screening source findings for Hulk: Where Monsters Dwell",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/3150b6fc299f361e9e1167209ec44318cbb499f4"
+    },
+    {
+      "sha": "9d96784f452ce363970226d120b856a564f60992",
+      "date": "2026-12-05T14:57:27Z",
+      "title": "Record screening source findings for Marvel Super Hero Adventures: Frost Fight!",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/9d96784f452ce363970226d120b856a564f60992"
+    },
+    {
+      "sha": "e5299e592dd6128270fe9b215e7382c334a56f49",
+      "date": "2026-12-05T14:57:25Z",
+      "title": "Record screening source findings for Iron Man & Captain America: Heroes United",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/e5299e592dd6128270fe9b215e7382c334a56f49"
+    },
+    {
+      "sha": "1fe8991650044d19b291351f41e80066c6d7d00c",
+      "date": "2026-12-05T14:57:23Z",
+      "title": "Record screening source findings for Avengers Confidential: Black Widow & Punisher",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/1fe8991650044d19b291351f41e80066c6d7d00c"
+    },
+    {
+      "sha": "05be0a34d8534b6d0d56c3736f20f8f36c30404f",
+      "date": "2026-12-05T14:57:20Z",
+      "title": "Record screening source findings for Iron Man: Rise of Technovore",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/05be0a34d8534b6d0d56c3736f20f8f36c30404f"
+    },
+    {
+      "sha": "33bd30af73847852ccb72dd8d1f72d4924f0aafb",
+      "date": "2026-12-05T14:57:18Z",
+      "title": "Record screening source findings for Iron Man & Hulk: Heroes United",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/33bd30af73847852ccb72dd8d1f72d4924f0aafb"
+    },
+    {
+      "sha": "a71a35a387415d12f969da56cbea5b4aa2ffa3b8",
+      "date": "2026-12-05T14:57:16Z",
+      "title": "Record screening source findings for Man-Thing",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/a71a35a387415d12f969da56cbea5b4aa2ffa3b8"
+    },
+    {
+      "sha": "f40bea9245799788b68b3432dec298ddbf21524f",
+      "date": "2026-12-05T14:57:13Z",
+      "title": "Record screening source findings for The Chosen: Season Three Finale",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/f40bea9245799788b68b3432dec298ddbf21524f"
+    },
+    {
+      "sha": "a992101bca186b961da48980665c293db5067462",
+      "date": "2026-12-05T14:56:03Z",
+      "title": "Add screening source notes for Thor: Tales of Asgard",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/a992101bca186b961da48980665c293db5067462"
+    },
+    {
+      "sha": "2f450f263638eca579ced720933e8c2870fe0215",
+      "date": "2026-12-05T14:56:01Z",
+      "title": "Add screening source notes for Planet Hulk",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/2f450f263638eca579ced720933e8c2870fe0215"
+    },
+    {
+      "sha": "184639c82787bfbfd739986a503050abe03e3bd6",
+      "date": "2026-12-05T14:55:58Z",
+      "title": "Add screening source notes for Hulk Vs.",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/184639c82787bfbfd739986a503050abe03e3bd6"
+    },
+    {
+      "sha": "a912eb08ad886a201f4fb26d897dd5112413c326",
+      "date": "2026-12-05T14:55:56Z",
+      "title": "Add screening source notes for Next Avengers: Heroes of Tomorrow",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/a912eb08ad886a201f4fb26d897dd5112413c326"
+    },
+    {
+      "sha": "f427696829f8bf9038ce41c2470cb1b2c3eb413a",
+      "date": "2026-12-05T14:55:54Z",
+      "title": "Add screening source notes for The Invincible Iron Man",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/f427696829f8bf9038ce41c2470cb1b2c3eb413a"
+    },
+    {
+      "sha": "48087d3dafa64b850588b8e649420a9ddf3731a4",
+      "date": "2026-12-05T14:55:52Z",
+      "title": "Add screening source notes for Doctor Strange: The Sorcerer Supreme",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/48087d3dafa64b850588b8e649420a9ddf3731a4"
+    },
+    {
+      "sha": "2929f5d690bf1babb0ab396e847a487ae149f05f",
+      "date": "2026-12-05T14:55:50Z",
+      "title": "Add screening source notes for Ultimate Avengers 2: Rise of the Panther",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/2929f5d690bf1babb0ab396e847a487ae149f05f"
+    },
+    {
+      "sha": "f4d84e28896871a098b2fec017e4801ee20841f3",
+      "date": "2026-12-05T14:55:48Z",
+      "title": "Add screening source notes for Ultimate Avengers",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/f4d84e28896871a098b2fec017e4801ee20841f3"
+    },
+    {
+      "sha": "56f0eb213754ba5874662c42a45f6e0b0368ae17",
+      "date": "2026-12-05T14:54:55Z",
+      "title": "Add preliminary screening evidence for Howard the Duck",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/56f0eb213754ba5874662c42a45f6e0b0368ae17"
+    },
+    {
+      "sha": "d4fda714e371e265f8a44605643068da6ccfe694",
+      "date": "2026-12-05T14:54:53Z",
+      "title": "Add preliminary screening evidence for Blade: Trinity",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/d4fda714e371e265f8a44605643068da6ccfe694"
+    },
+    {
+      "sha": "b2870ee50ac0fb0503d1203ae6a5c58e60aa03e9",
+      "date": "2026-12-05T14:54:48Z",
+      "title": "Add preliminary screening evidence for Grow",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/b2870ee50ac0fb0503d1203ae6a5c58e60aa03e9"
+    },
+    {
+      "sha": "6a2964ced42da1a93df7cedcd8513cd28f82d56c",
+      "date": "2026-12-05T14:54:46Z",
+      "title": "Add preliminary screening evidence for A Tooth Fairy Tale",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/6a2964ced42da1a93df7cedcd8513cd28f82d56c"
+    },
+    {
+      "sha": "ea5c79ffadf6191682f673717df1957280feb6fb",
+      "date": "2026-12-05T14:54:44Z",
+      "title": "Add preliminary screening evidence for Pangolin: Kulu’s Journey",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/ea5c79ffadf6191682f673717df1957280feb6fb"
+    },
+    {
+      "sha": "66035f9d1f72c65b136d4e9b313f205136c31390",
+      "date": "2026-12-04T20:18:54Z",
+      "title": "Merge pull request #54 from stavrosibrahim10-lab/feature/dynamic-homepage-curation",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/66035f9d1f72c65b136d4e9b313f205136c31390"
+    },
+    {
+      "sha": "d4b79860f7b581c41b6a8f8d1ab9731131b9bee1",
+      "date": "2026-12-04T20:16:15Z",
+      "title": "Test daily randomized fallback rotation",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/d4b79860f7b581c41b6a8f8d1ab9731131b9bee1"
+    },
+    {
+      "sha": "030e3574ca65b699f80cb9c7b0e0e5738d916a39",
+      "date": "2026-12-04T20:16:13Z",
+      "title": "Randomize low-engagement discovery picks by rotation date",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/030e3574ca65b699f80cb9c7b0e0e5738d916a39"
+    },
+    {
+      "sha": "0b0b731d1178c421a212c1eb4238663cc5ad0879",
+      "date": "2026-12-04T20:11:02Z",
+      "title": "Add honest homepage recommendations baseline: tests/home-curation.test.mjs",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/0b0b731d1178c421a212c1eb4238663cc5ad0879"
+    },
+    {
+      "sha": "5e21a2b13a9b588bbd146b4d533973d286d25cd3",
+      "date": "2026-12-04T20:11:00Z",
+      "title": "Add honest homepage recommendations baseline: public/app.js",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/5e21a2b13a9b588bbd146b4d533973d286d25cd3"
+    },
+    {
+      "sha": "0ffc176275791608af9d9e1d1245383936c8fccd",
+      "date": "2026-12-04T20:10:58Z",
+      "title": "Add honest homepage recommendations baseline: public/home-curation.js",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/0ffc176275791608af9d9e1d1245383936c8fccd"
+    },
+    {
+      "sha": "d02ea9492b8d8045f98e718df62648381b6500e0",
+      "date": "2026-12-04T20:04:14Z",
+      "title": "Cover manual pins and analytics ranking in regression tests",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/d02ea9492b8d8045f98e718df62648381b6500e0"
+    },
+    {
+      "sha": "08ac75f05b96a40727a4a1e7cfbd4f86e4963337",
+      "date": "2026-12-04T20:04:11Z",
+      "title": "Reserve trending selections before secondary sections and stabilize weekly ranking",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/08ac75f05b96a40727a4a1e7cfbd4f86e4963337"
+    },
+    {
+      "sha": "bf4e23e6367c2cfe644e486675701f8b5bc7172a",
+      "date": "2026-12-04T20:03:46Z",
+      "title": "Add authenticated Homepage Curation Studio dashboard and pin controls",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/bf4e23e6367c2cfe644e486675701f8b5bc7172a"
+    },
+    {
+      "sha": "67094122e5c42c74365a0fba65e58841f9bc0d9b",
+      "date": "2026-12-04T20:03:30Z",
+      "title": "Wire homepage curation: scripts/build-public.mjs",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/67094122e5c42c74365a0fba65e58841f9bc0d9b"
+    },
+    {
+      "sha": "c0da779c6e7774a226015c1a09bf8734cafb24de",
+      "date": "2026-12-04T20:03:28Z",
+      "title": "Wire homepage curation: public/app.js",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/c0da779c6e7774a226015c1a09bf8734cafb24de"
+    },
+    {
+      "sha": "cd7eb4ffefbf0c55525f1bcdca4dc98442afe0b6",
+      "date": "2026-12-04T20:03:25Z",
+      "title": "Wire homepage curation: netlify/functions/studio.mjs",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/cd7eb4ffefbf0c55525f1bcdca4dc98442afe0b6"
+    },
+    {
+      "sha": "f4e05bea375ac535ae06d769f05bf15496b9cec7",
+      "date": "2026-12-04T20:03:22Z",
+      "title": "Wire homepage curation: netlify/functions/reviews.mjs",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/f4e05bea375ac535ae06d769f05bf15496b9cec7"
+    },
+    {
+      "sha": "9854e6e4e9b963cf8d46d0f3913010a30fe59230",
+      "date": "2026-12-04T20:03:19Z",
+      "title": "Wire homepage curation: public/home-curation.js",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/9854e6e4e9b963cf8d46d0f3913010a30fe59230"
+    },
+    {
+      "sha": "243c57b801bec0f64284990d6c97edc6986f1e4a",
+      "date": "2026-12-04T20:03:05Z",
+      "title": "Implement shared settings validation and aggregate trending access",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/243c57b801bec0f64284990d6c97edc6986f1e4a"
+    },
+    {
+      "sha": "3e5a637d65c5fa0b3d638e5a5d35ff985024d330",
+      "date": "2026-12-04T20:03:03Z",
+      "title": "Add private curation settings and aggregate trending migration",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/3e5a637d65c5fa0b3d638e5a5d35ff985024d330"
+    },
+    {
+      "sha": "698dece724d39fa0d43db7247feb39bb84af5a3a",
+      "date": "2026-12-04T20:01:38Z",
+      "title": "Test homepage rotation, editorial eligibility and seasonal selection",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/698dece724d39fa0d43db7247feb39bb84af5a3a"
+    },
+    {
+      "sha": "43167f54ef0155b763e55405929d3cc8c28aea56",
+      "date": "2026-12-04T20:01:28Z",
+      "title": "Render curated homepage sections with existing movie cards",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/43167f54ef0155b763e55405929d3cc8c28aea56"
+    },
+    {
+      "sha": "2bc1189b58e02761450c6ac7ae65b45abd01caeb",
+      "date": "2026-12-04T20:01:15Z",
+      "title": "Add deterministic approved-review homepage curation",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/2bc1189b58e02761450c6ac7ae65b45abd01caeb"
+    },
+    {
+      "sha": "b27bb40c391234a82ee23aa489b9ab414677cc45",
+      "date": "2026-12-04T15:53:31Z",
+      "title": "Add screening evidence for Blade II",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/b27bb40c391234a82ee23aa489b9ab414677cc45"
+    },
+    {
+      "sha": "7dec11c1a760c3fb6cc8d05f889d114e7a0346d8",
+      "date": "2026-12-04T15:53:29Z",
+      "title": "Add screening evidence for Punisher: War Zone",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/7dec11c1a760c3fb6cc8d05f889d114e7a0346d8"
+    },
+    {
+      "sha": "ab13d2046f529dbd545bccaedc3760882907440a",
+      "date": "2026-12-04T15:53:26Z",
+      "title": "Add screening evidence for Ghost Rider: Spirit of Vengeance",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/ab13d2046f529dbd545bccaedc3760882907440a"
+    },
+    {
+      "sha": "3c7dc42c7b33640d5e2014ff8a6209548a0b1dad",
+      "date": "2026-12-04T15:53:24Z",
+      "title": "Add screening evidence for Dark Phoenix",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/3c7dc42c7b33640d5e2014ff8a6209548a0b1dad"
+    },
+    {
+      "sha": "811d6406fecbc6ef95ccc173ce14dd58e279551d",
+      "date": "2026-12-04T15:53:22Z",
+      "title": "Add screening evidence for Blade",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/811d6406fecbc6ef95ccc173ce14dd58e279551d"
+    },
+    {
+      "sha": "2a17afce95cddf6852b60b96e7fcefc1873ad4ee",
+      "date": "2026-12-04T15:52:45Z",
+      "title": "Add screening evidence for Thunderbolts*",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/2a17afce95cddf6852b60b96e7fcefc1873ad4ee"
+    },
+    {
+      "sha": "96212c1b7c596ba541589cb12686f9ef4f5360ef",
+      "date": "2026-12-04T15:52:42Z",
+      "title": "Add screening evidence for Captain America: Brave New World",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/96212c1b7c596ba541589cb12686f9ef4f5360ef"
+    },
+    {
+      "sha": "beffd6747959257a696588bb003d61492f23079e",
+      "date": "2026-12-04T15:52:40Z",
+      "title": "Add screening evidence for Fantastic Four",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/beffd6747959257a696588bb003d61492f23079e"
+    },
+    {
+      "sha": "b8927ddc75c56f4b976eb8da1b895ce754775954",
+      "date": "2026-12-04T15:52:38Z",
+      "title": "Add screening evidence for X-Men: Apocalypse",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/b8927ddc75c56f4b976eb8da1b895ce754775954"
+    },
+    {
+      "sha": "54204f38d5f5551934f0b7090a64eb11d46ec7f1",
+      "date": "2026-12-04T15:52:36Z",
+      "title": "Add screening evidence for Doctor Strange",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/54204f38d5f5551934f0b7090a64eb11d46ec7f1"
+    },
+    {
+      "sha": "94bef13e99f49655a091a882e2424afadf0982cb",
+      "date": "2026-12-04T11:46:46Z",
+      "title": "Add ten film screening evidence records",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/94bef13e99f49655a091a882e2424afadf0982cb"
+    },
+    {
+      "sha": "732f4155af516c618911e74e5f16445424212b64",
+      "date": "2026-12-04T11:24:59Z",
+      "title": "Reconcile ten Marvel screening records",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/732f4155af516c618911e74e5f16445424212b64"
+    },
+    {
+      "sha": "fa9d31d1f0171f4468b34d61fca38cec3e659737",
+      "date": "2026-12-04T10:49:49Z",
+      "title": "Add ten Marvel screening evidence records",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/fa9d31d1f0171f4468b34d61fca38cec3e659737"
+    },
+    {
+      "sha": "5421b9a57b82f6b19488a24c3502ea2001feebb7",
+      "date": "2026-12-04T10:28:35Z",
+      "title": "Recheck ten Stage 4 Marvel proposals",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/5421b9a57b82f6b19488a24c3502ea2001feebb7"
+    },
+    {
+      "sha": "7cfc0aee9410f6558359cf73316a0aaa187c503c",
+      "date": "2026-12-04T07:28:24Z",
+      "title": "Restore complete Stage 4 checkpoint",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/7cfc0aee9410f6558359cf73316a0aaa187c503c"
+    },
+    {
+      "sha": "cdb02080a4fd9c4e51b2e216526891caeca08bc1",
+      "date": "2026-12-04T07:26:45Z",
+      "title": "Reconcile ten additional screening records",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/cdb02080a4fd9c4e51b2e216526891caeca08bc1"
+    },
+    {
+      "sha": "cd6553a21bbb6ad46562ce854a747137ad7476ed",
+      "date": "2026-12-04T06:46:12Z",
+      "title": "Add ten further screening evidence records",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/cd6553a21bbb6ad46562ce854a747137ad7476ed"
+    },
+    {
+      "sha": "7a0f7612c016ce2dbf28f94a58a45300c2e50ea7",
+      "date": "2026-12-04T06:24:51Z",
+      "title": "Complete Stage 4 proposal audit coverage",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/7a0f7612c016ce2dbf28f94a58a45300c2e50ea7"
+    },
+    {
+      "sha": "e1dd53b72997f90026f0b53e89df6a9003c58736",
+      "date": "2026-12-04T05:55:21Z",
+      "title": "Add ten released-film screening evidence records",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/e1dd53b72997f90026f0b53e89df6a9003c58736"
+    },
+    {
+      "sha": "7b712dd8bf3449792653548c4e31ef8f58fee8c3",
+      "date": "2026-12-04T05:20:49Z",
+      "title": "Reconcile screening evidence and audit seven releases",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/7b712dd8bf3449792653548c4e31ef8f58fee8c3"
+    },
+    {
+      "sha": "855c116296d54f577e8b70f8ec21883b16d803df",
+      "date": "2026-12-04T00:48:32Z",
+      "title": "Add ten released-film screening evidence records",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/855c116296d54f577e8b70f8ec21883b16d803df"
+    },
+    {
+      "sha": "4cc6fd013fb2147d6ea06a2f6974b1664f3f3e96",
+      "date": "2026-12-04T00:30:38Z",
+      "title": "Audit four released films and reconcile screening evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/4cc6fd013fb2147d6ea06a2f6974b1664f3f3e96"
+    },
+    {
+      "sha": "9b28f48ce887825753eb287fc5eac10e6ce33614",
+      "date": "2026-12-03T23:52:52Z",
+      "title": "Add screening evidence for ten released films",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/9b28f48ce887825753eb287fc5eac10e6ce33614"
+    },
+    {
+      "sha": "b8726eca9c96cc63029fa2d0a646c668d00449a9",
+      "date": "2026-12-03T20:29:25Z",
+      "title": "Reconcile ten screening notes into Stage 4 ledger",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/b8726eca9c96cc63029fa2d0a646c668d00449a9"
+    },
+    {
+      "sha": "8688bedb843e34db8b39729a24c6c67e093176cc",
+      "date": "2026-12-03T19:49:06Z",
+      "title": "Add ten factual Stage 4 screening records",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/8688bedb843e34db8b39729a24c6c67e093176cc"
+    },
+    {
+      "sha": "3a6baf59d94dabd66045f5b73f7559b9d037a160",
+      "date": "2026-12-03T19:26:48Z",
+      "title": "Reconcile ten screening notes into Stage 4 ledger",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/3a6baf59d94dabd66045f5b73f7559b9d037a160"
+    },
+    {
+      "sha": "45291c5818952499feb9f95bc2f4f5cbeab76139",
+      "date": "2026-12-03T18:46:17Z",
+      "title": "Add screening evidence for ten released catalog films",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/45291c5818952499feb9f95bc2f4f5cbeab76139"
+    },
+    {
+      "sha": "6055c01e7d0cefe0f054a1529bf3d9177a57f623",
+      "date": "2026-12-03T18:25:49Z",
+      "title": "Repair checkpoint and reconcile ten screening notes",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/6055c01e7d0cefe0f054a1529bf3d9177a57f623"
+    },
+    {
+      "sha": "a44bdb1845dead96bfc15382961960cd480ee425",
+      "date": "2026-12-03T13:51:57Z",
+      "title": "Add factual screening evidence for ten catalog classics",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/a44bdb1845dead96bfc15382961960cd480ee425"
+    },
+    {
+      "sha": "138232f770b5dbc1ec872f74fbacc7f0021c5d08",
+      "date": "2026-12-03T13:33:15Z",
+      "title": "Merge pull request #53 from stavrosibrahim10-lab/fix/restore-kjv-preserve-catena",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/138232f770b5dbc1ec872f74fbacc7f0021c5d08"
+    },
+    {
+      "sha": "b77c1cb49499b1a6010b021306b1246d9cb88103",
+      "date": "2026-12-03T13:31:09Z",
+      "title": "Restore KJV quotations while preserving Catena patristic citations",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/b77c1cb49499b1a6010b021306b1246d9cb88103"
+    },
+    {
+      "sha": "426d96a12f821617d989b37694bee964dad1540b",
+      "date": "2026-12-03T13:29:58Z",
+      "title": "Reconcile screening notes and add Stage 4 batch 51",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/426d96a12f821617d989b37694bee964dad1540b"
+    },
+    {
+      "sha": "5379a02afdb1b541f2085c6b08bab411456091e6",
+      "date": "2026-12-03T12:55:24Z",
+      "title": "Add factual screening evidence for ten more catalog films",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/5379a02afdb1b541f2085c6b08bab411456091e6"
+    },
+    {
+      "sha": "b81cea6f819528f9418be505a66663df1dee5ae1",
+      "date": "2026-12-03T09:51:24Z",
+      "title": "Add factual screening evidence for ten catalog films",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/b81cea6f819528f9418be505a66663df1dee5ae1"
+    },
+    {
+      "sha": "72f669dc48474c35049d05a34a44db16d04b6243",
+      "date": "2026-12-03T09:26:24Z",
+      "title": "Reconcile screening notes and add Stage 4 batch 50",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/72f669dc48474c35049d05a34a44db16d04b6243"
+    },
+    {
+      "sha": "788bbc1b35a45eb16d855be0ba6b8af5adf8cac4",
+      "date": "2026-12-03T08:51:18Z",
+      "title": "Add factual screening evidence for ten released films",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/788bbc1b35a45eb16d855be0ba6b8af5adf8cac4"
+    },
+    {
+      "sha": "83dbf4de3ed71036f35d5338c2575f4ec5b0ce2e",
+      "date": "2026-12-03T08:27:27Z",
+      "title": "Reconcile screening notes and audit four Stage 4 films",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/83dbf4de3ed71036f35d5338c2575f4ec5b0ce2e"
+    },
+    {
+      "sha": "8f2f6885f8d678fdcbf0bc0e103cde1b350e8b4e",
+      "date": "2026-12-03T07:46:44Z",
+      "title": "Add factual screening evidence for ten released films",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/8f2f6885f8d678fdcbf0bc0e103cde1b350e8b4e"
+    },
+    {
+      "sha": "486c607635c8624f668a609801f3f87816b648e7",
+      "date": "2026-12-03T07:30:19Z",
+      "title": "Reconcile screening notes and audit four Stage 4 films",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/486c607635c8624f668a609801f3f87816b648e7"
+    },
+    {
+      "sha": "d5cf0545d2e21d2032ec991c9f1423a0990cc85e",
+      "date": "2026-12-03T03:44:07Z",
+      "title": "Merge pull request #52 from stavrosibrahim10-lab/fix/wrapped-analytics-main",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/d5cf0545d2e21d2032ec991c9f1423a0990cc85e"
+    },
+    {
+      "sha": "aafa96bbd45ee017b3d05cb466c30ff6230892df",
+      "date": "2026-12-03T03:43:30Z",
+      "title": "Restore regression tests for Wrapped page labels",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/aafa96bbd45ee017b3d05cb466c30ff6230892df"
+    },
+    {
+      "sha": "a47e1a3b07e9ba2c4ab575ec7911e22d03f02a31",
+      "date": "2026-12-03T03:43:23Z",
+      "title": "Restore Wrapped analytics on main: public/studio/studio.js",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/a47e1a3b07e9ba2c4ab575ec7911e22d03f02a31"
+    },
+    {
+      "sha": "f11778e4ab3f4763bc559faee54eb08af7f3c1cd",
+      "date": "2026-12-03T03:43:21Z",
+      "title": "Restore Wrapped analytics on main: public/wrapped/2026/index.html",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/f11778e4ab3f4763bc559faee54eb08af7f3c1cd"
+    },
+    {
+      "sha": "3c93e09fef1f9292c5ce0f53862ab6207fe8162c",
+      "date": "2026-12-03T03:43:19Z",
+      "title": "Restore Wrapped analytics on main: netlify/functions/events.mjs",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/3c93e09fef1f9292c5ce0f53862ab6207fe8162c"
+    },
+    {
+      "sha": "6bfe1b4f8791b18ced9bbd6439c30224be8a5ce8",
+      "date": "2026-12-03T03:31:58Z",
+      "title": "Merge pull request #51 from stavrosibrahim10-lab/feature/annual-wrapped-workflow",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/6bfe1b4f8791b18ced9bbd6439c30224be8a5ce8"
+    },
+    {
+      "sha": "4d4018c91f23746c05a7875b1af4f0d27d3597f3",
+      "date": "2026-12-03T03:31:27Z",
+      "title": "Document annual Wrapped review and publication process",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/4d4018c91f23746c05a7875b1af4f0d27d3597f3"
+    },
+    {
+      "sha": "612d59f17e838596bcd8a88b8141c55e92173bf8",
+      "date": "2026-12-03T03:31:14Z",
+      "title": "Schedule weekly Wrapped tracking and December 2 drafts",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/612d59f17e838596bcd8a88b8141c55e92173bf8"
+    },
+    {
+      "sha": "86c48141493585b5946a5ad506129c2936fa49b1",
+      "date": "2026-12-03T03:31:01Z",
+      "title": "Collect source-backed annual Wrapped evidence",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/86c48141493585b5946a5ad506129c2936fa49b1"
+    },
+    {
+      "sha": "aff8eb4bdc301d28c58ddb0e2bfa2346b7e5921e",
+      "date": "2026-12-03T03:23:48Z",
+      "title": "Merge pull request #49 from stavrosibrahim10-lab/feature/wrapped-2026",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/aff8eb4bdc301d28c58ddb0e2bfa2346b7e5921e"
+    },
+    {
+      "sha": "7c528ca998b66f4b76ebace0784cbbbb179061ad",
+      "date": "2026-12-03T03:23:13Z",
+      "title": "Add temporary Wrapped navigation to public/app.js",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/7c528ca998b66f4b76ebace0784cbbbb179061ad"
+    },
+    {
+      "sha": "29bd641bbe343c54317d49dbf693061412284583",
+      "date": "2026-12-03T03:23:11Z",
+      "title": "Add temporary Wrapped navigation to public/index.html",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/29bd641bbe343c54317d49dbf693061412284583"
+    },
+    {
+      "sha": "46738696b1b05614cab568c7c5cf399622cce577",
+      "date": "2026-12-03T03:22:58Z",
+      "title": "Add branded interactive 2026 Wrapped retrospective",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/46738696b1b05614cab568c7c5cf399622cce577"
+    },
+    {
+      "sha": "6dd9b6d1f29774053ac0eda05f29661f9f1a6cc8",
+      "date": "2026-12-03T03:02:25Z",
+      "title": "Corroborate incidental prominence in Elemental and DC League of Super-Pets",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/6dd9b6d1f29774053ac0eda05f29661f9f1a6cc8"
+    },
+    {
+      "sha": "fd881973cd5ae574f071206e1f595b1d714265fa",
+      "date": "2026-12-03T02:58:28Z",
+      "title": "Document ten animated features with scene and edition limits",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/fd881973cd5ae574f071206e1f595b1d714265fa"
+    },
+    {
+      "sha": "00f0c663cf90e2132c46a06f92e4f013a0071c11",
+      "date": "2026-12-03T02:44:27Z",
+      "title": "Document ten release-specific screening findings and coverage limits",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/00f0c663cf90e2132c46a06f92e4f013a0071c11"
+    },
+    {
+      "sha": "4224c1b316b6f95bb795adaf61cafb48e1c037a4",
+      "date": "2026-12-03T02:28:17Z",
+      "title": "Reconcile ten screening notes and audit three Stage 4 proposals",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/4224c1b316b6f95bb795adaf61cafb48e1c037a4"
+    },
+    {
+      "sha": "214ab2755b0eb6127674d74fdc72db1727555b68",
+      "date": "2026-12-03T01:48:23Z",
+      "title": "Add scoped screening evidence for ten Marvel features",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/214ab2755b0eb6127674d74fdc72db1727555b68"
+    },
+    {
+      "sha": "2960c5817af8c2380a307a1da7858af808b9b523",
+      "date": "2026-12-02T22:22:48Z",
+      "title": "Audit seven existing proposals and reconcile ten release-specific evidence notes",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/2960c5817af8c2380a307a1da7858af808b9b523"
+    },
+    {
+      "sha": "065e5deaa87ca4d1a4889c98b3010a88e6476039",
+      "date": "2026-12-02T21:51:21Z",
+      "title": "Document ten release-specific screening findings and remaining coverage",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/065e5deaa87ca4d1a4889c98b3010a88e6476039"
+    },
+    {
+      "sha": "610c9f66d1d613a96bea4b234f4d9e519c42bcc5",
+      "date": "2026-12-02T21:26:49Z",
+      "title": "Reconcile ten screening notes and audit six Stage 4 proposals",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/610c9f66d1d613a96bea4b234f4d9e519c42bcc5"
+    },
+    {
+      "sha": "ca5193a32392bc4ceb6ab03b3db286479b9568c8",
+      "date": "2026-12-02T20:45:30Z",
+      "title": "Document edition and scene evidence for ten Stage 4 screenings",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/ca5193a32392bc4ceb6ab03b3db286479b9568c8"
+    },
+    {
+      "sha": "a545b90dd3d88ddc21a196a446a377acff2b3326",
+      "date": "2026-12-02T20:24:49Z",
+      "title": "Reconcile screening revisions and save ten family film audits",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/a545b90dd3d88ddc21a196a446a377acff2b3326"
+    },
+    {
+      "sha": "0c9022ed24c853bdcc66755001b138c9e76138df",
+      "date": "2026-12-02T16:47:37Z",
+      "title": "Corroborate three prominence estimates and document seven feature editions",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/0c9022ed24c853bdcc66755001b138c9e76138df"
+    },
+    {
+      "sha": "451d11e982b912480ac2b1917b7d01c2eec12bb8",
+      "date": "2026-12-02T16:28:04Z",
+      "title": "Reconcile ten screening notes and audit ten animated features",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/451d11e982b912480ac2b1917b7d01c2eec12bb8"
+    },
+    {
+      "sha": "021fb5b05a8c3f8313050e44f25d0aa5b44c1000",
+      "date": "2026-12-02T15:44:00Z",
+      "title": "Document scoped relationship and dialogue evidence for ten features",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/021fb5b05a8c3f8313050e44f25d0aa5b44c1000"
+    },
+    {
+      "sha": "45df3fe1cc4266dd6d94ce389646e1b9159507b6",
+      "date": "2026-12-02T15:25:24Z",
+      "title": "Audit ten feature reviews and reconcile ten scoped screening notes",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/45df3fe1cc4266dd6d94ce389646e1b9159507b6"
+    },
+    {
+      "sha": "078d9089564ede1fc76b0d205584031d96ff9c13",
+      "date": "2026-12-02T11:50:35Z",
+      "title": "Record ten release-specific scene checks and outstanding screening coverage",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/078d9089564ede1fc76b0d205584031d96ff9c13"
+    },
+    {
+      "sha": "d1426b3912fefd215374e805bdb97b4be1a72290",
+      "date": "2026-12-02T11:25:38Z",
+      "title": "Audit nine feature reviews and reconcile ten screening notes",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/d1426b3912fefd215374e805bdb97b4be1a72290"
+    },
+    {
+      "sha": "7633d2d4321e7a6872d2bae33bd0c457553785a5",
+      "date": "2026-12-02T10:47:26Z",
+      "title": "Document screening evidence and edition limits for ten additional films",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/7633d2d4321e7a6872d2bae33bd0c457553785a5"
+    },
+    {
+      "sha": "439b3ef09f324429ba11ef6d9d67ccf0e70b63e7",
+      "date": "2026-12-02T10:27:28Z",
+      "title": "Audit six family films and reconcile twenty screening evidence notes",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/439b3ef09f324429ba11ef6d9d67ccf0e70b63e7"
+    },
+    {
+      "sha": "198767eda741787c1d7b1087ba9754bbf041344b",
+      "date": "2026-12-02T09:51:55Z",
+      "title": "Check the ten remaining historical screening scores against their sources",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/198767eda741787c1d7b1087ba9754bbf041344b"
+    },
+    {
+      "sha": "5d99ca8d3bd1757a82033f84a880c51582018d36",
+      "date": "2026-12-02T06:44:45Z",
+      "title": "Screen ten catalog features and flag an on-screen wording correction",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/5d99ca8d3bd1757a82033f84a880c51582018d36"
+    },
+    {
+      "sha": "9ca39434b3c696269aa07cfd4778599320979c33",
+      "date": "2026-12-02T06:19:00Z",
+      "title": "Audit six released features and reconcile ten screening notes",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/9ca39434b3c696269aa07cfd4778599320979c33"
+    },
+    {
+      "sha": "b1162aae9abe3603465e4bd68a70aad55ecc2334",
+      "date": "2026-12-02T05:46:23Z",
+      "title": "Document edition-specific screening evidence for ten catalog films",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/b1162aae9abe3603465e4bd68a70aad55ecc2334"
+    },
+    {
+      "sha": "baa813c5dd63531c8a3a5cc5c97170612fc75284",
+      "date": "2026-12-02T05:23:50Z",
+      "title": "Reconcile three Stage 4 audits and track 27 screening evidence notes",
+      "url": "https://github.com/stavrosibrahim10-lab/coptic-orthodox-movie-reviews/commit/baa813c5dd63531c8a3a5cc5c97170612fc75284"
+    }
+  ],
+  "limitations": [
+    "Merged is not equivalent to deployed.",
+    "Catalog, approval and audience totals require separately verified snapshots.",
+    "Historical design is preserved in commit references; screenshots require capture."
+  ]
+}
