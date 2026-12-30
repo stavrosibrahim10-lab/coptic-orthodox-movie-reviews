@@ -277,7 +277,7 @@ function reviewGuidance(review){
     return `<div class="evidence-category"><strong>${esc(label)}</strong>${renderAdvisoryText(note,label)}</div>`;
   }).join('');
   const {details:evidence, highlights}=renderContentEvidence(review);
-  const showWarnings = review.reviewType === 'published' || !!marvelEvidenceById[review.id];
+  const showWarnings = review.reviewType === 'published' || !!marvelEvidenceById[review.id] || review.showSeedWarnings === true;
   const warnings = showWarnings && Array.isArray(review.warnings)
     ? review.warnings.filter(warning => warning?.name).map(warning => `
       <div class="warning-item">
