@@ -319,7 +319,7 @@ const reviewedIds = new Set([
 
 // Additional individually confirmed full-film screenings; the historical cohort above remains fixed.
 // December 20, 2026: TOL owner confirmed a reviewer watched Doomsday in its entirety.
-const personallyScreenedIds = new Set(['marvel-2026-avengers-doomsday']);
+const personallyScreenedIds = new Set(['marvel-2026-avengers-doomsday','film-sally-and-olivers-christmas-adventure-2026']);
 
 export const badges = Object.freeze({
   independent: 'Independently Verified',
