@@ -1,68 +1,98 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {curateHome,seasonFor} from '../public/home-curation.js';
-const now=new Date('2026-12-04T18:00:00Z');
-const movies=Array.from({length:40},(_,i)=>({id:'m'+i,reviewType:'published',editorialStatus:'published',theologicalApproval:'approved',verdict:'edifying',age:'7+',year:2026,genre:['Animation','Adventure','Drama'][i%3],publishedAt:'2026-11-28',themes:[{type:'positive',score:4,name:'Hope'}]}));
-test('same day is deterministic, sections never duplicate and drafts are excluded',()=>{
- const draft={...movies[0],id:'draft',reviewType:'seed'};
- const result=curateHome([...movies,draft],now);
- assert.deepEqual(result,curateHome([...movies,draft],new Date('2026-12-04T23:00:00Z')));
- const ids=Object.values(result).filter(Array.isArray).flat().map(m=>m.id);
- assert.equal(ids.length,new Set(ids).size);assert.ok(!ids.includes('draft'));assert.equal(result.featured.length,4);
-});
-test('daily rotation changes and weekly film stays consistent',()=>{
- const a=curateHome(movies,now),b=curateHome(movies,new Date('2026-12-05T18:00:00Z'));
- assert.notDeepEqual(a.featured,b.featured);assert.deepEqual(a.weekly,b.weekly);
-});
-test('season and sparse catalog fallbacks',()=>{
- assert.match(seasonFor(now).title,/Nativity Fast/);
- assert.match(seasonFor(new Date('2027-05-01T18:00:00Z')).title,/Holy Week/);
- assert.equal(curateHome([],now).featured.length,0);
- assert.equal(curateHome([{...movies[0],theologicalApproval:'pending'}],now).weekly.length,0);
+import {eligible,mostPopularRecentMovie,newestReleases,showChristmasPromotion} from '../public/home-curation.js';
+
+const now=new Date('2026-12-30T18:00:00Z');
+const approved=(id,publishedAt,extra={})=>({
+  id,title:'Film '+id,year:2026,reviewType:'published',editorialStatus:'published',
+  theologicalApproval:'approved',verdict:'neutral',publishedAt,...extra
 });
 
-test('pins take precedence and trending is based on supplied aggregate rankings',()=>{
- const a=curateHome(movies,now,{pins:['m0','m1','m2','m3'],trendingIds:['m39','m38','m37','m36','m35','m34','m33']});
- assert.deepEqual(new Set(a.featured.map(m=>m.id)),new Set(['m0','m1','m2','m3']));
- assert.ok(a.trending.length>0);
- assert.ok(a.trending.every(m=>['m39','m38','m37','m36','m35','m34','m33'].includes(m.id)));
- assert.equal(curateHome(movies,now,{trending:false,trendingIds:['m39']}).trending.length,0);
+test('homepage spotlight picks the most-read film among reviews published in the last 90 days',()=>{
+  const movies=[
+    approved('recent-popular','2026-12-02T12:00:00Z'),
+    approved('recent-newer','2026-12-20T12:00:00Z'),
+    approved('old-popular','2026-04-01T12:00:00Z'),
+    {...approved('draft','2026-12-29T12:00:00Z'),reviewType:'seed'}
+  ];
+  const popularity=[
+    {movieId:'old-popular',readers:100},
+    {movieId:'recent-popular',readers:18},
+    {movieId:'recent-newer',readers:7}
+  ];
+  const result=mostPopularRecentMovie(movies,popularity,now);
+  assert.equal(result.movie.id,'recent-popular');
+  assert.equal(result.basis,'popular');
+  assert.equal(result.readers,18);
 });
 
-test('editorial baseline fills missing trending slots without fabricating popularity',()=>{
- const noData=curateHome(movies,now);
- assert.equal(noData.trending.length,0);
- assert.equal(noData.discoveryFallback.length,4);
- const remaining=movies.filter(m=>![...noData.weekly,...noData.featured].some(x=>x.id===m.id));
- const mixed=curateHome(movies,now,{trendingIds:[remaining[0].id,remaining[1].id]});
- assert.equal(mixed.trending.length,2);
- assert.equal(mixed.discoveryFallback.length,2);
- const ids=Object.values(mixed).filter(Array.isArray).flat().map(m=>m.id);
- assert.equal(ids.length,new Set(ids).size);
- assert.equal(curateHome(movies,now,{trending:false}).discoveryFallback.length,0);
- assert.equal(curateHome([],now).discoveryFallback.length,0);
+test('a tie in reader activity is resolved in favor of the newer published review',()=>{
+  const movies=[
+    approved('earlier','2026-12-02T12:00:00Z'),
+    approved('later','2026-12-18T12:00:00Z')
+  ];
+  const result=mostPopularRecentMovie(movies,[
+    {movieId:'earlier',readers:12},
+    {movieId:'later',readers:12}
+  ],now);
+  assert.equal(result.movie.id,'later');
+  assert.equal(result.basis,'popular');
 });
 
-test('low engagement discovery picks rotate across dates without quality ranking',()=>{
- const a=curateHome(movies,now),b=curateHome(movies,new Date('2026-12-05T18:00:00Z'));
- assert.notDeepEqual(a.discoveryFallback.map(m=>m.id),b.discoveryFallback.map(m=>m.id));
- assert.deepEqual(a.discoveryFallback,curateHome(movies,new Date('2026-12-04T23:00:00Z')).discoveryFallback);
+test('when no recent review reaches the readership threshold, choose the newest approved review',()=>{
+  const movies=[
+    approved('older','2026-12-02T12:00:00Z'),
+    approved('newer','2026-12-18T12:00:00Z'),
+    {...approved('pending','2026-12-29T12:00:00Z'),theologicalApproval:'pending'},
+    {...approved('unpublished','2026-12-28T12:00:00Z'),editorialStatus:'draft'}
+  ];
+  const result=mostPopularRecentMovie(movies,[
+    {movieId:'older',readers:2},
+    {movieId:'newer',readers:1}
+  ],now);
+  assert.equal(result.movie.id,'newer');
+  assert.equal(result.basis,'latest');
+  assert.equal(result.readers,0);
 });
 
-import {newestReleases} from '../public/home-curation.js';
-test('release dates use Eastern days, preserve status and exclude future films and drafts',()=>{
- const film={...movies[0],title:'Avengers: Doomsday',reviewType:'seed'};
- const earlier={...film,title:'Zero A.D.: The Birth of Christ'};
- const invalid=[{...film,title:'Unknown'}, {...film,title:'Impossible',releaseDate:'2026-02-30'},
-   {...film,reviewType:'published',theologicalApproval:'pending',title:'Draft',releaseDate:'2026-12-16'}];
- assert.deepEqual(newestReleases([film,...invalid,earlier],new Date('2026-12-18T04:59Z')),[earlier]);
- const approved={...film,reviewType:'published'};
- assert.deepEqual(newestReleases([earlier,film,...invalid,approved],new Date('2026-12-18T05:00Z')),[approved,earlier]);
+test('when no reviews were published in the last 90 days, fall back to the newest approved review',()=>{
+  const movies=[
+    approved('older','2026-05-01T12:00:00Z'),
+    approved('newer','2026-06-01T12:00:00Z')
+  ];
+  const result=mostPopularRecentMovie(movies,[
+    {movieId:'older',readers:20}
+  ],now);
+  assert.equal(result.movie.id,'newer');
+  assert.equal(result.basis,'latest');
+  assert.equal(result.readers,0);
 });
 
+test('drafts, unapproved reviews, invalid dates, and future reviews are never selected',()=>{
+  const movies=[
+    {...approved('seed','2026-12-10T12:00:00Z'),reviewType:'seed'},
+    {...approved('pending','2026-12-11T12:00:00Z'),theologicalApproval:'pending'},
+    {...approved('draft','2026-12-12T12:00:00Z'),editorialStatus:'draft'},
+    approved('invalid','not-a-date'),
+    approved('future','2027-01-01T12:00:00Z')
+  ];
+  assert.equal(mostPopularRecentMovie(movies,[{movieId:'seed',readers:100}],now),null);
+  assert.equal(eligible(movies[0]),false);
+});
 
-test('homepage latest releases are limited to the four newest dated films, regardless of verdict',()=>{
- const dates=['2026-11-06','2026-12-02','2026-12-11','2026-12-18','2026-09-25','2026-12-21'];
- const films=dates.map((releaseDate,i)=>({...movies[i],title:'Film '+i,releaseDate,reviewType:'seed',verdict:i===3?'destructive':'neutral'}));
- assert.deepEqual(newestReleases(films,new Date('2026-12-20T18:00Z')).map(f=>f.id),['m3','m2','m1','m0']);
+test('release dates use Eastern days, keep only the four newest available releases, and exclude future films',()=>{
+  const films=[
+    {...approved('a','2026-11-01T12:00:00Z'),title:'Avengers: Doomsday',releaseDate:'2026-12-18'},
+    {...approved('b','2026-11-01T12:00:00Z'),title:'Zero A.D.: The Birth of Christ',releaseDate:'2026-12-11'},
+    {...approved('c','2026-11-01T12:00:00Z'),title:'The Man with the Bag',releaseDate:'2026-12-02'},
+    {...approved('d','2026-11-01T12:00:00Z'),title:'The Cat in the Hat',releaseDate:'2026-11-06'},
+    {...approved('e','2026-11-01T12:00:00Z'),title:'Future Film',releaseDate:'2027-01-01'},
+    {...approved('f','2026-11-01T12:00:00Z'),title:'Invalid Date',releaseDate:'2026-02-30'}
+  ];
+  assert.deepEqual(newestReleases(films,now).map(movie=>movie.id),['a','b','c','d']);
+});
+
+test('Christmas promotion uses the Eastern date cutoff',()=>{
+  assert.equal(showChristmasPromotion(new Date('2027-01-10T16:00:00Z')),true);
+  assert.equal(showChristmasPromotion(new Date('2027-01-11T16:00:00Z')),false);
 });

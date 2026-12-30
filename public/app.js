@@ -4,7 +4,7 @@ import {withFamilyReading,hasFamilyReading} from './family-readings.js';
 import {isChristmasMovie,withChristmasReading} from './christmas.js';
 import {marvelReviews, marvelEvidenceById} from './marvel-reviews.js';
 import {badges,verificationLevel} from './verification.js';
-import {newestReleases,showChristmasPromotion} from './home-curation.js';
+import {mostPopularRecentMovie,newestReleases,showChristmasPromotion} from './home-curation.js';
 import {trackAudience} from "./audience.js";
 import {movieSearchMatches,movieSlug,moviePath,publicSynopsis,reviewStatus,warningCategories,warningFinding,inCollection,guidanceKey,faithPrompts,newsletter,shareLinks} from './discovery.js';
 import {catalogFilmKey, marvelCatalog} from './marvel-catalog.js';
@@ -16,6 +16,7 @@ const provisionalReviews = [...seedReviews, ...supplementalReviews, ...marvelRev
 const catalogEntries=[...movieCatalog, ...marvelCatalog];
 const marvelKeys=new Set(marvelCatalog.map(catalogFilmKey));
 let published=[];
+let homepagePopularity=[];
 let adminReviews=[];
 let currentDraft=null;
 let currentSearch='';
@@ -152,8 +153,20 @@ function christmasReviewDirectory(now=new Date()){
 }
 
 function home(now=new Date()){
-  const recent=newestReleases(reviewedItems(),now);
+  const movies=reviewedItems();
+  const recent=newestReleases(movies,now);
+  const spotlight=mostPopularRecentMovie(movies,homepagePopularity,now);
+  const spotlightSection=spotlight?curatedSection(
+    spotlight.basis==='popular'?'Popular with readers':'Latest published review',
+    spotlight.basis==='popular'
+      ? 'The most-read among our recently published reviews. Reader activity is measured over the last seven days.'
+      : 'Our newest approved review. This spot will automatically reflect reader favorites as more people explore recent films.',
+    [spotlight.movie],
+    spotlight.basis==='popular'?'Trending this week':'Just published',
+    true
+  ):'';
   return `<section class="hero"><div class="hero-inner"><div class="eyebrow">✣ &nbsp; Faithful discernment for the whole family</div><h1>Stories shape us.<br><em>Choose them wisely.</em></h1><p class="hero-lede">The Orthodox Lens is an independent movie review site for families, written from a Coptic Orthodox Christian perspective. Each review helps parents explore a film’s content, reflect on Scripture, and start a conversation after watching.</p><div class="theme-verse"><span class="theme-verse-ref">PHILIPPIANS 4:8</span><span>${esc(scriptureQuotes["Philippians 4:8"])}</span><small><a href="${esc(scriptureUrl("Philippians 4:8"))}" target="_blank" rel="noopener noreferrer">King James Version (KJV)</a></small></div><form class="hero-search" id="heroSearch"><span class="search-ico">⌕</span><input id="heroInput" placeholder="Search movies, genres, and themes..." aria-label="Search movies" autocomplete="off"><button class="btn gold" type="submit">Explore movies →</button></form><div class="hero-note"><span class="dot"></span> Independent guidance for Christian families</div></div></section>
+  ${spotlightSection}
   ${curatedSection('Latest releases','Find guidance for recently released movies, newest first.',recent,'New in theaters and streaming',true)}
   ${christmasReviewDirectory(now)}
   ${howToUse()}
@@ -593,8 +606,9 @@ async function refreshPublished(){
  try{
   const data=await api('/api/reviews');
   verificationOverrides=data.verification===undefined?{}:data.verification;
+  homepagePopularity=Array.isArray(data.popularity)?data.popularity:[];
   published=(data.reviews||[]).map((r,i)=>({...r,posterClass:coverClass(r,i),sourceLinks:r.sourceLinks||sourceSearchLinks(r)}));
- }catch(e){verificationOverrides=null;published=[];console.warn('Published reviews unavailable',e.message);}
+ }catch(e){verificationOverrides=null;published=[];homepagePopularity=[];console.warn('Published reviews unavailable',e.message);}
 }
 let metricTimer;
 function trackPublicEvent(evt){trackAudience(evt);}
@@ -762,4 +776,4 @@ await refreshPublished();
 render();
 }
 export {allMovies,home,reviewedDetail,pendingDetail};
-export function setPublishedForBuild(reviews,curation={},overrides={}){verificationOverrides=overrides;published=reviews||[];}
+export function setPublishedForBuild(reviews,popularity=[],overrides={}){verificationOverrides=overrides||{};published=reviews||[];homepagePopularity=Array.isArray(popularity)?popularity:[];}
