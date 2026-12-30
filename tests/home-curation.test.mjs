@@ -55,7 +55,7 @@ test('when no recent review reaches the readership threshold, choose the newest 
   assert.equal(result.readers,0);
 });
 
-test('when no reviews were published in the last 90 days, use the newest approved review available',()=>{
+test('when no reviews were published in the last 90 days, fall back to the newest approved review',()=>{
   const movies=[
     approved('older','2026-05-01T12:00:00Z'),
     approved('newer','2026-06-01T12:00:00Z')
@@ -63,8 +63,9 @@ test('when no reviews were published in the last 90 days, use the newest approve
   const result=mostPopularRecentMovie(movies,[
     {movieId:'older',readers:20}
   ],now);
-  assert.equal(result.movie.id,'older');
-  assert.equal(result.basis,'popular');
+  assert.equal(result.movie.id,'newer');
+  assert.equal(result.basis,'latest');
+  assert.equal(result.readers,0);
 });
 
 test('drafts, unapproved reviews, invalid dates, and future reviews are never selected',()=>{
