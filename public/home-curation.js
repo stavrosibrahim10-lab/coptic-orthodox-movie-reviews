@@ -43,7 +43,7 @@ export function newestReleases(movies,now=new Date()){
     if(!film.verdict||!(eligible(film)||film.reviewType==='seed'))continue;
     const id=film.title+'|'+film.year;
     const date=film.releaseDate||releases.get(id);
-    if(!/^\\d{4}-\\d{2}-\\d{2}$/.test(date||''))continue;
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(date||''))continue;
     const time=Date.parse(date);
     if(!Number.isFinite(time)||time>today||new Date(time).toISOString().slice(0,10)!==date)continue;
     if(!dated.has(id)||eligible(film))dated.set(id,{film,time});
@@ -73,7 +73,7 @@ export function mostPopularRecentMovie(movies,popularity=[],now=new Date(),windo
 
   const cutoff=currentTime-Math.max(1,Number(windowDays)||90)*dayMs;
   const recent=approved.filter(movie=>dateValue(movie.publishedAt)>=cutoff);
-  const candidates=recent.length?recent:approved;
+  const candidates=recent.length?recent:[...approved].sort((a,b)=>dateValue(b.publishedAt)-dateValue(a.publishedAt)).slice(0,1);
   const readersByMovie=new Map();
   for(const item of Array.isArray(popularity)?popularity:[]){
     const id=String(item?.movieId??item?.movie_id??'');
