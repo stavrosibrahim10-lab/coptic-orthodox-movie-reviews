@@ -1,4 +1,5 @@
 import {createPosterCache} from './poster-cache.js';
+import {journeyToBethlehemReview} from './journey-to-bethlehem-review.js';
 import {aboutPage} from './about.js';
 import {withFamilyReading,hasFamilyReading} from './family-readings.js';
 import {isChristmasMovie,withChristmasReading} from './christmas.js';
@@ -12,7 +13,7 @@ import {scriptureQuotes,scriptureUrl,isCatenaUrl} from './scripture-quotes.js';
 import {applyFamilyReviewRecommendation, supplementalReviews, supplementalContentEvidenceById} from './family-review-ratings.js';
 import {LGBTQ_THEME_NAME,withLgbtqTheme,lgbtqImpact,starterLgbtqTheme,getLgbtqTheme,isLgbtqRelatedAdvisory} from './lgbtq-audit.js';
 
-const provisionalReviews = [...seedReviews, ...supplementalReviews, ...marvelReviews].map(applyFamilyReviewRecommendation).map(r=>withLgbtqTheme(r,{proposeVerdict:true}));
+const provisionalReviews = [...seedReviews, journeyToBethlehemReview, ...supplementalReviews, ...marvelReviews].map(applyFamilyReviewRecommendation).map(r=>withLgbtqTheme(r,{proposeVerdict:true}));
 const catalogEntries=[...movieCatalog, ...marvelCatalog];
 const marvelKeys=new Set(marvelCatalog.map(catalogFilmKey));
 let published=[];
