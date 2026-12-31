@@ -17,6 +17,20 @@ function easternDay(now){
 }
 
 // The Christmas directory and Browse promotion share the same Eastern cutoff.
+// Seasonal collection label used by the Christmas directory. Keep this
+// independent of homepage spotlight curation so the seasonal route can expire
+// on Eastern time without restoring any manual homepage curation.
+export function seasonFor(now=new Date()){
+  const day=easternDay(now);
+  const christmasStart=Date.UTC(2026,11,15)/dayMs;
+  const christmasEnd=Date.UTC(2027,0,10)/dayMs;
+  const holyWeekStart=Date.UTC(2027,3,25)/dayMs;
+  const holyWeekEnd=Date.UTC(2027,4,2)/dayMs;
+  if(day>=christmasStart&&day<=christmasEnd)return {title:'The Nativity'};
+  if(day>=holyWeekStart&&day<=holyWeekEnd)return {title:'Holy Week'};
+  return {title:'Stories of Christian virtue'};
+}
+
 export function showChristmasPromotion(now=new Date()){
   const day=easternDay(now);
   return day<=Date.UTC(2027,0,10)/dayMs && now>=new Date('2026-12-15T00:00:00Z');
