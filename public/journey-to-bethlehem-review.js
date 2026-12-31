@@ -19,7 +19,7 @@ export const journeyToBethlehemReview = {
     { name: "Violence, threats, and cruelty", type: "harmful", score: 2, portrayal: "criticized", evidence: "Herod threatens to kill pregnant women and infants, soldiers pursue Mary and Joseph, and a prisoner is threatened. Joseph's inner conflict is shown through a brief stylized fight with another version of himself. The violence is not graphically depicted, but the threat is serious." },
     { name: "Sexual content and immodesty", type: "harmful", score: 1, portrayal: "descriptive", evidence: "Mary and Joseph flirt, hold hands, embrace, and share a brief kiss. The story discusses Mary's virginity and the suspicion surrounding her pregnancy. No explicit sexual activity is depicted." },
     { name: "Profanity and crude humor", type: "harmful", score: 1, portrayal: "descriptive", evidence: "There is a joking reference to the donkey-related insult 'ass' and repeated jokes about sheep dung and hygiene." },
-    { name: "Alcohol and substance use", type: "harmful", score: 1, portrayal: "descriptive", evidence: "Herod is shown drinking wine, with indications that he may be drinking excessively. The Magi also drink wine." }
+    { name: "Alcohol and substance use", type: "harmful", score: 1, portrayal: "descriptive", evidence: "Herod is shown drinking wine, with indications that he may be drinking excessively." }
   ],
   warnings: [
     { name: "Threats against infants and pregnant women", severity: "Moderate", details: "Herod orders his son to locate Mary and threatens to kill pregnant women and newborns if the child cannot be found. Soldiers pursue the Holy Family." },
